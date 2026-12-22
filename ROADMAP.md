@@ -441,8 +441,8 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The code for the old ratings is gone
   - **Plan:**
     - [x] **DD-1.15.1** Hunters' names for every species, and judging typed names by the bird the player meant (Commit: a4079b0)
-    - [ ] **DD-1.15.2** Rounds, questions, points, and the new answer format on the engine, with older answers still counting
-    - [ ] **DD-1.15.3** The screens: starting question, "I don't know", partly right answers, typed names, home, and summary
+    - [x] **DD-1.15.2** Rounds, questions, points, and the new answer format on the engine, with older answers still counting (Commit: 5d6ff5e)
+    - [x] **DD-1.15.3** The screens: starting question, "I don't know", partly right answers, typed names, home, and summary (Commit: 5d6ff5e)
     - [ ] **DD-1.15.4** First guesses written in steps, and the old ratings removed
     - [ ] **DD-1.15.5** Browser tests, decisions, and documentation
   - **Notes:** Have a knowledgeable person review the lists of hunters' names and misspellings, together with the labels (DD-1.12).

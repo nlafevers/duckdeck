@@ -103,7 +103,6 @@ describe('findManifestProblems', () => {
       id: 'lost',
       photo: 'inat-99',
       crop: null,
-      ratings: { species: 1000, sex: null, age: null, eclipse: null },
     });
     expect(findManifestProblems(manifest)).toEqual(['Card lost: photo inat-99 does not exist']);
   });

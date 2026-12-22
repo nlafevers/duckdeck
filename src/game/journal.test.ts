@@ -42,8 +42,7 @@ function makeFullManifest(): PackManifest {
       })),
     ),
   );
-  const ratings = { species: 1000, sex: null, age: null, eclipse: null };
-  const cards = photos.map(({ id }) => ({ id, photo: id, crop: null, ratings }));
+  const cards = photos.map(({ id }) => ({ id, photo: id, crop: null }));
   return { ...small, photos, cards };
 }
 

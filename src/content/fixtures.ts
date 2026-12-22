@@ -168,7 +168,7 @@ export function makePlayableManifest(): PackManifest {
     makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
   );
   return {
-    schemaVersion: 2,
+    schemaVersion: 3,
     version: '0.1.0',
     pack: {
       id: 'test-pack',
@@ -185,7 +185,7 @@ export function makePlayableManifest(): PackManifest {
       ),
     ),
     photos: curations.flatMap(toPhotos),
-    cards: toCards(curations, taxa),
+    cards: toCards(curations),
   };
 }
 

@@ -51,7 +51,7 @@ export function buildPackManifest(
   const cited = new Set([...library.regionSets, ...taxonRegions].flatMap(({ sources }) => sources));
 
   const result = packManifestSchema.safeParse({
-    schemaVersion: 2,
+    schemaVersion: 3,
     version,
     pack,
     sources: library.sources.filter(({ id }) => cited.has(id)),
@@ -64,7 +64,7 @@ export function buildPackManifest(
       })),
     taxonRegions,
     photos: curations.flatMap(toPhotos),
-    cards: toCards(curations, library.taxa),
+    cards: toCards(curations),
   });
   if (!result.success) {
     throw new PackBuildError(

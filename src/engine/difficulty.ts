@@ -1,7 +1,7 @@
-import { birdPoints, lookOf, viewingPoints } from '../content/rating';
 import type { Crop, PhotoTags, Taxon } from '../content/schema';
 import { readTraits, traits, type Subject } from '../content/traits';
 import { sum, type Estimate } from './estimate';
+import { guessBird, guessQuestion, guessView, lookOf } from './first-guesses';
 
 /*
  * What a card demands (DESIGN.md §4.2, D-037): the sum of bird, view, photo, and question, each
@@ -32,22 +32,6 @@ export interface Asked {
   timed: boolean;
 }
 
-/** First guesses come from points in which 120 made the same difference as one step (D-045). */
-const pointsPerStep = 120;
-
-/** Points of the average card, named from unlike choices. This makes it zero on the scale. */
-const averageCardPoints = 200;
-
-const wayPoints: Record<Asked['way'], number> = {
-  both: 0,
-  unlike: 0,
-  'same-group': 75,
-  'look-alikes': 125,
-  typed: 200,
-  'typed-with-suggestions': 200,
-};
-const timedPoints = 50;
-
 export const difficultyParts = ['bird', 'view', 'photo', 'question'] as const;
 export type DifficultyPart = (typeof difficultyParts)[number];
 
@@ -76,10 +60,6 @@ function questionKey({ subject, way, timed }: Asked): string {
   return `${subject}:${way}${timed ? '/timed' : ''}`;
 }
 
-function guessQuestion({ way, timed }: Asked): number {
-  return (wayPoints[way] + (timed ? timedPoints : 0)) / pointsPerStep;
-}
-
 /** Names each part of a card's difficulty. Cards that share a part share its key. */
 export function partKeys(
   { photo, taxon, tags }: EngineCard,
@@ -94,15 +74,15 @@ export function partKeys(
   };
 }
 
-/** What the tags say about each part. Nothing is known about the photo's own part. */
+/** What the tags say about each part (see first-guesses.ts). Nothing is known about the photo's own part. */
 export function firstGuess(
   { taxon, tags, crop }: EngineCard,
   asked: Asked,
 ): Record<DifficultyPart, number> {
   const { subject } = asked;
   return {
-    bird: birdPoints(tags, taxon, subject) / pointsPerStep,
-    view: (viewingPoints(tags, crop, subject) - averageCardPoints) / pointsPerStep,
+    bird: guessBird(tags, taxon, subject),
+    view: guessView(tags, crop, subject),
     photo: 0,
     question: guessQuestion(asked),
   };

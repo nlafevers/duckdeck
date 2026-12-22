@@ -284,7 +284,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Have a knowledgeable person review the confusion baselines together with the field marks (could join the label review in DD-1.12).
     - DD-1.8 can use ratings to limit Level 1 to its typical cards.
 
-- [-] **DD-1.7** Adaptive card selection and on-device calibration
+- [x] **DD-1.7** Adaptive card selection and on-device calibration (Branch: milestone/dd-1.7-adaptive-selection, PR: #9)
   - **Detail:** ready
   - **Goal:** Rounds adapt to the player, and card and player ratings improve with play.
   - **Repos:** duckdeck
@@ -309,11 +309,18 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A test shows that a missed card comes back in the next round
     - Rounds can still be played when the answer log cannot be read
   - **Plan:**
-    - [ ] **DD-1.7.1** Rating maths, and player and card ratings from the answer log, with tests
-    - [ ] **DD-1.7.2** Review schedule for missed cards
-    - [ ] **DD-1.7.3** Card selection by predicted chance of success
-    - [ ] **DD-1.7.4** Simulation tests with synthetic players, and tuning
-    - [ ] **DD-1.7.5** Adaptive rounds in the app, and documentation
+    - [x] **DD-1.7.1** Rating maths, and player and card ratings from the answer log, with tests (Commit: fa13070)
+    - [x] **DD-1.7.2** Review schedule for missed cards (Commit: fa13070)
+    - [x] **DD-1.7.3** Card selection by predicted chance of success (Commit: fa13070)
+    - [x] **DD-1.7.4** Simulation tests with synthetic players, and tuning (Commit: fa13070)
+    - [x] **DD-1.7.5** Adaptive rounds in the app, and documentation (Commit: a87396c, e259c34)
+  - **Notes:**
+    - Simulated players of skill 1000 to 1600 end up within about 60 points of their real skill on average after 400 answers, and 53% to 68% of their cards fall in the target band. Reviews and the easier and harder cards account for most of the rest.
+    - Tasks 1 to 4 share a commit because the simulation tests cover all of them.
+    - The development pack's hardest card rates 1325, so strong players run out of hard cards. DD-1.8's harder answer formats and DD-1.12's larger pack address this.
+    - The method is recorded in D-031 (proposed).
+  - **Follow-ups:**
+    - Players who miss many cards collect more reviews than rounds can clear. A separate review mode (`DESIGN.md` §2.3) would help.
 
 - [ ] **DD-1.8** Levels, progression, and rewards
   - **Detail:** sketch

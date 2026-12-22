@@ -218,9 +218,9 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 - **Status:** accepted
 - **Context:** Flyway filters decide which species a round asks about. Wrong answers could follow the same filters, or include species the player is unlikely to meet.
-- **Decision:** Wrong answers come only from the selected flyways and packs by default. An option in the settings, off by default, adds look-alikes from other flyways. With it on, a card whose species has such a look-alike offers one of them as a wrong answer, at every level. These species are never the right answer.
-- **Alternatives considered:** Never offering them; offering them automatically from Level 3 on.
-- **Consequences:** The option replaces one wrong answer from another species group at Level 1, because the player asked for harder choices. DD-1.8 keeps the option when it adds more answer formats.
+- **Decision:** Wrong answers come only from the selected flyways and packs by default. An option in the settings, off by default, adds look-alikes from other flyways. With it on, a card whose species has such a look-alike offers one of them as a wrong answer whenever the player picks from choices. These species are never the right answer.
+- **Alternatives considered:** Never offering them; offering them automatically on harder cards.
+- **Consequences:** The option replaces one wrong answer even when the others come from other species groups, because the player asked for harder choices. The question then counts as harder (D-034).
 
 ## D-028: Draw common species four times as often as rare ones (2026-12-22)
 
@@ -244,7 +244,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Context:** D-006 derives starting ratings from photo tags and confusion baselines, and D-015 puts them on an Elo scale, but neither gives numbers. No play data exists yet.
 - **Decision:** A close, sharp, side view of an unmistakable drake in breeding plumage rates 800. Points are added for a bird that is easily confused with others, female, or in dull plumage; for flight, distance, poor light, and unusual angles; and for few visible field marks. A crop removes up to half of the points for distance, because the bird gets larger but not sharper. Each taxon has two hand-set confusion baselines, one for drakes in breeding plumage and one for all other birds. Ratings are calculated whenever a pack is built, and are not stored in the content files.
 - **Alternatives considered:** Counting look-alikes as the baseline (a drake Mallard has five and is easy, while Barrow's Goldeneye has one and is hard); asking for a rating per photo during curation.
-- **Consequences:** Changing the points changes every card at the next build. The baselines and points are estimates that calibration by play corrects (DD-1.7). A knowledgeable person should review the baselines together with the field marks.
+- **Consequences:** D-034 adds ratings for telling the sex, age, and eclipse plumage. The ones here are for naming the species. Changing the points changes every card at the next build. The baselines and points are estimates that calibration by play corrects (DD-1.7). A knowledgeable person should review the baselines together with the field marks.
 
 ## D-031: Work out ratings and reviews by replaying the answer log (2026-12-22)
 
@@ -257,6 +257,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - A missed card is due in the next round. After a right answer it comes back a day later, and then a week later.
   - Photos from the last 20 answers are avoided when enough others are left.
 - **Alternatives considered:** Storing ratings next to the log (they could disagree, and a change to the formula would not reach past answers); choosing each card after the previous answer (more responsive, but the next photo could not be loaded ahead).
+- **Changed by D-034:** the starting rating, the meaning of a rating, and how a round is put together. Replaying the log, the reviews, and avoiding recent photos stay the same.
 - **Consequences:** Changing the formula updates every player's ratings the next time they play. Answers to cards that are no longer in any pack stop counting, so published cards should keep their IDs. Players who miss many cards collect more reviews than two per round can clear.
 
 ## D-032: Let players choose rounds of 5, 10, or 20 cards (2026-12-22)
@@ -269,36 +270,38 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-033: Unlock levels by estimated skill (2026-12-22)
 
-- **Status:** accepted
+- **Status:** superseded by D-034, which removes levels
 - **Context:** `DESIGN.md` §2.2 suggested unlocking the next level at 80% correct over the last 30 cards. Rounds now aim for about 80% for every player (D-031), so that rule would come down to luck.
 - **Decision:** The next level unlocks when the player's estimated skill reaches a set mark for that level. The marks are part of the level rules (D-034).
 - **Alternatives considered:** 80% over the last 30 cards; a number of cards played (volume, not mastery).
 - **Consequences:** Skilled players move up quickly. The app has to show the player's skill and the next mark, so that unlocking makes sense.
 
-## D-034: Mix photo levels and answer types by skill (2026-12-22)
+## D-034: Build each round around the player's rating, without levels (2026-12-22)
 
 - **Status:** proposed
-- **Context:** `DESIGN.md` §2.2 describes five levels that raise the difficulty of photos and answers together. Moving up would then make every card harder in two ways at once, and earlier photos and answer types would disappear.
+- **Context:** Players already have an Elo-style rating (D-015), so levels on top of it add a second, coarser scale. Photo ratings (D-030) also assume that every question is about the species, while what makes a photo hard depends on what is asked.
 - **Decision:**
-  - Photos and answer types each have their own five levels. A photo's tags decide its level: (1) close side views of drakes, or of birds whose sexes look alike; (2) hens, and other angles and distances; (3) birds in flight and dull plumages; (4) far or backlit birds; (5) young birds and poor light. The answer types are: (1) four unlike species; (2) four of the same group; (3) six with look-alikes; (4) typing the name; (5) typing it within 30 seconds.
-  - The player's level sets the hardest photo and the hardest answer type that a round may use. Within that, the app pairs them card by card, so that the pair suits the player's skill (D-031). An easy photo can come with a hard answer type, and the other way around.
-  - Among the pairs that suit the player, higher levels are drawn more often: each pair's weight is its photo level times its answer level. Earlier photos and answer types become less common with skill, but never disappear.
-  - The answer type adds to a card's rating: 75 points for a similar wrong answer, 50 for more than four choices, 200 for typing, and 50 for the timer.
-  - Levels 2 to 5 unlock at a skill of 1150, 1300, 1450, and 1600, after at least 20 answers at the level below. A level with too few photos for a round borrows from the next one.
-  - Typing suggests matching names, so spelling does not matter. "I don't know" counts as a miss.
-  - The answer log gets a second format version (D-026) with the answer format, the time limit, and unanswered questions. Answers in the first version still count.
-- **Alternatives considered:** Harder photos and harder answers together at each level (too big a step); more than five levels that raise one of them at a time (every player would get the same fixed order, whatever they find hard); typing without suggestions (tests spelling more than identification).
-- **Consequences:** Two players at the same level can get different mixes. The numbers are easy to change, because skill is worked out again from the log.
+  - **No levels.** Players see their rating. A rating is the difficulty of questions that the player gets right 80% of the time. New players start at 800, the difficulty of the easiest question.
+  - **A question's difficulty** is the photo's points plus points from a matrix of question and answer types. Both matrices are in `DESIGN.md` §4.1.
+  - **Question types:** the species; the species and age; the species and sex; or everything together: species, sex, age, and eclipse plumage. Every part has to be right. Species streaks and mastery (D-035) need only the species.
+  - **Answer types:** four unlike species; four of the same group; six with look-alikes; typing the name; typing it within 30 seconds, or 40 when the question asks for more than the species. Typing suggests matching names, so spelling does not matter. "I don't know" counts as a miss.
+  - **Photo points** depend on what is asked: a hen is easy to recognize as a hen, but harder to name. When a question has several parts, the hardest one decides. A photo gets only questions that its tags answer. Groups whose sexes look alike get no questions about sex or eclipse plumage.
+  - **A round's difficulties** follow a normal distribution around the player's rating, with a standard deviation of 120 points. They are normalized, so that the round's average matches the rating whatever the number of cards. When no question fits a target, the other cards of the round make up for the difference.
+  - **Recent scores lean the distribution.** The app compares the last 30 answers with what the rating predicted. After better results, the harder side stretches and the easier side shrinks, by up to half. After worse results it is the other way around.
+  - **Species groups:** the player's overall rating is the average over the groups they have met, and each question aims at the rating for its own group.
+  - The answer log gets a second format version (D-026) with the question type, its difficulty, and every part of the answer. Answers in the first version still count.
+- **Alternatives considered:** Five levels, with photos and answers raised together or mixed by skill (coarser than the rating, and two scales to explain); drawing every card at the player's exact rating (monotonous); a rating at which players get half their answers right, as in chess (rounds around it would feel like failing); asking for the sex or age alone (easy, and D-002 is about telling species apart).
+- **Consequences:** All points are estimates that play corrects card by card. Changing them reaches past answers too, because ratings come from the log (D-031). A pack needs easy and hard photos to match every rating: nothing is easier than 800, so rounds are too hard for players who miss most of those. The full question can also serve a review mode, where players' answers about unverified photos count as votes (DD-4.2). Questions about sex, age, and plumage are only as reliable as the photo's tags, so an expert has to check those too.
 
 ## D-035: Set the rules for XP, streaks, mastery, and badges (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** `DESIGN.md` §2.4 asks for XP, streaks that forgive missed days, and a field journal with badges, but gives no rules.
 - **Decision:**
-  - **XP** is a simple running total. A right answer earns 10 XP at Level 1 and 5 more for each higher level, up to 30. A miss earns 2.
+  - **XP** is a simple running total. A right answer earns 10 to 30 XP, depending on the question's difficulty (D-034): 1 more for every 35 points above 800. A miss earns 2.
   - **Practice streaks** count the days with at least one answer. One missed day does not end a streak, but two in a row do.
   - **Species streaks** start to show after 5 right answers in a row for a species, and go on until the player gets it wrong.
-  - **Mastery** needs right answers on 3 different photos in each of six categories: drakes on the water, drakes in flight, hens on the water, hens in flight, drakes in eclipse plumage, and young birds. Whistling-ducks, geese, swans, cranes, rails, coots, and shorebirds have three: adults on the water, adults in flight, and young birds, because their sexes look alike. Birds on land, mixed pairs, and birds of unknown age or sex count toward none.
+  - **Mastery** needs the right species on 3 different photos in each of six categories: drakes on the water, drakes in flight, hens on the water, hens in flight, drakes in eclipse plumage, and young birds. Whistling-ducks, geese, swans, cranes, rails, coots, and shorebirds have three: adults on the water, adults in flight, and young birds, because their sexes look alike. Birds on land, mixed pairs, and birds of unknown age or sex count toward none.
   - **Badges** are given per species group and flyway, for mastering every species of the group that regularly occurs there.
   - Mastered species and badges are saved on the device once earned, so that new content or rules never take them away. Everything else is worked out from the answer log, like ratings (D-031).
 - **Alternatives considered:** Mastery from the last few answers (too easy, and possible from easy photos alone); badges that follow the player's flyway settings (they could be lost by adding a flyway); ranks earned with XP.

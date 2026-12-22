@@ -1,6 +1,6 @@
 # DuckDeck — Agent and Contributor Guide
 
-DuckDeck is a game for practicing waterfowl identification, built mainly for waterfowl hunters. Players work through flash-card rounds of real photos, with difficulty levels, adaptive card selection, and filters for North American flyways and species packs. It ships as an installable web app (PWA) that works offline.
+DuckDeck is a game for practicing waterfowl identification, built mainly for waterfowl hunters. Players work through flash-card rounds of real photos, with rounds built around each player's rating, and filters for North American flyways and species packs. It ships as an installable web app (PWA) that works offline.
 
 This file is the single source of project conventions for both people and AI agents. `CLAUDE.md` imports it; do not duplicate its content elsewhere.
 

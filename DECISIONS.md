@@ -458,7 +458,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-050: Round the first guesses about difficulty to a tenth of a step (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-045 asks for first guesses written in steps instead of points.
 - **Decision:** The tables in `src/engine/first-guesses.ts` hold the earlier points divided by 120, rounded to a tenth. For example, a bird in flight is 1 step harder, a far one 1.9, and typing the name 1.7 instead of picking from unlike choices.
 - **Alternatives considered:** Exact values such as 1.04 (they suggest a precision that rough guesses do not have).
@@ -466,7 +466,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-051: Find the bird that a typed name means (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-044 says what to accept, but not how close a misspelling has to be, or which name wins when several fit.
 - **Decision:**
   - **Order:** a whole name first, then whole words of a name, such as "pintail", and then the closest misspelling. At each point, the standard name wins over hunters' names, so "mallard" is never the "black mallard".
@@ -479,7 +479,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-052: Judge every part of a question separately (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-039 and D-040 give partly right answers points and allow "I don't know", but do not say how the two meet in a question with several parts.
 - **Decision:**
   - A player who does not know the species is still asked about the sex, age, or plumage, and can answer some of them and leave the rest.

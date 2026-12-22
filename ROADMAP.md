@@ -447,7 +447,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.15.5** Browser tests, decisions, and documentation (Commit: 7c4889b)
   - **Notes:**
     - Tasks 2 and 3 share a commit, because the screens cannot show the old questions with the new game logic.
-    - The new decisions are D-048 and D-049 (accepted), and D-050 to D-052 (proposed).
+    - The new decisions are D-048 to D-052 (accepted).
     - The ten species of the development pack are few for this engine. In simulation, experts outgrew them after one round and average players after two, so players can practice anyway (D-049).
     - DD-1.8's time limit is gone from learning mode. DD-1.9 needs a timer again, and the old one is in the history before 5d6ff5e.
   - **Follow-ups:**

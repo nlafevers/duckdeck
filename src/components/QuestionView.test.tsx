@@ -2,6 +2,7 @@ import { act, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { makeDeck } from '../content/fixtures';
+import { answerTypeOf } from '../game/level';
 import { createQuestion } from '../game/question';
 import { seededRandom } from '../game/random';
 import { QuestionView } from './QuestionView';
@@ -10,11 +11,27 @@ const deck = makeDeck();
 const [source] = deck.photos;
 const [entry] = deck.taxa;
 if (!source?.cards[0] || !entry) throw new Error('The deck is empty');
-const expert = createQuestion(source.cards[0], source, entry.taxon, 5, deck, seededRandom(1));
+const expert = createQuestion(
+  source.cards[0],
+  source,
+  entry.taxon,
+  5,
+  answerTypeOf(5),
+  deck,
+  seededRandom(1),
+);
 
-function show(question = expert) {
+function show(streak = 0) {
   const onAnswer = vi.fn();
-  render(<QuestionView question={question} isLast={false} onAnswer={onAnswer} onNext={vi.fn()} />);
+  render(
+    <QuestionView
+      question={expert}
+      streak={streak}
+      isLast={false}
+      onAnswer={onAnswer}
+      onNext={vi.fn()}
+    />,
+  );
   return onAnswer;
 }
 
@@ -72,6 +89,13 @@ describe('a typed question', () => {
     await userEvent.type(nameBox(), 'mal{Enter}');
     expect(onAnswer).toHaveBeenCalledOnce();
     expect(screen.getByRole('status')).toHaveTextContent('Correct! The answer is Mallard.');
+  });
+
+  it('celebrates five right answers in a row for a species', async () => {
+    show(5);
+    showPhoto();
+    await userEvent.type(nameBox(), 'mal{Enter}');
+    expect(screen.getByRole('status')).toHaveTextContent('Species streak: 5 in a row!');
   });
 
   it('says when no species matches, and lets the player give up', async () => {

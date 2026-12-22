@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react';
 import type { Taxon } from '../content/schema';
+import { groupNames } from '../game/group-names';
+import type { Badge } from '../game/journal';
 import type { LevelRules } from '../game/level';
 import { isCorrect, type AnsweredQuestion } from '../game/question';
 
@@ -10,8 +12,11 @@ export interface RoundRewards {
   streak: number;
   /** The level that the round unlocked, if any. */
   unlocked: LevelRules | null;
-  /** Species that the round added to the field journal. */
+  /** Species that the round's answers mastered. */
   mastered: Taxon[];
+  badges: Badge[];
+  /** Species from the round with enough right answers in a row. */
+  speciesStreaks: { taxon: Taxon; streak: number }[];
 }
 
 interface SummaryScreenProps {
@@ -30,7 +35,7 @@ export function SummaryScreen({
   onPlayAgain,
   onHome,
 }: SummaryScreenProps) {
-  const { xp, streak, unlocked, mastered } = rewards;
+  const { xp, streak, unlocked, mastered, badges, speciesStreaks } = rewards;
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
@@ -63,8 +68,26 @@ export function SummaryScreen({
       )}
       {mastered.length > 0 && (
         <p className="summary__award">
-          New in your field journal:{' '}
+          Species mastered:{' '}
           <strong>{mastered.map(({ commonName }) => commonName).join(', ')}</strong>
+        </p>
+      )}
+      {badges.map(({ id, group, flyway }) => (
+        <p key={id} className="summary__award">
+          Badge earned:{' '}
+          <strong>
+            {groupNames[group]}, {flyway.name}
+          </strong>
+        </p>
+      ))}
+      {speciesStreaks.length > 0 && (
+        <p className="summary__award">
+          Species streaks:{' '}
+          <strong>
+            {speciesStreaks
+              .map(({ taxon, streak: inARow }) => `${taxon.commonName} ${String(inARow)}`)
+              .join(', ')}
+          </strong>
         </p>
       )}
       {toReview.length > 0 && (

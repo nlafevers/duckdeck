@@ -1,17 +1,20 @@
 import { useEffect, useState } from 'react';
+import type { Taxon } from '../content/schema';
 import { rulesOf } from '../game/level';
 import { isCorrect, type AnsweredQuestion, type Question } from '../game/question';
 import { QuestionView } from './QuestionView';
 
 interface RoundScreenProps {
   questions: readonly Question[];
+  /** Right answers in a row for a species, including the latest answer. */
+  streakOf: (taxon: Taxon) => number;
   /** Called for every answer, as soon as it is given. */
   onAnswer: (answered: AnsweredQuestion, responseMs: number) => void;
   onFinish: (answers: AnsweredQuestion[]) => void;
   onQuit: () => void;
 }
 
-export function RoundScreen({ questions, onAnswer, onFinish, onQuit }: RoundScreenProps) {
+export function RoundScreen({ questions, streakOf, onAnswer, onFinish, onQuit }: RoundScreenProps) {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<AnsweredQuestion[]>([]);
   const question = questions[index];
@@ -43,6 +46,7 @@ export function RoundScreen({ questions, onAnswer, onFinish, onQuit }: RoundScre
         key={question.card.id}
         question={question}
         isLast={isLast}
+        streak={streakOf(question.taxon)}
         onAnswer={(answer, responseMs) => {
           const answered = { question, answer };
           setAnswers([...answers, answered]);

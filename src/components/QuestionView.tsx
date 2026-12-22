@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Taxon } from '../content/schema';
+import { streakStart } from '../game/journal';
 import type { Question } from '../game/question';
 import { CardPhoto } from './CardPhoto';
 import { Countdown } from './Countdown';
@@ -9,6 +10,8 @@ import { TypedAnswer } from './TypedAnswer';
 interface QuestionViewProps {
   question: Question;
   isLast: boolean;
+  /** Right answers in a row for this species, including the answer to this question. */
+  streak: number;
   /** Called with null when the player does not know, or runs out of time. */
   onAnswer: (answer: Taxon | null, responseMs: number) => void;
   onNext: () => void;
@@ -26,7 +29,7 @@ function describeResult({ answer, ranOut }: Result, taxon: Taxon): string {
 }
 
 /** One card: the photo, the choices, and the feedback. Use a new `key` for each question. */
-export function QuestionView({ question, isLast, onAnswer, onNext }: QuestionViewProps) {
+export function QuestionView({ question, isLast, streak, onAnswer, onNext }: QuestionViewProps) {
   const { card, photo, taxon, choices, format, names, timeLimitMs } = question;
   const [shownAt, setShownAt] = useState<number | null>(null);
   const [result, setResult] = useState<Result | null>(null);
@@ -104,6 +107,9 @@ export function QuestionView({ question, isLast, onAnswer, onNext }: QuestionVie
             {result.answer &&
               result.answer.id !== taxon.id &&
               ` You chose ${result.answer.commonName}.`}
+            {result.answer?.id === taxon.id && streak >= streakStart && (
+              <span className="feedback__streak"> Species streak: {streak} in a row!</span>
+            )}
           </p>
         )}
       </div>

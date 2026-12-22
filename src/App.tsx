@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { HomeScreen } from './components/HomeScreen';
 import { JournalScreen } from './components/JournalScreen';
 import { RoundScreen } from './components/RoundScreen';
@@ -13,13 +13,14 @@ import {
   type FilterOptions,
   type Filters,
 } from './game/filters';
-import { listJournal } from './game/journal';
+import { listBadges, listJournal, streakStart } from './game/journal';
 import { rulesOf, type Level } from './game/level';
 import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
 import { measure, type Stats } from './game/stats';
 import { usePacks } from './packs/use-packs';
+import { loadAwards, saveAwards } from './storage/saved-awards';
 import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
 import { useAttempts } from './storage/use-attempts';
@@ -44,25 +45,28 @@ function describeSelection(options: FilterOptions, filters: Filters): string {
 }
 
 function describeRewards(
+  answers: readonly AnsweredQuestion[],
   before: Stats,
   after: Stats,
   streak: number,
   manifests: readonly PackManifest[],
 ): RoundRewards {
   const unlocked = after.progress.standing.unlocked;
-  const mastered = new Set(
-    [...after.records]
-      .filter(([id, { mastered }]) => mastered && !before.records.get(id)?.mastered)
-      .map(([id]) => id),
-  );
-  const taxa = new Map(
-    manifests.flatMap((manifest) => manifest.taxa).map((taxon) => [taxon.id, taxon]),
-  );
+  const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
+  const answered = new Map(answers.map(({ question: { taxon } }) => [taxon.id, taxon]));
   return {
     xp: after.xp - before.xp,
     streak,
     unlocked: unlocked > before.progress.standing.unlocked ? rulesOf(unlocked) : null,
-    mastered: [...mastered].flatMap((id) => taxa.get(id) ?? []),
+    mastered: after.awards.mastered
+      .filter((id) => !before.awards.mastered.includes(id))
+      .flatMap((id) => taxa.get(id) ?? []),
+    badges: listBadges(manifests).filter(
+      ({ id }) => after.awards.badges.includes(id) && !before.awards.badges.includes(id),
+    ),
+    speciesStreaks: [...answered.values()]
+      .map((taxon) => ({ taxon, streak: after.records.get(taxon.id)?.streak ?? 0 }))
+      .filter((entry) => entry.streak >= streakStart),
   };
 }
 
@@ -79,7 +83,15 @@ export function App() {
   const filters = useMemo(() => resolveFilters(options, savedFilters), [options, savedFilters]);
   const { attempts, addAttempt } = useAttempts();
   const deck = useMemo(() => buildDeck(manifests, filters), [manifests, filters]);
-  const stats = useMemo(() => measure(attempts ?? noAttempts, manifests), [attempts, manifests]);
+  const [savedAwards] = useState(loadAwards);
+  const stats = useMemo(
+    () => measure(attempts ?? noAttempts, manifests, savedAwards),
+    [attempts, manifests, savedAwards],
+  );
+  const { awards } = stats;
+  useEffect(() => {
+    if (awards.mastered.length > 0) saveAwards(awards);
+  }, [awards]);
 
   const { roundLength } = preferences;
   const { unlocked } = stats.progress.standing;
@@ -155,13 +167,19 @@ export function App() {
       );
 
     case 'journal':
-      return <JournalScreen groups={listJournal(deck, stats.records)} onDone={goHome} />;
+      return (
+        <JournalScreen
+          groups={listJournal(manifests, stats.records, stats.awards)}
+          onDone={goHome}
+        />
+      );
 
     case 'round':
       return (
         <RoundScreen
           key={screen.id}
           questions={screen.questions}
+          streakOf={({ id }) => stats.records.get(id)?.streak ?? 0}
           onAnswer={(answered, responseMs) => {
             const attempt = createAttempt(answered, {
               round: screen.id,
@@ -185,7 +203,7 @@ export function App() {
       return (
         <SummaryScreen
           answers={screen.answers}
-          rewards={describeRewards(screen.before, stats, streak, manifests)}
+          rewards={describeRewards(screen.answers, screen.before, stats, streak, manifests)}
           saveFailed={answersUnsaved}
           onPlayAgain={startRound}
           onHome={goHome}

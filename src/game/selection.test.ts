@@ -98,9 +98,10 @@ describe('selectQuestions', () => {
         },
       })),
     );
-    function levelsShown(level: Level): Set<Level> {
+    function levelsShown(level: Level, rating: number): Set<Level> {
+      const progress = { ...noProgress, player: playerOfSkill(rating) };
       const rounds = seeds.map((seed) =>
-        selectQuestions({ ...deck, photos }, noProgress, {
+        selectQuestions({ ...deck, photos }, progress, {
           count: 10,
           level,
           now,
@@ -109,9 +110,10 @@ describe('selectQuestions', () => {
       );
       return new Set(rounds.flat().map(({ photo }) => photoLevel(photo.tags)));
     }
-    expect(levelsShown(1)).toEqual(new Set([1]));
-    expect(levelsShown(2)).toEqual(new Set([1, 2]));
-    expect(levelsShown(4)).toContain(4);
+    expect(levelsShown(1, 1000)).toEqual(new Set([1]));
+    expect(levelsShown(2, 1200)).toEqual(new Set([1, 2]));
+    // Earlier levels stay in the mix.
+    expect(levelsShown(4, 1500)).toEqual(new Set([1, 2, 4]));
   });
 
   it('borrows photos from the next level when the level has too few', () => {
@@ -131,5 +133,18 @@ describe('selectQuestions', () => {
     });
     expect(round).toHaveLength(10);
     expect(new Set(round.map(({ level }) => level))).toEqual(new Set([1]));
+  });
+
+  it('mixes ways of answering, with harder ones more often for stronger players', () => {
+    function shareTyped(rating: number): number {
+      const progress = { ...noProgress, player: playerOfSkill(rating) };
+      const questions = seeds.flatMap((seed) =>
+        selectQuestions(deck, progress, { count: 10, level: 4, now, random: seededRandom(seed) }),
+      );
+      return questions.filter(({ format }) => format === 'typed').length / questions.length;
+    }
+    expect(shareTyped(1200)).toBeGreaterThan(0);
+    expect(shareTyped(1500)).toBeGreaterThan(shareTyped(1200) + 0.1);
+    expect(shareTyped(1500)).toBeLessThan(0.9);
   });
 });

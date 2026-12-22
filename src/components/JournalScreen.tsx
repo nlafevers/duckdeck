@@ -1,28 +1,43 @@
 import { useEffect, useRef } from 'react';
-import type { SpeciesGroup } from '../content/schema';
-import { recentCount, type JournalGroup, type SpeciesRecord } from '../game/journal';
+import { groupNames } from '../game/group-names';
+import {
+  categoryNames,
+  photosPerCategory,
+  streakStart,
+  type JournalGroup,
+  type JournalSpecies,
+} from '../game/journal';
 
-const groupNames: Record<SpeciesGroup, string> = {
-  'whistling-duck': 'Whistling-ducks',
-  dabbler: 'Dabbling ducks',
-  diver: 'Diving ducks',
-  'sea-duck': 'Sea ducks',
-  merganser: 'Mergansers',
-  'stiff-tail': 'Stiff-tailed ducks',
-  goose: 'Geese',
-  swan: 'Swans',
-  crane: 'Cranes',
-  rail: 'Rails and coots',
-  shorebird: 'Shorebirds',
-};
-
-function describeRecord(record: SpeciesRecord | undefined): string {
-  if (!record) return 'Not seen yet';
-  if (record.mastered) return 'Mastered';
-  const right = String(record.recent.filter(Boolean).length);
-  return record.recent.length < recentCount
-    ? `${right} of ${String(record.recent.length)} right`
-    : `${right} of the last ${String(recentCount)} right`;
+function SpeciesEntry({ species }: { species: JournalSpecies }) {
+  const { taxon, mastered, streak, categories, hasEnoughPhotos } = species;
+  const known = categories.reduce((sum, category) => sum + category.known, 0);
+  const needed = categories.length * photosPerCategory;
+  return (
+    <details className="journal__species">
+      <summary>
+        <span>{taxon.commonName}</span>{' '}
+        <span className={mastered ? 'journal__mastered' : 'journal__count'}>
+          {streak >= streakStart && `${String(streak)} in a row · `}
+          {mastered ? 'Mastered' : `${String(known)} of ${String(needed)}`}
+        </span>
+      </summary>
+      <ul>
+        {categories.map(({ category, known: count }) => (
+          <li key={category}>
+            <span>{categoryNames[category]}</span>{' '}
+            <span>
+              {count} of {photosPerCategory}
+            </span>
+          </li>
+        ))}
+      </ul>
+      {!mastered && !hasEnoughPhotos && (
+        <p className="journal__count">
+          DuckDeck does not have enough photos of this species yet to master it.
+        </p>
+      )}
+    </details>
+  );
 }
 
 interface JournalScreenProps {
@@ -30,15 +45,14 @@ interface JournalScreenProps {
   onDone: () => void;
 }
 
-/** The species the player has mastered, and the ones still to learn. */
+/** The species the player has mastered, the ones still to learn, and the badges. */
 export function JournalScreen({ groups, onDone }: JournalScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
   }, []);
 
-  const total = groups.reduce((sum, { species }) => sum + species.length, 0);
-  const mastered = groups.reduce((sum, { masteredCount }) => sum + masteredCount, 0);
+  const all = groups.flatMap(({ species }) => species);
 
   return (
     <main className="screen journal">
@@ -46,22 +60,23 @@ export function JournalScreen({ groups, onDone }: JournalScreenProps) {
         Field journal
       </h1>
       <p>
-        {mastered} of {total} species mastered in your flyways and packs.
+        {all.filter(({ mastered }) => mastered).length} of {all.length} species mastered
       </p>
       <p className="journal__rule">
-        Master a species by getting 4 of its last 5 cards right, on at least 3 different photos if
-        it has that many. Master a whole group to earn its badge.
+        To master a species, get {photosPerCategory} different photos of each kind right: drakes and
+        hens, on the water and in flight, drakes in eclipse plumage, and young birds. Master every
+        species of a group in a flyway to earn its badge. You keep what you earn.
       </p>
-      {groups.map(({ group, species, masteredCount, hasBadge }) => (
+      {groups.map(({ group, species, badges }) => (
         <section key={group} className="journal__group" aria-labelledby={`group-${group}`}>
           <h2 id={`group-${group}`}>{groupNames[group]}</h2>
-          <p className={hasBadge ? 'journal__badge' : 'journal__count'}>
-            {hasBadge ? 'Badge earned' : `${String(masteredCount)} of ${String(species.length)}`}
-          </p>
-          <ul>
-            {species.map(({ taxon, record }) => (
-              <li key={taxon.id} className={record?.mastered ? 'journal__mastered' : undefined}>
-                <span>{taxon.commonName}</span> <span>{describeRecord(record)}</span>
+          {species.map((entry) => (
+            <SpeciesEntry key={entry.taxon.id} species={entry} />
+          ))}
+          <ul className="journal__badges" aria-label={`${groupNames[group]} badges`}>
+            {badges.map(({ flyway, mastered, total, earned }) => (
+              <li key={flyway.id} className={earned ? 'badge badge--earned' : 'badge'}>
+                {flyway.name}: {earned ? 'badge earned' : `${String(mastered)} of ${String(total)}`}
               </li>
             ))}
           </ul>

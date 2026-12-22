@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { makeDeck, makeTaxon } from '../content/fixtures';
 import type { Taxon } from '../content/schema';
 import type { Deck } from './deck';
-import type { Level } from './level';
+import { answerTypeOf, type Level } from './level';
 import { createQuestion, formatDifficulty, isCorrect, type Question } from './question';
 import { seededRandom } from './random';
 
@@ -20,7 +20,7 @@ function ask(level: Level, seed: number, from: Deck = deck): Question {
   const [source] = from.photos;
   const card = source?.cards[0];
   if (!source || !card) throw new Error('The deck is empty');
-  return createQuestion(card, source, mallard, level, from, seededRandom(seed));
+  return createQuestion(card, source, mallard, 5, answerTypeOf(level), from, seededRandom(seed));
 }
 
 const seeds = Array.from({ length: 40 }, (_, seed) => seed);
@@ -51,17 +51,13 @@ describe('createQuestion', () => {
     }
   });
 
-  it('asks for typed names some of the time at Level 4, and always at Level 5', () => {
-    const formats = (level: Level) => new Set(seeds.map((seed) => ask(level, seed).format));
-    expect(formats(3)).toEqual(new Set(['choice']));
-    expect(formats(4)).toEqual(new Set(['choice', 'typed']));
-    expect(formats(5)).toEqual(new Set(['typed']));
-    expect(ask(4, 1).timeLimitMs).toBeNull();
-    expect(ask(5, 1)).toMatchObject({ choices: [], timeLimitMs: 30_000 });
+  it('asks for the name at Level 4, and against the clock at Level 5', () => {
+    expect(ask(4, 1)).toMatchObject({ format: 'typed', choices: [], timeLimitMs: null });
+    expect(ask(5, 1)).toMatchObject({ format: 'typed', choices: [], timeLimitMs: 30_000 });
     expect(ask(5, 1).names).toEqual(species);
   });
 
-  it('adds one look-alike from another flyway at every level when the player wants them', () => {
+  it('adds one look-alike from another flyway to every kind of choices when the player wants them', () => {
     const visitor = makeTaxon('visitor');
     const taxa = deck.taxa.map((entry) =>
       entry.taxon === mallard
@@ -74,7 +70,15 @@ describe('createQuestion', () => {
     if (!source?.cards[0] || !entry) throw new Error('The deck is empty');
     for (const level of [1, 2, 3] as const) {
       const random = seededRandom(level);
-      const question = createQuestion(source.cards[0], source, entry.taxon, level, wider, random);
+      const question = createQuestion(
+        source.cards[0],
+        source,
+        entry.taxon,
+        level,
+        answerTypeOf(level),
+        wider,
+        random,
+      );
       expect(question.choices).toContain(visitor);
     }
   });
@@ -82,20 +86,7 @@ describe('createQuestion', () => {
 
 describe('formatDifficulty', () => {
   it('rises with every level', () => {
-    const difficulty = (level: Level, format: Question['format']) => {
-      const question = seeds
-        .map((seed) => ask(level, seed))
-        .find((asked) => asked.format === format);
-      if (!question) throw new Error('No such question');
-      return formatDifficulty(question);
-    };
-    const steps = [
-      difficulty(1, 'choice'),
-      difficulty(2, 'choice'),
-      difficulty(3, 'choice'),
-      difficulty(4, 'typed'),
-      difficulty(5, 'typed'),
-    ];
+    const steps = ([1, 2, 3, 4, 5] as const).map((level) => formatDifficulty(ask(level, 1)));
     expect(steps[0]).toBe(0);
     expect(steps).toEqual([...new Set(steps)].sort((a, b) => a - b));
   });

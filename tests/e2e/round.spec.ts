@@ -40,42 +40,49 @@ function countAttempts(page: Page): Promise<number> {
   );
 }
 
-/** Adds an answer at a level, as if the player had unlocked it. Reload to see the result. */
-function saveAnswerAt(page: Page, level: number): Promise<void> {
-  return page.evaluate(
-    (savedLevel) =>
+/**
+ * Saves right answers to typed questions about every card in the pack, as an expert would give.
+ * Reload to see the result.
+ */
+async function becomeExpert(page: Page): Promise<void> {
+  const response = await page.request.get('packs/development.json');
+  const { cards, photos } = packManifestSchema.parse(await response.json());
+  const taxa = new Map(photos.map(({ id, taxon }) => [id, taxon]));
+  const attempts = cards.map(({ id, photo }) => ({
+    formatVersion: 2,
+    id: crypto.randomUUID(),
+    round: crypto.randomUUID(),
+    mode: 'standard',
+    level: 5,
+    pack: 'development',
+    packVersion: '0.1.0',
+    card: id,
+    taxon: taxa.get(photo),
+    format: 'typed',
+    choices: [],
+    timeLimitMs: 30_000,
+    answer: taxa.get(photo),
+    correct: true,
+    answeredAt: new Date().toISOString(),
+    responseMs: 1000,
+  }));
+  await page.evaluate(
+    (saved) =>
       new Promise<void>((resolve, reject) => {
         const opening = indexedDB.open('duckdeck');
         opening.onsuccess = () => {
           const saving = opening.result.transaction('attempts', 'readwrite');
-          saving.objectStore('attempts').add({
-            formatVersion: 2,
-            id: crypto.randomUUID(),
-            round: crypto.randomUUID(),
-            mode: 'standard',
-            level: savedLevel,
-            pack: 'development',
-            packVersion: '0.1.0',
-            card: 'no-longer-in-the-pack',
-            taxon: 'mallard',
-            format: 'typed',
-            choices: [],
-            timeLimitMs: null,
-            answer: 'mallard',
-            correct: true,
-            answeredAt: new Date().toISOString(),
-            responseMs: 1000,
-          });
+          for (const attempt of saved) saving.objectStore('attempts').add(attempt);
           saving.oncomplete = () => {
             opening.result.close();
             resolve();
           };
           saving.onerror = () => {
-            reject(new Error('The answer could not be saved'));
+            reject(new Error('The answers could not be saved'));
           };
         };
       }),
-    level,
+    attempts,
   );
 }
 
@@ -167,18 +174,24 @@ test('a player unlocks Level 2 by playing well', async ({ page }) => {
   await page.reload();
   await expect(page.getByRole('combobox', { name: 'Level' })).toHaveValue('2');
   await page.getByRole('button', { name: 'Field journal' }).click();
-  await expect(page.getByText(/of 10 species mastered/)).toBeVisible();
+  await expect(page.getByText('0 of 10 species mastered')).toBeVisible();
 });
 
-test('a player types the name of a bird at Level 5', async ({ page }) => {
+test('a player types the names of birds at Level 5', async ({ page }) => {
   const answers = await loadAnswers(page);
   await expect(page.getByRole('button', { name: 'Start round' })).toBeEnabled();
-  await saveAnswerAt(page, 5);
+  await becomeExpert(page);
   await page.reload();
   await page.getByRole('button', { name: 'Start round' }).click();
 
-  const right = await rightAnswer(page, answers);
-  await expect(page.getByRole('timer')).toBeVisible();
+  // Rounds mix ways of answering, so answer cards until one asks for the name.
+  const choices = page.getByRole('group', { name: 'Choices' });
+  let right = await rightAnswer(page, answers);
+  while (await choices.isVisible()) {
+    await choices.getByRole('button', { name: right, exact: true }).click();
+    await page.getByRole('button', { name: 'Next card' }).click();
+    right = await rightAnswer(page, answers);
+  }
   const box = page.getByRole('textbox', { name: 'Species name' });
   await box.fill(right.slice(0, 5));
   const suggestion = page.getByRole('button', { name: right, exact: true });
@@ -186,6 +199,7 @@ test('a player types the name of a bird at Level 5', async ({ page }) => {
   await expect(box).toBeInViewport({ ratio: 1 });
   await suggestion.click();
   await expect(page.getByRole('status')).toContainText(`Correct! The answer is ${right}.`);
-  await expect(page.getByRole('timer')).toBeHidden();
-  await expect(page.getByRole('button', { name: 'Next card' })).toBeInViewport({ ratio: 1 });
+  await expect(page.getByRole('button', { name: /Next card|See results/ })).toBeInViewport({
+    ratio: 1,
+  });
 });

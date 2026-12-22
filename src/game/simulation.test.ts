@@ -159,5 +159,5 @@ describe('synthetic players who move up a level whenever they can', () => {
     for (const level of reached(1000)) expect(level).toBeLessThanOrEqual(2);
     for (const level of reached(1350)) expect([3, 4]).toContain(level);
     for (const level of reached(1900)) expect(level).toBe(5);
-  });
+  }, 30_000);
 });

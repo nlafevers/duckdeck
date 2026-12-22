@@ -1,68 +1,167 @@
 import { describe, expect, it } from 'vitest';
-import { makeAttempt, makeDeck, makePlayableManifest } from '../content/fixtures';
-import { listJournal, recordSpecies } from './journal';
+import { makeAttempt, makeCuratedPhoto, makePlayableManifest } from '../content/fixtures';
+import type { PackManifest, PhotoTags } from '../content/schema';
+import type { Attempt } from './attempt';
+import {
+  badgeId,
+  categoriesOf,
+  categorize,
+  listBadges,
+  listJournal,
+  noAwards,
+  recordSpecies,
+  updateAwards,
+  type Category,
+} from './journal';
 
-const manifest = makePlayableManifest();
+const adultDrake = makeCuratedPhoto(1).tags;
 
-/** Answers about one species: each entry is the number of the photo, negative for a miss. */
-function answersFor(taxon: string, ...photos: number[]) {
-  const ids = manifest.photos.filter((photo) => photo.taxon === taxon).map(({ id }) => id);
-  return photos.map((photo) => {
-    const card = manifest.cards.find((candidate) => candidate.photo === ids[Math.abs(photo) - 1]);
-    if (!card) throw new Error('No such photo');
-    return makeAttempt({ taxon, card: card.id, correct: photo > 0 });
-  });
+const tagsOf: Record<Category, Partial<PhotoTags>> = {
+  'drake-water': {},
+  'drake-flight': { pose: 'flying' },
+  'hen-water': { sex: 'female' },
+  'hen-flight': { sex: 'female', pose: 'flying' },
+  eclipse: { plumage: 'eclipse' },
+  young: { sex: 'unknown', age: 'juvenile', plumage: 'juvenile' },
+  'adult-water': { sex: 'unknown' },
+  'adult-flight': { sex: 'unknown', pose: 'flying' },
+};
+
+/** A pack with three photos of every kind that each species needs. The photo ID is the card ID. */
+function makeFullManifest(): PackManifest {
+  const small = makePlayableManifest();
+  const [template] = small.photos;
+  if (!template) throw new Error('The fixture has no photos');
+  const photos = small.taxa.flatMap((taxon) =>
+    categoriesOf(taxon).flatMap((category) =>
+      [1, 2, 3].map((number) => ({
+        ...template,
+        id: `${taxon.id}-${category}-${String(number)}`,
+        taxon: taxon.id,
+        tags: { ...adultDrake, ...tagsOf[category] },
+      })),
+    ),
+  );
+  const cards = photos.map(({ id }) => ({ id, photo: id, crop: null, rating: 1000 }));
+  return { ...small, photos, cards };
 }
 
-function isMastered(...photos: number[]): boolean {
-  const records = recordSpecies(answersFor('mallard', ...photos), [manifest]);
-  return records.get('mallard')?.mastered ?? false;
+const manifest = makeFullManifest();
+
+/** One right answer to every photo of these species. */
+function knowAll(...taxa: string[]): Attempt[] {
+  return manifest.photos
+    .filter(({ taxon }) => taxa.includes(taxon))
+    .map(({ id, taxon }) => makeAttempt({ card: id, taxon }));
 }
 
-describe('recordSpecies', () => {
-  it('needs four of the last five cards right, on three photos', () => {
-    expect(isMastered(1, 2, 3, 1)).toBe(false);
-    expect(isMastered(1, 2, 3, 1, 2)).toBe(true);
-    expect(isMastered(1, 2, 3, -1, 2)).toBe(true);
-    expect(isMastered(1, 2, 3, -1, -2)).toBe(false);
-    expect(isMastered(1, 2, 1, 2, 1, 2)).toBe(false);
+function awardsFor(attempts: Attempt[], earlier = noAwards) {
+  return updateAwards(earlier, recordSpecies(attempts, [manifest]), [manifest]);
+}
+
+describe('categorize', () => {
+  it('sorts photos by plumage, and by water or flight', () => {
+    const duck = { group: 'dabbler' } as const;
+    for (const category of categoriesOf(duck)) {
+      expect(categorize({ ...adultDrake, ...tagsOf[category] }, duck)).toBe(category);
+    }
   });
 
-  it('lets a player recover from early misses, and keeps what is mastered', () => {
-    expect(isMastered(-1, -2, -3, 1, 2, 3, 1)).toBe(true);
-    expect(isMastered(1, 2, 3, 1, 2, -1, -2, -3)).toBe(true);
+  it('does not ask for drakes and hens when they look alike', () => {
+    const coot = { group: 'rail' } as const;
+    expect(categoriesOf(coot)).toEqual(['adult-water', 'adult-flight', 'young']);
+    expect(categorize({ ...adultDrake, sex: 'unknown' }, coot)).toBe('adult-water');
   });
 
-  it('asks for fewer photos when the species has fewer', () => {
-    const [kept] = manifest.photos;
-    if (!kept) throw new Error('The fixture has no photos');
-    const small = {
-      ...manifest,
-      photos: manifest.photos.filter(({ id, taxon }) => taxon !== 'mallard' || id === kept.id),
-    };
-    const records = recordSpecies(answersFor('mallard', 1, 1, 1, 1, 1), [small]);
-    expect(records.get('mallard')?.mastered).toBe(true);
+  it.each<[string, Partial<PhotoTags>]>([
+    ['a bird on land', { pose: 'standing' }],
+    ['a pair', { sex: 'mixed' }],
+    ['a bird of unknown age', { sex: 'female', age: 'unknown' }],
+  ])('leaves out %s', (_, tags) => {
+    expect(categorize({ ...adultDrake, ...tags }, { group: 'dabbler' })).toBeNull();
+  });
+});
+
+describe('species streaks', () => {
+  it('count right answers in a row, and end with a miss', () => {
+    const streakAfter = (...results: boolean[]) =>
+      recordSpecies(
+        results.map((correct) => makeAttempt({ correct })),
+        [manifest],
+      ).get('mallard')?.streak;
+    expect(streakAfter(true, true, true)).toBe(3);
+    expect(streakAfter(true, true, false)).toBe(0);
+    expect(streakAfter(true, false, true, true)).toBe(2);
+  });
+});
+
+describe('mastering a species', () => {
+  it('takes three photos of every kind', () => {
+    const all = knowAll('mallard');
+    expect(all).toHaveLength(18);
+    expect(awardsFor(all).mastered).toEqual(['mallard']);
+    for (let missing = 0; missing < all.length; missing++) {
+      expect(awardsFor(all.filter((_, index) => index !== missing)).mastered).toEqual([]);
+    }
   });
 
-  it('ignores cards that are no longer in a pack', () => {
-    const gone = makeAttempt({ taxon: 'mallard', card: 'gone' });
-    expect(recordSpecies([gone], [manifest]).size).toBe(0);
+  it('does not count the same photo twice, or wrong answers', () => {
+    const [first, ...others] = knowAll('mallard');
+    const [second] = others;
+    if (!first || !second) throw new Error('The pack has too few photos');
+    expect(awardsFor([second, ...others]).mastered).toEqual([]);
+    expect(awardsFor([{ ...first, correct: false }, ...others]).mastered).toEqual([]);
+  });
+
+  it('lasts, even when the answers no longer show it', () => {
+    const awards = { mastered: ['mallard'], badges: ['east/dabbler'] };
+    expect(awardsFor([], awards).mastered).toEqual(['mallard']);
+    expect(awardsFor([], awards).badges).toContain('east/dabbler');
+  });
+});
+
+describe('badges', () => {
+  it('cover each species group in each flyway where it occurs', () => {
+    const badges = new Map(listBadges([manifest]).map(({ id, species }) => [id, species]));
+    expect(badges.get(badgeId('east', 'dabbler'))).toEqual(['mallard', 'wood-duck']);
+    expect(badges.get(badgeId('west', 'dabbler'))).toEqual(['mallard']);
+  });
+
+  it('are earned flyway by flyway', () => {
+    expect(awardsFor(knowAll('mallard')).badges).toEqual(['west/dabbler']);
+    expect(awardsFor(knowAll('mallard', 'wood-duck')).badges.sort()).toEqual([
+      'east/dabbler',
+      'west/dabbler',
+    ]);
   });
 });
 
 describe('listJournal', () => {
-  it('gives a badge for a group when all of its species are mastered', () => {
-    const attempts = ['mallard', 'redhead'].flatMap((taxon) => answersFor(taxon, 1, 2, 3, 1, 2));
-    const journal = listJournal(makeDeck(manifest), recordSpecies(attempts, [manifest]));
-    const badges = new Map(journal.map(({ group, hasBadge }) => [group, hasBadge]));
-    expect(badges.get('diver')).toBe(true);
-    expect(badges.get('dabbler')).toBe(false);
-    expect(journal.find(({ group }) => group === 'dabbler')).toMatchObject({ masteredCount: 1 });
+  it('shows how far the player is with each species and badge', () => {
+    const records = recordSpecies(knowAll('mallard').slice(0, 4), [manifest]);
+    const journal = listJournal([manifest], records, noAwards);
+    const dabblers = journal.find(({ group }) => group === 'dabbler');
+    expect(dabblers?.species[0]).toMatchObject({
+      mastered: false,
+      streak: 4,
+      hasEnoughPhotos: true,
+      categories: [
+        { category: 'drake-water', known: 3 },
+        { category: 'drake-flight', known: 1 },
+        { known: 0 },
+        { known: 0 },
+        { known: 0 },
+        { known: 0 },
+      ],
+    });
+    expect(dabblers?.badges.map(({ total, earned }) => [total, earned])).toEqual([
+      [2, false],
+      [1, false],
+    ]);
   });
 
-  it('leaves out species without photos', () => {
-    const photos = manifest.photos.filter(({ taxon }) => taxon !== 'redhead');
-    const journal = listJournal(makeDeck({ ...manifest, photos }), new Map());
-    expect(journal.map(({ group }) => group)).not.toContain('diver');
+  it('says when the pack has too few photos to master a species', () => {
+    const [group] = listJournal([makePlayableManifest()], new Map(), noAwards);
+    expect(group?.species[0]?.hasEnoughPhotos).toBe(false);
   });
 });

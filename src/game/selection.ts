@@ -1,6 +1,6 @@
 import type { Deck, DeckPhoto, DeckTaxon } from './deck';
 import { chanceOfSuccess, skillIn } from './elo';
-import { levels, photoLevel, type Level } from './level';
+import { answerTypes, levels, photoLevel, type Level } from './level';
 import type { Progress } from './progress';
 import { createQuestion, formatDifficulty, type Question } from './question';
 import { pickWeighted, shuffle, type Random } from './random';
@@ -22,7 +22,7 @@ const cardsPerReview = 5;
 /** One in this many cards is an easier one, and one a harder one. */
 const cardsPerExtra = 10;
 
-/** When fewer cards than this fit a band, the ones closest to it join in, for variety. */
+/** When fewer photos than this fit a band, the ones closest to it join in, for variety. */
 const minimumPool = 5;
 
 export interface SelectionOptions {
@@ -37,8 +37,8 @@ interface Candidate {
   question: Question;
   source: DeckPhoto;
   entry: DeckTaxon;
-  /** Whether the card first appears at the level being played. */
-  isNew: boolean;
+  /** How much the player's level favors this photo and way of answering. */
+  weight: number;
   /** The player's expected chance of a right answer. */
   chance: number;
 }
@@ -74,23 +74,24 @@ export function selectQuestions(
     .sort((a, b) => a.review.step - b.review.step || a.review.due - b.review.due);
   for (const { candidate } of due) {
     if (round.length === maxReviews) break;
-    if (isUnused(candidate) && isUnderLimit(candidate)) round.push(candidate);
+    if (!isUnused(candidate) || !isUnderLimit(candidate)) continue;
+    const { card } = candidate.question;
+    const ways = candidates.filter(({ question }) => question.card === card);
+    round.push(pickFrom(nearest(ways, targetBand), random) ?? candidate);
   }
 
   for (let extra = 0; extra < Math.floor(count / cardsPerExtra); extra++) {
     add(confidenceBand);
     add(stretchBand);
   }
-  // Every other card is one that the level introduces, so that each level looks different.
-  for (let slot = 0; round.length < count; slot++) add(targetBand, slot % 2 === 0);
+  while (round.length < count) add(targetBand);
 
-  function add(band: Band, preferNew = false) {
+  function add(band: Band) {
     const unused = candidates.filter(isUnused);
     // Give up the preferences one by one when the deck is too small to meet them.
     const underLimit = unused.filter(isUnderLimit);
     const notRecent = underLimit.filter(isNotRecent);
-    const fresh = preferNew ? notRecent.filter(({ isNew }) => isNew) : [];
-    const open = [fresh, notRecent, underLimit, unused].find((cards) => cards.length > 0);
+    const open = [notRecent, underLimit, unused].find((cards) => cards.length > 0);
     const chosen = open && pickFrom(nearest(open, band), random);
     if (!chosen) throw new Error('The deck ran out of photos');
     round.push(chosen);
@@ -100,8 +101,8 @@ export function selectQuestions(
 }
 
 /**
- * Every card that the level may show, with the question it would ask. When the level has too few
- * photos for the round, cards from the next levels join in.
+ * Every card that the level may show, once for each way of answering that the level has. When the
+ * level has too few photos for the round, cards from the next levels join in.
  */
 function listCandidates(
   deck: Deck,
@@ -116,6 +117,7 @@ function listCandidates(
         rules.level >= level &&
         deck.photos.filter(({ photo }) => photoLevel(photo.tags) <= rules.level).length >= count,
     )?.level ?? level;
+  const ways = answerTypes.filter((way) => way.level <= level);
   const taxa = new Map(deck.taxa.map((entry) => [entry.taxon.id, entry]));
 
   return deck.photos.flatMap((source) => {
@@ -123,34 +125,42 @@ function listCandidates(
     const firstLevel = photoLevel(source.photo.tags);
     if (!entry || firstLevel > highest) return [];
     const skill = skillIn(player, entry.taxon.group);
-    return source.cards.map((card) => {
-      const question = createQuestion(card, source, entry.taxon, level, deck, random);
+    return source.cards.flatMap((card) => {
       const rating = cards.get(card.id)?.rating ?? card.rating;
-      return {
-        question,
-        source,
-        entry,
-        isNew: firstLevel === level,
-        chance: chanceOfSuccess(skill, rating + formatDifficulty(question)),
-      };
+      return ways.map((way) => {
+        const question = createQuestion(card, source, entry.taxon, level, way, deck, random);
+        return {
+          question,
+          source,
+          entry,
+          weight: firstLevel * way.level,
+          chance: chanceOfSuccess(skill, rating + formatDifficulty(question)),
+        };
+      });
     });
   });
 }
 
-/** The cards inside the band, or the closest ones when too few are inside. */
+/** The questions inside the band, or the closest ones when it has too few photos. */
 function nearest(cards: readonly Candidate[], { from, to }: Band): Candidate[] {
   const distances = cards
     .map((card) => ({ card, distance: Math.max(from - card.chance, card.chance - to, 0) }))
     .sort((a, b) => a.distance - b.distance);
-  const limit = distances[Math.min(minimumPool, distances.length) - 1]?.distance ?? 0;
+  const photos = new Set<DeckPhoto>();
+  let limit = 0;
+  for (const { card, distance } of distances) {
+    if (photos.size >= minimumPool) break;
+    photos.add(card.source);
+    limit = distance;
+  }
   return distances.filter(({ distance }) => distance <= limit).map(({ card }) => card);
 }
 
-/** Picks a species by its weight, and then one of its cards. */
+/** Picks a species by its weight, and then one of its questions, favoring higher levels. */
 function pickFrom(cards: readonly Candidate[], random: Random): Candidate | undefined {
   const entry = pickWeighted([...new Set(cards.map((card) => card.entry))], random);
-  return shuffle(
+  return pickWeighted(
     cards.filter((card) => card.entry === entry),
     random,
-  )[0];
+  );
 }

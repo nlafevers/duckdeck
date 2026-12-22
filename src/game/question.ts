@@ -1,6 +1,6 @@
 import type { Card, Photo, Taxon } from '../content/schema';
 import type { Deck, DeckPhoto } from './deck';
-import { rulesOf, type Level } from './level';
+import type { AnswerType, Level } from './level';
 import { shuffle, type Random } from './random';
 
 export interface Question {
@@ -10,6 +10,7 @@ export interface Question {
   packVersion: string;
   /** The right answer. */
   taxon: Taxon;
+  /** The level being played. */
   level: Level;
   /** Whether the player picks one of the choices or types a name. */
   format: 'choice' | 'typed';
@@ -30,17 +31,17 @@ export function isCorrect({ question, answer }: AnsweredQuestion): boolean {
   return answer?.id === question.taxon.id;
 }
 
-/** Asks about one card in the way of a level. */
+/** Asks about one card. */
 export function createQuestion(
   card: Card,
   source: DeckPhoto,
   taxon: Taxon,
   level: Level,
+  answerType: AnswerType,
   deck: Deck,
   random: Random,
 ): Question {
-  const { typedShare, timeLimitMs } = rulesOf(level);
-  const typed = random() < typedShare;
+  const { format, timeLimitMs } = answerType;
   return {
     card,
     photo: source.photo,
@@ -48,20 +49,24 @@ export function createQuestion(
     packVersion: source.packVersion,
     taxon,
     level,
-    format: typed ? 'typed' : 'choice',
-    choices: typed ? [] : drawChoices(taxon, level, deck, random),
+    format,
+    choices: format === 'typed' ? [] : drawChoices(taxon, answerType, deck, random),
     names: [...deck.taxa.map((entry) => entry.taxon), ...deck.distantLookAlikes],
     timeLimitMs,
   };
 }
 
 /**
- * Wrong answers come from where the level's rules say, and then from the next best place when the
+ * Wrong answers come from where the answer type says, and then from the next best place when the
  * player's filters leave too few. When the player asks for look-alikes from other flyways, one of
  * them takes the place of a wrong answer if the species has any (D-027).
  */
-function drawChoices(taxon: Taxon, level: Level, deck: Deck, random: Random): Taxon[] {
-  const { choiceCount, wrongAnswers } = rulesOf(level);
+function drawChoices(
+  taxon: Taxon,
+  { choiceCount, wrongAnswers }: AnswerType,
+  deck: Deck,
+  random: Random,
+): Taxon[] {
   const distant = deck.distantLookAlikes.filter(({ id }) => taxon.lookAlikes.includes(id));
   const others = deck.taxa.map((entry) => entry.taxon).filter(({ id }) => id !== taxon.id);
 

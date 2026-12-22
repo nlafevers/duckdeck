@@ -319,18 +319,53 @@ describe('levels and rewards', () => {
     expect(await levelPicker()).toHaveValue('1');
   });
 
-  it('lists mastered species and badges in the field journal', async () => {
-    vi.mocked(listAttempts).mockResolvedValue(rightAnswers(12));
+  it('shows species streaks after an answer, in the summary, and in the journal', async () => {
+    const coot = manifest.photos.find(({ taxon }) => taxon === 'coot');
+    const card = manifest.cards.find(({ photo }) => photo === coot?.id);
+    if (!card) throw new Error('The fixture has no coot');
+    vi.mocked(listAttempts).mockResolvedValue(
+      Array.from({ length: 7 }, () =>
+        makeAttempt({ card: card.id, taxon: 'coot', answer: 'coot', choices: ['coot'] }),
+      ),
+    );
     render(<App />);
     await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));
-    expect(screen.getByText(/2 of 6 species mastered/)).toBeInTheDocument();
-    const dabblers = screen.getByRole('region', { name: 'Dabbling ducks' });
-    expect(dabblers).toHaveTextContent('Badge earned');
-    expect(within(dabblers).getAllByText('Mastered')).toHaveLength(2);
-    const divers = screen.getByRole('region', { name: 'Diving ducks' });
-    expect(divers).toHaveTextContent('Not seen yet');
+    const rails = screen.getByRole('region', { name: 'Rails and coots' });
+    expect(rails).toHaveTextContent('7 in a row · 1 of 9');
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
-    expect(screen.getByRole('button', { name: 'Start round' })).toBeInTheDocument();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    let best = 7;
+    for (let number = 1; number <= 10; number++) {
+      if ((await answer(true)) === 'American Coot') {
+        best += 1;
+        expect(screen.getByRole('status')).toHaveTextContent(
+          `Species streak: ${String(best)} in a row!`,
+        );
+      }
+      await userEvent.click(screen.getByRole('button', { name: /Next card|See results/ }));
+    }
+    if (best > 7) {
+      expect(screen.getByText(/Species streaks:/)).toHaveTextContent(
+        `American Coot ${String(best)}`,
+      );
+    }
+  });
+
+  it('keeps mastered species and badges that were earned before', async () => {
+    localStorage.setItem(
+      'duckdeck.awards',
+      JSON.stringify({ mastered: ['redhead'], badges: ['east/diver'] }),
+    );
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));
+    expect(screen.getByText('1 of 6 species mastered')).toBeInTheDocument();
+    const divers = screen.getByRole('region', { name: 'Diving ducks' });
+    expect(within(divers).getByText('Mastered')).toBeInTheDocument();
+    expect(divers).toHaveTextContent('East: badge earned');
+    expect(screen.getByRole('region', { name: 'Dabbling ducks' })).toHaveTextContent(
+      'East: 0 of 2',
+    );
   });
 
   it('plays rounds of the length that the player chose, and remembers it', async () => {

@@ -7,70 +7,73 @@ export type Level = 1 | 2 | 3 | 4 | 5;
 export interface LevelRules {
   level: Level;
   name: string;
+  /** What the level adds to the photos and ways of answering of the levels before it. */
   description: string;
   /** The estimated skill that unlocks the level. */
   unlockSkill: number;
-  /** How many answers a card offers when the player does not type. */
-  choiceCount: number;
-  /** Where wrong answers come from first. Other species fill in when there are too few. */
-  wrongAnswers: 'other-groups' | 'same-group' | 'look-alikes';
-  /** The share of cards that ask the player to type the name. */
-  typedShare: number;
-  /** Time to answer once the photo is visible, or null for no limit. */
-  timeLimitMs: number | null;
 }
 
 export const levels: readonly LevelRules[] = [
   {
     level: 1,
     name: 'Drakes up close',
-    description: 'Clear, close photos. Four choices that look different.',
+    description: 'Close photos of drakes, and four choices that look different.',
     unlockSkill: 0,
-    choiceCount: 4,
-    wrongAnswers: 'other-groups',
-    typedShare: 0,
-    timeLimitMs: null,
   },
   {
     level: 2,
     name: 'Hens & drakes',
-    description: 'Adds hens. Four choices of the same kind of duck.',
+    description: 'Adds hens and other angles, and choices of the same kind of duck.',
     unlockSkill: 1150,
-    choiceCount: 4,
-    wrongAnswers: 'same-group',
-    typedShare: 0,
-    timeLimitMs: null,
   },
   {
     level: 3,
     name: 'On the wing',
-    description: 'Adds birds in flight and dull plumages. Six choices with look-alikes.',
+    description: 'Adds flight and dull plumages, and six choices with look-alikes.',
     unlockSkill: 1300,
-    choiceCount: 6,
-    wrongAnswers: 'look-alikes',
-    typedShare: 0,
-    timeLimitMs: null,
   },
   {
     level: 4,
     name: 'At a distance',
-    description: 'Adds far-off and backlit birds. Type the name for about half of the cards.',
+    description: 'Adds far and backlit birds, and typing the name.',
     unlockSkill: 1450,
-    choiceCount: 6,
-    wrongAnswers: 'look-alikes',
-    typedShare: 0.5,
-    timeLimitMs: null,
   },
   {
     level: 5,
     name: 'Expert',
-    description: 'Adds young birds and poor light. Type every name within 30 seconds.',
+    description: 'Adds young birds and poor light, and typing within 30 seconds.',
     unlockSkill: 1600,
-    choiceCount: 6,
-    wrongAnswers: 'look-alikes',
-    typedShare: 1,
-    timeLimitMs: 30_000,
   },
+];
+
+/** A way of answering. Each level adds one, and rounds mix those of the levels so far. */
+export interface AnswerType {
+  /** The level that adds it. */
+  level: Level;
+  format: 'choice' | 'typed';
+  /** How many answers to choose from. Zero when the player types. */
+  choiceCount: number;
+  /** Where wrong answers come from first. Other species fill in when there are too few. */
+  wrongAnswers: 'other-groups' | 'same-group' | 'look-alikes';
+  /** Time to answer once the photo is visible, or null for no limit. */
+  timeLimitMs: number | null;
+}
+
+/** The way of answering that a level adds. */
+export function answerTypeOf(level: Level): AnswerType {
+  const type = answerTypes.find((candidate) => candidate.level === level);
+  if (!type) throw new Error(`Level ${String(level)} adds no way of answering`);
+  return type;
+}
+
+const typed = { format: 'typed', choiceCount: 0, wrongAnswers: 'look-alikes' } as const;
+
+export const answerTypes: readonly AnswerType[] = [
+  { level: 1, format: 'choice', choiceCount: 4, wrongAnswers: 'other-groups', timeLimitMs: null },
+  { level: 2, format: 'choice', choiceCount: 4, wrongAnswers: 'same-group', timeLimitMs: null },
+  { level: 3, format: 'choice', choiceCount: 6, wrongAnswers: 'look-alikes', timeLimitMs: null },
+  { level: 4, ...typed, timeLimitMs: null },
+  { level: 5, ...typed, timeLimitMs: 30_000 },
 ];
 
 /** A level cannot unlock before this many answers at the level below, so that luck is not enough. */

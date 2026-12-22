@@ -50,11 +50,9 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A GitHub Actions workflow that deploys `main` to GitHub Pages at the `/duckdeck/` base path
     - `README.md`: what DuckDeck is, project status, how to run it locally, license (GPL-3.0), links to `DESIGN.md`, `ROADMAP.md`, and `AGENTS.md`
     - Fill in the **Commands** and **Code Style** sections of `AGENTS.md`, and the commands block of **How To Use This Roadmap** above
-  - **Constraints:** D-013 (unless the maintainer changes it under **Decisions needed**); D-012; no image files committed
+  - **Constraints:** D-012, D-013; no image files committed. GitHub Pages is already set to deploy from GitHub Actions.
   - **Out of scope:** game logic and content (DD-1.2 onward); installable app and offline support (DD-1.10)
-  - **Decisions needed:**
-    - Confirm the proposed tech stack in D-013 (recommended: accept)
-    - Turn on GitHub Pages deployment from `main` now, with the placeholder page? This requires the maintainer to set **Settings → Pages → Source** to **GitHub Actions** (recommended: yes)
+  - **Decisions needed:** none
   - **Verify:**
     - `npm ci && npm run lint && npm run typecheck && npm test && npm run build && npm run e2e` (or the equivalent scripts this milestone defines)
     - CI passes on the milestone's pull request
@@ -62,9 +60,8 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Done when:**
     - Every check script passes locally and in CI on the pull request
     - A browser test confirms the home screen shows the DuckDeck name
-    - The deploy workflow exists and, once Pages is enabled, the placeholder site loads at the Pages URL
+    - After merge, the deploy workflow succeeds and the placeholder site loads at the Pages URL
     - `AGENTS.md` and this roadmap list the real commands
-    - D-013 is marked `accepted`, or superseded by the maintainer's choice
 
 - [ ] **DD-1.2** Content schema and core taxa data
   - **Detail:** ready
@@ -74,15 +71,13 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Scope:**
     - Types and runtime validation for every content entity in `DESIGN.md` §3: taxa, packs, region sets and regions, taxon–region records, photos, cards, and the pack manifest. Regulation status may be defined as a type but holds no data yet.
     - Core pack taxa: every duck, whistling-duck, merganser, and stiff-tail that occurs regularly in the four flyways, plus American Coot, plus every core-pack look-alike listed in `DESIGN.md` §3.2. Each taxon has common and scientific names, rank, parent (for subspecies and populations), species group, banding code where one exists, iNaturalist taxon ID, look-alike list, and short field-mark notes for teaching feedback.
-    - Region data: the North American flyway region set, its four flyways, and the U.S. states in each. States split between flyways belong to every flyway they are in.
+    - Region data: the North American flyway region set, its four flyways, and the U.S. states and Canadian provinces and territories in each (D-017). States and provinces split between flyways belong to every flyway they are in.
     - Taxon–region records giving each core taxon's abundance (`common`, `uncommon`, `rare`) per flyway, each with a source note.
     - A validation command run in CI, and integrity tests: every look-alike and parent exists, every pack taxon occurs in at least one flyway, IDs are unique and follow D-014.
     - A content report command printing taxa counts per pack, group, and flyway.
-  - **Constraints:** D-007, D-008, D-014. Field-mark notes are written in the project's own words, not copied from field guides.
+  - **Constraints:** D-007, D-008, D-014, D-017, D-018. Regular rarities are included as `rare` and true vagrants are left out, using a documented rule for "regular". Field-mark notes are written in the project's own words, not copied from field guides.
   - **Out of scope:** photos and cards (DD-1.3); regulation data (Phase 2); other packs (Phase 2); any user interface
-  - **Decisions needed:**
-    - Include Canadian provinces and territories in the flyway regions now? (recommended: yes for flyway membership, with no regulation data)
-    - Include rare visitors? (recommended: include regular rarities such as Eurasian Wigeon, marked `rare`; leave out true vagrants for now)
+  - **Decisions needed:** none
   - **Verify:**
     - `npm run content:validate` (or the equivalent script this milestone defines)
     - `npm test`
@@ -92,6 +87,8 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The report shows the core pack across all four flyways
     - Every core-pack look-alike named in `DESIGN.md` §3.2 is present
     - A test confirms that a split state (e.g. Montana) belongs to both the Central and Pacific Flyways
+    - Every Canadian province and territory belongs to at least one flyway
+    - Eurasian Wigeon is present with abundance `rare`
   - **Notes:** Administrative flyway membership is published by the U.S. Fish and Wildlife Service; cite it in the region data's source note.
 
 - [ ] **DD-1.3** Photo candidate pipeline and development pack

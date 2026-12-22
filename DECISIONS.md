@@ -104,7 +104,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-013: Tech stack (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The maintainer has no stack preference. The app is an offline-capable, mostly client-side game with a content pipeline.
 - **Decision:** TypeScript throughout; Vite for building; React for the UI; Vitest for unit tests; Playwright for browser tests; ESLint and Prettier; a Workbox-based service worker (e.g. `vite-plugin-pwa`); IndexedDB for on-device storage; npm with the current Node.js LTS release; GitHub Actions for CI and deployment. Content pipeline scripts are TypeScript run with Node.js.
 - **Alternatives considered:** Svelte or Preact (smaller, fewer contributors know them); Flutter (not web-first).
@@ -112,7 +112,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-014: Use stable kebab-case IDs for taxa (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** 4-letter banding codes are familiar to hunters but do not exist for most subspecies and populations.
 - **Decision:** Each taxon's ID is a stable kebab-case slug of its common name (e.g. `mallard`, `canada-goose-dusky`). The banding code is stored as an attribute when one exists.
 - **Alternatives considered:** Banding codes as IDs; iNaturalist taxon IDs as IDs (stored as an attribute instead).
@@ -120,7 +120,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-015: Use Elo-style ratings for cards and players (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The game needs a difficulty estimate that starts rough and improves with play, on one device now and across players later.
 - **Decision:** Cards and players carry Elo-style ratings updated after every answer, with question-format modifiers added to card ratings (`DESIGN.md` §4). Rating maths lives in one module with tests.
 - **Alternatives considered:** Fixed difficulty tiers; full item response theory models (better suited to the Phase 3 server).
@@ -128,8 +128,24 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-016: Content packs reference images by URL (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Photos must not be committed to the repository (`AGENTS.md`), and R2 hosting needs a Cloudflare account that is not set up yet.
 - **Decision:** Pack manifests reference each image by URL. During development, manifests may point at the original source URLs (for example iNaturalist's open-data images). Release builds point at resized copies on R2 (DD-1.13).
 - **Alternatives considered:** Committing a small development photo set; setting up R2 first.
 - **Consequences:** Development builds need network access to source hosts; offline play is only guaranteed for release packs.
+
+## D-017: Include Canadian provinces and territories in flyway regions, without regulation data (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The administrative flyways extend into Canada, and many birds hunted in the U.S. breed or stage there. Canadian hunting regulations are set federally and provincially, separately from U.S. state regulations.
+- **Decision:** The North American flyway region set includes Canadian provinces and territories, so flyway filters cover them. Regulation status data stays U.S.-only for now.
+- **Alternatives considered:** U.S. states only; Canada with regulation data.
+- **Consequences:** Canadian players can filter by flyway; the Shoot / Don't Shoot mode (Phase 2) is unavailable for Canadian home regions until Canadian regulation data is added. Mexico is not included yet.
+
+## D-018: Include regular rarities, leave out true vagrants (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Some species, such as Eurasian Wigeon, appear rarely but regularly in North American flyways; others are true vagrants seen only a handful of times.
+- **Decision:** Include regular rarities with abundance `rare`, which lowers how often they are drawn. Leave true vagrants out for now.
+- **Alternatives considered:** Only common and uncommon taxa; every recorded species.
+- **Consequences:** The taxa list needs a documented rule for "regular" (for example, recorded in most recent years in at least one flyway), applied in DD-1.2.

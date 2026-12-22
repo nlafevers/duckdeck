@@ -1,4 +1,4 @@
-import type { Random } from './random';
+import { drawNormal, type Random } from './random';
 
 /*
  * How the difficulty of a round's questions spreads around the player's rating (DESIGN.md §4.3,
@@ -20,11 +20,6 @@ const leanPerForm = 3;
  */
 export function leanFor(form: number): number {
   return Math.max(-maxLean, Math.min(maxLean, form * leanPerForm));
-}
-
-/** One value from the standard normal distribution (Box–Muller). */
-function drawNormal(random: Random): number {
-  return Math.sqrt(-2 * Math.log(1 - random())) * Math.cos(2 * Math.PI * random());
 }
 
 /** How much harder than the player's rating each question of a round should be. */

@@ -175,6 +175,8 @@ A player brings the sum of three things (D-038):
 - **Memory of this bird**: practice adds it, and it fades. It halves after a certain time, and that time grows with each successful review.
 - **Memory of this photo**: kept apart, so that recognizing a picture is not mistaken for knowing a bird.
 
+Memory of a bird is kept per species, and helps to name it. Telling its sex, age, or plumage depends on skill alone (D-046).
+
 Memory by bird decides which birds come back for review, when new ones are added, which wrong choices to offer, and which birds the player is shown as sharp or rusty.
 
 ### 4.4 Label quality
@@ -249,6 +251,7 @@ These are automatic tests with simulated players. A change to the engine must ke
 | Chance of a lucky guess                                            | Follows from the question          |
 | Difficulty of birds, views, photos, and questions                  | Learned from all players           |
 | Skill, uncertainty, and strength and half-life of memory           | Learned from this player           |
+| How fast memory grows and fades at first                           | Guess, from simulation (D-046)     |
 | Target of 80% right                                                | Choice, between published findings |
 | Spread of a round: one step                                        | Choice, to be tested for feel      |
 | About 30 answers before a new player counts                        | Choice, from simulation            |

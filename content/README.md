@@ -108,7 +108,7 @@ Each crop becomes one card, so one photo can give an easy card and a hard one. `
 
 ### Difficulty Ratings
 
-Nobody rates cards by hand (D-006). Building a pack calculates each card's starting rating from the photo's tags, the crop, and the taxon's confusion baseline. The points are in `src/content/rating.ts` (D-030). The easiest cards get 800, and higher is harder.
+Nobody rates cards by hand (D-006). Building a pack calculates each card's starting rating from the photo's tags, the crop, and the taxon's confusion baseline. The points are in `src/content/rating.ts` (D-030). The easiest cards get 800, and higher is harder. The tags also decide the first level that shows the photo (`src/game/level.ts`, D-034).
 
 To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the points to fix a single card.
 

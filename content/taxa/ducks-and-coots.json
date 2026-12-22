@@ -1,0 +1,671 @@
+[
+  {
+    "id": "black-bellied-whistling-duck",
+    "commonName": "Black-bellied Whistling-Duck",
+    "scientificName": "Dendrocygna autumnalis",
+    "rank": "species",
+    "parent": null,
+    "group": "whistling-duck",
+    "bandingCode": "BBWD",
+    "inaturalistTaxonId": 6893,
+    "lookAlikes": ["fulvous-whistling-duck", "muscovy-duck"],
+    "fieldMarks": [
+      "Bright pink-orange bill and long pink legs on an adult",
+      "Gray face, chestnut breast and back, and black belly",
+      "Broad white stripe along the upper wing, obvious in flight",
+      "Long-necked and upright; often perches in trees"
+    ]
+  },
+  {
+    "id": "fulvous-whistling-duck",
+    "commonName": "Fulvous Whistling-Duck",
+    "scientificName": "Dendrocygna bicolor",
+    "rank": "species",
+    "parent": null,
+    "group": "whistling-duck",
+    "bandingCode": "FUWD",
+    "inaturalistTaxonId": 6899,
+    "lookAlikes": ["black-bellied-whistling-duck"],
+    "fieldMarks": [
+      "Tawny-buff head and underparts with a dark, barred back",
+      "Creamy streaks along the flanks",
+      "Dark gray bill and gray legs, never pink",
+      "Dark wings and a white band across the rump in flight"
+    ]
+  },
+  {
+    "id": "muscovy-duck",
+    "commonName": "Muscovy Duck",
+    "scientificName": "Cairina moschata",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "MUDU",
+    "inaturalistTaxonId": 7120,
+    "lookAlikes": ["black-bellied-whistling-duck"],
+    "fieldMarks": [
+      "Large, heavy, glossy black duck with a long tail",
+      "Big white patches on the wings of an adult, above and below",
+      "Male has a crest and dark, warty bare skin on the face",
+      "Birds with white patches on the body or red, swollen faces are domestic stock"
+    ]
+  },
+  {
+    "id": "wood-duck",
+    "commonName": "Wood Duck",
+    "scientificName": "Aix sponsa",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "WODU",
+    "inaturalistTaxonId": 7107,
+    "lookAlikes": ["hooded-merganser"],
+    "fieldMarks": [
+      "Drake has a swept-back green crest with bold white face lines and a red eye",
+      "Hen is gray-brown with a white teardrop around the eye",
+      "Long, square-ended tail in flight",
+      "Flies with the head held up, often bobbing it"
+    ]
+  },
+  {
+    "id": "mallard",
+    "commonName": "Mallard",
+    "scientificName": "Anas platyrhynchos",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "MALL",
+    "inaturalistTaxonId": 6930,
+    "lookAlikes": [
+      "american-black-duck",
+      "mottled-duck",
+      "mexican-duck",
+      "gadwall",
+      "northern-shoveler"
+    ],
+    "fieldMarks": [
+      "Drake has a green head, white neck ring, chestnut breast, and yellow bill",
+      "Hen is mottled brown with an orange bill marked with black",
+      "Blue wing patch with a white bar on both its front and back edges",
+      "Whitish outer tail feathers, lighter than on the similar dark species"
+    ]
+  },
+  {
+    "id": "american-black-duck",
+    "commonName": "American Black Duck",
+    "scientificName": "Anas rubripes",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "ABDU",
+    "inaturalistTaxonId": 6924,
+    "lookAlikes": ["mallard", "mottled-duck", "mexican-duck"],
+    "fieldMarks": [
+      "Very dark brown body that contrasts with a paler gray-brown head",
+      "Bright white underwings flash against the dark body in flight",
+      "Violet-blue wing patch with little or no white on its edges",
+      "Dark tail, without the whitish sides of a hen Mallard"
+    ]
+  },
+  {
+    "id": "mottled-duck",
+    "commonName": "Mottled Duck",
+    "scientificName": "Anas fulvigula",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "MODU",
+    "inaturalistTaxonId": 6948,
+    "lookAlikes": ["mallard", "american-black-duck", "mexican-duck"],
+    "fieldMarks": [
+      "Darker than a hen Mallard but lighter than an American Black Duck",
+      "Plain buff throat and face with little streaking",
+      "Black spot at the corner of the mouth, where the bill meets the face",
+      "Blue-green wing patch with no white bar on its front edge"
+    ]
+  },
+  {
+    "id": "mexican-duck",
+    "commonName": "Mexican Duck",
+    "scientificName": "Anas diazi",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "MEDU",
+    "inaturalistTaxonId": 827372,
+    "lookAlikes": ["mallard", "american-black-duck", "mottled-duck"],
+    "fieldMarks": [
+      "Both sexes look like a dark hen Mallard; there is no green-headed drake plumage",
+      "Dark brown tail, without the whitish sides of a Mallard",
+      "Drake has a plain olive to yellowish bill; hen has a duller, orange-toned bill",
+      "Blue to blue-green wing patch with less white on its edges than a Mallard's"
+    ]
+  },
+  {
+    "id": "gadwall",
+    "commonName": "Gadwall",
+    "scientificName": "Mareca strepera",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "GADW",
+    "inaturalistTaxonId": 558439,
+    "lookAlikes": ["mallard", "american-wigeon", "northern-pintail"],
+    "fieldMarks": [
+      "White patch on the inner back edge of the wing, often visible at rest",
+      "Drake is finely patterned gray with a black rear end",
+      "Hen has a steep forehead and a thin dark bill with orange sides",
+      "White belly in flight"
+    ]
+  },
+  {
+    "id": "american-wigeon",
+    "commonName": "American Wigeon",
+    "scientificName": "Mareca americana",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "AMWI",
+    "inaturalistTaxonId": 485176,
+    "lookAlikes": ["gadwall", "eurasian-wigeon"],
+    "fieldMarks": [
+      "Drake has a white to cream crown and a green stripe behind the eye",
+      "Hen has a gray head that contrasts with warm rusty sides",
+      "Small blue-gray bill with a black tip",
+      "Large white shoulder patch on a drake's wing, and white belly, in flight"
+    ]
+  },
+  {
+    "id": "eurasian-wigeon",
+    "commonName": "Eurasian Wigeon",
+    "scientificName": "Mareca penelope",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "EUWI",
+    "inaturalistTaxonId": 558441,
+    "lookAlikes": ["american-wigeon"],
+    "fieldMarks": [
+      "Drake has a rusty-red head with a cream forehead",
+      "Drake's body is clean gray, not pinkish brown like an American Wigeon",
+      "Hen is often warmer brown on the head, with less contrast against the sides",
+      "Gray underwing \"armpits\", where an American Wigeon shows white"
+    ]
+  },
+  {
+    "id": "northern-pintail",
+    "commonName": "Northern Pintail",
+    "scientificName": "Anas acuta",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "NOPI",
+    "inaturalistTaxonId": 6933,
+    "lookAlikes": ["gadwall", "long-tailed-duck"],
+    "fieldMarks": [
+      "Long, slim neck and long, pointed tail",
+      "Drake has a brown head with a white stripe running up the neck",
+      "Hen is plain tan on the head with a gray bill",
+      "Slender, narrow-winged shape in flight"
+    ]
+  },
+  {
+    "id": "northern-shoveler",
+    "commonName": "Northern Shoveler",
+    "scientificName": "Spatula clypeata",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "NSHO",
+    "inaturalistTaxonId": 558438,
+    "lookAlikes": ["mallard", "blue-winged-teal", "cinnamon-teal"],
+    "fieldMarks": [
+      "Oversized, spoon-shaped bill that is longer than the head",
+      "Drake has a green head, white breast, and rusty sides",
+      "Pale blue shoulder patch in flight",
+      "Front-heavy shape; often swims with the bill in the water"
+    ]
+  },
+  {
+    "id": "blue-winged-teal",
+    "commonName": "Blue-winged Teal",
+    "scientificName": "Spatula discors",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "BWTE",
+    "inaturalistTaxonId": 558433,
+    "lookAlikes": ["northern-shoveler", "cinnamon-teal", "green-winged-teal"],
+    "fieldMarks": [
+      "Drake has a blue-gray head with a white crescent in front of the eye",
+      "Large, pale blue shoulder patch in flight",
+      "Hen is cool gray-brown with a pale spot at the base of the bill and a dark eye line",
+      "Small and fast, in tight, twisting flocks"
+    ]
+  },
+  {
+    "id": "cinnamon-teal",
+    "commonName": "Cinnamon Teal",
+    "scientificName": "Spatula cyanoptera",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "CITE",
+    "inaturalistTaxonId": 558434,
+    "lookAlikes": ["northern-shoveler", "blue-winged-teal", "green-winged-teal"],
+    "fieldMarks": [
+      "Drake is deep cinnamon-red all over with a red eye",
+      "Pale blue shoulder patch in flight, like a Blue-winged Teal",
+      "Hen is warmer brown and plainer on the face than a Blue-winged Teal hen",
+      "Bill is slightly longer and wider at the tip than a Blue-winged Teal's"
+    ]
+  },
+  {
+    "id": "green-winged-teal",
+    "commonName": "Green-winged Teal",
+    "scientificName": "Anas crecca",
+    "rank": "species",
+    "parent": null,
+    "group": "dabbler",
+    "bandingCode": "GWTE",
+    "inaturalistTaxonId": 6937,
+    "lookAlikes": ["blue-winged-teal", "cinnamon-teal"],
+    "fieldMarks": [
+      "Smallest dabbling duck, with a thin, dark bill",
+      "Drake has a chestnut head with a green patch through the eye",
+      "Green wing patch and no blue on the shoulder",
+      "Hen has a buff streak along the side of the tail"
+    ]
+  },
+  {
+    "id": "canvasback",
+    "commonName": "Canvasback",
+    "scientificName": "Aythya valisineria",
+    "rank": "species",
+    "parent": null,
+    "group": "diver",
+    "bandingCode": "CANV",
+    "inaturalistTaxonId": 7057,
+    "lookAlikes": ["redhead"],
+    "fieldMarks": [
+      "Long, sloping forehead that runs straight into a long black bill",
+      "Drake has a chestnut head, black chest, and very white body",
+      "Hen has the same sloping profile with a tan head and gray body",
+      "Large and fast, with a long neck and pointed wings in flight"
+    ]
+  },
+  {
+    "id": "redhead",
+    "commonName": "Redhead",
+    "scientificName": "Aythya americana",
+    "rank": "species",
+    "parent": null,
+    "group": "diver",
+    "bandingCode": "REDH",
+    "inaturalistTaxonId": 7056,
+    "lookAlikes": ["canvasback", "ring-necked-duck"],
+    "fieldMarks": [
+      "Rounded head with a steep forehead, unlike a Canvasback",
+      "Drake has a red head and a medium-gray body",
+      "Blue-gray bill with a black tip",
+      "Hen is evenly warm brown with a rounded head"
+    ]
+  },
+  {
+    "id": "ring-necked-duck",
+    "commonName": "Ring-necked Duck",
+    "scientificName": "Aythya collaris",
+    "rank": "species",
+    "parent": null,
+    "group": "diver",
+    "bandingCode": "RNDU",
+    "inaturalistTaxonId": 7044,
+    "lookAlikes": ["redhead", "tufted-duck", "greater-scaup", "lesser-scaup"],
+    "fieldMarks": [
+      "Peaked crown toward the back of the head",
+      "White ring near the tip of the bill",
+      "Drake has a black back and a white spur in front of the gray sides",
+      "Gray stripe along the wing in flight, where scaup show white"
+    ]
+  },
+  {
+    "id": "tufted-duck",
+    "commonName": "Tufted Duck",
+    "scientificName": "Aythya fuligula",
+    "rank": "species",
+    "parent": null,
+    "group": "diver",
+    "bandingCode": "TUDU",
+    "inaturalistTaxonId": 7046,
+    "lookAlikes": ["ring-necked-duck", "greater-scaup", "lesser-scaup"],
+    "fieldMarks": [
+      "Drake has a thin tuft hanging from the back of the head",
+      "Drake has a black back and clean white sides with no gray",
+      "Bold white stripe along the full wing in flight",
+      "Hen is dark brown, often with a short tuft"
+    ]
+  },
+  {
+    "id": "greater-scaup",
+    "commonName": "Greater Scaup",
+    "scientificName": "Aythya marila",
+    "rank": "species",
+    "parent": null,
+    "group": "diver",
+    "bandingCode": "GRSC",
+    "inaturalistTaxonId": 7047,
+    "lookAlikes": ["ring-necked-duck", "tufted-duck", "lesser-scaup"],
+    "fieldMarks": [
+      "Smoothly rounded head, highest toward the front",
+      "White wing stripe runs well out onto the outer wing",
+      "Wide bill with a broad black tip",
+      "Drake's head often shines green, though light can mislead"
+    ]
+  },
+  {
+    "id": "lesser-scaup",
+    "commonName": "Lesser Scaup",
+    "scientificName": "Aythya affinis",
+    "rank": "species",
+    "parent": null,
+    "group": "diver",
+    "bandingCode": "LESC",
+    "inaturalistTaxonId": 7054,
+    "lookAlikes": ["ring-necked-duck", "tufted-duck", "greater-scaup"],
+    "fieldMarks": [
+      "Head has a small peak or corner toward the back of the crown",
+      "White wing stripe is bright on the inner wing and turns gray on the outer wing",
+      "Narrower bill with a small black tip",
+      "Drake's head often shines purple, though light can mislead"
+    ]
+  },
+  {
+    "id": "common-eider",
+    "commonName": "Common Eider",
+    "scientificName": "Somateria mollissima",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "COEI",
+    "inaturalistTaxonId": 7024,
+    "lookAlikes": ["king-eider", "spectacled-eider"],
+    "fieldMarks": [
+      "Very large, with a long, sloping, wedge-shaped head",
+      "Drake has a white back and breast with a black belly and cap",
+      "Hen is brown with straight, dark bars along the sides",
+      "Flies low over the water, often in lines"
+    ]
+  },
+  {
+    "id": "king-eider",
+    "commonName": "King Eider",
+    "scientificName": "Somateria spectabilis",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "KIEI",
+    "inaturalistTaxonId": 7030,
+    "lookAlikes": ["common-eider", "spectacled-eider"],
+    "fieldMarks": [
+      "Drake has an orange shield above a red bill and a pale blue-gray crown",
+      "Drake shows a black back with a white breast",
+      "Hen has V-shaped marks on the sides, not straight bars",
+      "Hen has a rounder head and a shorter bill than a Common Eider, with a \"smiling\" look"
+    ]
+  },
+  {
+    "id": "spectacled-eider",
+    "commonName": "Spectacled Eider",
+    "scientificName": "Somateria fischeri",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "SPEI",
+    "inaturalistTaxonId": 7029,
+    "lookAlikes": ["common-eider", "king-eider", "stellers-eider"],
+    "fieldMarks": [
+      "Large, pale \"goggles\" around the eyes, fainter on a hen",
+      "Drake has a green and white head, white back, and black breast",
+      "Feathers extend far down the bill, to about the nostril",
+      "Hen is barred brown with pale tan goggles"
+    ]
+  },
+  {
+    "id": "stellers-eider",
+    "commonName": "Steller's Eider",
+    "scientificName": "Polysticta stelleri",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "STEI",
+    "inaturalistTaxonId": 7164,
+    "lookAlikes": ["spectacled-eider", "harlequin-duck"],
+    "fieldMarks": [
+      "Smallest eider, with a square head and a plain, thick gray bill",
+      "Drake has a white head, a dark eye spot, and a peach-colored breast with a small black spot on the side",
+      "Hen is dark brown with a pale eye ring",
+      "Blue wing patch with a white border on each side in adults"
+    ]
+  },
+  {
+    "id": "harlequin-duck",
+    "commonName": "Harlequin Duck",
+    "scientificName": "Histrionicus histrionicus",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "HADU",
+    "inaturalistTaxonId": 7111,
+    "lookAlikes": ["stellers-eider", "surf-scoter", "bufflehead"],
+    "fieldMarks": [
+      "Drake is slate blue with rusty sides and crisp white stripes and spots",
+      "Hen is dark brown with a round white spot behind the eye",
+      "Small, stubby bill and round head",
+      "Lives in rough water: rocky coasts in winter and fast streams in summer"
+    ]
+  },
+  {
+    "id": "surf-scoter",
+    "commonName": "Surf Scoter",
+    "scientificName": "Melanitta perspicillata",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "SUSC",
+    "inaturalistTaxonId": 7036,
+    "lookAlikes": ["harlequin-duck", "white-winged-scoter", "black-scoter", "american-coot"],
+    "fieldMarks": [
+      "Drake is black with white patches on the forehead and back of the neck",
+      "Drake has a large orange, white, and black bill",
+      "Hen has a flat crown, a wedge-shaped bill, and two pale spots on the face",
+      "Entirely dark wings in flight"
+    ]
+  },
+  {
+    "id": "white-winged-scoter",
+    "commonName": "White-winged Scoter",
+    "scientificName": "Melanitta deglandi",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "WWSC",
+    "inaturalistTaxonId": 144222,
+    "lookAlikes": ["surf-scoter", "black-scoter"],
+    "fieldMarks": [
+      "White patch on the back edge of the inner wing, often hidden at rest",
+      "Drake is black with a small white comma around the eye",
+      "Largest scoter",
+      "Hen is dark brown with two smudgy pale spots on the face"
+    ]
+  },
+  {
+    "id": "black-scoter",
+    "commonName": "Black Scoter",
+    "scientificName": "Melanitta americana",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "BLSC",
+    "inaturalistTaxonId": 144220,
+    "lookAlikes": ["surf-scoter", "white-winged-scoter", "ruddy-duck", "american-coot"],
+    "fieldMarks": [
+      "Drake is all black with a bright yellow-orange knob on the bill",
+      "Hen has a dark cap and contrasting pale cheeks",
+      "Rounder head and smaller bill than other scoters",
+      "Outer wing looks silvery from below in flight"
+    ]
+  },
+  {
+    "id": "long-tailed-duck",
+    "commonName": "Long-tailed Duck",
+    "scientificName": "Clangula hyemalis",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "LTDU",
+    "inaturalistTaxonId": 7170,
+    "lookAlikes": ["northern-pintail", "bufflehead"],
+    "fieldMarks": [
+      "Drake has very long, thin central tail feathers",
+      "Mostly white body in winter; mostly dark in summer",
+      "Plain dark wings in every plumage",
+      "Hen has a white face with a dark cheek patch and a short tail"
+    ]
+  },
+  {
+    "id": "bufflehead",
+    "commonName": "Bufflehead",
+    "scientificName": "Bucephala albeola",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "BUFF",
+    "inaturalistTaxonId": 6993,
+    "lookAlikes": ["harlequin-duck", "long-tailed-duck", "common-goldeneye", "hooded-merganser"],
+    "fieldMarks": [
+      "Tiny, round-headed diving duck",
+      "Drake has a large white wedge on the back of a dark, glossy head",
+      "Hen is dark with one small, oval white patch behind the eye",
+      "Fast wingbeats, flying low, with white on the inner wing"
+    ]
+  },
+  {
+    "id": "common-goldeneye",
+    "commonName": "Common Goldeneye",
+    "scientificName": "Bucephala clangula",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "COGO",
+    "inaturalistTaxonId": 6990,
+    "lookAlikes": ["bufflehead", "barrows-goldeneye"],
+    "fieldMarks": [
+      "Drake has a round white spot between the eye and the bill",
+      "Drake's head shines green and peaks near the middle of the crown",
+      "Hen has a brown head and a mostly dark bill, usually with yellow only near the tip",
+      "Drake's white sides show more white along the back than a Barrow's Goldeneye"
+    ]
+  },
+  {
+    "id": "barrows-goldeneye",
+    "commonName": "Barrow's Goldeneye",
+    "scientificName": "Bucephala islandica",
+    "rank": "species",
+    "parent": null,
+    "group": "sea-duck",
+    "bandingCode": "BAGO",
+    "inaturalistTaxonId": 6994,
+    "lookAlikes": ["common-goldeneye"],
+    "fieldMarks": [
+      "Drake has a tall white crescent between the eye and the bill",
+      "Drake shows a row of small white spots along a blacker back and a black spur on the side of the breast",
+      "Steep forehead and short bill; the head peaks toward the front",
+      "Adult hen in winter often has a mostly yellow-orange bill"
+    ]
+  },
+  {
+    "id": "hooded-merganser",
+    "commonName": "Hooded Merganser",
+    "scientificName": "Lophodytes cucullatus",
+    "rank": "species",
+    "parent": null,
+    "group": "merganser",
+    "bandingCode": "HOME",
+    "inaturalistTaxonId": 7109,
+    "lookAlikes": ["wood-duck", "bufflehead", "red-breasted-merganser"],
+    "fieldMarks": [
+      "Fan-shaped crest that opens and closes; white with a black border on a drake",
+      "Thin, narrow bill",
+      "Drake has rusty sides and two black bars on a white breast",
+      "Hen is small and gray-brown with a loose, cinnamon-tinted crest"
+    ]
+  },
+  {
+    "id": "common-merganser",
+    "commonName": "Common Merganser",
+    "scientificName": "Mergus merganser",
+    "rank": "species",
+    "parent": null,
+    "group": "merganser",
+    "bandingCode": "COME",
+    "inaturalistTaxonId": 7004,
+    "lookAlikes": ["red-breasted-merganser"],
+    "fieldMarks": [
+      "Large and long-bodied, with a thick-based red bill",
+      "Drake has a smooth green head and a clean white breast and sides",
+      "Hen has a rusty head cut off sharply from a white chin and pale breast",
+      "Flies in a straight, level line with the neck stretched out"
+    ]
+  },
+  {
+    "id": "red-breasted-merganser",
+    "commonName": "Red-breasted Merganser",
+    "scientificName": "Mergus serrator",
+    "rank": "species",
+    "parent": null,
+    "group": "merganser",
+    "bandingCode": "RBME",
+    "inaturalistTaxonId": 6996,
+    "lookAlikes": ["hooded-merganser", "common-merganser"],
+    "fieldMarks": [
+      "Shaggy, two-pointed crest in both sexes",
+      "Drake has a white neck ring and a streaky, rusty breast",
+      "Hen's rusty head blends gradually into a pale throat and gray neck",
+      "Bill is thinner than a Common Merganser's, especially at the base"
+    ]
+  },
+  {
+    "id": "ruddy-duck",
+    "commonName": "Ruddy Duck",
+    "scientificName": "Oxyura jamaicensis",
+    "rank": "species",
+    "parent": null,
+    "group": "stiff-tail",
+    "bandingCode": "RUDU",
+    "inaturalistTaxonId": 850859,
+    "lookAlikes": ["black-scoter"],
+    "fieldMarks": [
+      "Small and chunky, with a stiff tail often held up",
+      "Drake has bright white cheeks all year",
+      "Breeding drake has a rusty body and a sky-blue bill",
+      "Hen has a dark line across a pale cheek"
+    ]
+  },
+  {
+    "id": "american-coot",
+    "commonName": "American Coot",
+    "scientificName": "Fulica americana",
+    "rank": "species",
+    "parent": null,
+    "group": "rail",
+    "bandingCode": "AMCO",
+    "inaturalistTaxonId": 473,
+    "lookAlikes": ["surf-scoter", "black-scoter"],
+    "fieldMarks": [
+      "Dark gray-black with a short, pointed white bill",
+      "Not a duck: chicken-like bill and large, lobed toes",
+      "Pumps its head while swimming",
+      "Runs along the water to take off, showing a white back edge on the inner wing"
+    ]
+  }
+]

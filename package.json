@@ -20,7 +20,8 @@
     "test:watch": "vitest",
     "e2e": "playwright test",
     "content:validate": "tsx scripts/content/validate-cli.ts",
-    "content:report": "tsx scripts/content/report-cli.ts"
+    "content:report": "tsx scripts/content/report-cli.ts",
+    "content:candidates": "tsx scripts/content/candidates-cli.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

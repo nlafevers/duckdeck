@@ -224,7 +224,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-028: Draw common species four times as often as rare ones (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-018 says that abundance lowers how often rare species are drawn, but not by how much. Several rare species are protected look-alikes that hunters must recognize, so they should not disappear from rounds.
 - **Decision:** Each card's species is drawn with weight 4 for `common`, 2 for `uncommon`, and 1 for `rare`, and then one of its photos is drawn. With several flyways selected, the highest abundance counts. A species appears at most twice in a round unless too few others are left.
 - **Alternatives considered:** Weights that follow harvest numbers (rare species would almost never appear); equal weights (rare birds would seem as likely as Mallards).
@@ -232,7 +232,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-029: Save the flyway and pack choices in local storage (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The choices are small, and the home screen needs them as soon as it appears. IndexedDB, which holds the answer log (D-026), can only be read with a delay.
 - **Decision:** Save the choices in the browser's `localStorage`. When saved flyways or packs no longer exist, the app drops them, and selects everything if none are left.
 - **Alternatives considered:** IndexedDB, with a loading state on the home screen.

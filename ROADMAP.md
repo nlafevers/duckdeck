@@ -358,7 +358,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.8.5** Simulations, browser tests, and documentation (Commit: 8ac29eb, 8385b83, 132640e)
     - [x] **DD-1.8.6** Question types, difficulty matrices, and rounds around the rating, in place of levels (Commit: cdd0a69, 0d31bc0)
   - **Notes:**
-    - The rules for questions and rounds are in D-034 (proposed), and the reward rules in D-035.
+    - The rules for questions and rounds are in D-034, and the reward rules in D-035. The design changed during review: DD-1.14 and DD-1.15 replace the ratings, difficulty points, rounds, and XP of this milestone (D-036 to D-040). The question screens, typed answers, field journal, streaks, badges, and round lengths stay.
     - The first two versions had five levels. The maintainer's reviews replaced them with the rating, and made mastery harder.
     - With the development pack, simulated players with a real rating of 1000 to 1400 end up within about 70 points of it after 40 rounds. Their rounds average within about 15 points of the rating, and they get 76% to 80% right.
     - The development pack has only 14 easy photos and few hard ones. Rounds are about 100 points too hard for players rated 800, and too easy for players above about 1500. DD-1.12 adds more photos.
@@ -370,14 +370,75 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Suggest species by hunters' nicknames too, such as "bluebill" for scaup.
     - Consider a longer or optional timer for players who type slowly or use assistive technology.
 
-- [ ] **DD-1.9** Teaching feedback and look-alike challenges
-  - **Detail:** sketch
-  - **Goal:** Every miss teaches the difference, and players can drill one confusion group.
+- [ ] **DD-1.14** Game engine
+  - **Detail:** ready
+  - **Goal:** One tested engine predicts the chance of a right answer, and learns from the answers it sees.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.8
-  - **Scope:** Side-by-side comparison of the chosen and correct taxa with field-mark notes; look-alike challenge rounds built from look-alike lists; miss logging in the "answered X when the answer was Y" format.
-  - **Out of scope:** confusion-data-driven answer choices (Phase 3)
-  - **Decisions needed:** none yet
-  - **Done when:** a browser test answers wrongly and sees both taxa compared; a Scaup challenge round draws only scaup and their look-alikes.
+  - **Scope:**
+    - The rule that turns the gap between player and card into a chance, for any number of choices and for typed names (`DESIGN.md` §4.1)
+    - Card difficulty as the sum of bird, view, photo, and question, per subject, with first guesses from the photo's tags (§4.2)
+    - Skill, memory of each bird, and memory of each photo, each with its own uncertainty where it is estimated, worked out by replaying answers (§4.3, §4.5)
+    - Planning of learning rounds: reviews, new birds, practice, the 80% target, and the sign that a player has outgrown learning mode (§4.6)
+    - Points for learning mode, including partly right answers and "I don't know" (§4.7)
+    - A fit of photo and question difficulty from many players' answers, and the check for wrong labels (§4.4, §4.5)
+    - Simulated players for each situation in §4.8, except the hunt
+  - **Constraints:** D-028, D-031, D-032, D-036 to D-040. The engine has no user interface and does not depend on React or storage. Other code asks it only for chances, rounds, and points.
+  - **Out of scope:** using the engine in the app, and the new answer format (DD-1.15); sharing answers between players (DD-1.16); hunting scores (DD-2.4)
+  - **Decisions needed:**
+    - Where do the first guesses come from: the points of D-030 and D-034, converted at 120 points per step (recommended, because they already hold an order and rough distances), or equal steps between easier and harder tags?
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: a report of the simulated players, set against the results in D-037 to D-040
+  - **Done when:**
+    - Every situation in `DESIGN.md` §4.8, except the hunt, is an automatic test that passes
+    - Simulated average players get between 76% and 84% right after their first 10 rounds
+    - Tests show that repeat answers, answers from challenges, and answers from players whose skill is unknown do not move a photo's difficulty
+    - The app plays as before, because it does not use the engine yet
+  - **Notes:**
+    - Beginners and experts fall outside the target with too few easy or hard cards. In simulation, beginners reached about 77% and experts stayed above 90%.
+    - Random simulations need fixed seeds, so that the tests do not fail by chance.
+
+- [ ] **DD-1.15** Learning mode on the new engine
+  - **Detail:** ready
+  - **Goal:** Learning mode finds the right difficulty for beginners and experienced players alike, brings back birds before they are forgotten, and pays points by fair odds.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-1.14
+  - **Scope:**
+    - Rounds, question types, and points come from the engine. The old ratings, difficulty points, review schedule, skew by recent scores, and XP are removed
+    - The starting question, "How well do you know ducks?", asked once, and possible to change in the settings
+    - An "I don't know" button on every question, which shows the bird and its name
+    - Three unlike choices as the easiest way of asking
+    - Partly right answers earn points for the right parts
+    - Typed names judged by the rules of D-044, with name suggestions as an option
+    - A new version of the answer format with everything listed in D-037, and points saved with each answer. Older answers still count toward skill and memory
+    - A message when the player has outgrown learning mode. It points to the challenges once there is one (DD-1.9)
+  - **Constraints:** D-026, D-027, D-032, D-035 to D-041, D-044
+  - **Out of scope:** challenges (DD-1.9 and Phase 2); side-by-side comparisons (DD-1.9); sharing answers (DD-1.16)
+  - **Decisions needed:**
+    - What does the home screen show in place of the rating? Recommended: total points, and which birds are sharp or rusty, with no skill number.
+    - What happens to XP earned so far? Recommended: start again at zero, because no version has been released.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the starting question, "I don't know", a partly right answer, a corrected spelling, the summary, and the home screen
+  - **Done when:**
+    - A browser test shows that a new player who picks the beginner answer gets easier questions than one who picks the expert answer
+    - A browser test uses "I don't know", sees the bird's name, and gets the expected points
+    - Tests show that a misspelled name counts, that "teal" makes the app ask which one, and that a suggestion appears only when the letters fit one bird
+    - A test shows that points already earned stay the same when a card's difficulty changes
+    - A test shows that answers saved in both older formats still count
+    - The code for the old ratings is gone
+  - **Notes:** Have a knowledgeable person review the lists of hunters' names and misspellings, together with the labels (DD-1.12).
+
+- [ ] **DD-1.9** Teaching feedback and the fine details challenge
+  - **Detail:** sketch
+  - **Goal:** Every miss teaches the difference, and players who outgrow learning mode can take on the hardest identifications.
+  - **Depends on:** DD-1.15
+  - **Scope:** Side-by-side comparison of the chosen and correct taxa with field-mark notes; the fine details challenge (D-041), with the player choosing the birds (such as one look-alike group or rare birds), how much to name, and a timer or flush; its own points.
+  - **Constraints:** D-041. Challenges do not change skill or photo difficulty.
+  - **Out of scope:** hunting and survey challenges (Phase 2); confusion-data-driven answer choices (Phase 3)
+  - **Decisions needed:** how the challenge awards points (recommended: fair odds, as in D-040); the names of the challenges; whether missed birds are offered for review in learning mode (recommended: yes, as an offer)
+  - **Done when:** a browser test answers wrongly and sees both taxa compared; a Scaup challenge round draws only scaup and their look-alikes; a test shows that a challenge leaves the player's skill unchanged.
 
 - [ ] **DD-1.10** Install and offline play
   - **Detail:** sketch
@@ -397,9 +458,19 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Decisions needed:** none yet
   - **Done when:** a test confirms every photo in the installed packs appears on the credits screen with its license.
 
+- [ ] **DD-1.16** Shared answers from beta testers
+  - **Detail:** sketch
+  - **Goal:** Beta testers' answers correct the difficulty of photos and questions before there is a server.
+  - **Depends on:** DD-1.15
+  - **Scope:** A button that saves the player's answers to a file they can send; a tester code, so that a tester counts as the same player after clearing the browser's data; a script that fits the difficulties from answer files and writes them for the next pack build; a report of photos with suspected wrong labels; some photos held back from the beta.
+  - **Constraints:** D-037. Answer files hold nothing that identifies a person, and are never committed to the repository.
+  - **Out of scope:** accounts and automatic upload (Phase 3)
+  - **Decisions needed:** how testers send their files, and who gets a tester code
+  - **Done when:** a test fits simulated answer files and brings photo difficulties closer to the true ones; a repeat answer under the same tester code does not count twice.
+
 - [ ] **DD-1.12** Full Ducks & Coots pack content
   - **Detail:** sketch
-  - **Goal:** The core pack has enough verified, tagged photos to build rounds for every rating.
+  - **Goal:** The core pack has enough verified, tagged photos to build rounds for beginners and experts alike.
   - **Depends on:** DD-1.3, DD-1.6
   - **Scope:** Candidates from Wikimedia Commons and the USFWS National Digital Library in addition to iNaturalist; a target of about 15 photos per game taxon across poses, sexes, and distances (fewer where photos are scarce); label verification; a coverage report showing gaps.
   - **Out of scope:** other packs (Phase 2)
@@ -421,14 +492,14 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
 Acceptance criteria for Phase 1:
 
 - The site installs to a phone home screen and plays full rounds offline after downloading packs
-- Rounds with the Ducks & Coots pack match the rating of beginners and experts alike
+- Rounds with the Ducks & Coots pack suit beginners and experts alike
 - Every photo is credited, and all checks pass in CI
 
 ---
 
 ## Phase 2: Hunter Packs and Modes
 
-Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trains the decisions hunters make: hen or drake, and shoot or don't shoot.
+Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trains the decisions hunters make: whether to fire, and what is in the area.
 
 - [ ] **DD-2.1** Geese & Brant pack
   - **Detail:** sketch
@@ -445,23 +516,33 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Decisions needed:** add a non-game waterbird pack (loons, grebes, cormorants) as look-alikes?
   - **Done when:** both packs have easy, medium, and hard photos and include Trumpeter Swan, Whooping Crane, Black Rail, and Ridgway's Rail.
 
-- [ ] **DD-2.3** State regulation data and home state
+- [ ] **DD-2.3** Bag limits and state regulation data
   - **Detail:** sketch
-  - **Goal:** Players can set a home state, and the app knows each taxon's broad status there this season.
-  - **Depends on:** DD-2.1
-  - **Scope:** Regulation status per taxon × state × season with official source links (D-009); a yearly update procedure; home-state setting.
-  - **Decisions needed:** which states to cover first
-  - **Done when:** validation rejects any status entry without a source link, and the app shows each covered state's statuses with the disclaimer.
+  - **Goal:** Players can pick a state, or enter their own limits, and confirm the bag limits for a hunt.
+  - **Depends on:** DD-1.13
+  - **Scope:** An editable table of bag limits that the player confirms before hunting (D-043): the daily total, limits per species, and limits on hens; stored limits for Maine, Arkansas, Texas, Louisiana, California, and Minnesota; regulation status per taxon × state × season with official source links (D-009); a yearly update procedure.
+  - **Out of scope:** hunting zones and season dates
+  - **Decisions needed:** who checks the limits each season; an official source for the Central and Pacific Flyway limits
+  - **Done when:** validation rejects any stored limit or status without a source link; a browser test changes a limit and confirms the table; a state without stored limits can be used; the disclaimer appears with the table.
 
-- [ ] **DD-2.4** Hen or Drake, Shoot / Don't Shoot, and Flush modes
+- [ ] **DD-2.4** Hunting challenge
   - **Detail:** sketch
-  - **Goal:** Three hunter-focused modes are playable.
+  - **Goal:** Players fill a legal bag in the fewest cards.
   - **Depends on:** DD-2.3
-  - **Done when:** each mode plays a full round in browser tests; Shoot / Don't Shoot uses the home state's statuses and shows the disclaimer.
+  - **Scope:** The hunt, its options, and its score (`DESIGN.md` §2.4, D-042).
+  - **Decisions needed:** what a bird earns when the shot is legal but the name is wrong (recommended: part of its points); whether lifetime points can fall, and how far (recommended: yes, but never below zero); how many birds are not legal (recommended: about 3 in 10, to be tested); whether a larger limit makes a perfect hunt worth more (recommended: no)
+  - **Done when:** a browser test plays a hunt to a full bag; tests show the scores in D-042, and that firing at every bird scores clearly below zero.
+
+- [ ] **DD-2.5** Survey challenge
+  - **Detail:** sketch
+  - **Goal:** Players watch several photos and report what was there.
+  - **Depends on:** DD-1.15
+  - **Decisions needed:** its options and how it awards points
+  - **Done when:** a browser test plays a survey, files a report on species, sexes, and numbers, and gets a score.
 
 Acceptance criteria for Phase 2:
 
-- All four packs are playable, and the hunter modes work with at least one state's regulation data
+- All four packs are playable, and the hunting challenge works with the first six states' limits and with limits the player enters
 
 ---
 
@@ -477,7 +558,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
 
 - [ ] **DD-3.2** Shared calibration and confusion-driven answer choices
   - **Detail:** sketch
-  - **Goal:** Card ratings and wrong answer choices come from all players' results.
+  - **Goal:** Photo difficulty and wrong answer choices come from all players' results, without answer files.
   - **Depends on:** DD-3.1
   - **Done when:** a card most players miss rises in difficulty after recalculation, and suspected mislabels are flagged for review (`DESIGN.md` §4.4).
 
@@ -502,8 +583,8 @@ Goal: players can contribute new cards safely.
   - **Detail:** sketch
   - **Goal:** Submitted cards are reviewed, then played as provisional until calibrated.
   - **Depends on:** DD-4.1
-  - **Scope:** A review mode with packs of photos that need review. Reviewers answer the full question about each photo (species, sex, age, and eclipse plumage; D-034) and can say that a part cannot be told. The app does not show a right answer. The answers are counted like a poll, and photos with a clear result get their label.
-  - **Decisions needed:** what counts as a clear result, and whether an expert confirms it; how much each player's identification counts. XP could set the weight, alone or together with the player's rating and mastered species, which say more about how well a player knows the bird (D-035)
+  - **Scope:** A review mode with packs of photos that need review. Reviewers answer the full question about each photo (species, sex, age, and eclipse plumage) and can say that a part cannot be told. The app does not show a right answer. The answers are counted like a poll, and photos with a clear result get their label.
+  - **Decisions needed:** what counts as a clear result, and whether an expert confirms it; how much each player's identification counts. points could set the weight, alone or together with the player's skill and mastered species, which say more about how well a player knows the bird (D-035, D-038)
   - **Done when:** a submitted card passes review, appears as provisional, and loses that status after enough answers.
 
 ---
@@ -512,6 +593,7 @@ Goal: players can contribute new cards safely.
 
 - Photos are never committed to the repository; packs reference images by URL (D-016).
 - Regulation content is training material only and must always carry the disclaimer (D-009).
-- Never rate cards by hand to "fix" difficulty; fix tags, baselines, or the formula (D-006, D-015).
+- Never rate cards by hand to "fix" difficulty; fix tags, first guesses, or the engine (D-006, D-037).
+- Milestones are listed in the order to build them. DD-1.14 to DD-1.16 came later, so their numbers do not follow that order.
 - Taxon IDs never change once published (D-014).
 - The attempt-log format is the Phase 3 upload format; change it only with a migration.

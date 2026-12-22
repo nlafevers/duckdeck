@@ -248,7 +248,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-031: Work out ratings and reviews by replaying the answer log (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-015 chose Elo-style ratings, and `DESIGN.md` §4 describes adaptive rounds, but neither says how ratings are stored, how fast they move, or how a round is put together.
 - **Decision:**
   - The app replays the answer log (D-026) before each round to get the player's ratings, card ratings, and reviews. Nothing else is stored.
@@ -266,3 +266,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** A setting offers rounds of 5, 10, or 20 cards, with 10 as the default. XP counts cards answered, not rounds finished, so that short rounds are not the quickest way to earn it. DD-1.8 adds both.
 - **Alternatives considered:** Always 10 cards; endless rounds that the player stops (no natural moment for the score and the review list).
 - **Consequences:** Card selection has to work for each length, including how many missed cards a round brings back.
+
+## D-033: Unlock levels by estimated skill (2026-12-22)
+
+- **Status:** accepted
+- **Context:** `DESIGN.md` §2.2 suggested unlocking the next level at 80% correct over the last 30 cards. Rounds now aim for about 80% for every player (D-031), so that rule would come down to luck.
+- **Decision:** The next level unlocks when the player's estimated skill reaches a set mark for that level. The marks are part of the level rules (D-034).
+- **Alternatives considered:** 80% over the last 30 cards; a number of cards played (volume, not mastery).
+- **Consequences:** Skilled players move up quickly. The app has to show the player's skill and the next mark, so that unlocking makes sense.

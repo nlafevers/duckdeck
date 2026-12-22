@@ -138,19 +138,23 @@ export function selectCandidates(
       else if (!license) reject(`license: ${photo.license_code ?? 'all rights reserved'}`);
       else if (!photo.attribution) reject('no attribution');
       else if (!start || !extension) reject('not in the open data images');
-      else
+      else {
+        const author = user.name?.trim() ? user.name.trim() : user.login;
         candidates.push({
           taxon: query.taxon,
           photoId: photo.id,
           sourceUrl: `https://www.inaturalist.org/observations/${String(observation.id)}`,
           imageUrl: `${start}large${extension}`,
-          author: user.name?.trim() ? user.name.trim() : user.login,
+          author,
           license,
-          attribution: photo.attribution,
+          // iNaturalist's text for CC0 photos leaves out the author, whom we credit anyway.
+          attribution:
+            license === 'CC0-1.0' ? `${author}, no rights reserved (CC0)` : photo.attribution,
           observedOn: observation.observed_on ?? null,
           sex: annotation(sexAnnotation, sexNames),
           lifeStage: annotation(lifeStageAnnotation, lifeStageNames),
         });
+      }
     }
   }
   return { totalObservations: total_results, candidates, rejected };

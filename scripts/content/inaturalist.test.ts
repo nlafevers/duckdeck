@@ -69,11 +69,15 @@ describe('selectCandidates', () => {
     ]);
   });
 
-  it('accepts CC0 and falls back to the login when there is no name', () => {
+  it('credits the author of a CC0 photo, by login when there is no name', () => {
     const [candidate] = select(
       observation([photo(7, 'cc0')], { user: { login: 'pats', name: null } }),
     ).candidates;
-    expect(candidate).toMatchObject({ license: 'CC0-1.0', author: 'pats' });
+    expect(candidate).toMatchObject({
+      license: 'CC0-1.0',
+      author: 'pats',
+      attribution: 'pats, no rights reserved (CC0)',
+    });
   });
 
   it.each([

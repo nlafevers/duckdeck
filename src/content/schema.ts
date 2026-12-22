@@ -79,6 +79,17 @@ export const taxonSchema = z.strictObject({
 });
 export type Taxon = z.infer<typeof taxonSchema>;
 
+/**
+ * Similar birds that players can practice telling apart in ID Challenge Mode. A round also draws
+ * the look-alikes of these taxa, so they are not listed.
+ */
+export const lookAlikeGroupSchema = z.strictObject({
+  id: idSchema,
+  name: textSchema,
+  taxa: z.array(idSchema).min(2),
+});
+export type LookAlikeGroup = z.infer<typeof lookAlikeGroupSchema>;
+
 /** A group of taxa the player turns on or off (DESIGN.md §3.2). */
 export const packSchema = z.strictObject({
   id: idSchema,

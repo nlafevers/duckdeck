@@ -249,7 +249,8 @@ function drawChances(count: number, random: Random): number[] {
   return values.map((value) => chanceOfKnowing(center + spread * (value - average)));
 }
 
-function findRecentPhotos({ photos }: Player): Set<string> {
+/** The photos that the player saw last. */
+export function findRecentPhotos({ photos }: Player): Set<string> {
   const newestFirst = [...photos].sort(([, a], [, b]) => b.practicedAt - a.practicedAt);
   return new Set(newestFirst.slice(0, recentPhotoCount).map(([photo]) => photo));
 }

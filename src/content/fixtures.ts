@@ -69,6 +69,7 @@ export function makeLibrary(): ContentLibrary {
       makeTaxon('mallard', { lookAlikes: ['mottled-duck'] }),
       makeTaxon('mottled-duck', { lookAlikes: ['mallard'] }),
     ],
+    lookAlikeGroups: [{ id: 'mallards', name: 'Mallards', taxa: ['mallard', 'mottled-duck'] }],
     packs: [
       { id: 'ducks', name: 'Ducks', description: 'Ducks.', taxa: ['mallard', 'mottled-duck'] },
     ],

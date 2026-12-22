@@ -314,7 +314,10 @@ describe('points and rewards', () => {
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
     expect(screen.getByText(`${String(points)} points · 1-day streak`)).toBeInTheDocument();
-    expect(screen.getByText(/you know them now/)).toHaveTextContent('Mallard');
+    const played = vi.mocked(recordAttempt).mock.calls.map(([{ taxon }]) => names.get(taxon) ?? '');
+    for (const name of played) {
+      expect(screen.getByText(/you know them now/)).toHaveTextContent(name);
+    }
     expect(screen.queryByText(/due for review/)).not.toBeInTheDocument();
   });
 

@@ -1,9 +1,9 @@
 import type { Taxon } from '../content/schema';
 import { readTraits, traits, type Traits } from '../content/traits';
-import type { Asked, SpeciesWay } from '../engine/difficulty';
+import type { Asked, EngineCard, SpeciesWay } from '../engine/difficulty';
 import type { PlannedQuestion } from '../engine/learning-round';
 import { scoreAnswer, type Outcome } from '../engine/points';
-import type { Deck, DeckPhoto } from './deck';
+import type { Deck, DeckCard, DeckPhoto } from './deck';
 import { shuffle, type Random } from './random';
 
 export interface QuestionPart {
@@ -16,7 +16,7 @@ export interface QuestionPart {
 
 /** One card and everything that the player is asked about it. */
 export interface Question {
-  card: PlannedQuestion['card'];
+  card: EngineCard;
   source: DeckPhoto;
   /** The right species. */
   taxon: Taxon;
@@ -57,24 +57,37 @@ export interface AnsweredQuestion {
 
 /** Turns a planned question into one that can be shown. */
 export function createQuestion(
-  { card, parts }: PlannedQuestion,
-  { source, taxon }: { source: DeckPhoto; taxon: Taxon },
+  { parts }: Pick<PlannedQuestion, 'parts'>,
+  deckCard: DeckCard,
   deck: Pick<Deck, 'taxa' | 'distantLookAlikes'>,
   random: Random,
 ): Question {
+  const choices = parts.flatMap(({ asked: { way }, choiceCount }) =>
+    choiceCount > 0 && way !== 'both'
+      ? drawChoices(deckCard.taxon, way, choiceCount, deck, random)
+      : [],
+  );
+  return buildQuestion(
+    deckCard,
+    parts.map(({ asked }) => asked),
+    choices,
+  );
+}
+
+/** Puts a question together. Without choices, the player types the name of the species. */
+export function buildQuestion(
+  { card, source, taxon }: DeckCard,
+  asked: readonly Asked[],
+  choices: Taxon[],
+): Question {
   const known = readTraits(card.tags, taxon);
-  let choices: Taxon[] = [];
-  const shown = parts.map(({ asked, choiceCount }): QuestionPart => {
-    const { subject, way } = asked;
-    if (subject !== 'species') {
-      return { asked, choices: traitValues[subject], expected: known[subject] ?? '' };
-    }
-    if (choiceCount > 0 && way !== 'both') {
-      choices = drawChoices(taxon, way, choiceCount, deck, random);
-    }
-    return { asked, choices: choices.map(({ id }) => id), expected: taxon.id };
+  const parts = asked.map((part): QuestionPart => {
+    const { subject } = part;
+    return subject === 'species'
+      ? { asked: part, choices: choices.map(({ id }) => id), expected: taxon.id }
+      : { asked: part, choices: traitValues[subject], expected: known[subject] ?? '' };
   });
-  return { card, source, taxon, choices, parts: shown };
+  return { card, source, taxon, choices, parts };
 }
 
 /** The possible answers about each trait, in the order shown. */

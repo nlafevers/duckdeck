@@ -1,4 +1,5 @@
-import type { Taxon } from '../content/schema';
+import groups from '../../content/look-alike-groups.json';
+import type { LookAlikeGroup, Taxon } from '../content/schema';
 
 const files = import.meta.glob<Taxon[]>('../../content/taxa/*.json', {
   eager: true,
@@ -11,3 +12,6 @@ const files = import.meta.glob<Taxon[]>('../../content/taxa/*.json', {
  * `npm run content:validate` checks the files.
  */
 export const collection: readonly Taxon[] = Object.values(files).flat();
+
+/** The groups of similar birds that players can choose in ID Challenge Mode. */
+export const lookAlikeGroups: readonly LookAlikeGroup[] = groups;

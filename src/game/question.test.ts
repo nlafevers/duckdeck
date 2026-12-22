@@ -55,14 +55,17 @@ function ask({
     chance: 0.8,
   });
   const planned = {
-    card: toEngineCard(card, photo, taxon),
     parts: [
       plan({ subject: 'species', way, time: 'free' }, choiceCount),
       ...others.map((subject) => plan({ subject, way: 'both', time: 'free' }, 2)),
     ],
-    reason: 'practice' as const,
   };
-  return createQuestion(planned, { source: { ...first, photo }, taxon }, from, seededRandom(seed));
+  return createQuestion(
+    planned,
+    { card: toEngineCard(card, photo, taxon), source: { ...first, photo }, taxon },
+    from,
+    seededRandom(seed),
+  );
 }
 
 const seeds = Array.from({ length: 40 }, (_, seed) => seed);

@@ -21,6 +21,7 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       packs: [pack],
       sources,
       taxa,
+      lookAlikeGroups: [],
       regionSets,
       taxonRegions,
       curations: [],

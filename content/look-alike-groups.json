@@ -1,0 +1,52 @@
+[
+  {
+    "id": "whistling-ducks",
+    "name": "Whistling-ducks",
+    "taxa": ["black-bellied-whistling-duck", "fulvous-whistling-duck"]
+  },
+  {
+    "id": "mallards",
+    "name": "Mallard and dark ducks",
+    "taxa": ["mallard", "american-black-duck", "mottled-duck", "mexican-duck"]
+  },
+  {
+    "id": "wigeon",
+    "name": "Wigeon",
+    "taxa": ["american-wigeon", "eurasian-wigeon"]
+  },
+  {
+    "id": "teal",
+    "name": "Teal",
+    "taxa": ["blue-winged-teal", "cinnamon-teal", "green-winged-teal"]
+  },
+  {
+    "id": "canvasback-redhead",
+    "name": "Canvasback and Redhead",
+    "taxa": ["canvasback", "redhead"]
+  },
+  {
+    "id": "scaup",
+    "name": "Scaup",
+    "taxa": ["greater-scaup", "lesser-scaup"]
+  },
+  {
+    "id": "eiders",
+    "name": "Eiders",
+    "taxa": ["common-eider", "king-eider", "spectacled-eider", "stellers-eider"]
+  },
+  {
+    "id": "scoters",
+    "name": "Scoters",
+    "taxa": ["surf-scoter", "white-winged-scoter", "black-scoter"]
+  },
+  {
+    "id": "goldeneyes",
+    "name": "Goldeneyes",
+    "taxa": ["common-goldeneye", "barrows-goldeneye"]
+  },
+  {
+    "id": "mergansers",
+    "name": "Mergansers",
+    "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"]
+  }
+]

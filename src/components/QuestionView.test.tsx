@@ -27,8 +27,8 @@ function show({ way = 'typed', others = [], streak = 0 }: ShowOptions = {}) {
   const { taxon } = entry;
   const choiceCount = way === 'unlike' ? 4 : 0;
   const estimate = { difficulty: 0, chance: 0.8 };
+  const deckCard = { card: toEngineCard(card, source.photo, taxon), source, taxon };
   const planned = {
-    card: toEngineCard(card, source.photo, taxon),
     parts: [
       { asked: { subject: 'species', way, time: 'free' } as const, choiceCount, ...estimate },
       ...others.map((subject) => ({
@@ -37,12 +37,11 @@ function show({ way = 'typed', others = [], streak = 0 }: ShowOptions = {}) {
         ...estimate,
       })),
     ],
-    reason: 'practice' as const,
   };
   const onAnswer = vi.fn();
   render(
     <QuestionView
-      question={createQuestion(planned, { source, taxon }, deck, seededRandom(1))}
+      question={createQuestion(planned, deckCard, deck, seededRandom(1))}
       names={collection}
       streak={streak}
       isLast={false}

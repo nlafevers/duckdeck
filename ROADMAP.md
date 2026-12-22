@@ -478,7 +478,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A test shows that a bird missed in the challenge comes up in the next round of Learning Mode
     - A browser test plays a challenge with a flush and finds its points in a total of their own
   - **Plan:**
-    - [ ] **DD-1.9.1** The engine: birds missed in a challenge are due for review, compared photos count as seen, and timers and flushes have a difficulty
+    - [x] **DD-1.9.1** The engine: birds missed in a challenge are due for review, compared photos count as seen, and timers and flushes have a difficulty (Commit: 06633dc)
     - [ ] **DD-1.9.2** Look-alike groups as content, and rounds for the challenge
     - [ ] **DD-1.9.3** The new answer format, and points, streaks, and records per mode
     - [ ] **DD-1.9.4** The comparison after a miss

@@ -1,7 +1,7 @@
 import { buildLearningDeck } from '../engine/learning-deck';
 import { planLearningRound } from '../engine/learning-round';
 import { createPlayer, type Player } from '../engine/player';
-import { toEngineCard, type Deck } from './deck';
+import { listDeckCards, type Deck } from './deck';
 import { createQuestion, type Question } from './question';
 import type { Random } from './random';
 
@@ -56,12 +56,8 @@ export function createRound(
     throw new Error('The deck has too few photos or species for a round');
   }
   const { taxa, distantLookAlikes } = deck;
-  const birds = new Map(taxa.map(({ taxon }) => [taxon.id, taxon]));
-  const sources = new Map(deck.photos.map((source) => [source.photo.id, source]));
-  const cards = deck.photos.flatMap((source) => {
-    const taxon = birds.get(source.photo.taxon);
-    return taxon ? source.cards.map((card) => toEngineCard(card, source.photo, taxon)) : [];
-  });
+  const deckCards = new Map(listDeckCards(deck).map((entry) => [entry.card.id, entry]));
+  const cards = [...deckCards.values()].map(({ card }) => card);
 
   const learningDeck = buildLearningDeck({ taxa, cards, distantLookAlikes }, { suggestNames });
   const plan = planLearningRound(learningDeck, player, {
@@ -71,9 +67,8 @@ export function createRound(
     practiceAnyway,
   });
   const questions = plan.questions.flatMap((planned) => {
-    const source = sources.get(planned.card.photo);
-    const taxon = birds.get(planned.card.taxon.id);
-    return source && taxon ? [createQuestion(planned, { source, taxon }, deck, random)] : [];
+    const deckCard = deckCards.get(planned.card.id);
+    return deckCard ? [createQuestion(planned, deckCard, deck, random)] : [];
   });
   return { questions, outgrown: plan.outgrown };
 }

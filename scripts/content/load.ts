@@ -4,6 +4,7 @@ import { z } from 'zod';
 import type { ContentLibrary } from '../../src/content/integrity';
 import {
   curationSchema,
+  lookAlikeGroupSchema,
   packSchema,
   regionSetSchema,
   sourceSchema,
@@ -60,19 +61,22 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     return records.flat();
   }
 
-  const [sources, taxa, packs, regionSets, taxonRegions, curations] = await Promise.all([
-    readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
-    readFolder('taxa', z.array(taxonSchema)),
-    readFolder('packs', packSchema),
-    readFolder('region-sets', regionSetSchema),
-    readFolder('taxon-regions', z.array(taxonRegionSchema)),
-    readFolder('curation', curationSchema),
-  ]);
+  const [sources, taxa, lookAlikeGroups, packs, regionSets, taxonRegions, curations] =
+    await Promise.all([
+      readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
+      readFolder('taxa', z.array(taxonSchema)),
+      readRecords(path.join(dir, 'look-alike-groups.json'), z.array(lookAlikeGroupSchema)),
+      readFolder('packs', packSchema),
+      readFolder('region-sets', regionSetSchema),
+      readFolder('taxon-regions', z.array(taxonRegionSchema)),
+      readFolder('curation', curationSchema),
+    ]);
 
   return {
     library: {
       sources: sources.flat(),
       taxa: taxa.flat(),
+      lookAlikeGroups: lookAlikeGroups.flat(),
       packs,
       regionSets,
       taxonRegions: taxonRegions.flat(),

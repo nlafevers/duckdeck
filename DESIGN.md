@@ -1,6 +1,6 @@
 # DuckDeck Design
 
-DuckDeck is a game for practicing waterfowl identification, built mainly for waterfowl hunters. Players identify birds in real photographs, flash-card style, from close-up drakes in breeding plumage to distant, backlit birds in flight. It ships as an installable web app that works offline in the field.
+DuckDeck is a game for practicing waterfowl identification, built for hunters, birders, and surveyors. Players identify birds in real photographs, flash-card style, from close-up drakes in breeding plumage to distant, backlit birds in flight. It ships as an installable web app that works offline in the field.
 
 This document describes what DuckDeck is and why. Settled choices are recorded in [`DECISIONS.md`](DECISIONS.md) and cited here by ID; the build order is in [`ROADMAP.md`](ROADMAP.md).
 

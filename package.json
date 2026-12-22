@@ -2,7 +2,7 @@
   "name": "duckdeck",
   "private": true,
   "version": "0.1.0",
-  "description": "A game for practicing waterfowl identification, built for waterfowl hunters.",
+  "description": "A game for practicing waterfowl identification, built for hunters, birders, and surveyors.",
   "license": "GPL-3.0-only",
   "type": "module",
   "engines": {

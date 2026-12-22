@@ -19,6 +19,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Status:** accepted
 - **Context:** Hunters and birders need different emphasis: hunters need flight and distance identification, hen-versus-drake, and legal-versus-protected look-alikes, organized by flyway.
 - **Decision:** Design for waterfowl hunters. A birding-oriented version would be a separate fork.
+- **Changed on 2026-12-22:** DuckDeck is built for hunters, birders, and surveyors, not for hunters alone.
 - **Alternatives considered:** A general birding audience.
 - **Consequences:** Content is organized by flyway and state; regulation-related modes are first-class features.
 

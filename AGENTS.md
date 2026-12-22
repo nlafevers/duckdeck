@@ -6,12 +6,12 @@ This file is the single source of project conventions for both people and AI age
 
 ## Project Documents
 
-| File           | Purpose                                                                      |
-| :------------: | :--------------------------------------------------------------------------- |
-| `AGENTS.md`    | Conventions, workflow, and rules (this file)                                 |
-| `DESIGN.md`    | What DuckDeck is and why: game design, content model, architecture           |
-| `DECISIONS.md` | Numbered decision records (`D-001`, ...). Settled choices to respect.        |
-| `ROADMAP.md`   | Phases and milestones (`DD-<phase>.<milestone>`), with progress annotations  |
+|      File      | Purpose                                                                     |
+| :------------: | :-------------------------------------------------------------------------- |
+|  `AGENTS.md`   | Conventions, workflow, and rules (this file)                                |
+|  `DESIGN.md`   | What DuckDeck is and why: game design, content model, architecture          |
+| `DECISIONS.md` | Numbered decision records (`D-001`, ...). Settled choices to respect.       |
+|  `ROADMAP.md`  | Phases and milestones (`DD-<phase>.<milestone>`), with progress annotations |
 
 If a document does not exist yet, it has not been written. Do not invent its contents.
 
@@ -19,11 +19,11 @@ If a document does not exist yet, it has not been written. Do not invent its con
 
 Planning, implementation, and commit workflows use skills that live in the [`nlafevers/agents`](https://github.com/nlafevers/agents) repository, under `.agents/skills/`:
 
-| Skill                    | Use for                                                                   |
-| :----------------------: | :------------------------------------------------------------------------ |
-| `roadmap-writer`         | Writing or revising `ROADMAP.md`, `DESIGN.md`, and `DECISIONS.md`          |
-| `roadmap-implementer`    | Delivering the next milestone from `ROADMAP.md`                            |
-| `conventional-committer` | Every commit and pull request                                              |
+|          Skill           | Use for                                                           |
+| :----------------------: | :---------------------------------------------------------------- |
+|     `roadmap-writer`     | Writing or revising `ROADMAP.md`, `DESIGN.md`, and `DECISIONS.md` |
+|  `roadmap-implementer`   | Delivering the next milestone from `ROADMAP.md`                   |
+| `conventional-committer` | Every commit and pull request                                     |
 
 - Use the skills from that repository. Do not copy them into this repository.
 - If your environment has not loaded them as skills, read `.agents/skills/<name>/SKILL.md` and its `references/` directly from a checkout of `nlafevers/agents`. For cloud sessions, attach both repositories.
@@ -50,6 +50,7 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
   ```
 
   Verify with `git log -1 --format="%an <%ae> | %cn <%ce>"` after each commit.
+
 - **No AI attribution.** Commit messages, pull request titles, pull request descriptions, and branch names never mention or link to AI agents, models, coding tools, or agent sessions. No agent `Co-authored-by` trailers, no "Generated with" footers, no session URLs.
 - Never commit secrets, API keys, or credentials.
 - Never commit photos to this repository (see **Content Rules**).

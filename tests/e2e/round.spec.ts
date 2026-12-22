@@ -245,15 +245,16 @@ test('"I don\'t know" shows the bird and its name, and earns what a blind guess 
   const taxon = manifest.taxa.find(({ id }) => id === photo?.taxon);
   if (!part || !card || !photo || !taxon) throw new Error('The answer was not saved');
   expect(part).toMatchObject({ way: 'unlike', given: null });
-  expect(part.choices).toHaveLength(3);
+  // A new player gets three or four choices, whichever brings the card closer to the target.
+  expect([3, 4]).toContain(part.choices.length);
   const points = scoreAnswer({ ...card, taxon, tags: photo.tags }, [
     {
       asked: { subject: 'species', way: 'unlike', time: 'free' },
-      choiceCount: 3,
+      choiceCount: part.choices.length,
       outcome: 'unknown',
     },
   ]);
-  expect(points).toBeGreaterThan(0.3);
+  expect(points).toBeGreaterThan(0.25);
   await expect(status).toContainText(`+${points.toFixed(1)} points`);
   expect(part.points).toBeCloseTo(points, 1);
 });

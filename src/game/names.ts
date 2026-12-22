@@ -68,10 +68,12 @@ function findExact<T extends Named>(taxa: readonly T[], words: readonly string[]
   return find(isTyped) ?? find(hasWords);
 }
 
+const mostMistakes = 2;
+
 /** How many mistakes a name of this length may have and still be recognizable. */
 function mistakesAllowed(length: number): number {
   if (length < 4) return 0;
-  return length < 8 ? 1 : 2;
+  return length < 8 ? 1 : mostMistakes;
 }
 
 /** A name, and every run of whole words in it, such as "pintail" in "Northern Pintail". */
@@ -103,8 +105,12 @@ function findMisspelled<T extends Named>(taxa: readonly T[], typed: string) {
   return toMatch(closest, 'spelling');
 }
 
-/** Letters to add, drop, change, or swap with the next one, to turn one word into another. */
+/**
+ * Letters to add, drop, change, or swap with the next one, to turn one word into another. Words
+ * whose lengths differ by more than any name's mistakes are not compared.
+ */
 function countMistakes(from: string, to: string): number {
+  if (Math.abs(from.length - to.length) > mostMistakes) return Infinity;
   let beforeLast: number[] = [];
   let last = Array.from({ length: to.length + 1 }, (_, index) => index);
   for (let row = 1; row <= from.length; row++) {

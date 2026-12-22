@@ -87,9 +87,11 @@ describe('replayAnswers', () => {
     expect(replay([makeAnswer(first, { mode: 'challenge' })]).toReview.size).toBe(0);
   });
 
-  it('counts a photo shown for comparison as seen', () => {
-    const player = replay([{ ...makeAnswer(first, { given: 'teal' }), comparedWith: 'teal-1' }]);
-    expect([...player.photos.keys()].sort()).toEqual([first.photo, 'teal-1'].sort());
+  it('counts a photo shown for comparison as seen, but not as remembered', () => {
+    const answer = makeAnswer(diver, { given: 'mallard' });
+    const compared = replay([{ ...answer, comparedWith: first.photo }]);
+    expect(compared.photos.has(first.photo)).toBe(true);
+    expect(predict(compared, first, typed, 0)).toBe(predict(replay([answer]), first, typed, 0));
   });
 
   it('does not depend on the order in which answers are given to it', () => {

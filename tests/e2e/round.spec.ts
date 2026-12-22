@@ -183,10 +183,18 @@ test('a player plays a full round, and every answer is saved', async ({ page }) 
     // Miss every fifth card.
     if (card % 5 === 0) {
       const choices = page.getByRole('group', { name: 'Choices' }).getByRole('button');
-      await choices.filter({ hasNotText: right.name }).first().click();
+      const wrong = choices.filter({ hasNotText: right.name }).first();
+      const chosen = (await wrong.textContent()) ?? '';
+      await wrong.click();
       await expect(page.getByRole('status')).toContainText(
         `Not quite. The answer is ${right.name}`,
       );
+      // Both birds are side by side, each with a photo and what to look for.
+      for (const bird of [`The answer: ${right.name}`, `You said: ${chosen}`]) {
+        const column = page.getByRole('article', { name: bird });
+        await expect(column.getByRole('img')).toBeInViewport();
+        await expect(column.getByRole('listitem').first()).toBeInViewport();
+      }
     } else {
       await answerCorrectly(page, right);
       await expect(page.getByRole('status')).toContainText(`Correct! The answer is ${right.name}`);

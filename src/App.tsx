@@ -9,6 +9,7 @@ import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest } from './content/schema';
 import { createPlayer, type StartingLevel } from './engine/player';
 import { createAttempt, type Attempt } from './game/attempt';
+import { findComparison } from './game/comparison';
 import { buildDeck } from './game/deck';
 import {
   listFilterOptions,
@@ -98,6 +99,11 @@ export function App() {
     if (awards.mastered.length > 0) saveAwards(awards);
   }, [awards]);
 
+  /** Also from outside the player's flyways, because typed names can be any bird. */
+  const everyPhoto = useMemo(
+    () => buildDeck(manifests, resolveFilters(options, null)).photos,
+    [manifests, options],
+  );
   const now = new Date();
   const referenceDeck = useMemo(() => buildReferenceDeck(manifests), [manifests]);
   const knownBirds = listBirdStates(referenceDeck, stats, now.getTime());
@@ -212,6 +218,9 @@ export function App() {
           questions={screen.questions}
           names={collection}
           streakOf={({ id }) => stats.modes.learning.records.get(id)?.streak ?? 0}
+          findPhoto={(taxonId, options) =>
+            findComparison(everyPhoto, taxonId, { ...options, seen: stats.player.photos })
+          }
           onAnswer={(answered, responseMs) => {
             const attempt = createAttempt(answered, {
               mode: 'learning',

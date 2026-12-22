@@ -126,7 +126,17 @@ describe('playing a round', () => {
     const name = await answer(false);
     expect(screen.getByRole('status')).toHaveTextContent(`Not quite. The answer is ${name}`);
     expect(screen.getByText('Points: 0')).toBeInTheDocument();
-    for (const choice of choices()) expect(choice).toBeDisabled();
+    expect(screen.queryByRole('group', { name: 'Choices' })).not.toBeInTheDocument();
+
+    // The bird that the player chose is beside the right one.
+    expect(screen.getByRole('article', { name: `The answer: ${name}` })).toBeInTheDocument();
+    const [saved] = vi.mocked(recordAttempt).mock.calls[0] ?? [];
+    if (saved?.formatVersion !== 4) throw new Error('The answer was not saved');
+    const given = saved.parts[0]?.given ?? '';
+    const chosen = screen.getByRole('article', { name: `You said: ${names.get(given) ?? ''}` });
+    const shown = manifest.photos.find(({ id }) => id === saved.comparedWith);
+    expect(shown?.taxon).toBe(given);
+    expect(within(chosen).getByAltText(/./)).toHaveAttribute('src', shown?.imageUrl);
   });
 
   it('waits for the photo before accepting an answer', async () => {

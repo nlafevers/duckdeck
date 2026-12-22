@@ -1,18 +1,23 @@
 import { useEffect, useRef, useState } from 'react';
-import type { Taxon } from '../content/schema';
+import type { Crop, Taxon } from '../content/schema';
 import { traits as allTraits, type Traits } from '../content/traits';
+import type { DeckPhoto } from '../game/deck';
 import { streakStart } from '../game/journal';
 import {
   gradeResponse,
   isCorrect,
   isPartlyRight,
   knowsSpecies,
+  limitsOf,
   sumPoints,
   type AnsweredQuestion,
   type Question,
 } from '../game/question';
 import { CardPhoto } from './CardPhoto';
+import { Comparison } from './Comparison';
+import { Countdown } from './Countdown';
 import { describePoints } from './describe-points';
+import { FieldMarks } from './FieldMarks';
 import { PhotoCredit } from './PhotoCredit';
 import { describeBird, traitTexts } from './trait-texts';
 import { TraitQuestions } from './TraitQuestions';
@@ -25,6 +30,8 @@ interface QuestionViewProps {
   isLast: boolean;
   /** Right answers in a row for this species, including the answer to this question. */
   streak: number;
+  /** Finds a photo to show beside this one when the player took it for another bird. */
+  findComparison: (question: Question, chosen: string) => DeckPhoto | null;
   onAnswer: (answered: AnsweredQuestion, responseMs: number) => void;
   onNext: () => void;
 }
@@ -35,10 +42,18 @@ type Naming = Pick<TypedSpecies, 'note' | 'hints'> & {
   typed: string | null;
 };
 
+/** The crop that shows the bird the largest. */
+function closestCrop({ cards }: DeckPhoto): Crop | null {
+  const sizeOf = (crop: Crop | null) => (crop ? crop.width * crop.height : 1);
+  const [closest] = cards.map(({ crop }) => crop).sort((a, b) => sizeOf(a) - sizeOf(b));
+  return closest ?? null;
+}
+
 const unknown: Naming = { taxon: null, typed: null, note: null, hints: [] };
 
-function describeResult(answered: AnsweredQuestion): string {
+function describeResult(answered: AnsweredQuestion, ranOut: boolean): string {
   if (isCorrect(answered)) return 'Correct!';
+  if (ranOut) return 'Time is up.';
   if (isPartlyRight(answered)) return 'Partly right.';
   return answered.parts.some(({ outcome }) => outcome === 'wrong') ? 'Not quite.' : 'Now you know.';
 }
@@ -63,6 +78,7 @@ export function QuestionView({
   names,
   isLast,
   streak,
+  findComparison,
   onAnswer,
   onNext,
 }: QuestionViewProps) {
@@ -76,15 +92,32 @@ export function QuestionView({
   const [shownAt, setShownAt] = useState<number | null>(null);
   /** The answer about the species, once the player has given one. */
   const [naming, setNaming] = useState<Naming | null>(null);
+  /** What the player has said so far about the sex, age, and plumage. */
+  const [chosenTraits, setChosenTraits] = useState<Traits>({});
   const [answered, setAnswered] = useState<AnsweredQuestion | null>(null);
+  const [ranOut, setRanOut] = useState(false);
+  const { answerMs, photoMs } = limitsOf(question);
+  /** Whether a flush is over. */
+  const [isGone, setIsGone] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
 
   // Moving the focus keeps screen readers and small screens at the part that just changed.
   useEffect(() => {
+    headingRef.current?.focus();
+    // This button stays at the bottom of the screen, so the feedback starts at the top.
     if (answered) nextRef.current?.focus();
-    else headingRef.current?.focus();
   }, [answered, naming]);
+
+  useEffect(() => {
+    if (photoMs === null || shownAt === null) return;
+    const ending = setTimeout(() => {
+      setIsGone(true);
+    }, photoMs);
+    return () => {
+      clearTimeout(ending);
+    };
+  }, [photoMs, shownAt]);
 
   /** Takes an answer. `traits` is null when the player has not been asked about them yet. */
   function respond(given: Naming, traits: Traits | null) {
@@ -92,15 +125,13 @@ export function QuestionView({
     setNaming(given);
     if (!traits && asked.length > 0) return;
     const { taxon: species, typed, hints } = given;
-    const graded = gradeResponse(question, { species, traits: traits ?? {}, typed, hints });
+    const graded = gradeResponse(
+      question,
+      { species, traits: traits ?? {}, typed, hints },
+      species && species.id !== taxon.id ? findComparison(question, species.id) : null,
+    );
     setAnswered(graded);
     onAnswer(graded, performance.now() - shownAt);
-  }
-
-  function choiceClass(choice: Taxon): string {
-    if (!answered) return 'choice';
-    if (choice.id === taxon.id) return 'choice choice--right';
-    return choice.id === answered.response.species?.id ? 'choice choice--wrong' : 'choice';
   }
 
   const isNaming = naming === null;
@@ -108,6 +139,9 @@ export function QuestionView({
   const points = sumPoints(answered?.parts ?? []);
   const said = answered && describeResponse(answered);
   const note = naming && describeNote(naming);
+  /** The bird that the player took this one for. */
+  const chosen = answered && naming?.taxon?.id !== taxon.id ? naming?.taxon : null;
+  const isMissed = answered !== null && !isCorrect(answered);
 
   return (
     <>
@@ -120,16 +154,33 @@ export function QuestionView({
         </p>
       )}
 
-      <CardPhoto
-        imageUrl={photo.imageUrl}
-        crop={card.crop}
-        alt={answered ? taxon.commonName : 'The bird to identify'}
-        onReady={() => {
-          setShownAt((time) => time ?? performance.now());
-        }}
-        onSkip={onNext}
-      />
-      <PhotoCredit photo={photo} cropped={card.crop !== null} showSource={answered !== null} />
+      {answerMs !== null && shownAt !== null && !answered && (
+        <Countdown
+          limitMs={answerMs}
+          onExpire={() => {
+            setRanOut(true);
+            respond(naming ?? unknown, chosenTraits);
+          }}
+        />
+      )}
+      {!chosen && (
+        <>
+          {isGone && !answered ? (
+            <p className="photo photo--none">The bird is gone.</p>
+          ) : (
+            <CardPhoto
+              imageUrl={photo.imageUrl}
+              crop={card.crop}
+              alt={answered ? taxon.commonName : 'The bird to identify'}
+              onReady={() => {
+                setShownAt((time) => time ?? performance.now());
+              }}
+              onSkip={onNext}
+            />
+          )}
+          <PhotoCredit photo={photo} cropped={card.crop !== null} showSource={answered !== null} />
+        </>
+      )}
 
       {isAskingTraits && (
         <>
@@ -140,6 +191,7 @@ export function QuestionView({
               className="link-button"
               onClick={() => {
                 setNaming(null);
+                setChosenTraits({});
               }}
             >
               Change
@@ -147,19 +199,21 @@ export function QuestionView({
           </p>
           <TraitQuestions
             asked={asked}
+            chosen={chosenTraits}
+            onChoose={setChosenTraits}
             onAnswer={(traits) => {
               respond(naming, traits);
             }}
           />
         </>
       )}
-      {choices.length > 0 && !isAskingTraits && (
+      {choices.length > 0 && !isAskingTraits && !isMissed && (
         <div className="choices" role="group" aria-label="Choices">
           {choices.map((choice) => (
             <button
               key={choice.id}
               type="button"
-              className={choiceClass(choice)}
+              className={answered && choice.id === taxon.id ? 'choice choice--right' : 'choice'}
               disabled={shownAt === null || answered !== null}
               onClick={() => {
                 respond({ ...unknown, taxon: choice }, null);
@@ -197,7 +251,7 @@ export function QuestionView({
         {answered && (
           <>
             <p>
-              <strong>{describeResult(answered)}</strong> The answer is{' '}
+              <strong>{describeResult(answered, ranOut)}</strong> The answer is{' '}
               {describeBird(taxon.commonName, expected)}.{said && ` You said ${said}.`}{' '}
               {points > 0 && <span className="feedback__points">+{describePoints(points)}</span>}
             </p>
@@ -208,8 +262,24 @@ export function QuestionView({
           </>
         )}
       </div>
+      {answered && chosen && (
+        <Comparison
+          right={{ taxon, source, crop: card.crop }}
+          chosen={{
+            taxon: chosen,
+            source: answered.comparedWith,
+            crop: answered.comparedWith ? closestCrop(answered.comparedWith) : null,
+          }}
+        />
+      )}
+      {isMissed && !chosen && (
+        <section className="comparison__bird" aria-label="Field marks">
+          <h2>Field marks: {taxon.commonName}</h2>
+          <FieldMarks taxon={taxon} />
+        </section>
+      )}
       {answered && (
-        <button type="button" className="button" ref={nextRef} onClick={onNext}>
+        <button type="button" className="button button--sticky" ref={nextRef} onClick={onNext}>
           {isLast ? 'See results' : 'Next card'}
         </button>
       )}

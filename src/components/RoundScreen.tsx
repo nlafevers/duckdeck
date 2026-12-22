@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { Taxon } from '../content/schema';
+import type { ComparisonOptions } from '../game/comparison';
+import type { DeckPhoto } from '../game/deck';
 import { sumPoints, type AnsweredQuestion, type Question } from '../game/question';
 import { formatPoints } from './describe-points';
 import { QuestionView } from './QuestionView';
@@ -10,6 +12,8 @@ interface RoundScreenProps {
   names: readonly Taxon[];
   /** Right answers in a row for a species, including the latest answer. */
   streakOf: (taxon: Taxon) => number;
+  /** Finds a photo of a bird that the player took the one in question for. */
+  findPhoto: (taxonId: string, options: Omit<ComparisonOptions, 'seen'>) => DeckPhoto | null;
   /** Called for every answer, as soon as it is given. */
   onAnswer: (answered: AnsweredQuestion, responseMs: number) => void;
   onFinish: (answers: AnsweredQuestion[]) => void;
@@ -20,6 +24,7 @@ export function RoundScreen({
   questions,
   names,
   streakOf,
+  findPhoto,
   onAnswer,
   onFinish,
   onQuit,
@@ -54,6 +59,12 @@ export function RoundScreen({
         names={names}
         isLast={isLast}
         streak={streakOf(question.taxon)}
+        findComparison={({ card }, chosen) =>
+          findPhoto(chosen, {
+            like: card.tags,
+            upcoming: new Set(questions.slice(index + 1).map((next) => next.card.photo)),
+          })
+        }
         onAnswer={(answered, responseMs) => {
           setAnswers([...answers, answered]);
           onAnswer(answered, responseMs);

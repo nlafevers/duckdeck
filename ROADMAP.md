@@ -480,7 +480,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Plan:**
     - [x] **DD-1.9.1** The engine: birds missed in a challenge are due for review, compared photos count as seen, and timers and flushes have a difficulty (Commit: 06633dc)
     - [x] **DD-1.9.2** Look-alike groups as content, and rounds for the challenge (Commit: d83a463)
-    - [ ] **DD-1.9.3** The new answer format, and points, streaks, and records per mode
+    - [x] **DD-1.9.3** The new answer format, and points, streaks, and records per mode (Commit: 72ab439)
     - [ ] **DD-1.9.4** The comparison after a miss
     - [ ] **DD-1.9.5** The screens: choosing a mode, setting up a challenge, timer and flush, and the summary
     - [ ] **DD-1.9.6** Browser tests, decisions, and documentation

@@ -4,7 +4,7 @@ import { guessOf, isAbout, type Answer, type AnsweredPart } from './answer';
 import { chanceOfRight, luckyGuess } from './chance';
 import { rateDifficulty, type Asked, type Corrections, type EngineCard } from './difficulty';
 import { correct, sum, weigh, type Estimate } from './estimate';
-import { practice, recall, type Memory } from './memory';
+import { glimpse, practice, recall, type Memory } from './memory';
 
 /*
  * What a player brings (DESIGN.md §4.3, D-038): skill, memory of the bird, and memory of the photo.
@@ -177,9 +177,8 @@ export function learnFrom(
   player.photos.set(photo, practice(photoMemory, photoLeft, remembered, now));
 
   const { comparedWith } = answer;
-  if (comparedWith) {
-    const memory = player.photos.get(comparedWith);
-    player.photos.set(comparedWith, practice(memory, recall(memory, now), true, now));
+  if (comparedWith && !player.photos.has(comparedWith)) {
+    player.photos.set(comparedWith, glimpse(now));
   }
 }
 

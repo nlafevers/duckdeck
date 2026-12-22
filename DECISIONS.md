@@ -410,13 +410,13 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 - **Status:** proposed
 - **Context:** D-037 needs a first guess for birds, views, and questions, before there are answers from many players. D-030 and D-034 already have points for tags and for ways of asking.
-- **Decision:** 120 of those points are one step. A card with 200 points, named from unlike choices, is zero on the scale. That is about the average of the photos collected so far. Typing starts at the same guess with and without suggested names. Together, first guesses are assumed to be about one step off: birds account for 30% of that uncertainty, views for 20%, the photo itself for 40%, and the way of asking for 10%.
+- **Decision:** The engine measures difficulty only in steps (D-036). The earlier points for difficulty serve once, to fill in the first guesses: 120 of them are one step. A card with 200 points, named from unlike choices, is zero on the scale. That is about the average of the photos collected so far. Typing starts at the same guess with and without suggested names. Together, first guesses are assumed to be about one step off: birds account for 30% of that uncertainty, views for 20%, the photo itself for 40%, and the way of asking for 10%.
 - **Alternatives considered:** Equal steps between easier and harder tags (it would throw away the rough distances that the points hold).
-- **Consequences:** Zero has to be checked again when the core pack is complete (DD-1.12). In simulation, answers corrected a wrong guess about typing from 1.67 to 2.21 steps, where 2.27 was true.
+- **Consequences:** The app keeps the earlier points until learning mode uses the engine. DD-1.15 then removes them and writes the first guesses directly in steps. The points that players earn (D-040) are something else, and stay. Zero has to be checked again when the core pack is complete (DD-1.12). In simulation, answers corrected a wrong guess about typing from 1.67 to 2.21 steps, where 2.27 was true.
 
 ## D-046: Fill in the rules for memory and learning rounds (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-038 and D-039 describe memory and learning rounds, but leave some rules open.
 - **Decision:**
   - **Memory of a bird** is kept per species, and helps to name it. Telling its sex, age, or plumage depends on skill alone.
@@ -431,7 +431,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-047: Keep the average card and the easiest question fixed when fitting difficulty (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-037 fits all answers together. Answers alone cannot tell harder photos from stronger players, so the whole scale could drift with every fit, and points with it.
 - **Decision:** After each fit, the average photo and the easiest way of asking keep their first guesses, separately for each subject. What the player remembers of the bird is taken into account. A photo is flagged for label review when more than half of the stronger half of its players pick the same other bird, out of at least five who could.
 - **Alternatives considered:** Keeping the average player fixed (players come and go, photos stay).

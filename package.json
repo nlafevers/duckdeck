@@ -25,6 +25,7 @@
     "content:build": "tsx scripts/content/build-cli.ts"
   },
   "dependencies": {
+    "idb": "^8.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "zod": "^4.6.7"
@@ -43,6 +44,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
+    "fake-indexeddb": "^6.2.9",
     "globals": "^17.15.1",
     "jsdom": "^31.3.0",
     "prettier": "^3.10.3",

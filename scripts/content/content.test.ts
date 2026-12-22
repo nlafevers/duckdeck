@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
+import { createRound } from '../../src/game/round';
 import { contentDir, loadContent } from './load';
 import { validateContent } from './validate';
 
@@ -83,7 +84,8 @@ describe('repository content', () => {
 });
 
 describe('development pack', () => {
-  const { pack, taxa, photos, cards } = buildPackManifest(library, 'development', '0.1.0');
+  const manifest = buildPackManifest(library, 'development', '0.1.0');
+  const { pack, taxa, photos, cards } = manifest;
 
   it('has at least 40 photos across at least 10 taxa', () => {
     expect(photos.length).toBeGreaterThanOrEqual(40);
@@ -105,6 +107,10 @@ describe('development pack', () => {
 
   it('includes a look-alike pair', () => {
     expect(taxa.find(({ id }) => id === 'greater-scaup')?.lookAlikes).toContain('lesser-scaup');
+  });
+
+  it('has enough photos and species groups to play a round', () => {
+    expect(createRound(manifest)).toHaveLength(10);
   });
 });
 

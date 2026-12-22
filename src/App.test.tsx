@@ -1,17 +1,170 @@
-import { render, screen } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { fireEvent, render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
+import { makePlayableManifest } from './content/fixtures';
+import type { Attempt } from './game/attempt';
+import { recordAttempt } from './storage/attempt-log';
 
-describe('App home screen', () => {
-  it('shows the DuckDeck name as the main heading', () => {
+vi.mock('./storage/attempt-log', () => ({ recordAttempt: vi.fn() }));
+
+const manifest = makePlayableManifest();
+const names = new Map(manifest.taxa.map(({ id, commonName }) => [id, commonName]));
+
+beforeEach(() => {
+  vi.mocked(recordAttempt).mockResolvedValue();
+  vi.stubGlobal(
+    'fetch',
+    vi.fn(() => Promise.resolve(Response.json(manifest))),
+  );
+});
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+});
+
+async function startRound() {
+  render(<App />);
+  await userEvent.click(await screen.findByRole('button', { name: 'Start round' }));
+}
+
+/** jsdom does not load images, so tests say when the photo has arrived. */
+function photo() {
+  return screen.getByAltText('The bird to identify');
+}
+
+function rightAnswer(): string {
+  const { taxon } =
+    manifest.photos.find(({ imageUrl }) => imageUrl === photo().getAttribute('src')) ?? {};
+  const name = names.get(taxon ?? '');
+  if (!name) throw new Error('The photo is not in the pack');
+  return name;
+}
+
+function choices() {
+  return within(screen.getByRole('group', { name: 'Choices' })).getAllByRole('button');
+}
+
+async function answer(correctly: boolean): Promise<string> {
+  const right = rightAnswer();
+  fireEvent.load(photo());
+  const choice = choices().find((button) => (button.textContent === right) === correctly);
+  if (!choice) throw new Error('No such choice');
+  await userEvent.click(choice);
+  return right;
+}
+
+async function playRound(isRight: (card: number) => boolean): Promise<string[]> {
+  const missed: string[] = [];
+  for (let card = 1; card <= 10; card++) {
+    expect(screen.getByText(`Card ${String(card)} of 10`)).toBeInTheDocument();
+    const name = await answer(isRight(card));
+    if (!isRight(card)) missed.push(name);
+    await userEvent.click(
+      screen.getByRole('button', { name: card === 10 ? 'See results' : 'Next card' }),
+    );
+  }
+  return missed;
+}
+
+describe('home screen', () => {
+  it('shows the name, and warns that labels are unverified', async () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: 'DuckDeck' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Loading…' })).toBeDisabled();
+    expect(await screen.findByRole('button', { name: 'Start round' })).toBeEnabled();
+    expect(screen.getByText(/not been checked by an expert/)).toBeInTheDocument();
   });
 
-  it('shows a disabled Start round button marked coming soon', () => {
+  it('lets the player try again when the pack does not load', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    vi.mocked(fetch).mockRejectedValueOnce(new TypeError('Failed to fetch'));
     render(<App />);
-    const start = screen.getByRole('button', { name: 'Start round' });
-    expect(start).toBeDisabled();
-    expect(start).toHaveAccessibleDescription('Coming soon');
+    expect(await screen.findByRole('alert')).toHaveTextContent('could not be loaded');
+    await userEvent.click(screen.getByRole('button', { name: 'Try again' }));
+    expect(await screen.findByRole('button', { name: 'Start round' })).toBeEnabled();
+  });
+});
+
+describe('playing a round', () => {
+  it('says so when the answer is right', async () => {
+    await startRound();
+    const name = await answer(true);
+    expect(screen.getByRole('status')).toHaveTextContent(`Correct! The answer is ${name}.`);
+    expect(screen.getByText('Score: 1')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Next card' })).toHaveFocus();
+  });
+
+  it('names the right answer when the answer is wrong', async () => {
+    await startRound();
+    const name = await answer(false);
+    expect(screen.getByRole('status')).toHaveTextContent(`Not quite. The answer is ${name}.`);
+    expect(screen.getByText('Score: 0')).toBeInTheDocument();
+    for (const choice of choices()) expect(choice).toBeDisabled();
+  });
+
+  it('waits for the photo before accepting an answer', async () => {
+    await startRound();
+    for (const choice of choices()) expect(choice).toBeDisabled();
+    fireEvent.load(photo());
+    for (const choice of choices()) expect(choice).toBeEnabled();
+  });
+
+  it('credits the photo, and links to its page only after the answer', async () => {
+    await startRound();
+    expect(screen.getByText(/\(c\) A\. Photographer, some rights reserved/)).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'CC BY 4.0' })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'Original photo' })).not.toBeInTheDocument();
+    await answer(true);
+    expect(screen.getByRole('link', { name: 'Original photo' })).toHaveAttribute(
+      'href',
+      expect.stringContaining('https://www.inaturalist.org/observations/'),
+    );
+  });
+
+  it('offers to retry or skip a photo that does not load', async () => {
+    await startRound();
+    fireEvent.error(photo());
+    await userEvent.click(screen.getByRole('button', { name: 'Try again' }));
+    fireEvent.error(photo());
+    await userEvent.click(screen.getByRole('button', { name: 'Skip this photo' }));
+    expect(screen.getByText('Card 2 of 10')).toBeInTheDocument();
+    expect(recordAttempt).not.toHaveBeenCalled();
+  });
+
+  it('returns home when the player ends the round', async () => {
+    await startRound();
+    await userEvent.click(screen.getByRole('button', { name: 'End round' }));
+    expect(screen.getByRole('button', { name: 'Start round' })).toBeInTheDocument();
+  });
+
+  it('ends with the score, the species to review, and one saved answer per card', async () => {
+    await startRound();
+    const missed = await playRound((card) => card > 3);
+
+    expect(screen.getByRole('heading', { name: 'Round complete' })).toBeInTheDocument();
+    expect(screen.getByText('7 of 10 correct')).toBeInTheDocument();
+    expect(screen.getAllByRole('listitem').map(({ textContent }) => textContent)).toEqual(
+      [...new Set(missed)].sort(),
+    );
+
+    const saved: Attempt[] = vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt);
+    expect(saved).toHaveLength(10);
+    expect(new Set(saved.map(({ round }) => round)).size).toBe(1);
+    expect(saved.filter(({ correct }) => correct)).toHaveLength(7);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Play again' }));
+    expect(screen.getByText('Card 1 of 10')).toBeInTheDocument();
+    expect(screen.getByText('Score: 0')).toBeInTheDocument();
+  });
+
+  it('can be played to the end when answers cannot be saved', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    vi.mocked(recordAttempt).mockRejectedValue(new DOMException('No storage', 'SecurityError'));
+    await startRound();
+    await playRound(() => true);
+    expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
+    expect(screen.getByRole('alert')).toHaveTextContent('could not be saved');
   });
 });

@@ -211,7 +211,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Vite warns that a future version will need file extensions in the imports that `vite.config.ts` reaches. Fix this before the next major Vite upgrade.
     - The app has no icon yet, so browsers show a default one (DD-1.10).
 
-- [-] **DD-1.5** Flyway and pack filters
+- [x] **DD-1.5** Flyway and pack filters (Branch: milestone/dd-1.5-flyway-pack-filters, PR: #7)
   - **Detail:** ready
   - **Goal:** Players choose which flyways and packs a round draws from.
   - **Repos:** duckdeck
@@ -221,23 +221,31 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Cards are drawn only from species that regularly occur in a selected flyway and belong to a selected pack
     - Common species are drawn more often than uncommon ones, and uncommon ones more often than rare ones. With several flyways selected, a species counts as common if it is common in any of them.
     - Wrong answers follow the same selection
+    - An option, off by default, to add look-alikes from other flyways to the wrong answers (D-027)
     - Selections persist on the device
     - A clear message when a selection has too few species or photos for a round
   - **Constraints:** D-007, D-008, D-018, D-021, D-023
   - **Out of scope:** home state and regulation data (Phase 2); offline downloads (DD-1.10); new packs or photos (DD-1.12); levels (DD-1.8)
-  - **Decisions needed:** Should taxa outside the selected flyways ever appear as wrong answer choices? (options: never; only at Level 3 and above). Both options play the same until DD-1.8 adds Level 3, so work can go on.
+  - **Decisions needed:** none. The maintainer decided that look-alikes from other flyways are a player option (D-027).
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: screenshots of the home and settings screens on a phone-sized screen
   - **Done when:**
-    - A test with the core pack's real flyway data shows that with only the Pacific Flyway selected, no taxon absent from it appears in 200 drawn cards or their choices
+    - A test with the core pack's real flyway data shows that with only the Pacific Flyway selected, no taxon absent from it appears in 200 drawn cards or their choices, unless the player adds look-alikes from other flyways
     - A test shows that common species are drawn more often than uncommon ones, and uncommon ones more often than rare ones
     - A browser test shows that selections survive a reload, and that the last selected flyway cannot be turned off
   - **Plan:**
-    - [ ] **DD-1.5.1** Deck building from the selected flyways and packs, and weighted card drawing, with tests
-    - [ ] **DD-1.5.2** Filter choices saved on the device
-    - [ ] **DD-1.5.3** Settings screen, and the selection shown on the home screen
-    - [ ] **DD-1.5.4** Browser test and documentation
+    - [x] **DD-1.5.1** Deck building from the selected flyways and packs, and weighted card drawing, with tests (Commit: 1541a2d)
+    - [x] **DD-1.5.2** Option for look-alikes from other flyways, and filter choices saved on the device (Commit: 1541a2d)
+    - [x] **DD-1.5.3** Settings screen, and the selection shown on the home screen (Commit: 1541a2d)
+    - [x] **DD-1.5.4** Browser test and documentation (Commit: ebd9b41)
+  - **Notes:**
+    - Tasks 1 to 3 share a commit because the app needs all three to run.
+    - All ten species in the development pack occur in all four flyways, so filters change only how often each one is drawn, and look-alikes from other flyways do not appear yet. The tests use the core pack's real flyway data with made-up photos.
+    - The drawing weights and where choices are saved are recorded in D-028 and D-029 (proposed).
+  - **Follow-ups:**
+    - When a second pack is added, show the selected packs on the home screen next to the flyways.
+    - When subspecies are added (Phase 2), make sure a parent species and its subspecies are never offered as choices for the same card.
 
 - [ ] **DD-1.6** Photo tags and initial card ratings
   - **Detail:** sketch

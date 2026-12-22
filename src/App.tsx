@@ -12,10 +12,11 @@ import {
   type FilterOptions,
   type Filters,
 } from './game/filters';
+import { replayAttempts } from './game/progress';
 import { createRound, isPlayable, type AnsweredQuestion, type Question } from './game/round';
 import { usePacks } from './packs/use-packs';
-import { recordAttempt } from './storage/attempt-log';
 import { loadFilters, saveFilters } from './storage/saved-filters';
+import { useAttempts } from './storage/use-attempts';
 
 type Screen =
   | { name: 'home' }
@@ -43,6 +44,7 @@ export function App() {
   const manifests = packs.status === 'ready' ? packs.manifests : noManifests;
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
   const filters = useMemo(() => resolveFilters(options, savedFilters), [options, savedFilters]);
+  const { attempts, addAttempt } = useAttempts();
   const deck = useMemo(() => buildDeck(manifests, filters), [manifests, filters]);
 
   function goHome() {
@@ -50,15 +52,21 @@ export function App() {
   }
 
   function startRound() {
+    if (!attempts) return;
+    const progress = replayAttempts(attempts, manifests);
     setAnswersUnsaved(false);
-    setScreen({ name: 'round', id: crypto.randomUUID(), questions: createRound(deck) });
+    setScreen({
+      name: 'round',
+      id: crypto.randomUUID(),
+      questions: createRound(deck, { progress }),
+    });
   }
 
   switch (screen.name) {
     case 'home':
       return (
         <HomeScreen
-          status={packs.status}
+          status={packs.status === 'ready' && !attempts ? 'loading' : packs.status}
           selection={describeSelection(options, filters)}
           playable={isPlayable(deck)}
           hasUnverified={deck.photos.some(({ photo }) => photo.labelStatus === 'unverified')}
@@ -98,7 +106,7 @@ export function App() {
               answeredAt: new Date(),
             });
             // The round goes on when saving fails; the summary tells the player.
-            recordAttempt(attempt).catch((error: unknown) => {
+            addAttempt(attempt).catch((error: unknown) => {
               console.error(error);
               setAnswersUnsaved(true);
             });

@@ -91,7 +91,7 @@ Regions are hierarchical and grouped into **region sets** so new parts of the wo
 - **Flyway** → Atlantic, Mississippi, Central, Pacific
 - **State or province** within a flyway. Some states are split between flyways (for example Montana, Wyoming, Colorado, and New Mexico lie partly in the Central and partly in the Pacific Flyway), so a state may belong to more than one flyway, with optional sub-state zones.
 
-A **taxon–region** record gives each taxon's abundance (common, uncommon, rare) and seasons in each region. Abundance weights how often a taxon is drawn.
+A **taxon–region** record gives each taxon's abundance (common, uncommon, rare) and seasons in each region. Abundance weights how often a taxon is drawn (D-028).
 
 ### 3.4 Regulation status
 
@@ -141,7 +141,7 @@ Each round mixes:
 - Spaced-repetition reviews of cards the player missed
 - A few easier "confidence" cards and occasional stretch cards
 
-Wrong answer choices come from hand-made look-alike lists at first. Every miss is logged as "answered X when the answer was Y"; in Phase 3 this confusion data drives answer choices instead.
+Wrong answer choices come from hand-made look-alike lists at first. They stay within the player's flyways and packs, unless the player turns on look-alikes from other flyways (D-027). Every miss is logged as "answered X when the answer was Y"; in Phase 3 this confusion data drives answer choices instead.
 
 ### 4.4 Label quality
 

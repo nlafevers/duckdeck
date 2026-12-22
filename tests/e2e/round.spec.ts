@@ -79,3 +79,21 @@ test('a player plays a full round, and every answer is saved', async ({ page }) 
   await expect(page.getByRole('heading', { name: 'Species to review' })).toBeVisible();
   expect(await countAttempts(page)).toBe(10);
 });
+
+test('flyway choices are kept after a reload, and the last one stays on', async ({ page }) => {
+  await page.getByRole('button', { name: 'Flyways and packs' }).click();
+  for (const flyway of ['Atlantic', 'Mississippi', 'Central']) {
+    await page.getByRole('checkbox', { name: `${flyway} Flyway` }).uncheck();
+  }
+  await expect(page.getByRole('checkbox', { name: 'Pacific Flyway' })).toBeDisabled();
+  await page.getByRole('checkbox', { name: 'Add look-alikes from other flyways' }).check();
+  await page.getByRole('button', { name: 'Done' }).click();
+  await expect(page.getByText('Pacific Flyway')).toBeVisible();
+
+  await page.reload();
+  await expect(page.getByText('Pacific Flyway')).toBeVisible();
+  await page.getByRole('button', { name: 'Flyways and packs' }).click();
+  await expect(page.getByRole('checkbox', { name: 'Pacific Flyway' })).toBeChecked();
+  await expect(page.getByRole('checkbox', { name: 'Atlantic Flyway' })).not.toBeChecked();
+  await expect(page.getByRole('checkbox', { name: /look-alikes/ })).toBeChecked();
+});

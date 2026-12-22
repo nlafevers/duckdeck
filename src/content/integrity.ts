@@ -84,6 +84,14 @@ function findTaxonProblems(taxa: readonly Taxon[]): string[] {
         problems.push(`${label}: parent ${taxon.parent} is not a species`);
     }
 
+    for (const duplicate of findDuplicates(taxon.otherNames)) {
+      problems.push(`${label}: other name ${String(duplicate)} is listed twice`);
+    }
+    for (const name of taxon.otherNames) {
+      // A name that hunters share is fine, but not one that belongs to another species.
+      if (taxa.some(({ commonName }) => commonName === name))
+        problems.push(`${label}: other name ${name} is the common name of a species`);
+    }
     for (const duplicate of findDuplicates(taxon.lookAlikes)) {
       problems.push(`${label}: look-alike ${String(duplicate)} is listed twice`);
     }

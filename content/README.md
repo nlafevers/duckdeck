@@ -49,6 +49,7 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 ## Names and Codes
 
 - **IDs** are kebab-case slugs of the common name and never change once published (D-014).
+- **Other names** are what hunters call a bird, such as "Greenhead". A player who types one has named the bird, and the app shows the standard name (D-044). Species can share one: "Bluebill" is both scaup, so the app asks which. Misspellings do not belong here, because the app finds the closest name by itself (`src/game/names.ts`).
 - **Banding codes** follow the [Institute for Bird Populations alpha code list](https://www.birdpop.org/pages/birdSpeciesCodes.php).
 - **iNaturalist taxon IDs** come from the active species in the [iNaturalist open data](https://github.com/inaturalist/inaturalist-open-data) taxa file.
 - **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.

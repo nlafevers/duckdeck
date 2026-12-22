@@ -51,6 +51,8 @@ export type Confusion = z.infer<typeof confusionSchema>;
 export const taxonSchema = z.strictObject({
   id: idSchema,
   commonName: textSchema,
+  /** Names that hunters use, as typed answers. Several species can share one, such as "Bluebill". */
+  otherNames: z.array(textSchema),
   scientificName: z
     .string()
     .regex(/^[A-Z][a-z]+( [a-z]+){1,2}$/, 'must be a two- or three-part scientific name'),

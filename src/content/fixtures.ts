@@ -11,6 +11,7 @@ export function makeTaxon(id: string, overrides: Partial<Taxon> = {}): Taxon {
   return {
     id,
     commonName: id,
+    otherNames: [],
     scientificName: `Anas ${id.replaceAll('-', '')}`,
     rank: 'species',
     parent: null,

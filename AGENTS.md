@@ -6,12 +6,12 @@ This file is the single source of project conventions for both people and AI age
 
 ## Project Documents
 
-| File           | Purpose                                                                      |
-| :------------: | :--------------------------------------------------------------------------- |
-| `AGENTS.md`    | Conventions, workflow, and rules (this file)                                 |
-| `DESIGN.md`    | What DuckDeck is and why: game design, content model, architecture           |
-| `DECISIONS.md` | Numbered decision records (`D-001`, ...). Settled choices to respect.        |
-| `ROADMAP.md`   | Phases and milestones (`DD-<phase>.<milestone>`), with progress annotations  |
+|      File      | Purpose                                                                     |
+| :------------: | :-------------------------------------------------------------------------- |
+|  `AGENTS.md`   | Conventions, workflow, and rules (this file)                                |
+|  `DESIGN.md`   | What DuckDeck is and why: game design, content model, architecture          |
+| `DECISIONS.md` | Numbered decision records (`D-001`, ...). Settled choices to respect.       |
+|  `ROADMAP.md`  | Phases and milestones (`DD-<phase>.<milestone>`), with progress annotations |
 
 If a document does not exist yet, it has not been written. Do not invent its contents.
 
@@ -19,11 +19,11 @@ If a document does not exist yet, it has not been written. Do not invent its con
 
 Planning, implementation, and commit workflows use skills that live in the [`nlafevers/agents`](https://github.com/nlafevers/agents) repository, under `.agents/skills/`:
 
-| Skill                    | Use for                                                                   |
-| :----------------------: | :------------------------------------------------------------------------ |
-| `roadmap-writer`         | Writing or revising `ROADMAP.md`, `DESIGN.md`, and `DECISIONS.md`          |
-| `roadmap-implementer`    | Delivering the next milestone from `ROADMAP.md`                            |
-| `conventional-committer` | Every commit and pull request                                              |
+|          Skill           | Use for                                                           |
+| :----------------------: | :---------------------------------------------------------------- |
+|     `roadmap-writer`     | Writing or revising `ROADMAP.md`, `DESIGN.md`, and `DECISIONS.md` |
+|  `roadmap-implementer`   | Delivering the next milestone from `ROADMAP.md`                   |
+| `conventional-committer` | Every commit and pull request                                     |
 
 - Use the skills from that repository. Do not copy them into this repository.
 - If your environment has not loaded them as skills, read `.agents/skills/<name>/SKILL.md` and its `references/` directly from a checkout of `nlafevers/agents`. For cloud sessions, attach both repositories.
@@ -50,13 +50,31 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
   ```
 
   Verify with `git log -1 --format="%an <%ae> | %cn <%ce>"` after each commit.
+
 - **No AI attribution.** Commit messages, pull request titles, pull request descriptions, and branch names never mention or link to AI agents, models, coding tools, or agent sessions. No agent `Co-authored-by` trailers, no "Generated with" footers, no session URLs.
 - Never commit secrets, API keys, or credentials.
 - Never commit photos to this repository (see **Content Rules**).
 
 ## Commands
 
-The app has not been scaffolded yet. The first milestone adds the install, test, build, and preview commands here.
+Requires Node.js 22 or later (CI uses the current LTS release).
+
+```bash
+npm ci                 # install dependencies from the lockfile
+npm run dev            # development server at http://localhost:5173/duckdeck/
+npm run build          # production build into dist/
+npm run preview        # serve the production build at http://localhost:4173/duckdeck/
+npm run lint           # ESLint
+npm run format         # Prettier, rewriting files
+npm run format:check   # Prettier, check only (CI)
+npm run typecheck      # TypeScript type check
+npm test               # unit tests (Vitest)
+npm run e2e            # browser tests (Playwright) against the production build
+```
+
+Run `npm run lint && npm run format:check && npm run typecheck && npm test && npm run e2e` before every commit that changes code. CI runs the same checks on every pull request.
+
+Browser tests need a Chromium build matching `@playwright/test` (pinned to an exact version). Install it with `npx playwright install chromium` if it is missing.
 
 ## Content Rules
 
@@ -87,4 +105,10 @@ In addition to the `roadmap-implementer` defaults, stop and ask the maintainer b
 
 ## Code Style
 
-To be defined by the first milestone, along with the tech stack. Record stack choices in `DECISIONS.md`.
+- **Stack:** TypeScript, React, and Vite (D-013), with TypeScript pinned to 6.0 for now (D-019). Record new stack choices in `DECISIONS.md`.
+- **Formatting:** Prettier decides formatting (`.prettierrc.json`): single quotes, trailing commas, 100-character lines. Markdown files are formatted too.
+- **Linting:** ESLint with typescript-eslint's strict type-checked rules. Fix lint errors rather than disabling rules; if a rule must be disabled, disable it on one line with a comment explaining why.
+- **TypeScript:** `strict` plus `noUncheckedIndexedAccess`. Avoid `any`; validate external data at runtime before trusting its type.
+- **React:** function components and hooks only. Named exports. One component per file, named after the component.
+- **Tests:** unit tests sit next to the code as `*.test.ts(x)`; browser tests live in `tests/e2e/` as `*.spec.ts`. Query the page by role and accessible name, as a player using a screen reader would.
+- **Accessibility:** every interactive element has an accessible name; pages work on a phone-sized screen.

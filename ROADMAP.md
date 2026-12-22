@@ -11,7 +11,15 @@ This roadmap takes DuckDeck from an empty repository to a public, installable, o
 
 ## How To Use This Roadmap
 
-The app is not scaffolded yet. DD-1.1 adds the standard commands here and in `AGENTS.md`.
+Commands (full list in `AGENTS.md`):
+
+```bash
+npm ci
+npm run lint && npm run format:check && npm run typecheck
+npm test        # unit tests
+npm run e2e     # browser tests against the production build
+npm run dev     # local preview at http://localhost:5173/duckdeck/
+```
 
 Implement the next milestone:
 
@@ -38,7 +46,7 @@ Also stop if a milestone would require committing image files to the repository.
 
 Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coots pack for their flyways, and play adaptive identification rounds offline.
 
-- [ ] **DD-1.1** Project scaffold, CI, and deployment
+- [x] **DD-1.1** Project scaffold, CI, and deployment (Branch: milestone/dd-1.1-scaffold-ci, PR: #2)
   - **Detail:** ready
   - **Goal:** An empty DuckDeck app builds, passes checks in CI, and deploys to GitHub Pages.
   - **Repos:** duckdeck
@@ -62,6 +70,20 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A browser test confirms the home screen shows the DuckDeck name
     - After merge, the deploy workflow succeeds and the placeholder site loads at the Pages URL
     - `AGENTS.md` and this roadmap list the real commands
+  - **Plan:**
+    - [x] **DD-1.1.1** Vite + React + TypeScript app with the placeholder home screen, served under `/duckdeck/` (Commit: b6a5b42)
+    - [x] **DD-1.1.2** Lint, format check, and type check scripts (ESLint, Prettier, `tsc`) (Commit: 26ed405)
+    - [x] **DD-1.1.3** Unit tests (Vitest + Testing Library) and browser tests (Playwright) for the home screen (Commit: 323be26)
+    - [x] **DD-1.1.4** CI workflow running every check on pull requests and `main` (Commit: 8469e17)
+    - [x] **DD-1.1.5** GitHub Pages deploy workflow for `main` (Commit: 2f319fd)
+    - [x] **DD-1.1.6** `README.md`, `AGENTS.md` commands and code style, and this roadmap's commands block (Commit: 88233ff)
+  - **Notes:**
+    - All checks passed locally from a clean install and in CI on PR #2. The deploy criterion can only be checked after merge: confirm the "Deploy to GitHub Pages" workflow succeeds and the placeholder loads at the Pages URL.
+    - TypeScript is pinned to 6.0 because typescript-eslint does not support TypeScript 7 yet (D-019, proposed).
+  - **Follow-ups:**
+    - The deploy workflow does not wait for CI; consider requiring the CI checks to pass (branch protection on `main`) so a failing build is never merged.
+    - Add automated dependency update pull requests (e.g. Dependabot) for npm packages and GitHub Actions.
+    - Move to TypeScript 7 when typescript-eslint supports it (D-019).
 
 - [ ] **DD-1.2** Content schema and core taxa data
   - **Detail:** ready

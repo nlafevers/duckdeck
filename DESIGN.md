@@ -32,27 +32,27 @@ A **round** is 10–15 cards. Each card shows a photo and asks a question, usual
 
 Levels are bands of **question difficulty** (§4) with their own format rules. A photo can appear at several levels with different crops and answer formats.
 
-| Level | Name           | Typical cards                                                        | Answer format                                               |
-| :---: | :------------- | :------------------------------------------------------------------- | :---------------------------------------------------------- |
-| 1     | Drakes up close | Sharp, close photos of males in breeding plumage, on water or land  | 3–4 choices; wrong answers from other species groups         |
-| 2     | Hens & drakes  | Females added; still close and clear                                  | 4 choices; wrong answers from the same group                 |
-| 3     | On the wing    | Tightly cropped flight shots; eclipse plumage                         | 4–6 choices including known look-alikes                      |
-| 4     | At a distance  | Far away, backlit, silhouettes, unusual angles                        | 6 choices or type the name                                   |
-| 5     | Expert         | Juveniles, mixed flocks, poor light, brief glimpses                   | Type the name, timed                                         |
+| Level | Name            | Typical cards                                                      | Answer format                                        |
+| :---: | :-------------- | :----------------------------------------------------------------- | :--------------------------------------------------- |
+|   1   | Drakes up close | Sharp, close photos of males in breeding plumage, on water or land | 3–4 choices; wrong answers from other species groups |
+|   2   | Hens & drakes   | Females added; still close and clear                               | 4 choices; wrong answers from the same group         |
+|   3   | On the wing     | Tightly cropped flight shots; eclipse plumage                      | 4–6 choices including known look-alikes              |
+|   4   | At a distance   | Far away, backlit, silhouettes, unusual angles                     | 6 choices or type the name                           |
+|   5   | Expert          | Juveniles, mixed flocks, poor light, brief glimpses                | Type the name, timed                                 |
 
 A level unlocks by **mastery, not volume**: for example, at least 80% correct over the last 30 cards at the current level. Players can always return to earlier levels.
 
 ### 2.3 Modes
 
-| Mode                      | Description                                                                         | Phase |
-| :------------------------ | :---------------------------------------------------------------------------------- | :---: |
-| Standard round            | Adaptive mix at the player's current level                                           | 1     |
-| Look-alike challenge      | "Boss" rounds built from one confusion group (e.g. Scaup Showdown, Teal Trouble)     | 1     |
-| Review                    | Spaced repetition of cards the player missed                                         | 1     |
-| Hen or drake              | Sex identification, which drives bag limits for several species                      | 2     |
-| Shoot / Don't shoot       | Is this bird legal to take in the player's home state this season?                   | 2     |
-| Flush                     | The photo shows for about 1.5 seconds before the choices appear                      | 2     |
-| Daily challenge           | The same short round for everyone each day                                           | 3     |
+| Mode                 | Description                                                                      | Phase |
+| :------------------- | :------------------------------------------------------------------------------- | :---: |
+| Standard round       | Adaptive mix at the player's current level                                       |   1   |
+| Look-alike challenge | "Boss" rounds built from one confusion group (e.g. Scaup Showdown, Teal Trouble) |   1   |
+| Review               | Spaced repetition of cards the player missed                                     |   1   |
+| Hen or drake         | Sex identification, which drives bag limits for several species                  |   2   |
+| Shoot / Don't shoot  | Is this bird legal to take in the player's home state this season?               |   2   |
+| Flush                | The photo shows for about 1.5 seconds before the choices appear                  |   2   |
+| Daily challenge      | The same short round for everyone each day                                       |   3   |
 
 ### 2.4 Motivation
 
@@ -75,12 +75,12 @@ Fields: stable ID (D-014), common and scientific names, rank (`species`, `subspe
 
 Packs are groups of taxa the player turns on or off, alongside the region filters (D-007). Each pack contains the protected or restricted look-alikes that hunters must be able to rule out.
 
-| Pack                    | Game taxa                                                                                                 | Look-alikes that must be included (examples)                                                                 |
-| :---------------------- | :-------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------- |
-| **Ducks & coots** (core) | Dabblers, divers, sea ducks, mergansers, stiff-tails, whistling-ducks, American Coot                     | Steller's and Spectacled Eiders; Barrow's vs. Common Goldeneye; Harlequin Duck; Mottled and Mexican Ducks vs. hen Mallard and American Black Duck; Fulvous vs. Black-bellied Whistling-Duck |
-| **Geese & brant**       | Canada and Cackling Geese (with regulation-relevant subspecies), Snow (both morphs), Ross's, Greater White-fronted, Brant | Dusky Canada Goose; Emperor Goose                                                                            |
-| **Swans & cranes** (optional) | Tundra Swan, Sandhill Crane                                                                         | Trumpeter Swan; Whooping Crane                                                                               |
-| **Marsh birds** (optional) | Sora; Virginia, King, and Clapper Rails; Wilson's Snipe; Common and Purple Gallinules                 | Black Rail; Ridgway's Rail; dowitchers and other shorebirds                                                  |
+| Pack                          | Game taxa                                                                                                                 | Look-alikes that must be included (examples)                                                                                                                                                |
+| :---------------------------- | :------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Ducks & coots** (core)      | Dabblers, divers, sea ducks, mergansers, stiff-tails, whistling-ducks, American Coot                                      | Steller's and Spectacled Eiders; Barrow's vs. Common Goldeneye; Harlequin Duck; Mottled and Mexican Ducks vs. hen Mallard and American Black Duck; Fulvous vs. Black-bellied Whistling-Duck |
+| **Geese & brant**             | Canada and Cackling Geese (with regulation-relevant subspecies), Snow (both morphs), Ross's, Greater White-fronted, Brant | Dusky Canada Goose; Emperor Goose                                                                                                                                                           |
+| **Swans & cranes** (optional) | Tundra Swan, Sandhill Crane                                                                                               | Trumpeter Swan; Whooping Crane                                                                                                                                                              |
+| **Marsh birds** (optional)    | Sora; Virginia, King, and Clapper Rails; Wilson's Snipe; Common and Purple Gallinules                                     | Black Rail; Ridgway's Rail; dowitchers and other shorebirds                                                                                                                                 |
 
 Phase 1 ships the core pack. Phase 2 adds the others.
 
@@ -115,11 +115,11 @@ Content ships as **versioned content packs**: a JSON manifest (taxa, regions, ca
 
 Three separate quantities (D-015):
 
-| Quantity             | Meaning                                                                                | Source                                                  |
-| :------------------- | :------------------------------------------------------------------------------------- | :------------------------------------------------------ |
-| **Card rating**      | How hard this photo and crop is to identify                                            | Initial estimate from tags, then calibrated by play      |
-| **Question difficulty** | Card rating plus the question format: number of choices, similarity of wrong answers, timer, type-in | Computed by the game                                    |
-| **Player rating**    | How skilled this player is, overall and per species group                              | Updated after every answer                              |
+| Quantity                | Meaning                                                                                              | Source                                              |
+| :---------------------- | :--------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
+| **Card rating**         | How hard this photo and crop is to identify                                                          | Initial estimate from tags, then calibrated by play |
+| **Question difficulty** | Card rating plus the question format: number of choices, similarity of wrong answers, timer, type-in | Computed by the game                                |
+| **Player rating**       | How skilled this player is, overall and per species group                                            | Updated after every answer                          |
 
 ### 4.1 Initial card ratings
 
@@ -188,12 +188,12 @@ The pipeline is scripts in the same repository. Candidates that fail the license
 
 ## 6. Content Sources
 
-| Source                                   | License handling                                         | Notes                                                                     |
-| :--------------------------------------- | :------------------------------------------------------- | :------------------------------------------------------------------------ |
-| iNaturalist                              | Filter to CC0 and CC BY; keep per-photo attribution      | Large variety, including imperfect photos that suit hard levels. Use research-grade observations and still verify labels. |
-| USFWS National Digital Library           | Mostly public domain; check each image                   | High quality                                                              |
-| Wikimedia Commons                        | Public domain, CC0, and CC BY only                       | Excellent featured photos                                                 |
-| U.S. federal government works            | Public domain                                            | Includes the USFWS "Ducks at a Distance" flight illustrations             |
+| Source                         | License handling                                    | Notes                                                                                                                     |
+| :----------------------------- | :-------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------ |
+| iNaturalist                    | Filter to CC0 and CC BY; keep per-photo attribution | Large variety, including imperfect photos that suit hard levels. Use research-grade observations and still verify labels. |
+| USFWS National Digital Library | Mostly public domain; check each image              | High quality                                                                                                              |
+| Wikimedia Commons              | Public domain, CC0, and CC BY only                  | Excellent featured photos                                                                                                 |
+| U.S. federal government works  | Public domain                                       | Includes the USFWS "Ducks at a Distance" flight illustrations                                                             |
 
 Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, ND, or SA-licensed material (D-005).
 
@@ -201,9 +201,9 @@ Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, 
 
 ## 7. Phases
 
-| Phase | Outcome                                                                                   |
-| :---: | :---------------------------------------------------------------------------------------- |
-| 1     | Playable, installable, offline single-player game with the core Ducks & Coots pack; first public release |
-| 2     | Geese & Brant, Swans & Cranes, and Marsh Birds packs; Hen or Drake, Shoot / Don't Shoot, and Flush modes; state regulation data |
-| 3     | Accounts, shared results, calibration across all players, daily challenge, leaderboards  |
-| 4     | Community-submitted cards with license grants and review                                   |
+| Phase | Outcome                                                                                                                         |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------ |
+|   1   | Playable, installable, offline single-player game with the core Ducks & Coots pack; first public release                        |
+|   2   | Geese & Brant, Swans & Cranes, and Marsh Birds packs; Hen or Drake, Shoot / Don't Shoot, and Flush modes; state regulation data |
+|   3   | Accounts, shared results, calibration across all players, daily challenge, leaderboards                                         |
+|   4   | Community-submitted cards with license grants and review                                                                        |

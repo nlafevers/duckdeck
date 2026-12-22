@@ -1,9 +1,9 @@
 import { useEffect, useRef } from 'react';
-import type { StartingLevel } from '../engine/player';
 import type { FilterOptions, Filters } from '../game/filters';
 import { roundLengths } from '../game/round';
 import type { Preferences } from '../storage/saved-preferences';
 import { CheckboxGroup } from './CheckboxGroup';
+import { RadioGroup } from './RadioGroup';
 import { startingLevels, startingQuestion } from './starting-levels';
 
 interface SettingsScreenProps {
@@ -35,52 +35,29 @@ export function SettingsScreen({
     headingRef.current?.focus();
   }, []);
 
-  function chooseLevel(startingLevel: StartingLevel) {
-    onPreferencesChange({ ...preferences, startingLevel });
-  }
-
   return (
     <main className="screen settings">
       <h1 ref={headingRef} tabIndex={-1}>
         Settings
       </h1>
-      <fieldset className="checkboxes checkboxes--row">
-        <legend>Cards per round</legend>
-        {roundLengths.map((length) => (
-          <div key={length} className="checkboxes__option">
-            <label>
-              <input
-                type="radio"
-                name="round-length"
-                checked={length === preferences.roundLength}
-                onChange={() => {
-                  onPreferencesChange({ ...preferences, roundLength: length });
-                }}
-              />
-              {length}
-            </label>
-          </div>
-        ))}
-      </fieldset>
-      <fieldset className="checkboxes">
-        <legend>{startingQuestion}</legend>
-        <p className="checkboxes__hint">Where you start. Your answers soon count for more.</p>
-        {startingLevels.map(({ level, label }) => (
-          <div key={level} className="checkboxes__option">
-            <label>
-              <input
-                type="radio"
-                name="starting-level"
-                checked={level === preferences.startingLevel}
-                onChange={() => {
-                  chooseLevel(level);
-                }}
-              />
-              {label}
-            </label>
-          </div>
-        ))}
-      </fieldset>
+      <RadioGroup
+        legend="Cards per round"
+        options={roundLengths.map((length) => ({ value: length, label: String(length) }))}
+        selected={preferences.roundLength}
+        inRow
+        onChange={(roundLength) => {
+          onPreferencesChange({ ...preferences, roundLength });
+        }}
+      />
+      <RadioGroup
+        legend={startingQuestion}
+        hint="Where you start. Your answers soon count for more."
+        options={startingLevels.map(({ level, label }) => ({ value: level, label }))}
+        selected={preferences.startingLevel}
+        onChange={(startingLevel) => {
+          onPreferencesChange({ ...preferences, startingLevel });
+        }}
+      />
       <CheckboxGroup
         legend="Flyways"
         hint="Practice birds that regularly occur in these flyways. At least one stays on."

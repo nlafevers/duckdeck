@@ -1,4 +1,6 @@
 import type { KnownBird } from '../engine/learning-round';
+import type { Mode } from '../game/attempt';
+import { modeNames } from '../game/mode-names';
 import { describePoints } from './describe-points';
 
 interface HomeScreenProps {
@@ -8,12 +10,15 @@ interface HomeScreenProps {
   /** Whether the selection has enough birds for a round. */
   playable: boolean;
   hasUnverified: boolean;
-  /** Points earned in learning mode, in total. */
-  points: number;
+  /** Whether there are enough photos for a challenge. */
+  challengeable: boolean;
+  /** Points earned in each mode, in total. */
+  points: Record<Mode, number>;
   knownBirds: readonly KnownBird[];
-  /** Days of practice in a row. */
+  /** Days of play in a row, in any mode. */
   streak: number;
-  onStart: () => void;
+  onLearn: () => void;
+  onChallenge: () => void;
   onJournal: () => void;
   onSettings: () => void;
   onRetry: () => void;
@@ -34,15 +39,44 @@ function BirdList({ title, hint, names }: { title: string; hint: string; names: 
   );
 }
 
+interface ModeButtonProps {
+  mode: Mode;
+  hint: string;
+  points: number;
+  disabled: boolean;
+  onStart: () => void;
+}
+
+function ModeButton({ mode, hint, points, disabled, onStart }: ModeButtonProps) {
+  return (
+    <button
+      type="button"
+      className={mode === 'learning' ? 'mode mode--main' : 'mode'}
+      aria-label={modeNames[mode]}
+      aria-describedby={`${mode}-hint ${mode}-points`}
+      disabled={disabled}
+      onClick={onStart}
+    >
+      <strong>{modeNames[mode]}</strong>
+      <span id={`${mode}-hint`}>{hint}</span>
+      <span id={`${mode}-points`} className="mode__points">
+        {points > 0 && describePoints(points)}
+      </span>
+    </button>
+  );
+}
+
 export function HomeScreen({
   status,
   selection,
   playable,
   hasUnverified,
+  challengeable,
   points,
   knownBirds,
   streak,
-  onStart,
+  onLearn,
+  onChallenge,
   onJournal,
   onSettings,
   onRetry,
@@ -63,15 +97,24 @@ export function HomeScreen({
           </button>
         </div>
       ) : (
-        <button
-          type="button"
-          className="button home__start"
-          disabled={status === 'loading' || !playable}
-          onClick={onStart}
-        >
-          {status === 'loading' ? 'Loading…' : 'Start round'}
-        </button>
+        <div className="home__modes">
+          <ModeButton
+            mode="learning"
+            hint="Finds the right level for you, and brings birds back before you forget them."
+            points={points.learning}
+            disabled={status === 'loading' || !playable}
+            onStart={onLearn}
+          />
+          <ModeButton
+            mode="id-challenge"
+            hint="You set the difficulty: the birds, how much to name, and the time."
+            points={points['id-challenge']}
+            disabled={status === 'loading' || !challengeable}
+            onStart={onChallenge}
+          />
+        </div>
       )}
+      {status === 'loading' && <p>Loading…</p>}
       {status === 'ready' && (
         <>
           <p>
@@ -79,12 +122,7 @@ export function HomeScreen({
               ? selection
               : 'Your settings leave too few birds for a round. Turn on another flyway or pack, or play shorter rounds.'}
           </p>
-          {(points > 0 || streak > 0) && (
-            <p className="home__rewards">
-              {describePoints(points)}
-              {streak > 0 && ` · ${String(streak)}-day streak`}
-            </p>
-          )}
+          {streak > 0 && <p className="home__rewards">{streak}-day streak</p>}
           <BirdList title="Rusty" hint="due for review" names={birdsThatAre('rusty')} />
           <BirdList title="Sharp" hint="you know them now" names={birdsThatAre('sharp')} />
           <div className="actions">

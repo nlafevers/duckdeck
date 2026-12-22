@@ -35,7 +35,7 @@ const levels = {
 /** Starts a player's first round, which asks what they know. */
 async function startRound(level: keyof typeof levels = 'beginner') {
   render(<App />);
-  await userEvent.click(await screen.findByRole('button', { name: 'Start round' }));
+  await userEvent.click(await screen.findByRole('button', { name: 'Learning Mode' }));
   await userEvent.click(screen.getByRole('button', { name: levels[level] }));
 }
 
@@ -97,8 +97,8 @@ describe('home screen', () => {
   it('shows the name, and warns that labels are unverified', async () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: 'DuckDeck' })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Loading…' })).toBeDisabled();
-    expect(await screen.findByRole('button', { name: 'Start round' })).toBeEnabled();
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
+    expect(await screen.findByRole('button', { name: 'Learning Mode' })).toBeEnabled();
     expect(screen.getByText(/not been checked by an expert/)).toBeInTheDocument();
   });
 
@@ -108,7 +108,7 @@ describe('home screen', () => {
     render(<App />);
     expect(await screen.findByRole('alert')).toHaveTextContent('could not be loaded');
     await userEvent.click(screen.getByRole('button', { name: 'Try again' }));
-    expect(await screen.findByRole('button', { name: 'Start round' })).toBeEnabled();
+    expect(await screen.findByRole('button', { name: 'Learning Mode' })).toBeEnabled();
   });
 });
 
@@ -171,7 +171,7 @@ describe('playing a round', () => {
   it('returns home when the player ends the round', async () => {
     await startRound();
     await userEvent.click(screen.getByRole('button', { name: 'End round' }));
-    expect(screen.getByRole('button', { name: 'Start round' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeInTheDocument();
   });
 
   it('ends with the score, the species to review, and one saved answer per card', async () => {
@@ -254,7 +254,7 @@ describe('settings', () => {
     await userEvent.click(screen.getByRole('checkbox', { name: 'East' }));
     expect(screen.getByRole('status')).toHaveTextContent('too few birds');
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
-    expect(screen.getByRole('button', { name: 'Start round' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
     expect(screen.getByText(/too few birds/)).toBeInTheDocument();
   });
 });
@@ -262,10 +262,10 @@ describe('settings', () => {
 describe('starting out', () => {
   it('asks new players once what they know, and remembers it', async () => {
     render(<App />);
-    await userEvent.click(await screen.findByRole('button', { name: 'Start round' }));
+    await userEvent.click(await screen.findByRole('button', { name: 'Learning Mode' }));
     expect(screen.getByRole('heading', { name: 'How well do you know ducks?' })).toHaveFocus();
     await userEvent.click(screen.getByRole('button', { name: 'Back' }));
-    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Learning Mode' }));
     await userEvent.click(screen.getByRole('button', { name: levels.average }));
     expect(screen.getByText('Card 1 of 10')).toBeInTheDocument();
 
@@ -275,7 +275,7 @@ describe('starting out', () => {
     expect(screen.getByRole('radio', { name: levels.average })).toBeChecked();
     await userEvent.click(screen.getByRole('radio', { name: levels.beginner }));
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
-    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Learning Mode' }));
     expect(screen.getByText('Card 1 of 10')).toBeInTheDocument();
   });
 
@@ -287,7 +287,7 @@ describe('starting out', () => {
     });
     vi.mocked(listAttempts).mockResolvedValue(old);
     render(<App />);
-    await userEvent.click(await screen.findByRole('button', { name: 'Start round' }));
+    await userEvent.click(await screen.findByRole('button', { name: 'Learning Mode' }));
     // The answers show an expert, for whom this pack is too easy.
     expect(
       screen.getByRole('heading', { name: 'You have outgrown these birds' }),
@@ -301,7 +301,7 @@ describe('adapting to the player', () => {
     expect(screen.getByRole('heading', { name: 'You have outgrown these birds' })).toHaveFocus();
     await userEvent.click(screen.getByRole('button', { name: 'Practice anyway' }));
     await playRound(() => true);
-    expect(screen.getByText(/You have outgrown learning mode/)).toBeInTheDocument();
+    expect(screen.getByText(/You have outgrown Learning Mode/)).toBeInTheDocument();
   });
 
   it('can be played when the saved answers cannot be read', async () => {
@@ -323,7 +323,8 @@ describe('points and rewards', () => {
     expect(screen.getByText(/1-day streak$/)).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
-    expect(screen.getByText(`${String(points)} points · 1-day streak`)).toBeInTheDocument();
+    expect(screen.getByText(`${String(points)} points`)).toBeInTheDocument();
+    expect(screen.getByText('1-day streak')).toBeInTheDocument();
     const played = vi.mocked(recordAttempt).mock.calls.map(([{ taxon }]) => names.get(taxon) ?? '');
     for (const name of played) {
       expect(screen.getByText(/you know them now/)).toHaveTextContent(name);
@@ -359,7 +360,7 @@ describe('points and rewards', () => {
     expect(rails).toHaveTextContent('7 in a row · 1 of 9');
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
 
-    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Learning Mode' }));
     let best = 7;
     for (let number = 1; number <= 10; number++) {
       if ((await answer(true)) === 'American Coot') {
@@ -405,5 +406,78 @@ describe('points and rewards', () => {
     cleanup();
     await startRound();
     expect(screen.getByText('Card 1 of 5')).toBeInTheDocument();
+  });
+});
+
+describe('ID Challenge Mode', () => {
+  async function openChallenge() {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'ID Challenge Mode' }));
+  }
+
+  function savedAnswers() {
+    return vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt);
+  }
+
+  it('plays what the player chose, and remembers the choices', async () => {
+    await openChallenge();
+    expect(screen.getByRole('heading', { name: 'ID Challenge Mode' })).toHaveFocus();
+    // All six birds of the fixture fit among the choices, so there is nothing to type.
+    expect(screen.getByText(/you choose among all of them/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('radio', { name: /sex, age, and eclipse/ }));
+    await userEvent.click(screen.getByRole('radio', { name: 'Timer' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start challenge' }));
+
+    expect(screen.getByText('Then: sex, age, eclipse plumage')).toBeInTheDocument();
+    expect(choices()).toHaveLength(6);
+    await answer(true);
+    expect(savedAnswers()).toMatchObject([
+      { mode: 'id-challenge', birdSet: 'all', answerLimitMs: 15_000, photoLimitMs: null },
+    ]);
+
+    await userEvent.click(screen.getByRole('button', { name: 'End challenge' }));
+    await userEvent.click(screen.getByRole('button', { name: 'ID Challenge Mode' }));
+    expect(screen.getByRole('radio', { name: 'Timer' })).toBeChecked();
+  });
+
+  it('keeps its own points, and sends missed birds to Learning Mode', async () => {
+    await openChallenge();
+    await userEvent.click(screen.getByRole('button', { name: 'Start challenge' }));
+    const missed = await playRound((card) => card > 2);
+    expect(screen.getByRole('heading', { name: 'Challenge complete' })).toBeInTheDocument();
+    expect(screen.getByText('8 of 10 correct')).toBeInTheDocument();
+    expect(screen.getByText(/your next rounds of Learning Mode/)).toBeInTheDocument();
+    const toReview = [...new Set(missed)].sort();
+    expect(screen.getAllByRole('listitem').map(({ textContent }) => textContent)).toEqual(toReview);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    const points = savedAnswers()
+      .flatMap((attempt) => (attempt.formatVersion === 4 ? attempt.parts : []))
+      .reduce((sum, part) => sum + part.points, 0);
+    expect(screen.getByRole('button', { name: 'ID Challenge Mode' })).toHaveTextContent(
+      `${String(Math.round(points * 10) / 10)} points`,
+    );
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).not.toHaveTextContent('points');
+    expect(screen.getByText(/due for review/)).toHaveTextContent(toReview.join(', '));
+
+    // New players still say what they know. Experts have nothing to learn here but those birds.
+    await userEvent.click(screen.getByRole('button', { name: 'Learning Mode' }));
+    await userEvent.click(screen.getByRole('button', { name: levels.expert }));
+    const asked: string[] = [];
+    for (const [index] of toReview.entries()) {
+      const count = `Card ${String(index + 1)} of ${String(toReview.length)}`;
+      expect(screen.getByText(count)).toBeInTheDocument();
+      asked.push(await answer(true));
+      await userEvent.click(screen.getByRole('button', { name: /Next card|See results/ }));
+    }
+    expect(asked.sort()).toEqual(toReview);
+  });
+
+  it('goes back to the setup from its summary', async () => {
+    await openChallenge();
+    await userEvent.click(screen.getByRole('button', { name: 'Start challenge' }));
+    await playRound(() => true);
+    await userEvent.click(screen.getByRole('button', { name: 'Change challenge' }));
+    expect(screen.getByRole('button', { name: 'Start challenge' })).toBeInTheDocument();
   });
 });

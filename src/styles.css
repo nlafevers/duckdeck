@@ -77,6 +77,7 @@ body {
 
 .button:focus-visible,
 .choice:focus-visible,
+.mode:focus-visible,
 .link-button:focus-visible,
 input:focus-visible,
 summary:focus-visible,
@@ -113,10 +114,48 @@ a:focus-visible {
   font-size: 1.125rem;
 }
 
-.home__start {
-  min-width: 12rem;
-  margin-top: 1rem;
+.home__modes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 24rem;
+  margin-top: 0.5rem;
+}
+
+.mode {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--color-marsh);
+  border-radius: 1rem;
+  color: var(--color-marsh);
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mode--main {
+  color: #fff;
+  background: var(--color-marsh);
+}
+
+.mode:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.mode strong {
   font-size: 1.125rem;
+}
+
+.mode span {
+  font-size: 0.875rem;
+}
+
+.mode .mode__points {
+  font-weight: 700;
 }
 
 .home__status {

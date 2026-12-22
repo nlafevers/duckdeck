@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Taxon } from '../content/schema';
+import type { Mode } from '../game/attempt';
 import type { ComparisonOptions } from '../game/comparison';
 import type { DeckPhoto } from '../game/deck';
 import { sumPoints, type AnsweredQuestion, type Question } from '../game/question';
@@ -7,6 +8,7 @@ import { formatPoints } from './describe-points';
 import { QuestionView } from './QuestionView';
 
 interface RoundScreenProps {
+  mode: Mode;
   questions: readonly Question[];
   /** Every bird in the collection, to judge typed names. */
   names: readonly Taxon[];
@@ -21,6 +23,7 @@ interface RoundScreenProps {
 }
 
 export function RoundScreen({
+  mode,
   questions,
   names,
   streakOf,
@@ -50,7 +53,7 @@ export function RoundScreen({
         </p>
         <p>Points: {formatPoints(sumPoints(answers.flatMap(({ parts }) => parts)))}</p>
         <button type="button" className="button button--quiet" onClick={onQuit}>
-          End round
+          {mode === 'learning' ? 'End round' : 'End challenge'}
         </button>
       </div>
       <QuestionView

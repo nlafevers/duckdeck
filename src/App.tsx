@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { ChallengeScreen } from './components/ChallengeScreen';
 import { HomeScreen } from './components/HomeScreen';
 import { JournalScreen } from './components/JournalScreen';
 import { OutgrownScreen } from './components/OutgrownScreen';
@@ -8,7 +9,8 @@ import { StartingScreen } from './components/StartingScreen';
 import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest } from './content/schema';
 import { createPlayer, type StartingLevel } from './engine/player';
-import { createAttempt, type Attempt } from './game/attempt';
+import { createAttempt, modeOf, type Attempt, type Mode } from './game/attempt';
+import { createChallenge, listBirdSets } from './game/challenge';
 import { findComparison } from './game/comparison';
 import { buildDeck } from './game/deck';
 import {
@@ -22,10 +24,11 @@ import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
 import { buildReferenceDeck, listBirdStates, measure, type Stats } from './game/stats';
-import { collection } from './packs/collection';
+import { collection, lookAlikeGroups } from './packs/collection';
 import { usePacks } from './packs/use-packs';
 import { loadPlayerId } from './storage/player-id';
 import { loadAwards, saveAwards } from './storage/saved-awards';
+import { loadChallenge, saveChallenge } from './storage/saved-challenge';
 import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
 import { useAttempts } from './storage/use-attempts';
@@ -36,9 +39,19 @@ type Screen =
   | { name: 'journal' }
   | { name: 'starting-question' }
   | { name: 'outgrown' }
-  /** `before` is the player's stats when the round began. */
-  | { name: 'round'; id: string; questions: Question[]; outgrown: boolean; before: Stats }
-  | { name: 'summary'; answers: AnsweredQuestion[]; outgrown: boolean; before: Stats };
+  | { name: 'challenge' }
+  | ({ name: 'round'; id: string; questions: Question[] } & RoundContext)
+  | ({ name: 'summary'; answers: AnsweredQuestion[] } & RoundContext);
+
+interface RoundContext {
+  mode: Mode;
+  /** The birds that a challenge draws from. */
+  birdSet: string | null;
+  /** Whether learning mode has too little left to teach. */
+  outgrown: boolean;
+  /** The player's stats when the round began. */
+  before: Stats;
+}
 
 const noManifests: PackManifest[] = [];
 const noAttempts: Attempt[] = [];
@@ -52,6 +65,7 @@ function describeSelection(options: FilterOptions, filters: Filters): string {
 }
 
 function describeRewards(
+  mode: Mode,
   answers: readonly AnsweredQuestion[],
   before: Stats,
   after: Stats,
@@ -69,7 +83,7 @@ function describeRewards(
       ({ id }) => after.awards.badges.includes(id) && !before.awards.badges.includes(id),
     ),
     speciesStreaks: [...answered.values()]
-      .map((taxon) => ({ taxon, streak: after.modes.learning.records.get(taxon.id)?.streak ?? 0 }))
+      .map((taxon) => ({ taxon, streak: after.modes[mode].records.get(taxon.id)?.streak ?? 0 }))
       .filter((entry) => entry.streak >= streakStart),
   };
 }
@@ -79,6 +93,7 @@ export function App() {
   const [screen, setScreen] = useState<Screen>({ name: 'home' });
   const [savedFilters, setSavedFilters] = useState(loadFilters);
   const [preferences, setPreferences] = useState(loadPreferences);
+  const [savedChallenge, setSavedChallenge] = useState(loadChallenge);
   const [settingsUnsaved, setSettingsUnsaved] = useState(false);
   const [answersUnsaved, setAnswersUnsaved] = useState(false);
 
@@ -108,6 +123,9 @@ export function App() {
   const referenceDeck = useMemo(() => buildReferenceDeck(manifests), [manifests]);
   const knownBirds = listBirdStates(referenceDeck, stats, now.getTime());
   const playable = isPlayable(deck, roundLength);
+  const birdSets = useMemo(() => listBirdSets(deck, lookAlikeGroups), [deck]);
+  /** The first set when the player's flyways and packs no longer have the saved one. */
+  const birdSet = birdSets.find(({ id }) => id === savedChallenge.birds) ?? birdSets[0];
   const streak = practiceStreak(attempts ?? noAttempts, now);
 
   function changePreferences(updated: Preferences) {
@@ -123,6 +141,10 @@ export function App() {
     setScreen({ name: 'settings' });
   }
 
+  function openChallenge() {
+    setScreen(birdSet ? { name: 'challenge' } : { name: 'home' });
+  }
+
   function playRound(before: Stats, practiceAnyway = false) {
     const { questions, outgrown } = createRound(deck, {
       length: roundLength,
@@ -133,21 +155,49 @@ export function App() {
     setAnswersUnsaved(false);
     setScreen(
       questions.length > 0
-        ? { name: 'round', id: crypto.randomUUID(), questions, outgrown, before }
+        ? {
+            name: 'round',
+            id: crypto.randomUUID(),
+            questions,
+            mode: 'learning',
+            birdSet: null,
+            outgrown,
+            before,
+          }
         : { name: 'outgrown' },
     );
   }
 
+  function playChallenge() {
+    if (!birdSet) return;
+    const questions = createChallenge(deck, birdSet, savedChallenge, {
+      length: roundLength,
+      player: stats.player,
+      suggestNames,
+    });
+    setAnswersUnsaved(false);
+    setScreen({
+      name: 'round',
+      id: crypto.randomUUID(),
+      questions,
+      mode: 'id-challenge',
+      birdSet: birdSet.id,
+      outgrown: false,
+      before: stats,
+    });
+  }
+
   function startRound() {
     if (!attempts) return;
-    if (attempts.length === 0 && startingLevel === null) setScreen({ name: 'starting-question' });
+    const isNew = attempts.every((attempt) => modeOf(attempt) !== 'learning');
+    if (isNew && startingLevel === null) setScreen({ name: 'starting-question' });
     else playRound(stats);
   }
 
   function chooseLevel(level: StartingLevel) {
     changePreferences({ ...preferences, startingLevel: level });
-    // Only new players are asked, so there are no answers to learn from yet.
-    playRound({ ...stats, player: createPlayer(level) });
+    // Skill starts at the level that the player chose. The photos they saw in a challenge stay seen.
+    playRound({ ...stats, player: { ...stats.player, skill: createPlayer(level).skill } });
   }
 
   switch (screen.name) {
@@ -158,10 +208,15 @@ export function App() {
           selection={describeSelection(options, filters)}
           playable={playable}
           hasUnverified={deck.photos.some(({ photo }) => photo.labelStatus === 'unverified')}
-          points={stats.modes.learning.points}
+          challengeable={birdSet !== undefined}
+          points={{
+            learning: stats.modes.learning.points,
+            'id-challenge': stats.modes['id-challenge'].points,
+          }}
           knownBirds={knownBirds}
           streak={streak}
-          onStart={startRound}
+          onLearn={startRound}
+          onChallenge={openChallenge}
           onJournal={() => {
             setScreen({ name: 'journal' });
           }}
@@ -203,6 +258,7 @@ export function App() {
     case 'outgrown':
       return (
         <OutgrownScreen
+          onChallenge={openChallenge}
           onPractice={() => {
             playRound(stats, true);
           }}
@@ -211,20 +267,39 @@ export function App() {
         />
       );
 
+    case 'challenge':
+      return (
+        birdSet && (
+          <ChallengeScreen
+            sets={birdSets}
+            settings={savedChallenge}
+            selected={birdSet}
+            roundLength={roundLength}
+            onChange={(changed) => {
+              setSavedChallenge(changed);
+              saveChallenge(changed);
+            }}
+            onStart={playChallenge}
+            onBack={goHome}
+          />
+        )
+      );
+
     case 'round':
       return (
         <RoundScreen
           key={screen.id}
+          mode={screen.mode}
           questions={screen.questions}
           names={collection}
-          streakOf={({ id }) => stats.modes.learning.records.get(id)?.streak ?? 0}
+          streakOf={({ id }) => stats.modes[screen.mode].records.get(id)?.streak ?? 0}
           findPhoto={(taxonId, options) =>
             findComparison(everyPhoto, taxonId, { ...options, seen: stats.player.photos })
           }
           onAnswer={(answered, responseMs) => {
             const attempt = createAttempt(answered, {
-              mode: 'learning',
-              birdSet: null,
+              mode: screen.mode,
+              birdSet: screen.birdSet,
               player: playerId,
               round: screen.id,
               responseMs,
@@ -237,12 +312,8 @@ export function App() {
             });
           }}
           onFinish={(answers) => {
-            setScreen({
-              name: 'summary',
-              answers,
-              outgrown: screen.outgrown,
-              before: screen.before,
-            });
+            const { mode, birdSet: played, outgrown, before } = screen;
+            setScreen({ name: 'summary', answers, mode, birdSet: played, outgrown, before });
           }}
           onQuit={goHome}
         />
@@ -251,11 +322,21 @@ export function App() {
     case 'summary':
       return (
         <SummaryScreen
+          mode={screen.mode}
           answers={screen.answers}
-          rewards={describeRewards(screen.answers, screen.before, stats, streak, manifests)}
+          rewards={describeRewards(
+            screen.mode,
+            screen.answers,
+            screen.before,
+            stats,
+            streak,
+            manifests,
+          )}
           outgrown={screen.outgrown}
           saveFailed={answersUnsaved}
-          onPlayAgain={startRound}
+          onPlayAgain={screen.mode === 'learning' ? startRound : playChallenge}
+          onLearn={startRound}
+          onChallenge={openChallenge}
           onHome={goHome}
         />
       );

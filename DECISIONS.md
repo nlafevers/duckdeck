@@ -302,4 +302,4 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - **Badges** are given per species group and flyway, for mastering every species of the group that regularly occurs there.
   - Mastered species and badges are saved on the device once earned, so that new content or rules never take them away. Everything else is worked out from the answer log, like ratings (D-031).
 - **Alternatives considered:** Mastery from the last few answers (too easy, and possible from easy photos alone); badges that follow the player's flyway settings (they could be lost by adding a flyway); ranks earned with XP.
-- **Consequences:** Mastering a duck takes at least 18 suitable photos, so no species can be mastered until packs have them. Rare species may never have enough openly licensed photos of eclipse drakes or young birds.
+- **Consequences:** Mastering a duck takes at least 18 suitable photos, so no species can be mastered until packs have them. Rare species may never have enough openly licensed photos of eclipse drakes or young birds. XP may later help weight players' contributions (DD-4.2).

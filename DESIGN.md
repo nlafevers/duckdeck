@@ -30,14 +30,14 @@ A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default
 
 ### 2.2 Levels
 
-Levels are bands of **question difficulty** (§4) with their own format rules. A photo's tags decide the first level that shows it, and every higher level can show it too, with a harder answer format (D-034).
+Each level adds harder photos and a harder way of answering. Rounds then mix the photos and answer types of every level so far: the app pairs them card by card to suit the player's skill, and favors the higher ones (D-034). Earlier photos and answer types become less common, but never disappear.
 
-| Level | Name            | Typical cards                                                      | Answer format                                      |
+| Level | Name            | Photos it adds                                                     | Answer it adds                                     |
 | :---: | :-------------- | :----------------------------------------------------------------- | :------------------------------------------------- |
 |   1   | Drakes up close | Sharp, close photos of males in breeding plumage, on water or land | 4 choices; wrong answers from other species groups |
 |   2   | Hens & drakes   | Females added; still close and clear                               | 4 choices; wrong answers from the same group       |
 |   3   | On the wing     | Tightly cropped flight shots; eclipse plumage                      | 6 choices including known look-alikes              |
-|   4   | At a distance   | Far away, backlit, silhouettes, unusual angles                     | 6 choices, or type the name on about half of cards |
+|   4   | At a distance   | Far away, backlit, silhouettes, unusual angles                     | Type the name                                      |
 |   5   | Expert          | Juveniles, mixed flocks, poor light, brief glimpses                | Type the name within 30 seconds                    |
 
 A level unlocks by **mastery, not volume**: when the player's estimated skill (§4) reaches the level's mark (D-033). Players can always return to earlier levels, and an unlocked level never locks again.
@@ -57,7 +57,8 @@ A level unlocks by **mastery, not volume**: when the player's estimated skill (�
 ### 2.4 Motivation
 
 - **XP and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035).
-- **Field journal**: a collection of species the player has mastered, with badges per group (dabblers, divers, sea ducks, and so on). The rules are in D-035.
+- **Species streaks** for five or more right answers in a row for one species.
+- **Field journal**: a collection of species the player has mastered, by knowing drakes, hens, eclipse drakes, and young birds, on the water and in flight. Mastering a species group (dabblers, divers, sea ducks, and so on) in a flyway earns a badge. The player keeps what they earn (D-035).
 - **Teaching feedback** on every miss, so mistakes turn into learning.
 - **Adaptive difficulty** (§4) keeps most cards in a band the player gets right about 75–85% of the time.
 

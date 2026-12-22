@@ -328,13 +328,15 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Repos:** duckdeck
   - **Depends on:** DD-1.7
   - **Scope:**
-    - Five levels, each with its own cards (worked out from photo tags) and answer format: choice counts, look-alike wrong answers, typing the name with suggestions, and a timer at Level 5
+    - Five levels that each add harder photos (worked out from photo tags) and a harder answer type: choice counts, look-alike wrong answers, typing the name with suggestions, and a timer at Level 5
+    - Rounds that mix the photo levels and answer types so far to suit the player's skill, favoring the higher ones (D-034)
     - Answer formats count toward question difficulty, in card selection and in ratings
     - Levels unlock when the player's estimated skill reaches a set mark (D-033). Players can return to earlier levels, and an unlocked level never locks again
     - The home screen shows the level, the player's skill, and what the next level needs
     - A round length setting of 5, 10, or 20 cards, with 10 as the default (D-032)
     - XP, which counts cards answered, not rounds finished; and a streak of practice days that forgives a missed day
-    - A field journal of mastered species, with a badge per species group
+    - Species streaks for five or more right answers in a row
+    - A field journal of mastered species, with a lasting badge per species group and flyway. Mastery needs right answers on drakes, hens, eclipse drakes, and young birds, on the water and in flight (D-035)
     - A new version of the answer log format for typed and unanswered questions. Answers in the first version still count
   - **Constraints:** D-007, D-026, D-027, D-030, D-031, D-032, D-033
   - **Out of scope:** daily challenge (Phase 3); teaching feedback and look-alike challenge rounds (DD-1.9)
@@ -357,8 +359,11 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The level rules are in D-034 and the reward rules in D-035 (both proposed).
     - Tasks 1 to 4 share a commit because the question format connects levels, the answer log, and the screens.
     - Simulated players of skill 1000 stay at Levels 1 and 2, players of skill 1350 reach Levels 3 and 4, and players of skill 1900 reach Level 5 within 60 rounds.
-    - The development pack has only 14 photos for Level 1, so its photos repeat quickly. DD-1.12 adds more.
+    - The first version raised photo and answer difficulty together at each level, and mastery took five answers. Both changed after the maintainer's review.
+    - The development pack has only 14 photos for Level 1, so its photos repeat quickly, and too few of any species to master it. DD-1.12 adds more.
   - **Follow-ups:**
+    - Mastery needs at least 18 suitable photos per duck species: 3 in each of six categories. DD-1.12 aims for about 15 per species without these categories, so its target needs a decision.
+    - Have an expert confirm which ducks lack a distinct eclipse plumage (possibly American Black, Mottled, Mexican, and Muscovy Ducks, and scoters), and drop that category for them.
     - Suggest species by hunters' nicknames too, such as "bluebill" for scaup.
     - Consider a longer or optional timer at Level 5 for players who type slowly or use assistive technology.
 
@@ -494,6 +499,7 @@ Goal: players can contribute new cards safely.
   - **Detail:** sketch
   - **Goal:** Submitted cards are reviewed, then played as provisional until calibrated.
   - **Depends on:** DD-4.1
+  - **Decisions needed:** how much each player's identification counts. XP could set the weight, alone or together with estimated skill and mastered species, which say more about how well a player knows the bird (D-035)
   - **Done when:** a submitted card passes review, appears as provisional, and loses that status after enough answers.
 
 ---

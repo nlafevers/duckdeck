@@ -130,7 +130,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Refine abundance values that rest on a single state's records, and add Canadian harvest data.
     - Packs do not yet mark which taxa are game and which are protected look-alikes. DD-1.12 relies on that split, and it needs official sources.
 
-- [ ] **DD-1.3** Photo candidate pipeline and development pack
+- [-] **DD-1.3** Photo candidate pipeline and development pack
   - **Detail:** ready
   - **Goal:** A script gathers license-checked photo candidates, and a small development pack of real photos is built from them.
   - **Repos:** duckdeck
@@ -153,6 +153,12 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The development pack manifest validates, with at least 40 photos across at least 10 taxa
     - Every photo in the pack has source URL, author, license, and attribution text
     - `git ls-files` lists no image files
+  - **Plan:**
+    - [ ] **DD-1.3.1** Candidate command: fetch, license filter, and tests against sample API responses
+    - [ ] **DD-1.3.2** Curation file format, with validation of licenses, sources, and references
+    - [ ] **DD-1.3.3** Pack build command that produces a validated manifest and a photo report
+    - [ ] **DD-1.3.4** Development pack: photos chosen, viewed, tagged, and cropped for about 10 taxa
+    - [ ] **DD-1.3.5** Documentation of the pipeline and tag meanings
   - **Notes:** The fetch command needs network access to `api.inaturalist.org`. iNaturalist's CC0 and CC BY images are also mirrored in its open-data bucket on AWS.
 
 - [ ] **DD-1.4** Play a basic round

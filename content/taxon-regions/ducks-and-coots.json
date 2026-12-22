@@ -1,0 +1,947 @@
+[
+  {
+    "taxon": "black-bellied-whistling-duck",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["florida-atlas-black-bellied", "du-black-bellied-whistling-duck"],
+    "note": "Widespread and increasing in Florida, and found north along the coast to South Carolina, but absent or scarce in most of the flyway."
+  },
+  {
+    "taxon": "black-bellied-whistling-duck",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["du-black-bellied-whistling-duck"],
+    "note": "Louisiana is one of the two main harvest states; elsewhere in the flyway mostly a visitor after the breeding season."
+  },
+  {
+    "taxon": "black-bellied-whistling-duck",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["du-black-bellied-whistling-duck"],
+    "note": "Texas is one of the two main harvest states and holds most wintering birds; scarce farther north."
+  },
+  {
+    "taxon": "black-bellied-whistling-duck",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["du-black-bellied-whistling-duck"],
+    "note": "Reaches the flyway only in southeastern Arizona."
+  },
+  {
+    "taxon": "fulvous-whistling-duck",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["florida-atlas-fulvous"],
+    "note": "Widespread but localized in central and south Florida; not regular farther north."
+  },
+  {
+    "taxon": "fulvous-whistling-duck",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["texas-atlas-fulvous", "du-fulvous-whistling-duck"],
+    "note": "Breeds in the rice country of southwest Louisiana; not regular farther north."
+  },
+  {
+    "taxon": "fulvous-whistling-duck",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["texas-atlas-fulvous"],
+    "note": "Common in summer on the coastal prairies of Texas; not regular farther north."
+  },
+  {
+    "taxon": "muscovy-duck",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["texas-atlas-muscovy"],
+    "note": "Wild birds are rare and local along the lower Rio Grande in Texas. Domestic and feral birds elsewhere are not counted."
+  },
+  {
+    "taxon": "wood-duck",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 33.0% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "wood-duck",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 15.1% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "wood-duck",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 3.1% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "wood-duck",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.8% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "mallard",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 12.7% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "mallard",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 27.3% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "mallard",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 20.5% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "mallard",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 25.7% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "american-black-duck",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 5.3% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "american-black-duck",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "mottled-duck",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "du-mottled-duck"],
+    "note": "This species made up 1.0% of ducks harvested in the flyway in 2025–26. Lives in peninsular Florida and coastal Georgia and South Carolina."
+  },
+  {
+    "taxon": "mottled-duck",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "du-mottled-duck"],
+    "note": "This species made up 0.1% of ducks harvested in the flyway in 2025–26. Lives on the Gulf Coast east to Mobile Bay, Alabama."
+  },
+  {
+    "taxon": "mottled-duck",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "du-mottled-duck"],
+    "note": "This species made up 0.3% of ducks harvested in the flyway in 2025–26. Lives on the Texas coast."
+  },
+  {
+    "taxon": "mexican-duck",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["du-mexican-duck"],
+    "note": "About 1,100 birds live in Arizona, New Mexico, and Texas combined; most of the population is in Mexico."
+  },
+  {
+    "taxon": "mexican-duck",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["du-mexican-duck"],
+    "note": "About 1,100 birds live in Arizona, New Mexico, and Texas combined; most of the population is in Mexico."
+  },
+  {
+    "taxon": "gadwall",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 2.8% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "gadwall",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 13.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "gadwall",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 15.0% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "gadwall",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 6.0% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "american-wigeon",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 2.0% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "american-wigeon",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 2.0% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "american-wigeon",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 8.9% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "american-wigeon",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 16.4% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "eurasian-wigeon",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["du-eurasian-wigeon"],
+    "note": "Small numbers winter in North America each year, usually among American Wigeon."
+  },
+  {
+    "taxon": "eurasian-wigeon",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["du-eurasian-wigeon", "minnesota-checklist"],
+    "note": "Small numbers winter in North America each year, usually among American Wigeon. Recorded in 3 to 8 of 10 recent years in Minnesota alone."
+  },
+  {
+    "taxon": "eurasian-wigeon",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["du-eurasian-wigeon"],
+    "note": "Small numbers winter in North America each year, usually among American Wigeon."
+  },
+  {
+    "taxon": "eurasian-wigeon",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["du-eurasian-wigeon"],
+    "note": "Small numbers winter in North America each year, usually among American Wigeon. Harvest is most likely in the Pacific Flyway."
+  },
+  {
+    "taxon": "northern-pintail",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.7% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "northern-pintail",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 3.4% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "northern-pintail",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 5.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "northern-pintail",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 8.8% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "northern-shoveler",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.8% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "northern-shoveler",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 3.4% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "northern-shoveler",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 4.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "northern-shoveler",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 8.4% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "blue-winged-teal",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Blue-winged and Cinnamon Teal combined made up 3.7% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "blue-winged-teal",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Blue-winged and Cinnamon Teal combined made up 6.5% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "blue-winged-teal",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Blue-winged and Cinnamon Teal combined made up 13.3% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "blue-winged-teal",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "du-cinnamon-teal"],
+    "note": "Blue-winged and Cinnamon Teal combined made up 2.1% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26. Cinnamon Teal harvest is concentrated in this flyway, so the Blue-winged Teal share is smaller than the combined figure."
+  },
+  {
+    "taxon": "cinnamon-teal",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["minnesota-checklist"],
+    "note": "Recorded in at least 9 of 10 recent years in Minnesota, where it is listed as rare."
+  },
+  {
+    "taxon": "cinnamon-teal",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["du-cinnamon-teal"],
+    "note": "Breeds from Montana to western Texas; numerous only in the western part of the flyway."
+  },
+  {
+    "taxon": "cinnamon-teal",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "du-cinnamon-teal"],
+    "note": "Blue-winged and Cinnamon Teal combined made up 2.1% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26. The heart of the species' breeding range is the Great Basin and Intermountain West."
+  },
+  {
+    "taxon": "green-winged-teal",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 10.3% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "green-winged-teal",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 15.8% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "green-winged-teal",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 15.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "green-winged-teal",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 19.1% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "canvasback",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.3% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "canvasback",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "canvasback",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "canvasback",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.0% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "redhead",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "redhead",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.5% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "redhead",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 3.0% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "redhead",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.7% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "ring-necked-duck",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 6.4% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "ring-necked-duck",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 4.9% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "ring-necked-duck",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 4.8% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "ring-necked-duck",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 3.2% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "tufted-duck",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["newfoundland-tufted-duck", "audubon-tufted-duck"],
+    "note": "A small flock winters every year at St. John's, Newfoundland, with a high count of 84 in 2018; strays reach New England."
+  },
+  {
+    "taxon": "tufted-duck",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["audubon-tufted-duck"],
+    "note": "Birds from Asia reach Alaska and the Pacific Coast; considered rare everywhere except western Alaska."
+  },
+  {
+    "taxon": "greater-scaup",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.3% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "greater-scaup",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.4% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "greater-scaup",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "greater-scaup",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.3% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "lesser-scaup",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "lesser-scaup",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 2.3% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "lesser-scaup",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 2.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "lesser-scaup",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.1% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "common-eider",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Eiders (all species combined) made up 0.4% of ducks harvested in the flyway in 2025–26. Breeds and winters along the coast from Atlantic Canada south to Delaware Bay; absent inland."
+  },
+  {
+    "taxon": "common-eider",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["usgs-sea-duck-maps"],
+    "note": "Breeds in coastal Alaska and winters in the Bering Sea, the Aleutians, and around Kodiak Island; absent elsewhere in the flyway."
+  },
+  {
+    "taxon": "king-eider",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["du-king-eider", "usgs-sea-duck-maps"],
+    "note": "Winters at sea from Newfoundland south to New Jersey; most numerous in the north."
+  },
+  {
+    "taxon": "king-eider",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["audubon-king-eider", "minnesota-checklist"],
+    "note": "A few birds, mostly young or female, reach the Great Lakes. Recorded in 3 to 8 of 10 recent years in Minnesota."
+  },
+  {
+    "taxon": "king-eider",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["du-king-eider", "usgs-sea-duck-maps"],
+    "note": "Breeds in arctic Alaska and winters in southwestern Alaska; absent elsewhere in the flyway."
+  },
+  {
+    "taxon": "spectacled-eider",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["fws-spectacled-eider-2010"],
+    "note": "Breeds only in remote parts of northern and western Alaska and winters in the Bering Sea ice, so it is almost never seen elsewhere."
+  },
+  {
+    "taxon": "stellers-eider",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["du-stellers-eider"],
+    "note": "About 600 birds breed in arctic Alaska; others winter in shallow bays along the Aleutian Islands."
+  },
+  {
+    "taxon": "harlequin-duck",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["sdjv-harlequin-duck", "usgs-sea-duck-maps"],
+    "note": "About 3,000 to 3,500 birds winter in eastern North America, from Newfoundland to Maryland."
+  },
+  {
+    "taxon": "harlequin-duck",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["minnesota-checklist"],
+    "note": "Recorded in at least 9 of 10 recent years in Minnesota, where it is listed as rare."
+  },
+  {
+    "taxon": "harlequin-duck",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["sdjv-harlequin-duck", "montana-harlequin-surveys"],
+    "note": "Small numbers breed on mountain streams in Alberta and along the Rocky Mountain Front in Montana."
+  },
+  {
+    "taxon": "harlequin-duck",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["sdjv-harlequin-duck", "usgs-sea-duck-maps"],
+    "note": "Numerous along the coast from the Aleutian Islands to Washington, but local inland."
+  },
+  {
+    "taxon": "surf-scoter",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Scoters (all three species combined) made up 1.8% of ducks harvested in the flyway in 2025–26. Winters along the Atlantic coast."
+  },
+  {
+    "taxon": "surf-scoter",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "minnesota-checklist"],
+    "note": "Scoters (all three species combined) made up 0.05% of ducks harvested in the flyway in 2025–26. Recorded in at least 9 of 10 recent years in Minnesota, where it is not listed as rare."
+  },
+  {
+    "taxon": "surf-scoter",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "nebraska-sea-ducks"],
+    "note": "Scoters (all three species combined) made up 0.02% of ducks harvested in the flyway in 2025–26. An uncommon but regular fall migrant throughout Nebraska."
+  },
+  {
+    "taxon": "surf-scoter",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Scoters (all three species combined) made up 0.8% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26. Winters along the Pacific coast."
+  },
+  {
+    "taxon": "white-winged-scoter",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Scoters (all three species combined) made up 1.8% of ducks harvested in the flyway in 2025–26. Winters along the Atlantic coast and on the Great Lakes."
+  },
+  {
+    "taxon": "white-winged-scoter",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "minnesota-checklist"],
+    "note": "Scoters (all three species combined) made up 0.05% of ducks harvested in the flyway in 2025–26. Recorded in at least 9 of 10 recent years in Minnesota, where it is not listed as rare."
+  },
+  {
+    "taxon": "white-winged-scoter",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "nebraska-sea-ducks"],
+    "note": "Scoters (all three species combined) made up 0.02% of ducks harvested in the flyway in 2025–26. An uncommon but regular fall migrant throughout Nebraska."
+  },
+  {
+    "taxon": "white-winged-scoter",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Scoters (all three species combined) made up 0.8% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26. Winters along the Pacific coast."
+  },
+  {
+    "taxon": "black-scoter",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Scoters (all three species combined) made up 1.8% of ducks harvested in the flyway in 2025–26. Eastern birds winter along the Atlantic coast."
+  },
+  {
+    "taxon": "black-scoter",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "minnesota-checklist"],
+    "note": "Scoters (all three species combined) made up 0.05% of ducks harvested in the flyway in 2025–26. Recorded in at least 9 of 10 recent years in Minnesota, where it is not listed as rare."
+  },
+  {
+    "taxon": "black-scoter",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "nebraska-sea-ducks"],
+    "note": "Scoters (all three species combined) made up 0.02% of ducks harvested in the flyway in 2025–26. An uncommon but regular fall migrant throughout Nebraska."
+  },
+  {
+    "taxon": "black-scoter",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Scoters (all three species combined) made up 0.8% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26. Western birds breed mainly in Alaska and winter along the coast."
+  },
+  {
+    "taxon": "long-tailed-duck",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.0% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "long-tailed-duck",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "long-tailed-duck",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["fws-harvest-2025-26", "nebraska-sea-ducks"],
+    "note": "This species made up 0.01% of ducks harvested in the flyway in 2025–26. A rare but regular migrant and winter visitor in Nebraska."
+  },
+  {
+    "taxon": "long-tailed-duck",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "This species made up 0.01% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26. Breeds in Alaska and winters along northern coasts, where little hunting takes place."
+  },
+  {
+    "taxon": "bufflehead",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 5.7% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "bufflehead",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "bufflehead",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.8% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "bufflehead",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 1.7% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "common-goldeneye",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Goldeneyes (both species combined) made up 0.6% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "common-goldeneye",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Goldeneyes (both species combined) made up 0.7% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "common-goldeneye",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "nebraska-sea-ducks"],
+    "note": "Goldeneyes (both species combined) made up 0.3% of ducks harvested in the flyway in 2025–26. A common migrant throughout Nebraska."
+  },
+  {
+    "taxon": "common-goldeneye",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Goldeneyes (both species combined) made up 1.9% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "barrows-goldeneye",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["sdjv-barrows-goldeneye"],
+    "note": "The eastern population is about 4,100 to 7,500 birds, and more than 90% winter in the St. Lawrence Estuary and Gulf. About 100 winter in Maine."
+  },
+  {
+    "taxon": "barrows-goldeneye",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["minnesota-checklist"],
+    "note": "Recorded in at least 9 of 10 recent years in Minnesota, where it is listed as rare."
+  },
+  {
+    "taxon": "barrows-goldeneye",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["nebraska-mergansers"],
+    "note": "A rare but regular winter visitor in the North Platte River Valley of Nebraska."
+  },
+  {
+    "taxon": "barrows-goldeneye",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["sdjv-barrows-goldeneye", "du-barrows-goldeneye"],
+    "note": "Roughly 250,000 to 300,000 birds winter mostly along the coast from Alaska to Washington; rare inland in winter."
+  },
+  {
+    "taxon": "hooded-merganser",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 3.4% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "hooded-merganser",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.8% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "hooded-merganser",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "nebraska-mergansers"],
+    "note": "This species made up 0.3% of ducks harvested in the flyway in 2025–26. A fairly common migrant throughout Nebraska."
+  },
+  {
+    "taxon": "hooded-merganser",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.2% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "common-merganser",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Common and Red-breasted Mergansers combined made up 1.8% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "common-merganser",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Common and Red-breasted Mergansers combined made up 0.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "common-merganser",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "nebraska-mergansers"],
+    "note": "Common and Red-breasted Mergansers combined made up 0.08% of ducks harvested in the flyway in 2025–26. A common, locally abundant migrant throughout Nebraska."
+  },
+  {
+    "taxon": "common-merganser",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Common and Red-breasted Mergansers combined made up 0.2% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "red-breasted-merganser",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Common and Red-breasted Mergansers combined made up 1.8% of ducks harvested in the flyway in 2025–26. Winters along the coast."
+  },
+  {
+    "taxon": "red-breasted-merganser",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Common and Red-breasted Mergansers combined made up 0.2% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "red-breasted-merganser",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "nebraska-mergansers"],
+    "note": "Common and Red-breasted Mergansers combined made up 0.08% of ducks harvested in the flyway in 2025–26. An uncommon but regular migrant in Nebraska."
+  },
+  {
+    "taxon": "red-breasted-merganser",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "usgs-sea-duck-maps"],
+    "note": "Common and Red-breasted Mergansers combined made up 0.2% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26. Winters along the coast."
+  },
+  {
+    "taxon": "ruddy-duck",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.4% of ducks harvested in the flyway in 2025–26."
+  },
+  {
+    "taxon": "ruddy-duck",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "du-ruddy-duck"],
+    "note": "This species made up 0.09% of ducks harvested in the flyway in 2025–26. Hunters in this flyway still take 20–30% of all Ruddy Ducks harvested in the United States."
+  },
+  {
+    "taxon": "ruddy-duck",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "nebraska-mergansers"],
+    "note": "This species made up 0.2% of ducks harvested in the flyway in 2025–26. A common, locally abundant migrant throughout Nebraska."
+  },
+  {
+    "taxon": "ruddy-duck",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "This species made up 0.2% of ducks harvested in the Pacific Flyway states and Alaska in 2025–26."
+  },
+  {
+    "taxon": "american-coot",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 92.4 thousand coots were harvested in the flyway in 2025–26, equal to 3.9% of the duck harvest."
+  },
+  {
+    "taxon": "american-coot",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 288.9 thousand coots were harvested in the flyway in 2025–26, equal to 4.1% of the duck harvest."
+  },
+  {
+    "taxon": "american-coot",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 45.8 thousand coots were harvested in the flyway in 2025–26, equal to 1.4% of the duck harvest."
+  },
+  {
+    "taxon": "american-coot",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 28.1 thousand coots were harvested in the flyway in 2025–26, equal to 1.2% of the duck harvest."
+  }
+]

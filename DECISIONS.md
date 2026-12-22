@@ -149,3 +149,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** Include regular rarities with abundance `rare`, which lowers how often they are drawn. Leave true vagrants out for now.
 - **Alternatives considered:** Only common and uncommon taxa; every recorded species.
 - **Consequences:** The taxa list needs a documented rule for "regular" (for example, recorded in most recent years in at least one flyway), applied in DD-1.2.
+
+## D-019: Pin TypeScript 6.0 until typescript-eslint supports TypeScript 7 (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-013 chose TypeScript and ESLint. TypeScript 7 (the native compiler) is the current release, but typescript-eslint 8.77 supports TypeScript only below 6.1, because its type-aware rules need the JavaScript compiler API.
+- **Decision:** Pin `typescript` to `~6.0` and keep type-aware linting. Move to TypeScript 7 once typescript-eslint supports it.
+- **Alternatives considered:** TypeScript 7 with linting that is not type-aware; TypeScript 7 with `--legacy-peer-deps` (unsupported combination).
+- **Consequences:** Type checking uses the slower JavaScript compiler for now; no language features used here differ between 6.0 and 7.

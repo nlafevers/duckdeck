@@ -1,15 +1,36 @@
 import { useEffect, useRef } from 'react';
-import { isCorrect, type AnsweredQuestion } from '../game/round';
+import type { Taxon } from '../content/schema';
+import type { LevelRules } from '../game/level';
+import { isCorrect, type AnsweredQuestion } from '../game/question';
+
+/** What a round changed for the player. */
+export interface RoundRewards {
+  xp: number;
+  /** Days of practice in a row. */
+  streak: number;
+  /** The level that the round unlocked, if any. */
+  unlocked: LevelRules | null;
+  /** Species that the round added to the field journal. */
+  mastered: Taxon[];
+}
 
 interface SummaryScreenProps {
   answers: readonly AnsweredQuestion[];
+  rewards: RoundRewards;
   /** Whether some of this round's answers could not be saved on the device. */
   saveFailed: boolean;
   onPlayAgain: () => void;
   onHome: () => void;
 }
 
-export function SummaryScreen({ answers, saveFailed, onPlayAgain, onHome }: SummaryScreenProps) {
+export function SummaryScreen({
+  answers,
+  rewards,
+  saveFailed,
+  onPlayAgain,
+  onHome,
+}: SummaryScreenProps) {
+  const { xp, streak, unlocked, mastered } = rewards;
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
@@ -29,6 +50,22 @@ export function SummaryScreen({ answers, saveFailed, onPlayAgain, onHome }: Summ
         </p>
       ) : (
         <p>You skipped every photo this time.</p>
+      )}
+      {xp > 0 && (
+        <p>
+          +{xp} XP · {streak}-day streak
+        </p>
+      )}
+      {unlocked && (
+        <p className="summary__award">
+          Level {unlocked.level} unlocked: <strong>{unlocked.name}</strong>
+        </p>
+      )}
+      {mastered.length > 0 && (
+        <p className="summary__award">
+          New in your field journal:{' '}
+          <strong>{mastered.map(({ commonName }) => commonName).join(', ')}</strong>
+        </p>
       )}
       {toReview.length > 0 && (
         <section aria-labelledby="review-heading">

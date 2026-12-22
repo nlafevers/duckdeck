@@ -1,10 +1,11 @@
 import { useMemo, useState } from 'react';
 import { HomeScreen } from './components/HomeScreen';
+import { JournalScreen } from './components/JournalScreen';
 import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
-import { SummaryScreen } from './components/SummaryScreen';
+import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest } from './content/schema';
-import { createAttempt } from './game/attempt';
+import { createAttempt, type Attempt } from './game/attempt';
 import { buildDeck } from './game/deck';
 import {
   listFilterOptions,
@@ -12,19 +13,27 @@ import {
   type FilterOptions,
   type Filters,
 } from './game/filters';
-import { replayAttempts } from './game/progress';
-import { createRound, isPlayable, type AnsweredQuestion, type Question } from './game/round';
+import { listJournal } from './game/journal';
+import { rulesOf, type Level } from './game/level';
+import type { AnsweredQuestion, Question } from './game/question';
+import { practiceStreak } from './game/rewards';
+import { createRound, isPlayable } from './game/round';
+import { measure, type Stats } from './game/stats';
 import { usePacks } from './packs/use-packs';
 import { loadFilters, saveFilters } from './storage/saved-filters';
+import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
 import { useAttempts } from './storage/use-attempts';
 
 type Screen =
   | { name: 'home' }
   | { name: 'settings' }
-  | { name: 'round'; id: string; questions: Question[] }
-  | { name: 'summary'; answers: AnsweredQuestion[] };
+  | { name: 'journal' }
+  /** `before` is the player's stats when the round began. */
+  | { name: 'round'; id: string; questions: Question[]; before: Stats }
+  | { name: 'summary'; answers: AnsweredQuestion[]; before: Stats };
 
 const noManifests: PackManifest[] = [];
+const noAttempts: Attempt[] = [];
 
 function describeSelection(options: FilterOptions, filters: Filters): string {
   if (filters.flyways.length === options.flyways.length) return 'All flyways';
@@ -34,11 +43,35 @@ function describeSelection(options: FilterOptions, filters: Filters): string {
     .join(', ');
 }
 
+function describeRewards(
+  before: Stats,
+  after: Stats,
+  streak: number,
+  manifests: readonly PackManifest[],
+): RoundRewards {
+  const unlocked = after.progress.standing.unlocked;
+  const mastered = new Set(
+    [...after.records]
+      .filter(([id, { mastered }]) => mastered && !before.records.get(id)?.mastered)
+      .map(([id]) => id),
+  );
+  const taxa = new Map(
+    manifests.flatMap((manifest) => manifest.taxa).map((taxon) => [taxon.id, taxon]),
+  );
+  return {
+    xp: after.xp - before.xp,
+    streak,
+    unlocked: unlocked > before.progress.standing.unlocked ? rulesOf(unlocked) : null,
+    mastered: [...mastered].flatMap((id) => taxa.get(id) ?? []),
+  };
+}
+
 export function App() {
   const { packs, retry } = usePacks();
   const [screen, setScreen] = useState<Screen>({ name: 'home' });
   const [savedFilters, setSavedFilters] = useState(loadFilters);
-  const [filtersUnsaved, setFiltersUnsaved] = useState(false);
+  const [preferences, setPreferences] = useState(loadPreferences);
+  const [settingsUnsaved, setSettingsUnsaved] = useState(false);
   const [answersUnsaved, setAnswersUnsaved] = useState(false);
 
   const manifests = packs.status === 'ready' ? packs.manifests : noManifests;
@@ -46,6 +79,19 @@ export function App() {
   const filters = useMemo(() => resolveFilters(options, savedFilters), [options, savedFilters]);
   const { attempts, addAttempt } = useAttempts();
   const deck = useMemo(() => buildDeck(manifests, filters), [manifests, filters]);
+  const stats = useMemo(() => measure(attempts ?? noAttempts, manifests), [attempts, manifests]);
+
+  const { roundLength } = preferences;
+  const { unlocked } = stats.progress.standing;
+  const level = Math.min(preferences.level ?? unlocked, unlocked) as Level;
+  const playable = isPlayable(deck, roundLength);
+  const streak = practiceStreak(attempts ?? noAttempts, new Date());
+
+  function changePreferences(changed: Partial<Preferences>) {
+    const updated = { ...preferences, ...changed };
+    setPreferences(updated);
+    setSettingsUnsaved(!savePreferences(updated));
+  }
 
   function goHome() {
     setScreen({ name: 'home' });
@@ -53,12 +99,12 @@ export function App() {
 
   function startRound() {
     if (!attempts) return;
-    const progress = replayAttempts(attempts, manifests);
     setAnswersUnsaved(false);
     setScreen({
       name: 'round',
       id: crypto.randomUUID(),
-      questions: createRound(deck, { progress }),
+      questions: createRound(deck, { length: roundLength, level, progress: stats.progress }),
+      before: stats,
     });
   }
 
@@ -68,9 +114,19 @@ export function App() {
         <HomeScreen
           status={packs.status === 'ready' && !attempts ? 'loading' : packs.status}
           selection={describeSelection(options, filters)}
-          playable={isPlayable(deck)}
+          playable={playable}
           hasUnverified={deck.photos.some(({ photo }) => photo.labelStatus === 'unverified')}
+          level={level}
+          stats={stats}
+          streak={streak}
+          onLevelChange={(chosen) => {
+            // Choosing the highest level also means moving on when the next one unlocks.
+            changePreferences({ level: chosen === unlocked ? null : chosen });
+          }}
           onStart={startRound}
+          onJournal={() => {
+            setScreen({ name: 'journal' });
+          }}
           onSettings={() => {
             setScreen({ name: 'settings' });
           }}
@@ -83,16 +139,23 @@ export function App() {
         <SettingsScreen
           options={options}
           filters={filters}
+          roundLength={roundLength}
           speciesCount={new Set(deck.photos.map(({ photo }) => photo.taxon)).size}
-          playable={isPlayable(deck)}
-          saveFailed={filtersUnsaved}
+          playable={playable}
+          saveFailed={settingsUnsaved}
           onChange={(changed) => {
             setSavedFilters(changed);
-            setFiltersUnsaved(!saveFilters(changed));
+            setSettingsUnsaved(!saveFilters(changed));
+          }}
+          onRoundLengthChange={(changed) => {
+            changePreferences({ roundLength: changed });
           }}
           onDone={goHome}
         />
       );
+
+    case 'journal':
+      return <JournalScreen groups={listJournal(deck, stats.records)} onDone={goHome} />;
 
     case 'round':
       return (
@@ -112,7 +175,7 @@ export function App() {
             });
           }}
           onFinish={(answers) => {
-            setScreen({ name: 'summary', answers });
+            setScreen({ name: 'summary', answers, before: screen.before });
           }}
           onQuit={goHome}
         />
@@ -122,6 +185,7 @@ export function App() {
       return (
         <SummaryScreen
           answers={screen.answers}
+          rewards={describeRewards(screen.before, stats, streak, manifests)}
           saveFailed={answersUnsaved}
           onPlayAgain={startRound}
           onHome={goHome}

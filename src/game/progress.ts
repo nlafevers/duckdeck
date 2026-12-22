@@ -1,16 +1,15 @@
 import type { Card, PackManifest, Taxon } from '../content/schema';
 import type { Attempt } from './attempt';
-import {
-  lookAlikeDifficulty,
-  newPlayer,
-  updateRatings,
-  type PlayerRating,
-  type Rating,
-} from './elo';
+import { newPlayer, updateRatings, type PlayerRating, type Rating } from './elo';
+import { newStanding, updateStanding, type Standing } from './level';
+import { formatDifficulty } from './question';
 import { updateReview, type Review } from './review';
 
-/** Photos count as recent for this many answers, which is two rounds. */
+/** Photos count as recent for this many answers, which is two rounds of 10. */
 const recentAnswers = 20;
+
+/** How every question was asked before the log said so. */
+const firstFormat = { format: 'choice', timeLimitMs: null } as const;
 
 /** What the answer log says about the player, worked out again whenever it is needed. */
 export interface Progress {
@@ -21,6 +20,7 @@ export interface Progress {
   reviews: ReadonlyMap<string, Review>;
   /** IDs of photos seen lately. */
   recentPhotos: ReadonlySet<string>;
+  standing: Standing;
 }
 
 export const noProgress: Progress = {
@@ -28,11 +28,12 @@ export const noProgress: Progress = {
   cards: new Map(),
   reviews: new Map(),
   recentPhotos: new Set(),
+  standing: newStanding,
 };
 
 /**
  * Replays the answer log, oldest answer first. Answers to cards that are no longer in any pack
- * are skipped, because their difficulty is unknown.
+ * do not change ratings, because their difficulty is unknown.
  */
 export function replayAttempts(
   attempts: readonly Attempt[],
@@ -46,6 +47,7 @@ export function replayAttempts(
   }
 
   let player = newPlayer;
+  let standing = newStanding;
   const cards = new Map<string, Rating>();
   const reviews = new Map<string, Review>();
   const photos: string[] = [];
@@ -53,7 +55,11 @@ export function replayAttempts(
   for (const attempt of attempts) {
     const card = cardsById.get(attempt.card);
     const taxon = taxaById.get(attempt.taxon);
-    if (!card || !taxon) continue;
+    if (!card || !taxon) {
+      standing = updateStanding(standing, attempt.level, player.overall.rating);
+      continue;
+    }
+    const { format, timeLimitMs } = attempt.formatVersion === 1 ? firstFormat : attempt;
 
     const updated = updateRatings(
       player,
@@ -61,12 +67,16 @@ export function replayAttempts(
       {
         group: taxon.group,
         correct: attempt.correct,
-        formatDifficulty: attempt.choices.some((id) => taxon.lookAlikes.includes(id))
-          ? lookAlikeDifficulty
-          : 0,
+        formatDifficulty: formatDifficulty({
+          taxon,
+          format,
+          choices: attempt.choices.flatMap((id) => taxaById.get(id) ?? []),
+          timeLimitMs,
+        }),
       },
     );
     player = updated.player;
+    standing = updateStanding(standing, attempt.level, player.overall.rating);
     cards.set(card.id, updated.card);
 
     const review = updateReview(
@@ -79,5 +89,11 @@ export function replayAttempts(
     photos.push(card.photo);
   }
 
-  return { player, cards, reviews, recentPhotos: new Set(photos.slice(-recentAnswers)) };
+  return {
+    player,
+    cards,
+    reviews,
+    recentPhotos: new Set(photos.slice(-recentAnswers)),
+    standing,
+  };
 }

@@ -8,9 +8,6 @@ import type { SpeciesGroup } from '../content/schema';
 /** Gives a new player about a 76% chance on the easiest cards, which are rated 800. */
 export const startingSkill = 1000;
 
-/** Added when a wrong answer looks like the right one. */
-export const lookAlikeDifficulty = 75;
-
 export interface Rating {
   rating: number;
   /** How many answers the rating is based on. */

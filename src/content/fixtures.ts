@@ -1,3 +1,4 @@
+import type { Attempt } from '../game/attempt';
 import { buildDeck, type Deck } from '../game/deck';
 import { listFilterOptions, resolveFilters } from '../game/filters';
 import { toCards, toPhotos } from './curation';
@@ -178,6 +179,31 @@ export function makePlayableManifest(): PackManifest {
     ),
     photos: curations.flatMap(toPhotos),
     cards: toCards(curations, taxa),
+  };
+}
+
+type LatestAttempt = Extract<Attempt, { formatVersion: 2 }>;
+
+/** A saved answer: by default, a right one at Level 1. */
+export function makeAttempt(overrides: Partial<LatestAttempt> = {}): LatestAttempt {
+  return {
+    formatVersion: 2,
+    id: crypto.randomUUID(),
+    round: crypto.randomUUID(),
+    mode: 'standard',
+    level: 1,
+    pack: 'test-pack',
+    packVersion: '0.1.0',
+    card: 'card',
+    taxon: 'mallard',
+    format: 'choice',
+    choices: ['mallard', 'coot'],
+    timeLimitMs: null,
+    answer: 'mallard',
+    correct: true,
+    answeredAt: '2026-01-01T12:00:00.000Z',
+    responseMs: 1000,
+    ...overrides,
   };
 }
 

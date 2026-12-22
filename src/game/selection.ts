@@ -1,7 +1,8 @@
-import type { Card } from '../content/schema';
 import type { Deck, DeckPhoto, DeckTaxon } from './deck';
-import { chanceOfSuccess, lookAlikeDifficulty, skillIn } from './elo';
+import { chanceOfSuccess, skillIn } from './elo';
+import { levels, photoLevel, type Level } from './level';
 import type { Progress } from './progress';
+import { createQuestion, formatDifficulty, type Question } from './question';
 import { pickWeighted, shuffle, type Random } from './random';
 
 /** Chances of a right answer that a card should have for this player. */
@@ -15,93 +16,129 @@ export const targetBand: Band = { from: 0.75, to: 0.85 };
 const confidenceBand: Band = { from: 0.9, to: 1 };
 const stretchBand: Band = { from: 0.5, to: 0.65 };
 
-const maxReviews = 2;
+/** One in this many cards may be a review, and as many may show the same species. */
+const cardsPerReview = 5;
 
-/** A species appears no more often than this, unless the deck is too small to fill the round. */
-const maxCardsPerTaxon = 2;
+/** One in this many cards is an easier one, and one a harder one. */
+const cardsPerExtra = 10;
 
 /** When fewer cards than this fit a band, the ones closest to it join in, for variety. */
 const minimumPool = 5;
 
-export interface SelectedCard {
-  card: Card;
+export interface SelectionOptions {
+  count: number;
+  level: Level;
+  /** The current time, in milliseconds since 1970. */
+  now: number;
+  random: Random;
+}
+
+interface Candidate {
+  question: Question;
   source: DeckPhoto;
   entry: DeckTaxon;
+  /** Whether the card first appears at the level being played. */
+  isNew: boolean;
   /** The player's expected chance of a right answer. */
   chance: number;
 }
 
-/** Chooses the cards of a round for this player, each with a different photo. */
-export function selectCards(
+/** Chooses the questions of a round for this player, each with a different photo. */
+export function selectQuestions(
   deck: Deck,
   progress: Progress,
-  count: number,
-  now: number,
-  random: Random,
-): SelectedCard[] {
-  const candidates = shuffle(listCandidates(deck, progress), random);
-  const round: SelectedCard[] = [];
+  { count, level, now, random }: SelectionOptions,
+): Question[] {
+  const candidates = shuffle(listCandidates(deck, progress, count, level, random), random);
+  const round: Candidate[] = [];
+  const maxReviews = Math.ceil(count / cardsPerReview);
+  /** A species appears no more often than this, unless the deck is too small. */
+  const maxCardsPerTaxon = Math.max(2, Math.ceil(count / cardsPerReview));
 
-  function isUnused({ source }: SelectedCard): boolean {
+  function isUnused({ source }: Candidate): boolean {
     return round.every((chosen) => chosen.source !== source);
   }
-  function isUnderLimit({ entry }: SelectedCard): boolean {
+  function isUnderLimit({ entry }: Candidate): boolean {
     return round.filter((chosen) => chosen.entry === entry).length < maxCardsPerTaxon;
   }
-  function isNotRecent({ source }: SelectedCard): boolean {
+  function isNotRecent({ source }: Candidate): boolean {
     return !progress.recentPhotos.has(source.photo.id);
   }
 
   // Newly missed cards come first, and then those that have waited longest.
   const due = candidates
     .flatMap((candidate) => {
-      const review = progress.reviews.get(candidate.card.id);
+      const review = progress.reviews.get(candidate.question.card.id);
       return review && review.due <= now ? [{ candidate, review }] : [];
     })
     .sort((a, b) => a.review.step - b.review.step || a.review.due - b.review.due);
   for (const { candidate } of due) {
-    if (round.length === Math.min(maxReviews, count)) break;
+    if (round.length === maxReviews) break;
     if (isUnused(candidate) && isUnderLimit(candidate)) round.push(candidate);
   }
 
-  for (const band of [confidenceBand, stretchBand]) {
-    if (round.length < count) add(band);
+  for (let extra = 0; extra < Math.floor(count / cardsPerExtra); extra++) {
+    add(confidenceBand);
+    add(stretchBand);
   }
-  while (round.length < count) add(targetBand);
+  // Every other card is one that the level introduces, so that each level looks different.
+  for (let slot = 0; round.length < count; slot++) add(targetBand, slot % 2 === 0);
 
-  function add(band: Band) {
+  function add(band: Band, preferNew = false) {
     const unused = candidates.filter(isUnused);
     // Give up the preferences one by one when the deck is too small to meet them.
     const underLimit = unused.filter(isUnderLimit);
-    const open = [underLimit.filter(isNotRecent), underLimit, unused].find(
-      (cards) => cards.length > 0,
-    );
+    const notRecent = underLimit.filter(isNotRecent);
+    const fresh = preferNew ? notRecent.filter(({ isNew }) => isNew) : [];
+    const open = [fresh, notRecent, underLimit, unused].find((cards) => cards.length > 0);
     const chosen = open && pickFrom(nearest(open, band), random);
     if (!chosen) throw new Error('The deck ran out of photos');
     round.push(chosen);
   }
 
-  return shuffle(round, random);
+  return shuffle(round, random).map(({ question }) => question);
 }
 
-function listCandidates(deck: Deck, { player, cards }: Progress): SelectedCard[] {
+/**
+ * Every card that the level may show, with the question it would ask. When the level has too few
+ * photos for the round, cards from the next levels join in.
+ */
+function listCandidates(
+  deck: Deck,
+  { player, cards }: Progress,
+  count: number,
+  level: Level,
+  random: Random,
+): Candidate[] {
+  const highest =
+    levels.find(
+      (rules) =>
+        rules.level >= level &&
+        deck.photos.filter(({ photo }) => photoLevel(photo.tags) <= rules.level).length >= count,
+    )?.level ?? level;
   const taxa = new Map(deck.taxa.map((entry) => [entry.taxon.id, entry]));
+
   return deck.photos.flatMap((source) => {
     const entry = taxa.get(source.photo.taxon);
-    if (!entry) return [];
-    const { taxon } = entry;
-    const skill = skillIn(player, taxon.group);
-    const facesLookAlike = deck.distantLookAlikes.some(({ id }) => taxon.lookAlikes.includes(id));
-    const formatDifficulty = facesLookAlike ? lookAlikeDifficulty : 0;
+    const firstLevel = photoLevel(source.photo.tags);
+    if (!entry || firstLevel > highest) return [];
+    const skill = skillIn(player, entry.taxon.group);
     return source.cards.map((card) => {
+      const question = createQuestion(card, source, entry.taxon, level, deck, random);
       const rating = cards.get(card.id)?.rating ?? card.rating;
-      return { card, source, entry, chance: chanceOfSuccess(skill, rating + formatDifficulty) };
+      return {
+        question,
+        source,
+        entry,
+        isNew: firstLevel === level,
+        chance: chanceOfSuccess(skill, rating + formatDifficulty(question)),
+      };
     });
   });
 }
 
 /** The cards inside the band, or the closest ones when too few are inside. */
-function nearest(cards: readonly SelectedCard[], { from, to }: Band): SelectedCard[] {
+function nearest(cards: readonly Candidate[], { from, to }: Band): Candidate[] {
   const distances = cards
     .map((card) => ({ card, distance: Math.max(from - card.chance, card.chance - to, 0) }))
     .sort((a, b) => a.distance - b.distance);
@@ -110,7 +147,7 @@ function nearest(cards: readonly SelectedCard[], { from, to }: Band): SelectedCa
 }
 
 /** Picks a species by its weight, and then one of its cards. */
-function pickFrom(cards: readonly SelectedCard[], random: Random): SelectedCard | undefined {
+function pickFrom(cards: readonly Candidate[], random: Random): Candidate | undefined {
   const entry = pickWeighted([...new Set(cards.map((card) => card.entry))], random);
   return shuffle(
     cards.filter((card) => card.entry === entry),

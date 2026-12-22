@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
-import { makePlayableManifest } from './content/fixtures';
+import { makeAttempt, makePlayableManifest } from './content/fixtures';
 import type { Attempt } from './game/attempt';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 
@@ -171,10 +171,10 @@ describe('playing a round', () => {
   });
 });
 
-describe('flyways and packs', () => {
+describe('settings', () => {
   async function openSettings() {
     render(<App />);
-    await userEvent.click(await screen.findByRole('button', { name: 'Flyways and packs' }));
+    await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
   }
 
   it('starts with everything selected except look-alikes from other flyways', async () => {
@@ -273,5 +273,77 @@ describe('adapting to the player', () => {
     await startRound();
     await playRound(() => true);
     expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
+  });
+});
+
+describe('levels and rewards', () => {
+  /** Answers at Level 1, right about every species in turn. */
+  function rightAnswers(count: number): Attempt[] {
+    return Array.from({ length: count }, (_, index) => {
+      const card = manifest.cards[index % manifest.cards.length];
+      const taxon = manifest.photos.find(({ id }) => id === card?.photo)?.taxon;
+      if (!card || !taxon) throw new Error('The fixture has no cards');
+      const answeredAt = new Date(Date.now() - (count - index) * 1000).toISOString();
+      return makeAttempt({ card: card.id, taxon, answer: taxon, choices: [taxon], answeredAt });
+    });
+  }
+
+  function levelPicker() {
+    return screen.findByRole('combobox', { name: 'Level' });
+  }
+
+  it('starts at Level 1 with the other levels locked', async () => {
+    render(<App />);
+    expect(await levelPicker()).toHaveValue('1');
+    expect(screen.getByRole('option', { name: '2: Hens & drakes (locked)' })).toBeDisabled();
+    expect(screen.getByText('Your skill is 1000. Level 2 unlocks at 1150.')).toBeInTheDocument();
+    expect(screen.getByRole('progressbar', { name: 'Progress to Level 2' })).toBeInTheDocument();
+  });
+
+  it('unlocks Level 2 at the end of a round, and lets the player go back to Level 1', async () => {
+    vi.mocked(listAttempts).mockResolvedValue(rightAnswers(18));
+    await startRound();
+    await playRound(() => true);
+    expect(screen.getByText(/Level 2 unlocked/)).toHaveTextContent('Hens & drakes');
+    expect(screen.getByText('+100 XP · 1-day streak')).toBeInTheDocument();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    expect(await levelPicker()).toHaveValue('2');
+    expect(screen.getByText('280 XP · 1-day streak')).toBeInTheDocument();
+    await userEvent.selectOptions(await levelPicker(), '1');
+    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    expect(screen.getByText('Level 1')).toBeInTheDocument();
+
+    cleanup();
+    render(<App />);
+    expect(await levelPicker()).toHaveValue('1');
+  });
+
+  it('lists mastered species and badges in the field journal', async () => {
+    vi.mocked(listAttempts).mockResolvedValue(rightAnswers(12));
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));
+    expect(screen.getByText(/2 of 6 species mastered/)).toBeInTheDocument();
+    const dabblers = screen.getByRole('region', { name: 'Dabbling ducks' });
+    expect(dabblers).toHaveTextContent('Badge earned');
+    expect(within(dabblers).getAllByText('Mastered')).toHaveLength(2);
+    const divers = screen.getByRole('region', { name: 'Diving ducks' });
+    expect(divers).toHaveTextContent('Not seen yet');
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    expect(screen.getByRole('button', { name: 'Start round' })).toBeInTheDocument();
+  });
+
+  it('plays rounds of the length that the player chose, and remembers it', async () => {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
+    expect(screen.getByRole('radio', { name: '10' })).toBeChecked();
+    await userEvent.click(screen.getByRole('radio', { name: '20' }));
+    expect(screen.getByRole('status')).toHaveTextContent('play shorter rounds');
+    await userEvent.click(screen.getByRole('radio', { name: '5' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+
+    cleanup();
+    await startRound();
+    expect(screen.getByText('Card 1 of 5')).toBeInTheDocument();
   });
 });

@@ -1,36 +1,54 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Taxon } from '../content/schema';
-import type { Question } from '../game/round';
+import type { Question } from '../game/question';
 import { CardPhoto } from './CardPhoto';
+import { Countdown } from './Countdown';
 import { PhotoCredit } from './PhotoCredit';
+import { TypedAnswer } from './TypedAnswer';
 
 interface QuestionViewProps {
   question: Question;
   isLast: boolean;
-  onAnswer: (answer: Taxon, responseMs: number) => void;
+  /** Called with null when the player does not know, or runs out of time. */
+  onAnswer: (answer: Taxon | null, responseMs: number) => void;
   onNext: () => void;
+}
+
+interface Result {
+  answer: Taxon | null;
+  ranOut: boolean;
+}
+
+function describeResult({ answer, ranOut }: Result, taxon: Taxon): string {
+  if (answer?.id === taxon.id) return 'Correct!';
+  if (answer) return 'Not quite.';
+  return ranOut ? 'Time is up.' : 'Not this time.';
 }
 
 /** One card: the photo, the choices, and the feedback. Use a new `key` for each question. */
 export function QuestionView({ question, isLast, onAnswer, onNext }: QuestionViewProps) {
-  const { card, photo, taxon, choices } = question;
+  const { card, photo, taxon, choices, format, names, timeLimitMs } = question;
   const [shownAt, setShownAt] = useState<number | null>(null);
-  const [answer, setAnswer] = useState<Taxon | null>(null);
+  const [result, setResult] = useState<Result | null>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
 
   // Moving the focus keeps screen readers and small screens at the part that just changed.
   useEffect(() => {
-    if (answer) nextRef.current?.focus();
+    if (result) nextRef.current?.focus();
     else headingRef.current?.focus();
-  }, [answer]);
+  }, [result]);
 
-  const correct = answer?.id === taxon.id;
+  function give(answer: Taxon | null, ranOut = false) {
+    if (shownAt === null || result) return;
+    setResult({ answer, ranOut });
+    onAnswer(answer, performance.now() - shownAt);
+  }
 
   function choiceClass(choice: Taxon): string {
-    if (!answer) return 'choice';
+    if (!result) return 'choice';
     if (choice.id === taxon.id) return 'choice choice--right';
-    return choice.id === answer.id ? 'choice choice--wrong' : 'choice';
+    return choice.id === result.answer?.id ? 'choice choice--wrong' : 'choice';
   }
 
   return (
@@ -42,41 +60,54 @@ export function QuestionView({ question, isLast, onAnswer, onNext }: QuestionVie
       <CardPhoto
         imageUrl={photo.imageUrl}
         crop={card.crop}
-        alt={answer ? taxon.commonName : 'The bird to identify'}
+        alt={result ? taxon.commonName : 'The bird to identify'}
         onReady={() => {
           setShownAt((time) => time ?? performance.now());
         }}
         onSkip={onNext}
       />
-      <PhotoCredit photo={photo} cropped={card.crop !== null} showSource={answer !== null} />
+      <PhotoCredit photo={photo} cropped={card.crop !== null} showSource={result !== null} />
+      {timeLimitMs !== null && shownAt !== null && !result && (
+        <Countdown
+          limitMs={timeLimitMs}
+          onExpire={() => {
+            give(null, true);
+          }}
+        />
+      )}
 
-      <div className="choices" role="group" aria-label="Choices">
-        {choices.map((choice) => (
-          <button
-            key={choice.id}
-            type="button"
-            className={choiceClass(choice)}
-            disabled={shownAt === null || answer !== null}
-            onClick={() => {
-              if (shownAt === null) return;
-              setAnswer(choice);
-              onAnswer(choice, performance.now() - shownAt);
-            }}
-          >
-            {choice.commonName}
-          </button>
-        ))}
-      </div>
+      {format === 'choice' && (
+        <div className="choices" role="group" aria-label="Choices">
+          {choices.map((choice) => (
+            <button
+              key={choice.id}
+              type="button"
+              className={choiceClass(choice)}
+              disabled={shownAt === null || result !== null}
+              onClick={() => {
+                give(choice);
+              }}
+            >
+              {choice.commonName}
+            </button>
+          ))}
+        </div>
+      )}
+      {format === 'typed' && !result && (
+        <TypedAnswer names={names} disabled={shownAt === null} onAnswer={give} />
+      )}
 
       <div className="feedback" role="status">
-        {answer && (
+        {result && (
           <p>
-            <strong>{correct ? 'Correct!' : 'Not quite.'}</strong> The answer is {taxon.commonName}.
-            {!correct && ` You chose ${answer.commonName}.`}
+            <strong>{describeResult(result, taxon)}</strong> The answer is {taxon.commonName}.
+            {result.answer &&
+              result.answer.id !== taxon.id &&
+              ` You chose ${result.answer.commonName}.`}
           </p>
         )}
       </div>
-      {answer && (
+      {result && (
         <button type="button" className="button" ref={nextRef} onClick={onNext}>
           {isLast ? 'See results' : 'Next card'}
         </button>

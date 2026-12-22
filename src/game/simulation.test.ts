@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { makeDeck, makePlayableManifest } from '../content/fixtures';
-import type { PackManifest, SpeciesGroup } from '../content/schema';
+import type { PackManifest, PhotoTags, SpeciesGroup } from '../content/schema';
 import { createAttempt, type Attempt } from './attempt';
 import { chanceOfSuccess, skillIn } from './elo';
+import type { Level } from './level';
 import { replayAttempts, type Progress } from './progress';
+import { formatDifficulty } from './question';
 import { seededRandom, type Random } from './random';
 import { createRound } from './round';
 import { targetBand } from './selection';
@@ -21,8 +23,17 @@ interface Pool {
   difficulty: Map<string, number>;
 }
 
+/** Tags that put harder cards at higher levels. */
+function tagsFor(rating: number): Partial<PhotoTags> {
+  if (rating < 950) return {};
+  if (rating < 1100) return { sex: 'female' };
+  if (rating < 1250) return { pose: 'flying' };
+  if (rating < 1400) return { distance: 'far' };
+  return { age: 'juvenile' };
+}
+
 /** Forty photos of each species, with starting ratings from 700 to 1500 that are partly wrong. */
-function makePool(random: Random): Pool {
+function makePool(random: Random, hasLevels: boolean): Pool {
   const small = makePlayableManifest();
   const difficulty = new Map<string, number>();
   const photos = small.taxa.flatMap((taxon, group) =>
@@ -36,6 +47,7 @@ function makePool(random: Random): Pool {
   const cards = photos.map((photo) => {
     const rating = Math.round(700 + random() * 800);
     difficulty.set(photo.id, rating + (random() - 0.5) * 200);
+    if (hasLevels) photo.tags = { ...photo.tags, ...tagsFor(rating) };
     return { id: photo.id, photo: photo.id, crop: null, rating };
   });
   return { manifest: { ...small, photos, cards }, difficulty };
@@ -48,9 +60,15 @@ interface Result {
   score: number[];
 }
 
-function play(skillOf: (group: SpeciesGroup) => number, rounds: number, seed: number): Result {
+/** Plays rounds at Level 1, or at the highest level unlocked so far. */
+function play(
+  skillOf: (group: SpeciesGroup) => number,
+  rounds: number,
+  seed: number,
+  climbs = false,
+): Result {
   const random = seededRandom(seed);
-  const { manifest, difficulty } = makePool(random);
+  const { manifest, difficulty } = makePool(random, climbs);
   const deck = makeDeck(manifest);
   const attempts: Attempt[] = [];
   const expected: number[][] = [];
@@ -59,20 +77,26 @@ function play(skillOf: (group: SpeciesGroup) => number, rounds: number, seed: nu
   for (let round = 0; round < rounds; round++) {
     const now = Date.UTC(2026, 0, 1) + round * 6 * hour;
     const progress = replayAttempts(attempts, [manifest]);
-    const questions = createRound(deck, { progress, now, random });
+    const level: Level = climbs ? progress.standing.unlocked : 1;
+    const questions = createRound(deck, { level, progress, now, random });
     expected.push(
-      questions.map(({ card, taxon }) =>
-        chanceOfSuccess(
+      questions.map((question) => {
+        const { card, taxon } = question;
+        const rating = progress.cards.get(card.id)?.rating ?? card.rating;
+        return chanceOfSuccess(
           skillIn(progress.player, taxon.group),
-          progress.cards.get(card.id)?.rating ?? card.rating,
-        ),
-      ),
+          rating + formatDifficulty(question),
+        );
+      }),
     );
     let right = 0;
     for (const [index, question] of questions.entries()) {
       const { taxon, card, choices } = question;
-      const chance = chanceOfSuccess(skillOf(taxon.group), difficulty.get(card.id) ?? 0);
-      const wrong = choices.find(({ id }) => id !== taxon.id) ?? taxon;
+      const chance = chanceOfSuccess(
+        skillOf(taxon.group),
+        (difficulty.get(card.id) ?? 0) + formatDifficulty(question),
+      );
+      const wrong = choices.find(({ id }) => id !== taxon.id) ?? null;
       const answer = random() < chance ? taxon : wrong;
       if (answer === taxon) right += 1;
       attempts.push(
@@ -124,5 +148,16 @@ describe('a synthetic player who is weaker with divers', () => {
         expect(divers).toBeLessThan(skillIn(player, group) - 75);
       }
     }
+  });
+});
+
+describe('synthetic players who move up a level whenever they can', () => {
+  const reached = (skill: number) =>
+    seeds.map((seed) => play(() => skill, 60, seed, true).progress.standing.unlocked);
+
+  it('reach the levels that suit their skill', () => {
+    for (const level of reached(1000)) expect(level).toBeLessThanOrEqual(2);
+    for (const level of reached(1350)) expect([3, 4]).toContain(level);
+    for (const level of reached(1900)) expect(level).toBe(5);
   });
 });

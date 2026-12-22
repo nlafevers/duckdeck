@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import type { Filters } from '../game/filters';
+import { loadValue, saveValue } from './saved-value';
 
 const storageKey = 'duckdeck.filters';
 
@@ -11,22 +12,10 @@ const filtersSchema = z.object({
 
 /** The filters saved on this device, or null when there are none or they cannot be read. */
 export function loadFilters(): Filters | null {
-  try {
-    const saved = localStorage.getItem(storageKey);
-    return saved === null ? null : filtersSchema.parse(JSON.parse(saved));
-  } catch (error) {
-    console.error(error);
-    return null;
-  }
+  return loadValue(storageKey, filtersSchema);
 }
 
 /** Saves the filters on this device. Returns false when the browser does not allow it. */
 export function saveFilters(filters: Filters): boolean {
-  try {
-    localStorage.setItem(storageKey, JSON.stringify(filters));
-    return true;
-  } catch (error) {
-    console.error(error);
-    return false;
-  }
+  return saveValue(storageKey, filters);
 }

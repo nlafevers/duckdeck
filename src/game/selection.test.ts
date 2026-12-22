@@ -2,9 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { makeDeck } from '../content/fixtures';
 import type { Deck } from './deck';
 import { newPlayer } from './elo';
+import { photoLevel, type Level } from './level';
 import { noProgress, type Progress } from './progress';
 import { seededRandom } from './random';
-import { selectCards } from './selection';
+import { selectQuestions } from './selection';
 
 /** A deck with easy, medium, and hard photos of each species: rated 800, 1100, and 1400. */
 function makeMixedDeck(): Deck {
@@ -19,8 +20,9 @@ function makeMixedDeck(): Deck {
 const deck = makeMixedDeck();
 const now = Date.UTC(2026, 0, 1);
 
-function select(progress: Partial<Progress>, seed: number) {
-  return selectCards(deck, { ...noProgress, ...progress }, 10, now, seededRandom(seed));
+function select(progress: Partial<Progress>, seed: number, count = 10) {
+  const options = { count, level: 1, now, random: seededRandom(seed) } as const;
+  return selectQuestions(deck, { ...noProgress, ...progress }, options);
 }
 
 function playerOfSkill(rating: number) {
@@ -29,7 +31,7 @@ function playerOfSkill(rating: number) {
 
 const seeds = Array.from({ length: 50 }, (_, seed) => seed);
 
-describe('selectCards', () => {
+describe('selectQuestions', () => {
   it('gives stronger players harder cards', () => {
     const difficulty = (rating: number) =>
       seeds
@@ -68,40 +70,66 @@ describe('selectCards', () => {
     // Every species still has a photo that is not recent, but too few to fill the round.
     for (const seed of seeds) {
       const selected = select({ recentPhotos }, seed);
-      const recent = selected.filter(({ source }) => recentPhotos.has(source.photo.id));
+      const recent = selected.filter(({ photo }) => recentPhotos.has(photo.id));
       expect(recent.length).toBeLessThanOrEqual(2);
-      expect(new Set(selected.map(({ source }) => source)).size).toBe(10);
+      expect(new Set(selected.map(({ photo }) => photo)).size).toBe(10);
     }
   });
 
-  it('expects cards to be harder when look-alikes from other flyways are added', () => {
-    const [entry] = deck.taxa;
-    if (!entry) throw new Error('The deck is empty');
-    const visitor = { ...entry.taxon, id: 'visitor' };
-    const taxa = deck.taxa.map((other) =>
-      other === entry ? { ...entry, taxon: { ...entry.taxon, lookAlikes: ['visitor'] } } : other,
-    );
-    const chances = (selected: ReturnType<typeof selectCards>) =>
-      new Map(selected.map(({ card, chance }) => [card.id, chance]));
-    const all = { ...deck, taxa };
-    const plain = chances(selectCards(all, noProgress, 10, now, seededRandom(1)));
-    const harder = seeds.flatMap((seed) => [
-      ...chances(
-        selectCards(
-          { ...all, distantLookAlikes: [visitor] },
-          noProgress,
-          10,
-          now,
-          seededRandom(seed),
-        ),
-      ),
-    ]);
-    for (const [id, chance] of harder) {
-      const before = plain.get(id);
-      const source = deck.photos.find(({ cards }) => cards.some((card) => card.id === id));
-      if (before === undefined) continue;
-      if (source?.photo.taxon === entry.taxon.id) expect(chance).toBeLessThan(before);
-      else expect(chance).toBe(before);
+  it('brings back a missed card even in a round of 5', () => {
+    const missed = deck.photos.flatMap(({ cards }) => cards.slice(0, 1)).slice(0, 6);
+    const reviews = new Map(missed.map(({ id }) => [id, { step: 0, due: now }]));
+    for (const seed of seeds) {
+      const ids = select({ reviews }, seed, 5).map(({ card }) => card.id);
+      expect(ids.filter((id) => reviews.has(id)).length).toBeGreaterThanOrEqual(1);
     }
+  });
+
+  it('shows only photos that suit the level when there are enough', () => {
+    // Of each species, one photo suits Level 1, one Level 2, and one Level 4.
+    const tags = [{}, { sex: 'female' }, { distance: 'far' }] as const;
+    const photos = [0, 1].flatMap((copy) =>
+      deck.photos.map((source, index) => ({
+        ...source,
+        photo: {
+          ...source.photo,
+          id: `${source.photo.id}-${String(copy)}`,
+          tags: { ...source.photo.tags, ...tags[index % 3] },
+        },
+      })),
+    );
+    function levelsShown(level: Level): Set<Level> {
+      const rounds = seeds.map((seed) =>
+        selectQuestions({ ...deck, photos }, noProgress, {
+          count: 10,
+          level,
+          now,
+          random: seededRandom(seed),
+        }),
+      );
+      return new Set(rounds.flat().map(({ photo }) => photoLevel(photo.tags)));
+    }
+    expect(levelsShown(1)).toEqual(new Set([1]));
+    expect(levelsShown(2)).toEqual(new Set([1, 2]));
+    expect(levelsShown(4)).toContain(4);
+  });
+
+  it('borrows photos from the next level when the level has too few', () => {
+    const photos = deck.photos.map((source, index) =>
+      index < 5
+        ? source
+        : {
+            ...source,
+            photo: { ...source.photo, tags: { ...source.photo.tags, sex: 'female' as const } },
+          },
+    );
+    const round = selectQuestions({ ...deck, photos }, noProgress, {
+      count: 10,
+      level: 1,
+      now,
+      random: seededRandom(1),
+    });
+    expect(round).toHaveLength(10);
+    expect(new Set(round.map(({ level }) => level))).toEqual(new Set([1]));
   });
 });

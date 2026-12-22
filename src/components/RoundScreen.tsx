@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { isCorrect, type AnsweredQuestion, type Question } from '../game/round';
+import { rulesOf } from '../game/level';
+import { isCorrect, type AnsweredQuestion, type Question } from '../game/question';
 import { QuestionView } from './QuestionView';
 
 interface RoundScreenProps {
@@ -29,6 +30,9 @@ export function RoundScreen({ questions, onAnswer, onFinish, onQuit }: RoundScre
       <div className="round__bar">
         <p>
           Card {index + 1} of {questions.length}
+        </p>
+        <p className="round__level" title={rulesOf(question.level).name}>
+          Level {question.level}
         </p>
         <p>Score: {answers.filter(isCorrect).length}</p>
         <button type="button" className="button button--quiet" onClick={onQuit}>

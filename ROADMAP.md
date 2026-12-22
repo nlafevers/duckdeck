@@ -412,7 +412,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - With few photos, players who remember all of them still look too skilled, by about 2 steps after five years with 120 photos. Rounds prefer photos the player has not seen, so more photos (DD-1.12) are the remedy.
     - Check the zero of the scale when the core pack is complete (DD-1.12).
 
-- [ ] **DD-1.15** Learning mode on the new engine
+- [-] **DD-1.15** Learning mode on the new engine
   - **Detail:** ready
   - **Goal:** Learning mode finds the right difficulty for beginners and experienced players alike, brings back birds before they are forgotten, and pays points by fair odds.
   - **Repos:** duckdeck
@@ -428,9 +428,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A message when the player has outgrown learning mode. It points to the challenges once there is one (DD-1.9)
   - **Constraints:** D-026, D-027, D-032, D-035 to D-041, D-044
   - **Out of scope:** challenges (DD-1.9 and Phase 2); side-by-side comparisons (DD-1.9); sharing answers (DD-1.16)
-  - **Decisions needed:**
-    - What does the home screen show in place of the rating? Recommended: total points, and which birds are sharp or rusty, with no skill number.
-    - What happens to XP earned so far? Recommended: start again at zero, because no version has been released.
+  - **Decisions needed:** none. The home screen shows total points and which birds are sharp or rusty, without a skill number. XP starts again at zero, as points (D-048)
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: screenshots of the starting question, "I don't know", a partly right answer, a corrected spelling, the summary, and the home screen
@@ -441,6 +439,12 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A test shows that points already earned stay the same when a card's difficulty changes
     - A test shows that answers saved in both older formats still count
     - The code for the old ratings is gone
+  - **Plan:**
+    - [ ] **DD-1.15.1** Hunters' names for every species, and judging typed names by the bird the player meant
+    - [ ] **DD-1.15.2** Rounds, questions, points, and the new answer format on the engine, with older answers still counting
+    - [ ] **DD-1.15.3** The screens: starting question, "I don't know", partly right answers, typed names, home, and summary
+    - [ ] **DD-1.15.4** First guesses written in steps, and the old ratings removed
+    - [ ] **DD-1.15.5** Browser tests, decisions, and documentation
   - **Notes:** Have a knowledgeable person review the lists of hunters' names and misspellings, together with the labels (DD-1.12).
 
 - [ ] **DD-1.9** Teaching feedback and the fine details challenge

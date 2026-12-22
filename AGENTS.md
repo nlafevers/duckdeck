@@ -42,6 +42,14 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
 - Never commit directly to `main`. Work on a branch per milestone, named `milestone/dd-<phase>.<milestone>-<slug>` (e.g. `milestone/dd-1.2-flyway-filters`). Use `fix/<slug>` or `docs/<slug>` for work outside a milestone.
 - Every change reaches `main` through a reviewed pull request. Do not merge without the maintainer's approval.
 - Commits and pull requests follow the `conventional-committer` skill: `type(scope): subject`, imperative mood, at most 72 characters, no trailing period.
+- **Commit identity.** Every commit's author and committer is the maintainer: `nlafevers <92284173+nlafevers@users.noreply.github.com>`. Before committing, check `git config user.name` and `git config user.email`. If either is unset or names an AI agent, model, tool, or bot, set this repository's local identity:
+
+  ```bash
+  git config user.name "nlafevers"
+  git config user.email "92284173+nlafevers@users.noreply.github.com"
+  ```
+
+  Verify with `git log -1 --format="%an <%ae> | %cn <%ce>"` after each commit.
 - **No AI attribution.** Commit messages, pull request titles, pull request descriptions, and branch names never mention or link to AI agents, models, coding tools, or agent sessions. No agent `Co-authored-by` trailers, no "Generated with" footers, no session URLs.
 - Never commit secrets, API keys, or credentials.
 - Never commit photos to this repository (see **Content Rules**).

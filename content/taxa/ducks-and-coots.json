@@ -9,6 +9,10 @@
     "bandingCode": "BBWD",
     "inaturalistTaxonId": 6893,
     "lookAlikes": ["fulvous-whistling-duck", "muscovy-duck"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
     "fieldMarks": [
       "Bright pink-orange bill and long pink legs on an adult",
       "Gray face, chestnut breast and back, and black belly",
@@ -26,6 +30,10 @@
     "bandingCode": "FUWD",
     "inaturalistTaxonId": 6899,
     "lookAlikes": ["black-bellied-whistling-duck"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Tawny-buff head and underparts with a dark, barred back",
       "Creamy streaks along the flanks",
@@ -43,6 +51,10 @@
     "bandingCode": "MUDU",
     "inaturalistTaxonId": 7120,
     "lookAlikes": ["black-bellied-whistling-duck"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
     "fieldMarks": [
       "Large, heavy, glossy black duck with a long tail",
       "Big white patches on the wings of an adult, above and below",
@@ -60,6 +72,10 @@
     "bandingCode": "WODU",
     "inaturalistTaxonId": 7107,
     "lookAlikes": ["hooded-merganser"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Drake has a swept-back green crest with bold white face lines and a red eye",
       "Hen is gray-brown with a white teardrop around the eye",
@@ -83,6 +99,10 @@
       "gadwall",
       "northern-shoveler"
     ],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Drake has a green head, white neck ring, chestnut breast, and yellow bill",
       "Hen is mottled brown with an orange bill marked with black",
@@ -100,6 +120,10 @@
     "bandingCode": "ABDU",
     "inaturalistTaxonId": 6924,
     "lookAlikes": ["mallard", "mottled-duck", "mexican-duck"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
     "fieldMarks": [
       "Very dark brown body that contrasts with a paler gray-brown head",
       "Bright white underwings flash against the dark body in flight",
@@ -117,6 +141,10 @@
     "bandingCode": "MODU",
     "inaturalistTaxonId": 6948,
     "lookAlikes": ["mallard", "american-black-duck", "mexican-duck"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
     "fieldMarks": [
       "Darker than a hen Mallard but lighter than an American Black Duck",
       "Plain buff throat and face with little streaking",
@@ -134,6 +162,10 @@
     "bandingCode": "MEDU",
     "inaturalistTaxonId": 827372,
     "lookAlikes": ["mallard", "american-black-duck", "mottled-duck"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
     "fieldMarks": [
       "Both sexes look like a dark hen Mallard; there is no green-headed drake plumage",
       "Dark brown tail, without the whitish sides of a Mallard",
@@ -151,6 +183,10 @@
     "bandingCode": "GADW",
     "inaturalistTaxonId": 558439,
     "lookAlikes": ["mallard", "american-wigeon", "northern-pintail"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "high"
+    },
     "fieldMarks": [
       "White patch on the inner back edge of the wing, often visible at rest",
       "Drake is finely patterned gray with a black rear end",
@@ -168,6 +204,10 @@
     "bandingCode": "AMWI",
     "inaturalistTaxonId": 485176,
     "lookAlikes": ["gadwall", "eurasian-wigeon"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Drake has a white to cream crown and a green stripe behind the eye",
       "Hen has a gray head that contrasts with warm rusty sides",
@@ -185,6 +225,10 @@
     "bandingCode": "EUWI",
     "inaturalistTaxonId": 558441,
     "lookAlikes": ["american-wigeon"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake has a rusty-red head with a cream forehead",
       "Drake's body is clean gray, not pinkish brown like an American Wigeon",
@@ -202,6 +246,10 @@
     "bandingCode": "NOPI",
     "inaturalistTaxonId": 6933,
     "lookAlikes": ["gadwall", "long-tailed-duck"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Long, slim neck and long, pointed tail",
       "Drake has a brown head with a white stripe running up the neck",
@@ -219,6 +267,10 @@
     "bandingCode": "NSHO",
     "inaturalistTaxonId": 558438,
     "lookAlikes": ["mallard", "blue-winged-teal", "cinnamon-teal"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
     "fieldMarks": [
       "Oversized, spoon-shaped bill that is longer than the head",
       "Drake has a green head, white breast, and rusty sides",
@@ -236,6 +288,10 @@
     "bandingCode": "BWTE",
     "inaturalistTaxonId": 558433,
     "lookAlikes": ["northern-shoveler", "cinnamon-teal", "green-winged-teal"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake has a blue-gray head with a white crescent in front of the eye",
       "Large, pale blue shoulder patch in flight",
@@ -253,6 +309,10 @@
     "bandingCode": "CITE",
     "inaturalistTaxonId": 558434,
     "lookAlikes": ["northern-shoveler", "blue-winged-teal", "green-winged-teal"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake is deep cinnamon-red all over with a red eye",
       "Pale blue shoulder patch in flight, like a Blue-winged Teal",
@@ -270,6 +330,10 @@
     "bandingCode": "GWTE",
     "inaturalistTaxonId": 6937,
     "lookAlikes": ["blue-winged-teal", "cinnamon-teal"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Smallest dabbling duck, with a thin, dark bill",
       "Drake has a chestnut head with a green patch through the eye",
@@ -287,6 +351,10 @@
     "bandingCode": "CANV",
     "inaturalistTaxonId": 7057,
     "lookAlikes": ["redhead"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Long, sloping forehead that runs straight into a long black bill",
       "Drake has a chestnut head, black chest, and very white body",
@@ -304,6 +372,10 @@
     "bandingCode": "REDH",
     "inaturalistTaxonId": 7056,
     "lookAlikes": ["canvasback", "ring-necked-duck"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "high"
+    },
     "fieldMarks": [
       "Rounded head with a steep forehead, unlike a Canvasback",
       "Drake has a red head and a medium-gray body",
@@ -321,6 +393,10 @@
     "bandingCode": "RNDU",
     "inaturalistTaxonId": 7044,
     "lookAlikes": ["redhead", "tufted-duck", "greater-scaup", "lesser-scaup"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "high"
+    },
     "fieldMarks": [
       "Peaked crown toward the back of the head",
       "White ring near the tip of the bill",
@@ -338,6 +414,10 @@
     "bandingCode": "TUDU",
     "inaturalistTaxonId": 7046,
     "lookAlikes": ["ring-necked-duck", "greater-scaup", "lesser-scaup"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake has a thin tuft hanging from the back of the head",
       "Drake has a black back and clean white sides with no gray",
@@ -355,6 +435,10 @@
     "bandingCode": "GRSC",
     "inaturalistTaxonId": 7047,
     "lookAlikes": ["ring-necked-duck", "tufted-duck", "lesser-scaup"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
     "fieldMarks": [
       "Smoothly rounded head, highest toward the front",
       "White wing stripe runs well out onto the outer wing",
@@ -372,6 +456,10 @@
     "bandingCode": "LESC",
     "inaturalistTaxonId": 7054,
     "lookAlikes": ["ring-necked-duck", "tufted-duck", "greater-scaup"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
     "fieldMarks": [
       "Head has a small peak or corner toward the back of the crown",
       "White wing stripe is bright on the inner wing and turns gray on the outer wing",
@@ -389,6 +477,10 @@
     "bandingCode": "COEI",
     "inaturalistTaxonId": 7024,
     "lookAlikes": ["king-eider", "spectacled-eider"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "high"
+    },
     "fieldMarks": [
       "Very large, with a long, sloping, wedge-shaped head",
       "Drake has a white back and breast with a black belly and cap",
@@ -406,6 +498,10 @@
     "bandingCode": "KIEI",
     "inaturalistTaxonId": 7030,
     "lookAlikes": ["common-eider", "spectacled-eider"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake has an orange shield above a red bill and a pale blue-gray crown",
       "Drake shows a black back with a white breast",
@@ -423,6 +519,10 @@
     "bandingCode": "SPEI",
     "inaturalistTaxonId": 7029,
     "lookAlikes": ["common-eider", "king-eider", "stellers-eider"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Large, pale \"goggles\" around the eyes, fainter on a hen",
       "Drake has a green and white head, white back, and black breast",
@@ -440,6 +540,10 @@
     "bandingCode": "STEI",
     "inaturalistTaxonId": 7164,
     "lookAlikes": ["spectacled-eider", "harlequin-duck"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "high"
+    },
     "fieldMarks": [
       "Smallest eider, with a square head and a plain, thick gray bill",
       "Drake has a white head, a dark eye spot, and a peach-colored breast with a small black spot on the side",
@@ -457,6 +561,10 @@
     "bandingCode": "HADU",
     "inaturalistTaxonId": 7111,
     "lookAlikes": ["stellers-eider", "surf-scoter", "bufflehead"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Drake is slate blue with rusty sides and crisp white stripes and spots",
       "Hen is dark brown with a round white spot behind the eye",
@@ -474,6 +582,10 @@
     "bandingCode": "SUSC",
     "inaturalistTaxonId": 7036,
     "lookAlikes": ["harlequin-duck", "white-winged-scoter", "black-scoter", "american-coot"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake is black with white patches on the forehead and back of the neck",
       "Drake has a large orange, white, and black bill",
@@ -491,6 +603,10 @@
     "bandingCode": "WWSC",
     "inaturalistTaxonId": 144222,
     "lookAlikes": ["surf-scoter", "black-scoter"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
     "fieldMarks": [
       "White patch on the back edge of the inner wing, often hidden at rest",
       "Drake is black with a small white comma around the eye",
@@ -508,6 +624,10 @@
     "bandingCode": "BLSC",
     "inaturalistTaxonId": 144220,
     "lookAlikes": ["surf-scoter", "white-winged-scoter", "ruddy-duck", "american-coot"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Drake is all black with a bright yellow-orange knob on the bill",
       "Hen has a dark cap and contrasting pale cheeks",
@@ -525,6 +645,10 @@
     "bandingCode": "LTDU",
     "inaturalistTaxonId": 7170,
     "lookAlikes": ["northern-pintail", "bufflehead"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Drake has very long, thin central tail feathers",
       "Mostly white body in winter; mostly dark in summer",
@@ -542,6 +666,10 @@
     "bandingCode": "BUFF",
     "inaturalistTaxonId": 6993,
     "lookAlikes": ["harlequin-duck", "long-tailed-duck", "common-goldeneye", "hooded-merganser"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Tiny, round-headed diving duck",
       "Drake has a large white wedge on the back of a dark, glossy head",
@@ -559,6 +687,10 @@
     "bandingCode": "COGO",
     "inaturalistTaxonId": 6990,
     "lookAlikes": ["bufflehead", "barrows-goldeneye"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake has a round white spot between the eye and the bill",
       "Drake's head shines green and peaks near the middle of the crown",
@@ -576,6 +708,10 @@
     "bandingCode": "BAGO",
     "inaturalistTaxonId": 6994,
     "lookAlikes": ["common-goldeneye"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
     "fieldMarks": [
       "Drake has a tall white crescent between the eye and the bill",
       "Drake shows a row of small white spots along a blacker back and a black spur on the side of the breast",
@@ -593,6 +729,10 @@
     "bandingCode": "HOME",
     "inaturalistTaxonId": 7109,
     "lookAlikes": ["wood-duck", "bufflehead", "red-breasted-merganser"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Fan-shaped crest that opens and closes; white with a black border on a drake",
       "Thin, narrow bill",
@@ -610,6 +750,10 @@
     "bandingCode": "COME",
     "inaturalistTaxonId": 7004,
     "lookAlikes": ["red-breasted-merganser"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "high"
+    },
     "fieldMarks": [
       "Large and long-bodied, with a thick-based red bill",
       "Drake has a smooth green head and a clean white breast and sides",
@@ -627,6 +771,10 @@
     "bandingCode": "RBME",
     "inaturalistTaxonId": 6996,
     "lookAlikes": ["hooded-merganser", "common-merganser"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "high"
+    },
     "fieldMarks": [
       "Shaggy, two-pointed crest in both sexes",
       "Drake has a white neck ring and a streaky, rusty breast",
@@ -644,6 +792,10 @@
     "bandingCode": "RUDU",
     "inaturalistTaxonId": 850859,
     "lookAlikes": ["black-scoter"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "medium"
+    },
     "fieldMarks": [
       "Small and chunky, with a stiff tail often held up",
       "Drake has bright white cheeks all year",
@@ -661,6 +813,10 @@
     "bandingCode": "AMCO",
     "inaturalistTaxonId": 473,
     "lookAlikes": ["surf-scoter", "black-scoter"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
     "fieldMarks": [
       "Dark gray-black with a short, pointed white bill",
       "Not a duck: chicken-like bill and large, lobed toes",

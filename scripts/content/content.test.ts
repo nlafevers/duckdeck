@@ -5,6 +5,7 @@ import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
 import { makeCuratedPhoto } from '../../src/content/fixtures';
+import { easiestRating } from '../../src/content/rating';
 import { buildDeck } from '../../src/game/deck';
 import { listFilterOptions, resolveFilters } from '../../src/game/filters';
 import { createRound } from '../../src/game/round';
@@ -106,6 +107,26 @@ describe('development pack', () => {
 
   it('has at least one card for every photo', () => {
     expect(new Set(cards.map(({ photo }) => photo))).toEqual(new Set(photos.map(({ id }) => id)));
+  });
+
+  it('rates cropped cards of birds that are not close easier than the whole photo', () => {
+    const ratings = new Map(cards.map(({ id, rating }) => [id, rating]));
+    const cropped = cards.filter(
+      ({ crop, photo }) =>
+        crop !== null &&
+        ratings.has(`${photo}-full`) &&
+        photos.find(({ id }) => id === photo)?.tags.distance !== 'close',
+    );
+    expect(cropped.length).toBeGreaterThan(10);
+    for (const { id, photo, rating } of cropped) {
+      expect(rating, id).toBeLessThan(ratings.get(`${photo}-full`) ?? 0);
+    }
+  });
+
+  it('has cards from easy to hard', () => {
+    const ratings = cards.map(({ rating }) => rating);
+    expect(Math.min(...ratings)).toBe(easiestRating);
+    expect(Math.max(...ratings)).toBeGreaterThan(easiestRating + 400);
   });
 
   it('includes a look-alike pair', () => {

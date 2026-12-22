@@ -5,7 +5,7 @@ Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describ
 | Path             | Contents                                                                            |
 | :--------------- | :---------------------------------------------------------------------------------- |
 | `sources.json`   | Publications and pages that other files cite by ID                                  |
-| `taxa/`          | Taxa: names, group, codes, look-alikes, and field-mark notes                        |
+| `taxa/`          | Taxa: names, group, codes, look-alikes, confusion baselines, and field-mark notes   |
 | `packs/`         | One file per pack, listing its taxa                                                 |
 | `region-sets/`   | One file per region set: flyways and the states, provinces, and territories in them |
 | `taxon-regions/` | How common each taxon is in each flyway, with sources                               |
@@ -53,6 +53,7 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 - **iNaturalist taxon IDs** come from the active species in the [iNaturalist open data](https://github.com/inaturalist/inaturalist-open-data) taxa file.
 - **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.
 - **Look-alikes** must be listed on both taxa.
+- **Confusion baselines** say how easily a bird is mistaken for another species: `low`, `medium`, or `high`. `breedingMale` is for drakes in breeding plumage, and `other` is for every other bird. Give both the same value when the sexes look alike. They are rough estimates that play corrects (D-030).
 - **Field marks** are short, plain notes in the project's own words. Do not copy them from field guides.
 
 ## Photos
@@ -104,6 +105,14 @@ Tags describe the bird the photo is about, as it appears in the full photo. When
 ### Crops
 
 Each crop becomes one card, so one photo can give an easy card and a hard one. `"crop": null` uses the whole photo. Otherwise `x`, `y`, `width`, and `height` are fractions of the photo's size, measured from its top left corner. Crop out other species where possible.
+
+### Difficulty Ratings
+
+Nobody rates cards by hand (D-006). Building a pack calculates each card's starting rating from the photo's tags, the crop, and the taxon's confusion baseline. The points are in `src/content/rating.ts` (D-030). The easiest cards get 800, and higher is harder.
+
+To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the points to fix a single card.
+
+When the content of a pack on the site changes, raise `sitePackVersion` in `src/packs/site-packs.ts`.
 
 ### Development Pack
 

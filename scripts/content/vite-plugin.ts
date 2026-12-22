@@ -1,13 +1,12 @@
 import type { Plugin } from 'vite';
 import { buildPackManifest, PackBuildError } from '../../src/content/manifest';
+import { sitePackVersion } from '../../src/packs/site-packs';
 import { loadContent } from './load';
-
-const version = '0.1.0';
 
 async function buildPackFile(packId: string): Promise<string> {
   const { library, problems } = await loadContent();
   if (problems.length > 0) throw new PackBuildError(problems);
-  return JSON.stringify(buildPackManifest(library, packId, version));
+  return JSON.stringify(buildPackManifest(library, packId, sitePackVersion));
 }
 
 /**

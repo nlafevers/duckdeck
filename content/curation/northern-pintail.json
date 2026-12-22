@@ -129,7 +129,7 @@
         "plumage": "breeding",
         "pose": "flying",
         "view": "side",
-        "light": "backlit",
+        "light": "flat",
         "distance": "medium",
         "visibleFieldMarks": ["slim neck", "pointed tail", "gray bill"]
       },
@@ -164,7 +164,7 @@
         "plumage": "breeding",
         "pose": "swimming",
         "view": "side",
-        "light": "low",
+        "light": "flat",
         "distance": "medium",
         "visibleFieldMarks": ["brown head", "white neck stripe", "long pointed tail"]
       },

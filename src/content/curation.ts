@@ -1,4 +1,5 @@
-import type { Card, CuratedPhoto, Curation, Photo } from './schema';
+import { rateCard } from './rating';
+import type { Card, CuratedPhoto, Curation, Photo, Taxon } from './schema';
 
 export function toPhotos({ taxon, photos }: Curation): Photo[] {
   return photos.map((curated) => {
@@ -8,14 +9,18 @@ export function toPhotos({ taxon, photos }: Curation): Photo[] {
   });
 }
 
-/** Makes one card per crop. Cards are unrated until ratings exist (D-006). */
-export function toCards({ photos }: Curation): Card[] {
-  return photos.flatMap((photo) =>
-    photo.crops.map(({ id, crop }) => ({
-      id: `${photo.id}-${id}`,
-      photo: photo.id,
-      crop,
-      rating: null,
-    })),
-  );
+/** Makes one rated card per crop. Photos of an unknown taxon make no cards. */
+export function toCards(curations: readonly Curation[], taxa: readonly Taxon[]): Card[] {
+  return curations.flatMap((curation) => {
+    const taxon = taxa.find(({ id }) => id === curation.taxon);
+    if (!taxon) return [];
+    return curation.photos.flatMap((photo) =>
+      photo.crops.map(({ id, crop }) => ({
+        id: `${photo.id}-${id}`,
+        photo: photo.id,
+        crop,
+        rating: rateCard(photo.tags, crop, taxon),
+      })),
+    );
+  });
 }

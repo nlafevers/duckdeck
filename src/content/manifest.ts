@@ -64,7 +64,7 @@ export function buildPackManifest(
       })),
     taxonRegions,
     photos: curations.flatMap(toPhotos),
-    cards: curations.flatMap(toCards),
+    cards: toCards(curations, library.taxa),
   });
   if (!result.success) {
     throw new PackBuildError(

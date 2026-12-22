@@ -134,7 +134,7 @@
         "plumage": "breeding",
         "pose": "swimming",
         "view": "back",
-        "light": "low",
+        "light": "flat",
         "distance": "far",
         "visibleFieldMarks": ["white crest with a black border", "thin bill", "striped back"]
       },

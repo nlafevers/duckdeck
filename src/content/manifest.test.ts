@@ -99,7 +99,7 @@ describe('findManifestProblems', () => {
 
   it('reports a card whose photo is missing', () => {
     const manifest = build();
-    manifest.cards.push({ id: 'lost', photo: 'inat-99', crop: null, rating: null });
+    manifest.cards.push({ id: 'lost', photo: 'inat-99', crop: null, rating: 1000 });
     expect(findManifestProblems(manifest)).toEqual(['Card lost: photo inat-99 does not exist']);
   });
 });

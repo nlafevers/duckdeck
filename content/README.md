@@ -1,6 +1,6 @@
 # DuckDeck Content
 
-Species, region, and abundance data for DuckDeck. `DESIGN.md` §3 describes the content model, and `src/content/schema.ts` defines the exact fields. Photos are never stored here (D-016).
+Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describes the content model, and `src/content/schema.ts` defines the exact fields. Image files are never stored here (D-016).
 
 | Path             | Contents                                                                            |
 | :--------------- | :---------------------------------------------------------------------------------- |
@@ -16,6 +16,8 @@ After any change, run:
 npm run content:validate   # schemas and references between files; also runs in CI
 npm run content:report     # taxa per pack, group, and flyway
 ```
+
+`content/.cache/` holds downloaded candidates and built packs. Git ignores it.
 
 ## Which Taxa Belong
 
@@ -52,3 +54,57 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 - **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.
 - **Look-alikes** must be listed on both taxa.
 - **Field marks** are short, plain notes in the project's own words. Do not copy them from field guides.
+
+## Photos
+
+The licensing rules are in `AGENTS.md`. The license is checked twice: when candidates are fetched, and again whenever content is validated or a pack is built.
+
+### Adding Photos
+
+1. Find candidates. This reads research-grade iNaturalist observations and keeps only CC0 and CC BY photos:
+
+   ```bash
+   npm run content:candidates -- greater-scaup lesser-scaup --sex female
+   ```
+
+   The results go to `content/.cache/candidates/<taxon ID>.json`. Run the command without arguments to see its options.
+
+2. Look at each photo at full size. Skip photos with watermarks or date stamps, birds in cages, a prominent second species, or a bird too small or blurred to identify.
+3. Add the accepted photos to `content/curation/<taxon ID>.json`. Copy the credit fields from the candidate file without changing them, and add tags and crops.
+4. Run `npm run content:validate`.
+5. Build a pack that contains the taxon and read the report:
+
+   ```bash
+   npm run content:build -- development
+   ```
+
+   The manifest goes to `content/.cache/packs/<pack ID>.json`. Building a pack does not publish it.
+
+A photo ID is the taxon ID, the source, and the source's own photo ID, for example `greater-scaup-inat-117021529`. IDs never change once published.
+
+### Label Status
+
+`verified` means a person who knows waterfowl has confirmed the species, sex, and age. Everything else is `unverified`, including research-grade observations, whose species was agreed on by the iNaturalist community. All photos start as `unverified`.
+
+### Tags
+
+Tags describe the bird the photo is about, as it appears in the full photo. When a tag cannot be judged, use `unknown`.
+
+| Tag                 | Values and meaning                                                                                                                                                                                                                                 |
+| :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in coots and whistling-ducks.                                                                                                         |
+| `age`               | `adult`, `juvenile` (including birds in their first winter), `mixed`, or `unknown`                                                                                                                                                                 |
+| `plumage`           | `breeding` (the usual plumage from late fall to spring, for both sexes), `eclipse` (the dull plumage of males after breeding, including the Ruddy Duck's winter plumage), `juvenile`, `other` (between plumages, or several at once), or `unknown` |
+| `pose`              | `swimming`, `standing` (on land, ice, or a perch), `flying` (including takeoff and landing), or `other`                                                                                                                                            |
+| `view`              | The side of the bird that faces the camera: `side`, `front`, `back`, `above`, or `below`                                                                                                                                                           |
+| `light`             | `good` (colors are clear), `flat` (overcast or dull), `backlit` (light from behind the bird), or `low` (dawn, dusk, or deep shade)                                                                                                                 |
+| `distance`          | `close` (the bird fills about a third of the photo's width or more), `medium`, or `far` (less than about a sixth)                                                                                                                                  |
+| `visibleFieldMarks` | Short notes on the marks that can be seen in this photo                                                                                                                                                                                            |
+
+### Crops
+
+Each crop becomes one card, so one photo can give an easy card and a hard one. `"crop": null` uses the whole photo. Otherwise `x`, `y`, `width`, and `height` are fractions of the photo's size, measured from its top left corner. Crop out other species where possible.
+
+### Development Pack
+
+`packs/development.json` is a small set for building and testing the game. It has about five photos for each of ten taxa from all seven species groups, including the Greater and Lesser Scaup look-alike pair. It points at images on iNaturalist's servers and none of its labels have been verified, so it is not for release.

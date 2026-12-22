@@ -181,3 +181,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** Define content schemas with Zod in `src/content/schema.ts` and derive the types from them. Run content scripts with `tsx`. Both are MIT-licensed.
 - **Alternatives considered:** JSON Schema with Ajv (types would be generated or written twice); hand-written checks; requiring a newer Node.js.
 - **Consequences:** The app can reuse the same schemas to check downloaded packs. Zod adds to the app's download size once the app imports it.
+
+## D-023: Keep photo choices in curation files and build packs from them (2026-12-22)
+
+- **Status:** proposed
+- **Context:** Accepted photos need a reviewable record with credits, tags, and crops. Packs need a complete manifest, which mostly repeats data that is already in the content files.
+- **Decision:** Keep one curation file per taxon in `content/curation/` as the source of truth, with crops listed under each photo. A build command combines it with the other content files into a pack manifest. Built manifests are not committed. Photo IDs combine the taxon, the source, and the source's photo ID, and card IDs add the crop's ID. Photos count as `verified` only after a person who knows waterfowl confirms them, so iNaturalist's research grade alone is `unverified`.
+- **Alternatives considered:** Editing pack manifests by hand (repeats data and drifts); one curation file per pack (a photo shared by two packs would be listed twice); treating research grade as verified.
+- **Consequences:** DD-1.4 needs a build step to give the app its pack. Every development photo needs a label review before it can be used in a release (DD-1.12).

@@ -73,6 +73,8 @@ npm test               # unit tests (Vitest)
 npm run e2e            # browser tests (Playwright) against the production build
 npm run content:validate   # check content files: schemas and references
 npm run content:report     # taxa per pack, group, and flyway
+npm run content:candidates -- <taxon ID>...   # find openly licensed photos on iNaturalist
+npm run content:build -- <pack ID>            # build and validate a pack manifest
 ```
 
 Run `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e` before every commit that changes code or content. CI runs the same checks on every pull request.
@@ -89,6 +91,7 @@ DuckDeck is public, so every piece of content must be legally redistributable an
 - Approved sources: iNaturalist (filtered to CC0 and CC BY), the U.S. Fish and Wildlife Service National Digital Library (check each image), Wikimedia Commons (public domain, CC0, and CC BY only), and U.S. federal government works.
 - Never use Macaulay Library, eBird, Audubon, or other "all rights reserved" sources.
 - Every photo record must include its source URL, author, license, and attribution text. The app's credits screen is generated from these records.
+- Accepted photos are listed in `content/curation/`. The steps for finding, tagging, and accepting photos are in `content/README.md`.
 - Photos are stored outside this repository (object storage) and referenced from versioned content packs.
 
 ### Species and Regulation Data

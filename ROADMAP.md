@@ -348,11 +348,11 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The field journal shows mastered species
     - A test shows that answers saved before this milestone still count
   - **Plan:**
-    - [x] **DD-1.8.1** Level rules, card levels, and unlocking from the answer log (Commit: 8ac29eb)
-    - [x] **DD-1.8.2** Answer formats, question difficulty, and the new log format (Commit: 8ac29eb)
-    - [x] **DD-1.8.3** XP, streaks, and species mastery from the answer log (Commit: 8ac29eb)
+    - [x] **DD-1.8.1** Level rules, card levels, and unlocking from the answer log (Commit: 8ac29eb, 6c7fd0d)
+    - [x] **DD-1.8.2** Answer formats, question difficulty, and the new log format (Commit: 8ac29eb, 6c7fd0d)
+    - [x] **DD-1.8.3** XP, streaks, and species mastery from the answer log (Commit: 8ac29eb, 6c7fd0d)
     - [x] **DD-1.8.4** Typed answers, the timer, the level picker, round length, summary, and field journal in the app (Commit: 8ac29eb)
-    - [x] **DD-1.8.5** Simulations, browser tests, and documentation (Commit: 8ac29eb, 8385b83)
+    - [x] **DD-1.8.5** Simulations, browser tests, and documentation (Commit: 8ac29eb, 8385b83, 132640e)
   - **Notes:**
     - The level rules are in D-034 and the reward rules in D-035 (both proposed).
     - Tasks 1 to 4 share a commit because the question format connects levels, the answer log, and the screens.

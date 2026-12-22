@@ -322,50 +322,53 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Follow-ups:**
     - Players who miss many cards collect more reviews than rounds can clear. A separate review mode (`DESIGN.md` §2.3) would help.
 
-- [x] **DD-1.8** Levels, progression, and rewards (Branch: milestone/dd-1.8-levels-rewards, PR: #10)
+- [x] **DD-1.8** Rating-based rounds and rewards (Branch: milestone/dd-1.8-levels-rewards, PR: #10)
   - **Detail:** ready
-  - **Goal:** Players progress through the five levels in `DESIGN.md` §2.2 and earn XP, streaks, and field-journal badges.
+  - **Goal:** Every round is built around the player's rating (`DESIGN.md` §4), and players earn XP, streaks, and field-journal badges.
   - **Repos:** duckdeck
   - **Depends on:** DD-1.7
   - **Scope:**
-    - Five levels that each add harder photos (worked out from photo tags) and a harder answer type: choice counts, look-alike wrong answers, typing the name with suggestions, and a timer at Level 5
-    - Rounds that mix the photo levels and answer types so far to suit the player's skill, favoring the higher ones (D-034)
-    - Answer formats count toward question difficulty, in card selection and in ratings
-    - Levels unlock when the player's estimated skill reaches a set mark (D-033). Players can return to earlier levels, and an unlocked level never locks again
-    - The home screen shows the level, the player's skill, and what the next level needs
+    - Question types: the species alone, with the age, with the sex, or everything together, including eclipse plumage
+    - Answer types: choice counts, look-alike wrong answers, typing the name with suggestions, and a timer
+    - A matrix with the points for each question and answer type, and photo ratings that depend on what is asked (D-034)
+    - Rounds whose difficulties follow a normal distribution around the player's rating, average to it, and lean harder or easier with recent scores (D-034)
+    - The home screen shows the rating, and the summary shows how the round changed it
     - A round length setting of 5, 10, or 20 cards, with 10 as the default (D-032)
     - XP, which counts cards answered, not rounds finished; and a streak of practice days that forgives a missed day
     - Species streaks for five or more right answers in a row
     - A field journal of mastered species, with a lasting badge per species group and flyway. Mastery needs right answers on drakes, hens, eclipse drakes, and young birds, on the water and in flight (D-035)
-    - A new version of the answer log format for typed and unanswered questions. Answers in the first version still count
-  - **Constraints:** D-007, D-026, D-027, D-030, D-031, D-032, D-033
+    - A new version of the answer log format for the new questions and for unanswered ones. Answers in the first version still count
+  - **Constraints:** D-007, D-026, D-027, D-030, D-031, D-032
   - **Out of scope:** daily challenge (Phase 3); teaching feedback and look-alike challenge rounds (DD-1.9)
   - **Decisions needed:** none
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
-    - Demo: screenshots of the home screen, a typed card, the summary, and the field journal
+    - Demo: screenshots of the home screen, a typed card, a question about sex, age, and plumage, the summary, and the field journal
   - **Done when:**
-    - A browser test unlocks Level 2 by playing
-    - A browser test answers a type-in card
+    - Tests with simulated players show ratings that settle near their real ones, and rounds that match the rating with easier and harder questions
+    - A browser test raises the rating by playing, and it survives a reload
+    - A browser test answers a type-in card and a question about species, sex, age, and eclipse plumage
     - The field journal shows mastered species
     - A test shows that answers saved before this milestone still count
   - **Plan:**
-    - [x] **DD-1.8.1** Level rules, card levels, and unlocking from the answer log (Commit: 8ac29eb, 6c7fd0d)
-    - [x] **DD-1.8.2** Answer formats, question difficulty, and the new log format (Commit: 8ac29eb, 6c7fd0d)
+    - [x] **DD-1.8.1** Levels and unlocking from the answer log, later replaced by DD-1.8.6 (Commit: 8ac29eb, 6c7fd0d)
+    - [x] **DD-1.8.2** Answer formats, question difficulty, and the new log format (Commit: 8ac29eb, 6c7fd0d, cdd0a69)
     - [x] **DD-1.8.3** XP, streaks, and species mastery from the answer log (Commit: 8ac29eb, 6c7fd0d)
-    - [x] **DD-1.8.4** Typed answers, the timer, the level picker, round length, summary, and field journal in the app (Commit: 8ac29eb)
+    - [x] **DD-1.8.4** Typed answers, the timer, round length, summary, and field journal in the app (Commit: 8ac29eb)
     - [x] **DD-1.8.5** Simulations, browser tests, and documentation (Commit: 8ac29eb, 8385b83, 132640e)
+    - [x] **DD-1.8.6** Question types, difficulty matrices, and rounds around the rating, in place of levels (Commit: cdd0a69, 0d31bc0)
   - **Notes:**
-    - The level rules are in D-034 and the reward rules in D-035 (both proposed).
-    - Tasks 1 to 4 share a commit because the question format connects levels, the answer log, and the screens.
-    - Simulated players of skill 1000 stay at Levels 1 and 2, players of skill 1350 reach Levels 3 and 4, and players of skill 1900 reach Level 5 within 60 rounds.
-    - The first version raised photo and answer difficulty together at each level, and mastery took five answers. Both changed after the maintainer's review.
-    - The development pack has only 14 photos for Level 1, so its photos repeat quickly, and too few of any species to master it. DD-1.12 adds more.
+    - The rules for questions and rounds are in D-034 (proposed), and the reward rules in D-035.
+    - The first two versions had five levels. The maintainer's reviews replaced them with the rating, and made mastery harder.
+    - With the development pack, simulated players with a real rating of 1000 to 1400 end up within about 70 points of it after 40 rounds. Their rounds average within about 15 points of the rating, and they get 76% to 80% right.
+    - The development pack has only 14 easy photos and few hard ones. Rounds are about 100 points too hard for players rated 800, and too easy for players above about 1500. DD-1.12 adds more photos.
+    - Group ratings used to rise along with the overall rating, which kept the overall rating of strong players too low. Their average is now kept at zero.
   - **Follow-ups:**
+    - Have an expert check the sex, age, and plumage tags too, because they are now the right answers to questions (could join the label review in DD-1.12).
     - Mastery needs at least 18 suitable photos per duck species: 3 in each of six categories. DD-1.12 aims for about 15 per species without these categories, so its target needs a decision.
     - Have an expert confirm which ducks lack a distinct eclipse plumage (possibly American Black, Mottled, Mexican, and Muscovy Ducks, and scoters), and drop that category for them.
     - Suggest species by hunters' nicknames too, such as "bluebill" for scaup.
-    - Consider a longer or optional timer at Level 5 for players who type slowly or use assistive technology.
+    - Consider a longer or optional timer for players who type slowly or use assistive technology.
 
 - [ ] **DD-1.9** Teaching feedback and look-alike challenges
   - **Detail:** sketch
@@ -396,12 +399,12 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
 
 - [ ] **DD-1.12** Full Ducks & Coots pack content
   - **Detail:** sketch
-  - **Goal:** The core pack has enough verified, tagged photos to play all five levels.
+  - **Goal:** The core pack has enough verified, tagged photos to build rounds for every rating.
   - **Depends on:** DD-1.3, DD-1.6
   - **Scope:** Candidates from Wikimedia Commons and the USFWS National Digital Library in addition to iNaturalist; a target of about 15 photos per game taxon across poses, sexes, and distances (fewer where photos are scarce); label verification; a coverage report showing gaps.
   - **Out of scope:** other packs (Phase 2)
   - **Decisions needed:** who reviews labels on the hardest cards (e.g. a biologist or experienced guide)?
-  - **Done when:** the coverage report shows every core game taxon with photos at Levels 1–3 and every protected look-alike with at least a few photos; all hard-card labels are `verified`.
+  - **Done when:** the coverage report shows every core game taxon with easy, medium, and hard photos, and every protected look-alike with at least a few photos; all hard-card labels are `verified`.
 
 - [ ] **DD-1.13** Photo hosting and first public release
   - **Detail:** sketch
@@ -418,7 +421,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
 Acceptance criteria for Phase 1:
 
 - The site installs to a phone home screen and plays full rounds offline after downloading packs
-- All five levels are playable with the Ducks & Coots pack
+- Rounds with the Ducks & Coots pack match the rating of beginners and experts alike
 - Every photo is credited, and all checks pass in CI
 
 ---
@@ -433,14 +436,14 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Depends on:** DD-1.13
   - **Scope:** Taxa (including Dusky Canada Goose and the Cackling and Brant forms), photos, and partial credit for a correct parent species.
   - **Decisions needed:** which subspecies and populations to include
-  - **Done when:** the pack plays at Levels 1–3, and a subspecies card gives partial credit for the parent species.
+  - **Done when:** the pack has easy, medium, and hard photos, and a subspecies card gives partial credit for the parent species.
 
 - [ ] **DD-2.2** Swans & Cranes and Marsh Birds packs
   - **Detail:** sketch
   - **Goal:** Players can turn on the two optional packs, each with its protected look-alikes.
   - **Depends on:** DD-2.1
   - **Decisions needed:** add a non-game waterbird pack (loons, grebes, cormorants) as look-alikes?
-  - **Done when:** both packs play at Levels 1–3 and include Trumpeter Swan, Whooping Crane, Black Rail, and Ridgway's Rail.
+  - **Done when:** both packs have easy, medium, and hard photos and include Trumpeter Swan, Whooping Crane, Black Rail, and Ridgway's Rail.
 
 - [ ] **DD-2.3** State regulation data and home state
   - **Detail:** sketch
@@ -499,7 +502,8 @@ Goal: players can contribute new cards safely.
   - **Detail:** sketch
   - **Goal:** Submitted cards are reviewed, then played as provisional until calibrated.
   - **Depends on:** DD-4.1
-  - **Decisions needed:** how much each player's identification counts. XP could set the weight, alone or together with estimated skill and mastered species, which say more about how well a player knows the bird (D-035)
+  - **Scope:** A review mode with packs of photos that need review. Reviewers answer the full question about each photo (species, sex, age, and eclipse plumage; D-034) and can say that a part cannot be told. The app does not show a right answer. The answers are counted like a poll, and photos with a clear result get their label.
+  - **Decisions needed:** what counts as a clear result, and whether an expert confirms it; how much each player's identification counts. XP could set the weight, alone or together with the player's rating and mastered species, which say more about how well a player knows the bird (D-035)
   - **Done when:** a submitted card passes review, appears as provisional, and loses that status after enough answers.
 
 ---

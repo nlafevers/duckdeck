@@ -46,7 +46,7 @@ Also stop if a milestone would require committing image files to the repository.
 
 Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coots pack for their flyways, and play adaptive identification rounds offline.
 
-- [-] **DD-1.1** Project scaffold, CI, and deployment
+- [x] **DD-1.1** Project scaffold, CI, and deployment (Branch: milestone/dd-1.1-scaffold-ci, PR: #2)
   - **Detail:** ready
   - **Goal:** An empty DuckDeck app builds, passes checks in CI, and deploys to GitHub Pages.
   - **Repos:** duckdeck
@@ -77,6 +77,13 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.1.4** CI workflow running every check on pull requests and `main` (Commit: 8469e17)
     - [x] **DD-1.1.5** GitHub Pages deploy workflow for `main` (Commit: 2f319fd)
     - [x] **DD-1.1.6** `README.md`, `AGENTS.md` commands and code style, and this roadmap's commands block (Commit: 88233ff)
+  - **Notes:**
+    - All checks passed locally from a clean install and in CI on PR #2. The deploy criterion can only be checked after merge: confirm the "Deploy to GitHub Pages" workflow succeeds and the placeholder loads at the Pages URL.
+    - TypeScript is pinned to 6.0 because typescript-eslint does not support TypeScript 7 yet (D-019, proposed).
+  - **Follow-ups:**
+    - The deploy workflow does not wait for CI; consider requiring the CI checks to pass (branch protection on `main`) so a failing build is never merged.
+    - Add automated dependency update pull requests (e.g. Dependabot) for npm packages and GitHub Actions.
+    - Move to TypeScript 7 when typescript-eslint supports it (D-019).
 
 - [ ] **DD-1.2** Content schema and core taxa data
   - **Detail:** ready

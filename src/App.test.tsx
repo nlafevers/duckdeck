@@ -4,14 +4,15 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
 import { makePlayableManifest } from './content/fixtures';
 import type { Attempt } from './game/attempt';
-import { recordAttempt } from './storage/attempt-log';
+import { listAttempts, recordAttempt } from './storage/attempt-log';
 
-vi.mock('./storage/attempt-log', () => ({ recordAttempt: vi.fn() }));
+vi.mock('./storage/attempt-log', () => ({ listAttempts: vi.fn(), recordAttempt: vi.fn() }));
 
 const manifest = makePlayableManifest();
 const names = new Map(manifest.taxa.map(({ id, commonName }) => [id, commonName]));
 
 beforeEach(() => {
+  vi.mocked(listAttempts).mockResolvedValue([]);
   vi.mocked(recordAttempt).mockResolvedValue();
   vi.stubGlobal(
     'fetch',
@@ -219,5 +220,58 @@ describe('flyways and packs', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
     expect(screen.getByRole('button', { name: 'Start round' })).toBeDisabled();
     expect(screen.getByText(/too few birds/)).toBeInTheDocument();
+  });
+});
+
+describe('adapting to the player', () => {
+  it('brings a missed card back in the next round', async () => {
+    await startRound();
+    await playRound((card) => card !== 5);
+    const missed = vi.mocked(recordAttempt).mock.calls.find(([attempt]) => !attempt.correct)?.[0];
+
+    await userEvent.click(screen.getByRole('button', { name: 'Play again' }));
+    await playRound(() => true);
+    const second = vi
+      .mocked(recordAttempt)
+      .mock.calls.slice(10)
+      .map(([attempt]) => attempt.card);
+    expect(second).toHaveLength(10);
+    expect(second).toContain(missed?.card);
+  });
+
+  it('starts from the saved answers', async () => {
+    const { cards, photos } = manifest;
+    const [card] = cards;
+    const taxon = photos.find(({ id }) => id === card?.photo)?.taxon;
+    if (!card || !taxon) throw new Error('The fixture has no cards');
+    const missed: Attempt = {
+      formatVersion: 1,
+      id: crypto.randomUUID(),
+      round: crypto.randomUUID(),
+      mode: 'standard',
+      level: 1,
+      pack: 'test-pack',
+      packVersion: '0.1.0',
+      card: card.id,
+      taxon,
+      choices: [taxon, 'coot'],
+      answer: 'coot',
+      correct: false,
+      answeredAt: '2026-01-01T12:00:00.000Z',
+      responseMs: 1000,
+    };
+    vi.mocked(listAttempts).mockResolvedValue([missed]);
+    await startRound();
+    await playRound(() => true);
+    const played = vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt.card);
+    expect(played).toContain(card.id);
+  });
+
+  it('can be played when the saved answers cannot be read', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    vi.mocked(listAttempts).mockRejectedValue(new DOMException('No storage', 'SecurityError'));
+    await startRound();
+    await playRound(() => true);
+    expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
   });
 });

@@ -1,21 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { makeDeck } from '../content/fixtures';
-import type { Random } from './random';
+import { seededRandom } from './random';
 import { createRound, isCorrect, isPlayable } from './round';
 
-/** A small repeatable random number generator (mulberry32), so failures can be reproduced. */
-function seededRandom(seed: number): Random {
-  let state = seed;
-  return () => {
-    state = (state + 0x6d2b79f5) | 0;
-    let t = Math.imul(state ^ (state >>> 15), 1 | state);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 2 ** 32;
-  };
-}
-
 const deck = makeDeck();
-const rounds = Array.from({ length: 300 }, (_, seed) => createRound(deck, seededRandom(seed)));
+const rounds = Array.from({ length: 300 }, (_, seed) =>
+  createRound(deck, { random: seededRandom(seed) }),
+);
 
 describe('createRound', () => {
   it('draws 10 cards from different photos', () => {
@@ -98,7 +89,10 @@ describe('createRound', () => {
         : entry,
     );
     const questions = Array.from({ length: 50 }, (_, seed) =>
-      createRound({ ...deck, taxa, distantLookAlikes: [canvasback] }, seededRandom(seed)),
+      createRound(
+        { ...deck, taxa, distantLookAlikes: [canvasback] },
+        { random: seededRandom(seed) },
+      ),
     ).flat();
 
     for (const { taxon, choices } of questions) {

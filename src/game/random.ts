@@ -20,3 +20,14 @@ export function pickWeighted<T extends { weight: number }>(
   let position = random() * total;
   return items.find(({ weight }) => (position -= weight) < 0) ?? items.at(-1);
 }
+
+/** A small repeatable random number generator (mulberry32), so failures can be reproduced. */
+export function seededRandom(seed: number): Random {
+  let state = seed;
+  return () => {
+    state = (state + 0x6d2b79f5) | 0;
+    let t = Math.imul(state ^ (state >>> 15), 1 | state);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 2 ** 32;
+  };
+}

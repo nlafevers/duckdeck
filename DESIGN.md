@@ -26,7 +26,7 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 
 ### 2.1 Core loop
 
-A **round** is 10–15 cards. Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, XP earned, streak, and species to review.
+A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, XP earned, streak, and species to review.
 
 ### 2.2 Levels
 
@@ -131,11 +131,11 @@ Ratings use an Elo-style update. The expected chance that a player answers corre
 
 `P(correct) = 1 / (1 + 10^((question difficulty − player rating) / 400))`
 
-After each answer, the player's rating and the card's rating both move toward the observed result, with a step size that shrinks as each accumulates answers. In Phase 1 this happens on each device; in Phase 3 card ratings are recalculated from all players' results.
+After each answer, the player's rating and the card's rating both move toward the observed result, with a step size that shrinks as each accumulates answers (D-031). In Phase 1 this happens on each device; in Phase 3 card ratings are recalculated from all players' results.
 
 ### 4.3 Card selection
 
-Each round mixes:
+Each round mixes (D-031):
 
 - Cards whose predicted chance of a correct answer is about 75–85% for this player
 - Spaced-repetition reviews of cards the player missed

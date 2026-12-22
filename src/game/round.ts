@@ -1,13 +1,12 @@
 import type { Card, Photo, Taxon } from '../content/schema';
-import type { Deck, DeckPhoto } from './deck';
-import { pickWeighted, shuffle, type Random } from './random';
+import type { Deck } from './deck';
+import { noProgress, type Progress } from './progress';
+import { shuffle, type Random } from './random';
+import { selectCards } from './selection';
 
 /** Level 1 rules (DESIGN.md §2.2). */
 export const roundLength = 10;
 export const choiceCount = 4;
-
-/** A species appears no more often than this, unless the deck is too small to fill the round. */
-const maxCardsPerTaxon = 2;
 
 export interface Question {
   card: Card;
@@ -34,41 +33,28 @@ export function isPlayable({ taxa, photos }: Deck): boolean {
   return photos.length >= roundLength && taxa.length >= choiceCount;
 }
 
-/** Draws a round of questions, each with a different photo. */
-export function createRound(deck: Deck, random: Random = Math.random): Question[] {
-  if (!isPlayable(deck)) throw new Error('The deck has too few photos or species for a round');
-  const taxa = new Map(deck.taxa.map(({ taxon }) => [taxon.id, taxon]));
-  return drawPhotos(deck, random).map(({ photo, cards, pack, packVersion }) => {
-    const taxon = taxa.get(photo.taxon);
-    const [card] = shuffle(cards, random);
-    if (!taxon || !card) throw new Error(`Photo ${photo.id} has no taxon or no card`);
-    return { card, photo, pack, packVersion, taxon, choices: drawChoices(taxon, deck, random) };
-  });
+export interface RoundOptions {
+  /** What is known about the player. Left out for a new player. */
+  progress?: Progress;
+  /** The current time, in milliseconds since 1970. */
+  now?: number;
+  random?: Random;
 }
 
-/** Draws a species for each card, common ones more often, and then one of its photos. */
-function drawPhotos({ taxa, photos }: Deck, random: Random): DeckPhoto[] {
-  const species = taxa.map(({ taxon, weight }) => ({
-    weight,
-    drawn: 0,
-    photos: shuffle(
-      photos.filter(({ photo }) => photo.taxon === taxon.id),
-      random,
-    ),
+/** Makes a round of questions that suit the player, each with a different photo. */
+export function createRound(
+  deck: Deck,
+  { progress = noProgress, now = Date.now(), random = Math.random }: RoundOptions = {},
+): Question[] {
+  if (!isPlayable(deck)) throw new Error('The deck has too few photos or species for a round');
+  return selectCards(deck, progress, roundLength, now, random).map(({ card, source, entry }) => ({
+    card,
+    photo: source.photo,
+    pack: source.pack,
+    packVersion: source.packVersion,
+    taxon: entry.taxon,
+    choices: drawChoices(entry.taxon, deck, random),
   }));
-
-  const round: DeckPhoto[] = [];
-  while (round.length < roundLength) {
-    const left = species.filter((entry) => entry.photos.length > 0);
-    const preferred = left.filter(({ drawn }) => drawn < maxCardsPerTaxon);
-    const next = pickWeighted(preferred.length > 0 ? preferred : left, random);
-    const photo = next?.photos.pop();
-    if (!next || !photo) throw new Error('The deck ran out of photos');
-    next.drawn += 1;
-    round.push(photo);
-  }
-  // Common species tend to be drawn first, so mix the order.
-  return shuffle(round, random);
 }
 
 /**

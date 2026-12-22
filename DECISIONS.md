@@ -200,7 +200,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-025: Build pack manifests with the site, and download them when the app starts (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-023 keeps built manifests out of the repository, so the app needs another way to get its pack.
 - **Decision:** A Vite plugin builds the manifests from the content files and serves them at `packs/<pack ID>.json`, in development and in the production build. The app downloads the manifest and validates it with the same schemas as the build. A content problem stops the build.
 - **Alternatives considered:** Bundling the manifest into the app's code (every player would download every pack); a separate script to run before each build (easy to forget).
@@ -208,7 +208,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-026: Log every answer in a versioned format in IndexedDB (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** `DESIGN.md` §5.1 records every answer on the device in the format that the Phase 3 server will accept, but does not define that format.
 - **Decision:** Each record has a format version, a random ID, a random round ID, the mode and level, the pack and its version, the card, the right answer, the choices in the order shown, the player's answer, whether it was correct, the time, and the response time measured from when the photo appears. The schema is in `src/game/attempt.ts`. It holds nothing that identifies the player. Records are stored in IndexedDB through the `idb` library (ISC license). Skipped photos are not logged.
 - **Alternatives considered:** `localStorage` (small and slow for a growing log); IndexedDB without a library (more code, and easy to get wrong).

@@ -63,8 +63,8 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - After merge, the deploy workflow succeeds and the placeholder site loads at the Pages URL
     - `AGENTS.md` and this roadmap list the real commands
   - **Plan:**
-    - [ ] **DD-1.1.1** Vite + React + TypeScript app with the placeholder home screen, served under `/duckdeck/`
-    - [ ] **DD-1.1.2** Lint, format check, and type check scripts (ESLint, Prettier, `tsc`)
+    - [x] **DD-1.1.1** Vite + React + TypeScript app with the placeholder home screen, served under `/duckdeck/` (Commit: b6a5b42)
+    - [x] **DD-1.1.2** Lint, format check, and type check scripts (ESLint, Prettier, `tsc`) (Commit: 26ed405)
     - [ ] **DD-1.1.3** Unit tests (Vitest + Testing Library) and browser tests (Playwright) for the home screen
     - [ ] **DD-1.1.4** CI workflow running every check on pull requests and `main`
     - [ ] **DD-1.1.5** GitHub Pages deploy workflow for `main`

@@ -488,3 +488,14 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - The time limit of DD-1.8 is gone from learning mode. The answer format has room for one, because any mode can be timed later (D-041).
 - **Alternatives considered:** Ending the question at "I don't know" (the player may well see that it is a hen); whole points (an easy card is worth 1.1, and "I don't know" 0.3).
 - **Consequences:** Earlier formats did not save how choices were drawn, so the app works it out from the choices themselves.
+
+## D-053: Name the modes, and send birds missed in challenges to review (2026-12-22)
+
+- **Status:** accepted
+- **Context:** D-041 left the names of the challenges open, and DD-1.9 had to settle how the first challenge pays and what happens to the birds that a player misses in it.
+- **Decision:**
+  - The modes are called **Learning Mode**, **ID Challenge Mode**, **Hunt Challenge Mode**, and **Survey Challenge Mode**. ID Challenge Mode is what D-041 calls fine details.
+  - ID Challenge Mode pays points by fair odds, with the formula of D-040.
+  - A bird that the player misses in any challenge comes up for review in Learning Mode, without asking. The miss itself does not change the player's skill (D-041). Only the answer in Learning Mode does.
+- **Alternatives considered:** Offering the review at the end of a challenge instead of adding it.
+- **Consequences:** Players who have outgrown Learning Mode get birds to review there after a hard challenge.

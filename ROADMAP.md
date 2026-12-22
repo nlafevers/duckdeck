@@ -454,15 +454,36 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Have a knowledgeable person review the hunters' names in `content/taxa/`, together with the labels (DD-1.12).
     - Point players who have outgrown learning mode to the challenges (DD-1.9).
 
-- [ ] **DD-1.9** Teaching feedback and the fine details challenge
-  - **Detail:** sketch
-  - **Goal:** Every miss teaches the difference, and players who outgrow learning mode can take on the hardest identifications.
+- [-] **DD-1.9** Teaching feedback and ID Challenge Mode
+  - **Detail:** ready
+  - **Goal:** Every miss teaches the difference, and players who outgrow Learning Mode can take on the hardest identifications.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.15
-  - **Scope:** Side-by-side comparison of the chosen and correct taxa with field-mark notes; the fine details challenge (D-041), with the player choosing the birds (such as one look-alike group or rare birds), how much to name, and a timer or flush; its own points.
-  - **Constraints:** D-041. Challenges do not change skill or photo difficulty.
+  - **Scope:**
+    - After a miss, the chosen and the right bird side by side, each with a photo and its field marks. When no other bird was chosen, the field marks of the right one
+    - ID Challenge Mode (D-041, D-053), with choices for the birds (all, rare birds, or one look-alike group), how much to name, how to answer, and time: no limit, a timer, or a flush
+    - Points by fair odds, with a total of their own
+    - Birds missed in the challenge come up for review in Learning Mode
+    - The home screen offers both modes, and players who have outgrown Learning Mode are pointed to the challenge
+    - A version of the answer format that holds the mode, the limits, and the photo shown for comparison
+  - **Constraints:** D-026, D-027, D-037, D-040, D-041, D-053. Challenges do not change skill or photo difficulty.
   - **Out of scope:** hunting and survey challenges (Phase 2); confusion-data-driven answer choices (Phase 3)
-  - **Decisions needed:** how the challenge awards points (recommended: fair odds, as in D-040); the names of the challenges; whether missed birds are offered for review in learning mode (recommended: yes, as an offer)
-  - **Done when:** a browser test answers wrongly and sees both taxa compared; a Scaup challenge round draws only scaup and their look-alikes; a test shows that a challenge leaves the player's skill unchanged.
+  - **Decisions needed:** none (D-053)
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+  - **Done when:**
+    - A browser test answers wrongly and sees both taxa compared
+    - A Scaup challenge round draws only scaup and their look-alikes
+    - A test shows that a challenge leaves the player's skill unchanged
+    - A test shows that a bird missed in the challenge comes up in the next round of Learning Mode
+    - A browser test plays a challenge with a flush and finds its points in a total of their own
+  - **Plan:**
+    - [ ] **DD-1.9.1** The engine: birds missed in a challenge are due for review, compared photos count as seen, and timers and flushes have a difficulty
+    - [ ] **DD-1.9.2** Look-alike groups as content, and rounds for the challenge
+    - [ ] **DD-1.9.3** The new answer format, and points, streaks, and records per mode
+    - [ ] **DD-1.9.4** The comparison after a miss
+    - [ ] **DD-1.9.5** The screens: choosing a mode, setting up a challenge, timer and flush, and the summary
+    - [ ] **DD-1.9.6** Browser tests, decisions, and documentation
 
 - [ ] **DD-1.10** Install and offline play
   - **Detail:** sketch

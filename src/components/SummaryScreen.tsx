@@ -2,7 +2,6 @@ import { useEffect, useRef } from 'react';
 import type { Taxon } from '../content/schema';
 import { groupNames } from '../game/group-names';
 import type { Badge } from '../game/journal';
-import type { LevelRules } from '../game/level';
 import { isCorrect, type AnsweredQuestion } from '../game/question';
 
 /** What a round changed for the player. */
@@ -10,8 +9,9 @@ export interface RoundRewards {
   xp: number;
   /** Days of practice in a row. */
   streak: number;
-  /** The level that the round unlocked, if any. */
-  unlocked: LevelRules | null;
+  /** The player's rating after the round, and how much the round changed it. */
+  rating: number;
+  ratingChange: number;
   /** Species that the round's answers mastered. */
   mastered: Taxon[];
   badges: Badge[];
@@ -35,7 +35,10 @@ export function SummaryScreen({
   onPlayAgain,
   onHome,
 }: SummaryScreenProps) {
-  const { xp, streak, unlocked, mastered, badges, speciesStreaks } = rewards;
+  const { xp, streak, rating, ratingChange, mastered, badges, speciesStreaks } = rewards;
+  const averageDifficulty = Math.round(
+    answers.reduce((sum, { question }) => sum + question.difficulty, 0) / answers.length,
+  );
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
@@ -56,14 +59,15 @@ export function SummaryScreen({
       ) : (
         <p>You skipped every photo this time.</p>
       )}
+      {answers.length > 0 && (
+        <p>
+          Your rating: <strong>{rating}</strong> ({ratingChange < 0 ? '−' : '+'}
+          {Math.abs(ratingChange)}). These cards averaged {averageDifficulty}.
+        </p>
+      )}
       {xp > 0 && (
         <p>
           +{xp} XP · {streak}-day streak
-        </p>
-      )}
-      {unlocked && (
-        <p className="summary__award">
-          Level {unlocked.level} unlocked: <strong>{unlocked.name}</strong>
         </p>
       )}
       {mastered.length > 0 && (

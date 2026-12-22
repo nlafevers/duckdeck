@@ -1,5 +1,6 @@
 import type { PackManifest, PhotoTags, Region, SpeciesGroup, Taxon } from '../content/schema';
-import type { Attempt } from './attempt';
+import { readTraits, sexesLookAlike } from '../content/traits';
+import { namedSpecies, type Attempt } from './attempt';
 
 /* The field journal: what the player has mastered (DESIGN.md §2.4, D-035). */
 
@@ -30,33 +31,25 @@ export const categoryNames: Record<Category, string> = {
   'adult-flight': 'Adults in flight',
 };
 
-/** Groups whose drakes and hens look alike, and that have no eclipse plumage. */
-const alikeGroups: readonly SpeciesGroup[] = [
-  'whistling-duck',
-  'goose',
-  'swan',
-  'crane',
-  'rail',
-  'shorebird',
-];
-
 /** The kinds of photos that the player has to know to master a species. */
-export function categoriesOf({ group }: Pick<Taxon, 'group'>): Category[] {
-  return alikeGroups.includes(group)
+export function categoriesOf(taxon: Pick<Taxon, 'group'>): Category[] {
+  return sexesLookAlike(taxon)
     ? ['adult-water', 'adult-flight', 'young']
     : ['drake-water', 'drake-flight', 'hen-water', 'hen-flight', 'eclipse', 'young'];
 }
 
 /** The category that a photo counts toward, or null when its tags do not settle it. */
 export function categorize(tags: PhotoTags, taxon: Pick<Taxon, 'group'>): Category | null {
-  const { sex, age, plumage, pose } = tags;
-  if (age === 'juvenile' || plumage === 'juvenile') return 'young';
+  const { sex, age, eclipse } = readTraits(tags, taxon);
+  if (age === 'young') return 'young';
   if (age !== 'adult') return null;
+  const { pose } = tags;
   const place = pose === 'swimming' ? 'water' : pose === 'flying' ? 'flight' : null;
-  if (alikeGroups.includes(taxon.group)) return place && `adult-${place}`;
-  if (sex === 'male' && plumage === 'eclipse') return 'eclipse';
-  if (sex === 'male' && plumage === 'breeding') return place && `drake-${place}`;
-  return sex === 'female' ? place && `hen-${place}` : null;
+  if (sexesLookAlike(taxon)) return place && `adult-${place}`;
+  if (sex === 'drake' && eclipse === 'yes') return 'eclipse';
+  // A drake in neither plumage, such as one still molting, counts toward no category.
+  if (sex === 'drake' && eclipse === undefined) return null;
+  return sex === undefined ? null : place && `${sex}-${place}`;
 }
 
 export interface SpeciesRecord {
@@ -86,8 +79,9 @@ export function recordSpecies(
   for (const attempt of attempts) {
     const record: OpenRecord = records.get(attempt.taxon) ?? { streak: 0, known: new Map() };
     records.set(attempt.taxon, record);
-    record.streak = attempt.correct ? record.streak + 1 : 0;
-    if (!attempt.correct) continue;
+    const isRight = namedSpecies(attempt);
+    record.streak = isRight ? record.streak + 1 : 0;
+    if (!isRight) continue;
 
     const taxon = taxa.get(attempt.taxon);
     const photo = photos.get(cards.get(attempt.card)?.photo ?? '');

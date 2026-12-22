@@ -1,6 +1,4 @@
-import type { Level } from '../game/level';
 import type { Stats } from '../game/stats';
-import { LevelPicker } from './LevelPicker';
 
 interface HomeScreenProps {
   status: 'loading' | 'ready' | 'failed';
@@ -9,11 +7,9 @@ interface HomeScreenProps {
   /** Whether the selection has enough birds for a round. */
   playable: boolean;
   hasUnverified: boolean;
-  level: Level;
   stats: Stats;
   /** Days of practice in a row. */
   streak: number;
-  onLevelChange: (level: Level) => void;
   onStart: () => void;
   onJournal: () => void;
   onSettings: () => void;
@@ -25,10 +21,8 @@ export function HomeScreen({
   selection,
   playable,
   hasUnverified,
-  level,
   stats,
   streak,
-  onLevelChange,
   onStart,
   onJournal,
   onSettings,
@@ -42,12 +36,9 @@ export function HomeScreen({
         Practice waterfowl identification with real photos, from close-up drakes to distant flocks.
       </p>
       {status === 'ready' && (
-        <LevelPicker
-          level={level}
-          standing={progress.standing}
-          skill={progress.player.overall.rating}
-          onChange={onLevelChange}
-        />
+        <p className="home__rating">
+          Your rating <strong>{Math.round(progress.player.overall.rating)}</strong>
+        </p>
       )}
       {status === 'failed' ? (
         <div role="alert">

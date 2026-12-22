@@ -14,7 +14,6 @@ import {
   type Filters,
 } from './game/filters';
 import { listBadges, listJournal, streakStart } from './game/journal';
-import { rulesOf, type Level } from './game/level';
 import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
@@ -51,13 +50,14 @@ function describeRewards(
   streak: number,
   manifests: readonly PackManifest[],
 ): RoundRewards {
-  const unlocked = after.progress.standing.unlocked;
+  const rating = Math.round(after.progress.player.overall.rating);
   const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
   const answered = new Map(answers.map(({ question: { taxon } }) => [taxon.id, taxon]));
   return {
     xp: after.xp - before.xp,
     streak,
-    unlocked: unlocked > before.progress.standing.unlocked ? rulesOf(unlocked) : null,
+    rating,
+    ratingChange: rating - Math.round(before.progress.player.overall.rating),
     mastered: after.awards.mastered
       .filter((id) => !before.awards.mastered.includes(id))
       .flatMap((id) => taxa.get(id) ?? []),
@@ -94,13 +94,10 @@ export function App() {
   }, [awards]);
 
   const { roundLength } = preferences;
-  const { unlocked } = stats.progress.standing;
-  const level = Math.min(preferences.level ?? unlocked, unlocked) as Level;
   const playable = isPlayable(deck, roundLength);
   const streak = practiceStreak(attempts ?? noAttempts, new Date());
 
-  function changePreferences(changed: Partial<Preferences>) {
-    const updated = { ...preferences, ...changed };
+  function changePreferences(updated: Preferences) {
     setPreferences(updated);
     setSettingsUnsaved(!savePreferences(updated));
   }
@@ -115,7 +112,7 @@ export function App() {
     setScreen({
       name: 'round',
       id: crypto.randomUUID(),
-      questions: createRound(deck, { length: roundLength, level, progress: stats.progress }),
+      questions: createRound(deck, { length: roundLength, progress: stats.progress }),
       before: stats,
     });
   }
@@ -128,13 +125,8 @@ export function App() {
           selection={describeSelection(options, filters)}
           playable={playable}
           hasUnverified={deck.photos.some(({ photo }) => photo.labelStatus === 'unverified')}
-          level={level}
           stats={stats}
           streak={streak}
-          onLevelChange={(chosen) => {
-            // Choosing the highest level also means moving on when the next one unlocks.
-            changePreferences({ level: chosen === unlocked ? null : chosen });
-          }}
           onStart={startRound}
           onJournal={() => {
             setScreen({ name: 'journal' });

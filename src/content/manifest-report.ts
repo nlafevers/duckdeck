@@ -57,8 +57,9 @@ export function formatManifestReport({ pack, version, taxa, photos, cards }: Pac
     .map((license): Row => [license, count(photos, (photo) => photo.license === license)])
     .filter(([, total]) => total !== 0);
 
-  const byRating = [...cards].sort((a, b) => a.rating - b.rating);
-  const toRows = (listed: readonly Card[]) => listed.map(({ id, rating }): Row => [id, rating]);
+  const byRating = [...cards].sort((a, b) => a.ratings.species - b.ratings.species);
+  const toRows = (listed: readonly Card[]) =>
+    listed.map(({ id, ratings }): Row => [id, ratings.species]);
 
   const credits = taxa.flatMap((taxon) => {
     const photo = photos.find((item) => item.taxon === taxon.id);
@@ -71,8 +72,8 @@ export function formatManifestReport({ pack, version, taxa, photos, cards }: Pac
     formatTable(['Taxon', 'Photos', 'Cards', 'Male', 'Female', 'Flying', 'Verified'], perTaxon),
     '## Photos per tag',
     formatTable(['Tag', 'Value', 'Photos'], perTag),
-    '## Cards per rating',
-    formatTable(['Rating', 'Cards'], countRatings(cards.map(({ rating }) => rating))),
+    '## Cards per species rating',
+    formatTable(['Rating', 'Cards'], countRatings(cards.map(({ ratings }) => ratings.species))),
     '## Easiest cards',
     formatTable(['Card', 'Rating'], toRows(byRating.slice(0, extremeCards))),
     '## Hardest cards',

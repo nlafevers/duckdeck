@@ -161,7 +161,7 @@ export function makePlayableManifest(): PackManifest {
     makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
   );
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     version: '0.1.0',
     pack: {
       id: 'test-pack',
@@ -184,18 +184,21 @@ export function makePlayableManifest(): PackManifest {
 
 type LatestAttempt = Extract<Attempt, { formatVersion: 2 }>;
 
-/** A saved answer: by default, a right one at Level 1. */
+/** A saved answer: by default, a right one to an easy question about the species. */
 export function makeAttempt(overrides: Partial<LatestAttempt> = {}): LatestAttempt {
   return {
     formatVersion: 2,
     id: crypto.randomUUID(),
     round: crypto.randomUUID(),
     mode: 'standard',
-    level: 1,
     pack: 'test-pack',
     packVersion: '0.1.0',
     card: 'card',
     taxon: 'mallard',
+    type: 'species',
+    difficulty: 800,
+    traits: {},
+    answerTraits: {},
     format: 'choice',
     choices: ['mallard', 'coot'],
     timeLimitMs: null,

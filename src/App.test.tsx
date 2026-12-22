@@ -51,9 +51,24 @@ function choices() {
 async function answer(correctly: boolean): Promise<string> {
   const right = rightAnswer();
   fireEvent.load(photo());
-  const choice = choices().find((button) => (button.textContent === right) === correctly);
-  if (!choice) throw new Error('No such choice');
-  await userEvent.click(choice);
+  const nameBox = screen.queryByRole('textbox', { name: 'Species name' });
+  if (nameBox) {
+    const wrong = [...names.values()].find((name) => name !== right) ?? '';
+    await userEvent.type(nameBox, `${correctly ? right : wrong}{Enter}`);
+  } else {
+    const choice = choices().find((button) => (button.textContent === right) === correctly);
+    if (!choice) throw new Error('No such choice');
+    await userEvent.click(choice);
+  }
+  // Every photo in the fixture shows an adult drake in breeding plumage.
+  for (const [question, trait] of [
+    ['Drake or hen?', 'Drake'],
+    ['Adult or young?', 'Adult'],
+    ['Eclipse plumage?', 'No'],
+  ] as const) {
+    const options = screen.queryByRole('group', { name: question });
+    if (options) await userEvent.click(within(options).getByRole('button', { name: trait }));
+  }
   return right;
 }
 
@@ -93,7 +108,7 @@ describe('playing a round', () => {
   it('says so when the answer is right', async () => {
     await startRound();
     const name = await answer(true);
-    expect(screen.getByRole('status')).toHaveTextContent(`Correct! The answer is ${name}.`);
+    expect(screen.getByRole('status')).toHaveTextContent(`Correct! The answer is ${name}`);
     expect(screen.getByText('Score: 1')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Next card' })).toHaveFocus();
   });
@@ -101,7 +116,7 @@ describe('playing a round', () => {
   it('names the right answer when the answer is wrong', async () => {
     await startRound();
     const name = await answer(false);
-    expect(screen.getByRole('status')).toHaveTextContent(`Not quite. The answer is ${name}.`);
+    expect(screen.getByRole('status')).toHaveTextContent(`Not quite. The answer is ${name}`);
     expect(screen.getByText('Score: 0')).toBeInTheDocument();
     for (const choice of choices()) expect(choice).toBeDisabled();
   });
@@ -276,47 +291,22 @@ describe('adapting to the player', () => {
   });
 });
 
-describe('levels and rewards', () => {
-  /** Answers at Level 1, right about every species in turn. */
-  function rightAnswers(count: number): Attempt[] {
-    return Array.from({ length: count }, (_, index) => {
-      const card = manifest.cards[index % manifest.cards.length];
-      const taxon = manifest.photos.find(({ id }) => id === card?.photo)?.taxon;
-      if (!card || !taxon) throw new Error('The fixture has no cards');
-      const answeredAt = new Date(Date.now() - (count - index) * 1000).toISOString();
-      return makeAttempt({ card: card.id, taxon, answer: taxon, choices: [taxon], answeredAt });
-    });
-  }
-
-  function levelPicker() {
-    return screen.findByRole('combobox', { name: 'Level' });
-  }
-
-  it('starts at Level 1 with the other levels locked', async () => {
+describe('rating and rewards', () => {
+  it('shows the rating, and how a round changed it', async () => {
     render(<App />);
-    expect(await levelPicker()).toHaveValue('1');
-    expect(screen.getByRole('option', { name: '2: Hens & drakes (locked)' })).toBeDisabled();
-    expect(screen.getByText('Your skill is 1000. Level 2 unlocks at 1150.')).toBeInTheDocument();
-    expect(screen.getByRole('progressbar', { name: 'Progress to Level 2' })).toBeInTheDocument();
-  });
-
-  it('unlocks Level 2 at the end of a round, and lets the player go back to Level 1', async () => {
-    vi.mocked(listAttempts).mockResolvedValue(rightAnswers(18));
-    await startRound();
+    expect(await screen.findByText('Your rating')).toHaveTextContent('Your rating 800');
+    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
     await playRound(() => true);
-    expect(screen.getByText(/Level 2 unlocked/)).toHaveTextContent('Hens & drakes');
-    expect(screen.getByText('+100 XP · 1-day streak')).toBeInTheDocument();
+    const [, rating, change] =
+      /Your rating: (\d+) \(\+(\d+)\)\. These cards averaged \d+\./.exec(
+        screen.getByText(/^Your rating/).textContent,
+      ) ?? [];
+    expect(Number(change)).toBeGreaterThan(0);
+    expect(Number(rating)).toBe(800 + Number(change));
+    expect(screen.getByText(/^\+1\d\d XP · 1-day streak$/)).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
-    expect(await levelPicker()).toHaveValue('2');
-    expect(screen.getByText('280 XP · 1-day streak')).toBeInTheDocument();
-    await userEvent.selectOptions(await levelPicker(), '1');
-    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
-    expect(screen.getByText('Level 1')).toBeInTheDocument();
-
-    cleanup();
-    render(<App />);
-    expect(await levelPicker()).toHaveValue('1');
+    expect(screen.getByText('Your rating')).toHaveTextContent(`Your rating ${String(rating)}`);
   });
 
   it('shows species streaks after an answer, in the summary, and in the journal', async () => {

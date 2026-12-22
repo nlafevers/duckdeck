@@ -11,7 +11,7 @@ describe('attempt log', () => {
     const attempts = createRound(makeDeck()).map((question, index) => {
       const answer = question.choices[index % 4] ?? question.taxon;
       return createAttempt(
-        { question, answer },
+        { question, answer, traits: {} },
         { round, responseMs: 1234.56, answeredAt: new Date(2026, 0, 1, 12, index) },
       );
     });
@@ -26,7 +26,8 @@ describe('attempt log', () => {
         round,
         pack: 'test-pack',
         packVersion: '0.1.0',
-        level: 1,
+        type: 'species',
+        difficulty: expect.any(Number) as number,
         responseMs: 1235,
       });
       expect(attempt.correct).toBe(attempt.answer === attempt.taxon);

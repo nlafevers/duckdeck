@@ -8,10 +8,10 @@ function practiceOn(...days: number[]) {
 }
 
 describe('XP', () => {
-  it('rewards right answers more at higher levels, and misses a little', () => {
-    expect(xpFor({ correct: true, level: 1 })).toBe(10);
-    expect(xpFor({ correct: true, level: 5 })).toBe(30);
-    expect(xpFor({ correct: false, level: 5 })).toBe(2);
+  it('rewards right answers more when the question is harder, and misses a little', () => {
+    const rightAt = (difficulty: number) => xpFor(makeAttempt({ difficulty }));
+    expect([700, 800, 1150, 1500, 1900].map(rightAt)).toEqual([10, 10, 20, 30, 30]);
+    expect(xpFor(makeAttempt({ correct: false, difficulty: 1500 }))).toBe(2);
     expect(totalXp([makeAttempt({ correct: true }), makeAttempt({ correct: false })])).toBe(12);
   });
 });

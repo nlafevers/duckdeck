@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { makeAttempt, makePlayableManifest } from '../content/fixtures';
 import { attemptSchema } from './attempt';
-import { startingSkill } from './elo';
+import { startingRating } from './elo';
 import { replayAttempts } from './progress';
 
 const manifest = makePlayableManifest();
@@ -17,26 +17,50 @@ const known = {
 
 describe('replayAttempts', () => {
   it('counts answers that were saved in the first format', () => {
-    const { format, timeLimitMs, ...shared } = makeAttempt(known);
-    expect([format, timeLimitMs]).toEqual(['choice', null]);
-    const first = attemptSchema.parse({ ...shared, formatVersion: 1 });
+    const latest = makeAttempt(known);
+    expect(latest).toMatchObject({ type: 'species', traits: {}, format: 'choice' });
+    const newFields = ['type', 'difficulty', 'traits', 'answerTraits', 'format', 'timeLimitMs'];
+    const shared = Object.entries(latest).filter(([field]) => !newFields.includes(field));
+    const first = attemptSchema.parse({
+      ...Object.fromEntries(shared),
+      formatVersion: 1,
+      level: 1,
+    });
     const progress = replayAttempts([first], [manifest]);
     expect(progress).toEqual(replayAttempts([makeAttempt(known)], [manifest]));
-    expect(progress.player.overall.rating).toBeGreaterThan(startingSkill);
+    expect(progress.player.overall.rating).toBeGreaterThan(startingRating);
   });
 
-  it('raises skill more for typed answers, and most against the clock', () => {
-    const skill = (overrides: Parameters<typeof makeAttempt>[0]) =>
+  it('raises the rating more for harder questions', () => {
+    const rating = (overrides: Parameters<typeof makeAttempt>[0]) =>
       replayAttempts([makeAttempt({ ...known, ...overrides })], [manifest]).player.overall.rating;
     const typed = { format: 'typed' as const, choices: [] };
-    expect(skill(typed)).toBeGreaterThan(skill({}));
-    expect(skill({ ...typed, timeLimitMs: 30_000 })).toBeGreaterThan(skill(typed));
+    expect(rating(typed)).toBeGreaterThan(rating({}));
+    expect(rating({ ...typed, timeLimitMs: 30_000 })).toBeGreaterThan(rating(typed));
+    expect(rating({ type: 'species-sex' })).toBeGreaterThan(rating({}));
+    expect(rating({ type: 'full' })).toBeGreaterThan(rating({ type: 'species-sex' }));
   });
 
-  it('keeps a level unlocked when its cards are no longer in a pack', () => {
-    const gone = makeAttempt({ card: 'gone', level: 3 });
-    const { player, standing } = replayAttempts([gone], [manifest]);
-    expect(standing.unlocked).toBe(3);
-    expect(player.overall.rating).toBe(startingSkill);
+  it('measures form by how recent answers compare with what was expected', () => {
+    const formAfter = (...results: boolean[]) =>
+      replayAttempts(
+        results.map((correct) => makeAttempt({ ...known, correct })),
+        [manifest],
+      ).form;
+    expect(formAfter()).toBe(0);
+    expect(formAfter(true, true, true)).toBeGreaterThan(0);
+    expect(formAfter(true, false, false)).toBeLessThan(0);
+    // One answer does not say much.
+    expect(Math.abs(formAfter(false))).toBeLessThan(0.1);
+    // Old misses no longer count.
+    const misses = Array.from({ length: 10 }, () => false);
+    const recent = Array.from({ length: 30 }, () => true);
+    expect(formAfter(...misses, ...recent)).toBeGreaterThan(0);
+  });
+
+  it('leaves the ratings alone when a card is no longer in a pack', () => {
+    const { player, recentPhotos } = replayAttempts([makeAttempt({ card: 'gone' })], [manifest]);
+    expect(player.overall.rating).toBe(startingRating);
+    expect(recentPhotos.size).toBe(0);
   });
 });

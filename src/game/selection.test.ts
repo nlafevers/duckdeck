@@ -2,17 +2,21 @@ import { describe, expect, it } from 'vitest';
 import { makeDeck } from '../content/fixtures';
 import type { Deck } from './deck';
 import { newPlayer } from './elo';
-import { photoLevel, type Level } from './level';
 import { noProgress, type Progress } from './progress';
+import type { Question } from './question';
 import { seededRandom } from './random';
 import { selectQuestions } from './selection';
 
-/** A deck with easy, medium, and hard photos of each species: rated 800, 1100, and 1400. */
+/** A deck with easy, medium, and hard photos of each species: rated 800, 1100, and 1400,
+ * whatever the question asks. */
 function makeMixedDeck(): Deck {
   const deck = makeDeck();
   const photos = deck.photos.map((source, index) => ({
     ...source,
-    cards: source.cards.map((card) => ({ ...card, rating: 800 + (index % 3) * 300 })),
+    cards: source.cards.map((card) => {
+      const rating = 800 + (index % 3) * 300;
+      return { ...card, ratings: { species: rating, sex: rating, age: rating, eclipse: rating } };
+    }),
   }));
   return { ...deck, photos };
 }
@@ -21,23 +25,97 @@ const deck = makeMixedDeck();
 const now = Date.UTC(2026, 0, 1);
 
 function select(progress: Partial<Progress>, seed: number, count = 10) {
-  const options = { count, level: 1, now, random: seededRandom(seed) } as const;
+  const options = { count, now, random: seededRandom(seed) };
   return selectQuestions(deck, { ...noProgress, ...progress }, options);
 }
 
-function playerOfSkill(rating: number) {
+function playerRated(rating: number) {
   return { ...newPlayer, overall: { rating, answers: 50 } };
+}
+
+function mean(values: readonly number[]): number {
+  return values.reduce((sum, value) => sum + value, 0) / values.length;
 }
 
 const seeds = Array.from({ length: 50 }, (_, seed) => seed);
 
 describe('selectQuestions', () => {
-  it('gives stronger players harder cards', () => {
-    const difficulty = (rating: number) =>
-      seeds
-        .flatMap((seed) => select({ player: playerOfSkill(rating) }, seed))
-        .reduce((sum, { card }) => sum + card.rating, 0);
-    expect(difficulty(1600)).toBeGreaterThan(difficulty(1000) * 1.2);
+  it('builds rounds that are as hard as the rating of the player', () => {
+    for (const rating of [1100, 1300, 1500]) {
+      for (const seed of seeds) {
+        const round = select({ player: playerRated(rating) }, seed);
+        expect(Math.abs(mean(round.map(({ difficulty }) => difficulty)) - rating)).toBeLessThan(30);
+      }
+    }
+  });
+
+  it('mixes easier and harder questions in every round', () => {
+    for (const seed of seeds) {
+      const round = select({ player: playerRated(1300) }, seed);
+      const differences = round.map(({ difficulty }) => difficulty - 1300);
+      expect(Math.min(...differences)).toBeLessThan(-40);
+      expect(Math.max(...differences)).toBeGreaterThan(40);
+    }
+  });
+
+  it('leans harder after good rounds, and easier after bad ones', () => {
+    const average = (form: number) =>
+      mean(
+        seeds.flatMap((seed) =>
+          select({ player: playerRated(1300), form }, seed).map(({ difficulty }) => difficulty),
+        ),
+      );
+    expect(average(0.1)).toBeGreaterThan(average(0) + 15);
+    expect(average(-0.1)).toBeLessThan(average(0) - 15);
+  });
+
+  it('asks new players easy questions, about the species only', () => {
+    for (const question of seeds.flatMap((seed) => select({}, seed))) {
+      expect(question).toMatchObject({ type: 'species', format: 'choice' });
+    }
+  });
+
+  it('asks stronger players for more than the species, and to type more often', () => {
+    const share = (rating: number, matches: (question: Question) => boolean) => {
+      const asked = seeds.flatMap((seed) => select({ player: playerRated(rating) }, seed));
+      return asked.filter(matches).length / asked.length;
+    };
+    for (const matches of [
+      ({ type }: Question) => type === 'full',
+      ({ format }: Question) => format === 'typed',
+    ]) {
+      expect(share(1200, matches)).toBeGreaterThan(0);
+      expect(share(1500, matches)).toBeGreaterThan(share(1200, matches) + 0.1);
+      expect(share(1500, matches)).toBeLessThan(0.95);
+    }
+  });
+
+  it('does not ask what the photo does not settle', () => {
+    const photos = deck.photos.map((source) => ({
+      ...source,
+      cards: source.cards.map((card) => ({ ...card, ratings: { ...card.ratings, sex: null } })),
+    }));
+    const progress = { ...noProgress, player: playerRated(1500) };
+    const types = seeds.flatMap((seed) =>
+      selectQuestions({ ...deck, photos }, progress, {
+        count: 10,
+        now,
+        random: seededRandom(seed),
+      }).map(({ type }) => type),
+    );
+    expect(new Set(types)).toEqual(new Set(['species', 'species-age']));
+  });
+
+  it('asks an easy question about a missed card when the player is weak', () => {
+    const [card] = deck.photos.flatMap(({ cards }) =>
+      cards.filter(({ ratings }) => ratings.species === 800),
+    );
+    if (!card) throw new Error('The deck has no easy card');
+    const reviews = new Map([[card.id, { step: 0, due: now }]]);
+    for (const seed of seeds) {
+      const review = select({ reviews }, seed).find((question) => question.card === card);
+      expect(review?.difficulty).toBeLessThanOrEqual(1000);
+    }
   });
 
   it('includes a missed card that is due, even when its photo was just seen', () => {
@@ -83,68 +161,5 @@ describe('selectQuestions', () => {
       const ids = select({ reviews }, seed, 5).map(({ card }) => card.id);
       expect(ids.filter((id) => reviews.has(id)).length).toBeGreaterThanOrEqual(1);
     }
-  });
-
-  it('shows only photos that suit the level when there are enough', () => {
-    // Of each species, one photo suits Level 1, one Level 2, and one Level 4.
-    const tags = [{}, { sex: 'female' }, { distance: 'far' }] as const;
-    const photos = [0, 1].flatMap((copy) =>
-      deck.photos.map((source, index) => ({
-        ...source,
-        photo: {
-          ...source.photo,
-          id: `${source.photo.id}-${String(copy)}`,
-          tags: { ...source.photo.tags, ...tags[index % 3] },
-        },
-      })),
-    );
-    function levelsShown(level: Level, rating: number): Set<Level> {
-      const progress = { ...noProgress, player: playerOfSkill(rating) };
-      const rounds = seeds.map((seed) =>
-        selectQuestions({ ...deck, photos }, progress, {
-          count: 10,
-          level,
-          now,
-          random: seededRandom(seed),
-        }),
-      );
-      return new Set(rounds.flat().map(({ photo }) => photoLevel(photo.tags)));
-    }
-    expect(levelsShown(1, 1000)).toEqual(new Set([1]));
-    expect(levelsShown(2, 1200)).toEqual(new Set([1, 2]));
-    // Earlier levels stay in the mix.
-    expect(levelsShown(4, 1500)).toEqual(new Set([1, 2, 4]));
-  });
-
-  it('borrows photos from the next level when the level has too few', () => {
-    const photos = deck.photos.map((source, index) =>
-      index < 5
-        ? source
-        : {
-            ...source,
-            photo: { ...source.photo, tags: { ...source.photo.tags, sex: 'female' as const } },
-          },
-    );
-    const round = selectQuestions({ ...deck, photos }, noProgress, {
-      count: 10,
-      level: 1,
-      now,
-      random: seededRandom(1),
-    });
-    expect(round).toHaveLength(10);
-    expect(new Set(round.map(({ level }) => level))).toEqual(new Set([1]));
-  });
-
-  it('mixes ways of answering, with harder ones more often for stronger players', () => {
-    function shareTyped(rating: number): number {
-      const progress = { ...noProgress, player: playerOfSkill(rating) };
-      const questions = seeds.flatMap((seed) =>
-        selectQuestions(deck, progress, { count: 10, level: 4, now, random: seededRandom(seed) }),
-      );
-      return questions.filter(({ format }) => format === 'typed').length / questions.length;
-    }
-    expect(shareTyped(1200)).toBeGreaterThan(0);
-    expect(shareTyped(1500)).toBeGreaterThan(shareTyped(1200) + 0.1);
-    expect(shareTyped(1500)).toBeLessThan(0.9);
   });
 });

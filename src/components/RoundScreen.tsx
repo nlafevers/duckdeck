@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import type { Taxon } from '../content/schema';
-import { rulesOf } from '../game/level';
 import { isCorrect, type AnsweredQuestion, type Question } from '../game/question';
 import { QuestionView } from './QuestionView';
 
@@ -34,9 +33,6 @@ export function RoundScreen({ questions, streakOf, onAnswer, onFinish, onQuit }:
         <p>
           Card {index + 1} of {questions.length}
         </p>
-        <p className="round__level" title={rulesOf(question.level).name}>
-          Level {question.level}
-        </p>
         <p>Score: {answers.filter(isCorrect).length}</p>
         <button type="button" className="button button--quiet" onClick={onQuit}>
           End round
@@ -47,8 +43,7 @@ export function RoundScreen({ questions, streakOf, onAnswer, onFinish, onQuit }:
         question={question}
         isLast={isLast}
         streak={streakOf(question.taxon)}
-        onAnswer={(answer, responseMs) => {
-          const answered = { question, answer };
+        onAnswer={(answered, responseMs) => {
           setAnswers([...answers, answered]);
           onAnswer(answered, responseMs);
         }}

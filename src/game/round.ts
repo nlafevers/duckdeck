@@ -1,5 +1,4 @@
 import type { Deck } from './deck';
-import type { Level } from './level';
 import { noProgress, type Progress } from './progress';
 import type { Question } from './question';
 import type { Random } from './random';
@@ -20,7 +19,6 @@ export function isPlayable({ taxa, photos }: Deck, length: number): boolean {
 
 export interface RoundOptions {
   length?: RoundLength;
-  level?: Level;
   /** What is known about the player. Left out for a new player. */
   progress?: Progress;
   /** The current time, in milliseconds since 1970. */
@@ -33,7 +31,6 @@ export function createRound(
   deck: Deck,
   {
     length = defaultRoundLength,
-    level = 1,
     progress = noProgress,
     now = Date.now(),
     random = Math.random,
@@ -42,5 +39,5 @@ export function createRound(
   if (!isPlayable(deck, length)) {
     throw new Error('The deck has too few photos or species for a round');
   }
-  return selectQuestions(deck, progress, { count: length, level, now, random });
+  return selectQuestions(deck, progress, { count: length, now, random });
 }

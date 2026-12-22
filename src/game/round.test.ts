@@ -34,18 +34,20 @@ describe('createRound', () => {
     }
   });
 
-  it('offers 4 different choices at Level 1, including the right answer', () => {
+  it('offers a new player 4 different choices, including the right answer', () => {
     for (const { taxon, choices } of rounds.flat()) {
       expect(new Set(choices.map(({ id }) => id)).size).toBe(4);
       expect(choices).toContain(taxon);
     }
   });
 
-  it('never offers a wrong answer from the same species group at Level 1', () => {
-    for (const { taxon, choices } of rounds.flat()) {
-      const wrong = choices.filter(({ id }) => id !== taxon.id);
-      expect(wrong.map(({ group }) => group)).not.toContain(taxon.group);
-    }
+  it('offers a new player mostly species from other groups', () => {
+    const unlike = rounds
+      .flat()
+      .filter(({ taxon, choices }) =>
+        choices.every(({ id, group }) => id === taxon.id || group !== taxon.group),
+      );
+    expect(unlike.length).toBeGreaterThan(rounds.flat().length / 2);
   });
 
   it('shows a species at most twice in a round when the deck allows it', () => {

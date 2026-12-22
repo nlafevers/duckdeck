@@ -1,14 +1,21 @@
+import { easiestRating } from '../content/rating';
 import type { Attempt } from './attempt';
 
 /* XP and streaks (DESIGN.md §2.4, D-035), worked out from the answer log. */
 
-const rightAnswerXp = 10;
-const extraXpPerLevel = 5;
+const leastXp = 10;
+const mostXp = 30;
+/** Rating points above the easiest question for each extra XP, up to the most. */
+const pointsPerXp = 35;
 /** A miss earns a little, because the player still learns from it. */
 const missXp = 2;
 
-export function xpFor({ correct, level }: Pick<Attempt, 'correct' | 'level'>): number {
-  return correct ? rightAnswerXp + extraXpPerLevel * (level - 1) : missXp;
+/** Harder questions earn more. */
+export function xpFor(attempt: Attempt): number {
+  if (!attempt.correct) return missXp;
+  if (attempt.formatVersion === 1) return leastXp;
+  const extra = Math.floor((attempt.difficulty - easiestRating) / pointsPerXp);
+  return Math.max(leastXp, Math.min(mostXp, leastXp + extra));
 }
 
 export function totalXp(attempts: readonly Attempt[]): number {

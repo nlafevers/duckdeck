@@ -1,6 +1,7 @@
 import type { Card, Photo, Taxon } from '../content/schema';
+import { readTraits, traits, type Traits } from '../content/traits';
 import type { Deck, DeckPhoto } from './deck';
-import type { AnswerType, Level } from './level';
+import { questionTypes, type AnswerRules, type QuestionType } from './difficulty';
 import { shuffle, type Random } from './random';
 
 export interface Question {
@@ -8,51 +9,73 @@ export interface Question {
   photo: Photo;
   pack: string;
   packVersion: string;
-  /** The right answer. */
+  /** What the question asks. */
+  type: QuestionType;
+  /** The right species. */
   taxon: Taxon;
-  /** The level being played. */
-  level: Level;
+  /** The right answers about the traits that the question asks for. */
+  traits: Traits;
   /** Whether the player picks one of the choices or types a name. */
   format: 'choice' | 'typed';
-  /** The right answer and the wrong ones, in the order shown. Empty when the player types. */
+  /** The right species and the wrong ones, in the order shown. Empty when the player types. */
   choices: Taxon[];
   /** Every species that typing can suggest. */
   names: readonly Taxon[];
   timeLimitMs: number | null;
+  /** How hard the question is, on the scale of player ratings. */
+  difficulty: number;
 }
+
+/** Extra time against the clock when a question also asks about traits. */
+const extraTimeMs = 10_000;
 
 export interface AnsweredQuestion {
   question: Question;
-  /** Null when the player did not know, or ran out of time. */
+  /** The species, or null when the player did not know, or ran out of time. */
   answer: Taxon | null;
+  /** The player's answers about traits, as far as the question asked and they answered. */
+  traits: Traits;
 }
 
-export function isCorrect({ question, answer }: AnsweredQuestion): boolean {
+export function knowsSpecies({ question, answer }: Omit<AnsweredQuestion, 'traits'>): boolean {
   return answer?.id === question.taxon.id;
+}
+
+/** Whether every part of the answer is right. */
+export function isCorrect(answered: AnsweredQuestion): boolean {
+  const right = answered.question.traits;
+  return knowsSpecies(answered) && traits.every((trait) => right[trait] === answered.traits[trait]);
 }
 
 /** Asks about one card. */
 export function createQuestion(
   card: Card,
-  source: DeckPhoto,
-  taxon: Taxon,
-  level: Level,
-  answerType: AnswerType,
+  { source, taxon }: { source: DeckPhoto; taxon: Taxon },
+  type: QuestionType,
+  rules: AnswerRules,
+  difficulty: number,
   deck: Deck,
   random: Random,
 ): Question {
-  const { format, timeLimitMs } = answerType;
+  const known = readTraits(source.photo.tags, taxon);
+  const asked = questionTypes[type];
+  const right = traits.filter((trait) => asked.some((subject) => subject === trait));
   return {
     card,
     photo: source.photo,
     pack: source.pack,
     packVersion: source.packVersion,
+    type,
     taxon,
-    level,
-    format,
-    choices: format === 'typed' ? [] : drawChoices(taxon, answerType, deck, random),
+    traits: Object.fromEntries(right.map((trait) => [trait, known[trait]])),
+    format: rules.format,
+    choices: drawChoices(taxon, rules, deck, random),
     names: [...deck.taxa.map((entry) => entry.taxon), ...deck.distantLookAlikes],
-    timeLimitMs,
+    timeLimitMs:
+      rules.timeLimitMs === null || right.length === 0
+        ? rules.timeLimitMs
+        : rules.timeLimitMs + extraTimeMs,
+    difficulty,
   };
 }
 
@@ -61,12 +84,13 @@ export function createQuestion(
  * player's filters leave too few. When the player asks for look-alikes from other flyways, one of
  * them takes the place of a wrong answer if the species has any (D-027).
  */
-function drawChoices(
+export function drawChoices(
   taxon: Taxon,
-  { choiceCount, wrongAnswers }: AnswerType,
+  { type, format, choiceCount }: AnswerRules,
   deck: Deck,
   random: Random,
 ): Taxon[] {
+  if (format === 'typed') return [];
   const distant = deck.distantLookAlikes.filter(({ id }) => taxon.lookAlikes.includes(id));
   const others = deck.taxa.map((entry) => entry.taxon).filter(({ id }) => id !== taxon.id);
 
@@ -74,14 +98,9 @@ function drawChoices(
   function rank(other: Taxon): number {
     const lookAlike = taxon.lookAlikes.includes(other.id);
     const sameGroup = other.group === taxon.group;
-    switch (wrongAnswers) {
-      case 'other-groups':
-        return sameGroup || lookAlike ? 1 : 0;
-      case 'same-group':
-        return sameGroup ? 0 : lookAlike ? 1 : 2;
-      case 'look-alikes':
-        return lookAlike ? 0 : sameGroup ? 1 : 2;
-    }
+    if (type === 'unlike') return sameGroup || lookAlike ? 1 : 0;
+    if (type === 'same-group') return sameGroup ? 0 : lookAlike ? 1 : 2;
+    return lookAlike ? 0 : sameGroup ? 1 : 2;
   }
 
   const wrong = [
@@ -89,33 +108,4 @@ function drawChoices(
     ...shuffle(others, random).sort((a, b) => rank(a) - rank(b)),
   ].slice(0, choiceCount - 1);
   return shuffle([taxon, ...wrong], random);
-}
-
-/* Points that the way of asking adds to a card's rating (DESIGN.md §4, D-034). */
-const similarPoints = 75;
-const manyChoicesPoints = 50;
-const typedPoints = 200;
-const timedPoints = 50;
-
-/** With more choices than this, a lucky guess is unlikely. */
-const fewChoices = 4;
-
-/** How much harder the way of asking makes a card. */
-export function formatDifficulty({
-  taxon,
-  format,
-  choices,
-  timeLimitMs,
-}: Pick<Question, 'taxon' | 'format' | 'timeLimitMs'> & {
-  choices: readonly Pick<Taxon, 'id' | 'group'>[];
-}): number {
-  const similar = choices.some(
-    ({ id, group }) => id !== taxon.id && (group === taxon.group || taxon.lookAlikes.includes(id)),
-  );
-  return (
-    (format === 'typed' ? typedPoints : 0) +
-    (similar ? similarPoints : 0) +
-    (choices.length > fewChoices ? manyChoicesPoints : 0) +
-    (timeLimitMs === null ? 0 : timedPoints)
-  );
 }

@@ -1,11 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { traits } from '../content/traits';
 import { seededRandom } from '../game/random';
+import { day } from './fixtures';
 import type { LearningDeck } from './learning-deck';
 import { planLearningRound, targetChance, type LearningRound } from './learning-round';
 import { practice, recall } from './memory';
 import { createPlayer, type Player } from './player';
-import { day, makeWorld, mean, range } from './simulation';
+import { makeWorld, mean, range } from './simulation';
 
 const { deck } = makeWorld(seededRandom(1));
 const now = 1000 * day;
@@ -37,7 +38,7 @@ describe('planLearningRound', () => {
   });
 
   it('shows a species at most twice, and never twice in a row', () => {
-    for (const seed of range(0, 20)) {
+    for (const seed of range(0, 100)) {
       const ids = plan(makePlayer(2), { seed }).questions.map(({ card }) => card.taxon.id);
       for (const id of ids) expect(ids.filter((other) => other === id).length).toBeLessThan(3);
       expect(ids.some((id, index) => id === ids[index + 1])).toBe(false);

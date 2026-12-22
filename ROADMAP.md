@@ -398,7 +398,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Plan:**
     - [x] **DD-1.14.1** The rule, card difficulty with first guesses from tags, and points (Commit: 0160a73)
     - [x] **DD-1.14.2** Skill and memory, worked out by replaying answers (Commit: 2595f31)
-    - [ ] **DD-1.14.3** Learning rounds: reviews, new birds, practice, and outgrowing the mode
+    - [x] **DD-1.14.3** Learning rounds: reviews, new birds, practice, and outgrowing the mode (Commit: 49abb64)
     - [ ] **DD-1.14.4** Difficulty fitted from many players' answers, and the check for wrong labels
     - [ ] **DD-1.14.5** Simulated players for every situation, and a report of their results
     - [ ] **DD-1.14.6** Decisions and documentation

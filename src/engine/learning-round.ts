@@ -152,6 +152,8 @@ export function planLearningRound(
   const wanted = drawChances(count, random);
   const recent = findRecentPhotos(player);
   const round: PlannedQuestion[] = [];
+  /** How much lower the chances so far should have been, in total. */
+  let excess = 0;
 
   function cardsOf({ taxon }: LearningBird): number {
     return round.filter(({ card }) => card.taxon.id === taxon.id).length;
@@ -164,12 +166,15 @@ export function planLearningRound(
       round.every((question) => question.card.photo !== card.photo),
     );
     const notRecent = unused.filter(({ card }) => !recent.has(card.photo));
+    const aim = wanted[round.length] ?? targetChance;
     const question = pickQuestion(
       notRecent.length > 0 ? notRecent : unused,
-      wanted[round.length] ?? targetChance,
+      // The rest of the round makes up for cards that could not be as hard or easy as they should.
+      aim - excess / (count - round.length),
       player,
       { now, random },
     );
+    excess += shareRight(question.parts) - aim;
     round.push({ ...question, reason });
   }
 
@@ -252,9 +257,15 @@ function pickQuestion(
 function interleave(round: readonly PlannedQuestion[], random: Random): PlannedQuestion[] {
   const left = shuffle(round, random);
   const result: PlannedQuestion[] = [];
+  const idOf = ({ card }: PlannedQuestion) => card.taxon.id;
   while (left.length > 0) {
-    const previous = result.at(-1)?.card.taxon.id;
-    const next = left.findIndex(({ card }) => card.taxon.id !== previous);
+    const previous = result.at(-1);
+    const isOther = (question: PlannedQuestion) => !previous || idOf(question) !== idOf(previous);
+    // A bird with more than half of the cards that are left has to come now.
+    const isMost = (question: PlannedQuestion) =>
+      left.filter((other) => idOf(other) === idOf(question)).length > left.length / 2;
+    const most = left.findIndex((question) => isOther(question) && isMost(question));
+    const next = most >= 0 ? most : left.findIndex(isOther);
     result.push(...left.splice(Math.max(0, next), 1));
   }
   return result;

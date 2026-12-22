@@ -23,7 +23,7 @@ const growth = 2;
 
 /** Before the first practice, a player may know a bird better or worse than their skill says. */
 const firstVariance = 1;
-/** Practice never makes memory more certain than this, because it changes what is remembered. */
+/** Memory never gets more certain than this, because each practice changes it. */
 const leastVariance = 0.25;
 
 /** The lowest value, so that a run of misses does not hide later progress. */
@@ -43,11 +43,15 @@ export function shareLeft({ halfLife, practicedAt }: Memory, now: number): numbe
   return 2 ** (-Math.max(0, now - practicedAt) / day / halfLife);
 }
 
-/** What is left of a memory. Without one, nothing is known yet. */
+/**
+ * What is left of a memory. Without one, nothing is known yet. Some people forget much more slowly
+ * than others, so the part that should have faded by now is uncertain.
+ */
 export function recall(memory: Memory | undefined, now: number): Estimate {
   if (!memory) return { value: 0, variance: firstVariance };
   const { value, variance } = memory.strength;
-  return { value: value * shareLeft(memory, now), variance };
+  const left = value * shareLeft(memory, now);
+  return { value: left, variance: variance + (value - left) ** 2 };
 }
 
 /**
@@ -64,7 +68,8 @@ export function practice(
   const before = Math.min(fullStrength, Math.max(lowestStrength, recalled.value));
   const strength = {
     value: before + practiceShare * (fullStrength - before),
-    variance: Math.max(leastVariance, recalled.variance),
+    // Practice also closes part of the distance between what was assumed and what is true.
+    variance: Math.max(leastVariance, (1 - practiceShare) ** 2 * recalled.variance),
   };
   if (!memory) return { strength, halfLife: firstHalfLife, practicedAt: now };
 

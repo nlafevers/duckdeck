@@ -116,7 +116,7 @@ export function makeWorld(random: Random, options: WorldOptions = {}): World {
   return {
     taxa,
     cards,
-    deck: buildLearningDeck({ taxa, cards }, corrections),
+    deck: buildLearningDeck({ taxa, cards }, { corrections }),
     difficultyOf,
     errorOf,
     mislabeled: new Map(),

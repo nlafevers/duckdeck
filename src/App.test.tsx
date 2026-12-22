@@ -2,8 +2,8 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
-import { makeAttempt, makePlayableManifest } from './content/fixtures';
-import type { Attempt } from './game/attempt';
+import { makeAttempt, makeAttemptV2, makePlayableManifest } from './content/fixtures';
+import { namedSpecies, type Attempt } from './game/attempt';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 
 vi.mock('./storage/attempt-log', () => ({ listAttempts: vi.fn(), recordAttempt: vi.fn() }));
@@ -26,9 +26,17 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-async function startRound() {
+const levels = {
+  beginner: 'I’m new to ducks',
+  average: 'I know the common ones',
+  expert: 'I know them well',
+};
+
+/** Starts a player's first round, which asks what they know. */
+async function startRound(level: keyof typeof levels = 'beginner') {
   render(<App />);
   await userEvent.click(await screen.findByRole('button', { name: 'Start round' }));
+  await userEvent.click(screen.getByRole('button', { name: levels[level] }));
 }
 
 /** jsdom does not load images, so tests say when the photo has arrived. */
@@ -109,7 +117,7 @@ describe('playing a round', () => {
     await startRound();
     const name = await answer(true);
     expect(screen.getByRole('status')).toHaveTextContent(`Correct! The answer is ${name}`);
-    expect(screen.getByText('Score: 1')).toBeInTheDocument();
+    expect(screen.getByText(/^Points: 1/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Next card' })).toHaveFocus();
   });
 
@@ -117,7 +125,7 @@ describe('playing a round', () => {
     await startRound();
     const name = await answer(false);
     expect(screen.getByRole('status')).toHaveTextContent(`Not quite. The answer is ${name}`);
-    expect(screen.getByText('Score: 0')).toBeInTheDocument();
+    expect(screen.getByText('Points: 0')).toBeInTheDocument();
     for (const choice of choices()) expect(choice).toBeDisabled();
   });
 
@@ -169,11 +177,14 @@ describe('playing a round', () => {
     const saved: Attempt[] = vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt);
     expect(saved).toHaveLength(10);
     expect(new Set(saved.map(({ round }) => round)).size).toBe(1);
-    expect(saved.filter(({ correct }) => correct)).toHaveLength(7);
+    expect(saved.filter(namedSpecies)).toHaveLength(7);
+    expect(
+      new Set(saved.map((attempt) => attempt.formatVersion === 3 && attempt.player)).size,
+    ).toBe(1);
 
     await userEvent.click(screen.getByRole('button', { name: 'Play again' }));
     expect(screen.getByText('Card 1 of 10')).toBeInTheDocument();
-    expect(screen.getByText('Score: 0')).toBeInTheDocument();
+    expect(screen.getByText('Points: 0')).toBeInTheDocument();
   });
 
   it('can be played to the end when answers cannot be saved', async () => {
@@ -238,48 +249,49 @@ describe('settings', () => {
   });
 });
 
-describe('adapting to the player', () => {
-  it('brings a missed card back in the next round', async () => {
-    await startRound();
-    await playRound((card) => card !== 5);
-    const missed = vi.mocked(recordAttempt).mock.calls.find(([attempt]) => !attempt.correct)?.[0];
+describe('starting out', () => {
+  it('asks new players once what they know, and remembers it', async () => {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Start round' }));
+    expect(screen.getByRole('heading', { name: 'How well do you know ducks?' })).toHaveFocus();
+    await userEvent.click(screen.getByRole('button', { name: 'Back' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    await userEvent.click(screen.getByRole('button', { name: levels.average }));
+    expect(screen.getByText('Card 1 of 10')).toBeInTheDocument();
 
-    await userEvent.click(screen.getByRole('button', { name: 'Play again' }));
-    await playRound(() => true);
-    const second = vi
-      .mocked(recordAttempt)
-      .mock.calls.slice(10)
-      .map(([attempt]) => attempt.card);
-    expect(second).toHaveLength(10);
-    expect(second).toContain(missed?.card);
+    cleanup();
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
+    expect(screen.getByRole('radio', { name: levels.average })).toBeChecked();
+    await userEvent.click(screen.getByRole('radio', { name: levels.beginner }));
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    expect(screen.getByText('Card 1 of 10')).toBeInTheDocument();
   });
 
-  it('starts from the saved answers', async () => {
+  it('does not ask players who have answered before, and learns from what they saved', async () => {
     const { cards, photos } = manifest;
-    const [card] = cards;
-    const taxon = photos.find(({ id }) => id === card?.photo)?.taxon;
-    if (!card || !taxon) throw new Error('The fixture has no cards');
-    const missed: Attempt = {
-      formatVersion: 1,
-      id: crypto.randomUUID(),
-      round: crypto.randomUUID(),
-      mode: 'standard',
-      level: 1,
-      pack: 'test-pack',
-      packVersion: '0.1.0',
-      card: card.id,
-      taxon,
-      choices: [taxon, 'coot'],
-      answer: 'coot',
-      correct: false,
-      answeredAt: '2026-01-01T12:00:00.000Z',
-      responseMs: 1000,
-    };
-    vi.mocked(listAttempts).mockResolvedValue([missed]);
-    await startRound();
+    const old = cards.map(({ id, photo: photoId }): Attempt => {
+      const taxon = photos.find((entry) => entry.id === photoId)?.taxon ?? '';
+      return makeAttemptV2({ card: id, taxon, answer: taxon, choices: [], format: 'typed' });
+    });
+    vi.mocked(listAttempts).mockResolvedValue(old);
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Start round' }));
+    // The answers show an expert, for whom this pack is too easy.
+    expect(
+      screen.getByRole('heading', { name: 'You have outgrown these birds' }),
+    ).toBeInTheDocument();
+  });
+});
+
+describe('adapting to the player', () => {
+  it('lets players practice birds that they have outgrown', async () => {
+    await startRound('expert');
+    expect(screen.getByRole('heading', { name: 'You have outgrown these birds' })).toHaveFocus();
+    await userEvent.click(screen.getByRole('button', { name: 'Practice anyway' }));
     await playRound(() => true);
-    const played = vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt.card);
-    expect(played).toContain(card.id);
+    expect(screen.getByText(/You have outgrown learning mode/)).toBeInTheDocument();
   });
 
   it('can be played when the saved answers cannot be read', async () => {
@@ -291,32 +303,42 @@ describe('adapting to the player', () => {
   });
 });
 
-describe('rating and rewards', () => {
-  it('shows the rating, and how a round changed it', async () => {
-    render(<App />);
-    expect(await screen.findByText('Your rating')).toHaveTextContent('Your rating 800');
-    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+describe('points and rewards', () => {
+  it('adds up the points of a round, and lists the birds that the player knows', async () => {
+    await startRound();
     await playRound(() => true);
-    const [, rating, change] =
-      /Your rating: (\d+) \(\+(\d+)\)\. These cards averaged \d+\./.exec(
-        screen.getByText(/^Your rating/).textContent,
-      ) ?? [];
-    expect(Number(change)).toBeGreaterThan(0);
-    expect(Number(rating)).toBe(800 + Number(change));
-    expect(screen.getByText(/^\+1\d\d XP · 1-day streak$/)).toBeInTheDocument();
+    const [, points] = /^\+([\d.]+) points$/.exec(screen.getByText(/^\+/).textContent) ?? [];
+    // Every card earns at least one point.
+    expect(Number(points)).toBeGreaterThanOrEqual(10);
+    expect(screen.getByText(/1-day streak$/)).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
-    expect(screen.getByText('Your rating')).toHaveTextContent(`Your rating ${String(rating)}`);
+    expect(screen.getByText(`${String(points)} points · 1-day streak`)).toBeInTheDocument();
+    expect(screen.getByText(/you know them now/)).toHaveTextContent('Mallard');
+    expect(screen.queryByText(/due for review/)).not.toBeInTheDocument();
+  });
+
+  it('says which birds are rusty', async () => {
+    const card = manifest.cards.find(({ id }) => id === 'inat-1-full');
+    if (!card) throw new Error('The fixture has no Mallard');
+    vi.mocked(listAttempts).mockResolvedValue([
+      makeAttempt({ card: card.id, photo: card.photo, given: 'redhead' }),
+      makeAttempt({ card: card.id, photo: card.photo, given: 'redhead' }),
+    ]);
+    render(<App />);
+    expect(await screen.findByText(/due for review/)).toHaveTextContent(
+      'Rusty (due for review): Mallard',
+    );
+    await userEvent.click(screen.getByRole('button', { name: 'Field journal' }));
+    expect(screen.getByRole('region', { name: 'Dabbling ducks' })).toHaveTextContent('Rusty');
   });
 
   it('shows species streaks after an answer, in the summary, and in the journal', async () => {
-    const coot = manifest.photos.find(({ taxon }) => taxon === 'coot');
+    const coot = manifest.photos.find(({ taxon }) => taxon === 'american-coot');
     const card = manifest.cards.find(({ photo }) => photo === coot?.id);
     if (!card) throw new Error('The fixture has no coot');
     vi.mocked(listAttempts).mockResolvedValue(
-      Array.from({ length: 7 }, () =>
-        makeAttempt({ card: card.id, taxon: 'coot', answer: 'coot', choices: ['coot'] }),
-      ),
+      Array.from({ length: 7 }, () => makeAttempt({ card: card.id, taxon: 'american-coot' })),
     );
     render(<App />);
     await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));

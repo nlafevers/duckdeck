@@ -141,7 +141,13 @@ const playableTaxa: readonly PlayableTaxon[] = [
   { id: 'redhead', commonName: 'Redhead', group: 'diver', east: 'rare', west: 'common' },
   { id: 'bufflehead', commonName: 'Bufflehead', group: 'sea-duck', east: 'common', west: 'rare' },
   { id: 'ruddy-duck', commonName: 'Ruddy Duck', group: 'stiff-tail', east: 'rare', west: 'rare' },
-  { id: 'coot', commonName: 'American Coot', group: 'rail', east: 'uncommon', west: 'uncommon' },
+  {
+    id: 'american-coot',
+    commonName: 'American Coot',
+    group: 'rail',
+    east: 'uncommon',
+    west: 'uncommon',
+  },
 ];
 
 /** A pack with enough photos and species groups to play: three photos of each of six species. */
@@ -183,10 +189,55 @@ export function makePlayableManifest(): PackManifest {
   };
 }
 
-type LatestAttempt = Extract<Attempt, { formatVersion: 2 }>;
+type AttemptV2 = Extract<Attempt, { formatVersion: 2 }>;
+type AttemptV3 = Extract<Attempt, { formatVersion: 3 }>;
 
-/** A saved answer: by default, a right one to an easy question about the species. */
-export function makeAttempt(overrides: Partial<LatestAttempt> = {}): LatestAttempt {
+interface AttemptOptions extends Partial<AttemptV3> {
+  /** The taxon ID that the player answered, or null for "I don't know". Right by default. */
+  given?: string | null;
+}
+
+/** A saved answer: by default, a right one from four choices, worth 1.3 points. */
+export function makeAttempt({
+  taxon = 'mallard',
+  given = taxon,
+  ...overrides
+}: AttemptOptions = {}): AttemptV3 {
+  return {
+    formatVersion: 3,
+    id: crypto.randomUUID(),
+    player: '00000000-0000-4000-8000-000000000000',
+    round: crypto.randomUUID(),
+    mode: 'learning',
+    pack: 'test-pack',
+    packVersion: '0.1.0',
+    card: 'card',
+    photo: 'photo',
+    taxon,
+    parts: [
+      {
+        subject: 'species',
+        way: 'unlike',
+        choices: [taxon, 'redhead', 'bufflehead', 'ruddy-duck'],
+        expected: taxon,
+        given,
+        points: given === taxon ? 1.3 : 0,
+      },
+    ],
+    typed: null,
+    hints: [],
+    answerLimitMs: null,
+    photoLimitMs: null,
+    appVersion: '0.1.0',
+    engineVersion: 1,
+    answeredAt: '2026-01-01T12:00:00.000Z',
+    responseMs: 1000,
+    ...overrides,
+  };
+}
+
+/** An answer as saved from DD-1.8 until DD-1.15: by default, a right one about the species. */
+export function makeAttemptV2(overrides: Partial<AttemptV2> = {}): AttemptV2 {
   return {
     formatVersion: 2,
     id: crypto.randomUUID(),
@@ -201,7 +252,7 @@ export function makeAttempt(overrides: Partial<LatestAttempt> = {}): LatestAttem
     traits: {},
     answerTraits: {},
     format: 'choice',
-    choices: ['mallard', 'coot'],
+    choices: ['mallard', 'redhead', 'bufflehead', 'ruddy-duck'],
     timeLimitMs: null,
     answer: 'mallard',
     correct: true,

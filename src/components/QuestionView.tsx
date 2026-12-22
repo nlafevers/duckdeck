@@ -2,16 +2,26 @@ import { useEffect, useRef, useState } from 'react';
 import type { Taxon } from '../content/schema';
 import { traits as allTraits, type Traits } from '../content/traits';
 import { streakStart } from '../game/journal';
-import { isCorrect, knowsSpecies, type AnsweredQuestion, type Question } from '../game/question';
+import {
+  gradeResponse,
+  isCorrect,
+  isPartlyRight,
+  knowsSpecies,
+  sumPoints,
+  type AnsweredQuestion,
+  type Question,
+} from '../game/question';
 import { CardPhoto } from './CardPhoto';
-import { Countdown } from './Countdown';
+import { describePoints } from './describe-points';
 import { PhotoCredit } from './PhotoCredit';
 import { describeBird, traitTexts } from './trait-texts';
 import { TraitQuestions } from './TraitQuestions';
-import { TypedAnswer } from './TypedAnswer';
+import { TypedAnswer, type TypedSpecies } from './TypedAnswer';
 
 interface QuestionViewProps {
   question: Question;
+  /** Every bird in the collection, to judge typed names. */
+  names: readonly Taxon[];
   isLast: boolean;
   /** Right answers in a row for this species, including the answer to this question. */
   streak: number;
@@ -19,61 +29,92 @@ interface QuestionViewProps {
   onNext: () => void;
 }
 
-interface Result {
-  answered: AnsweredQuestion;
-  ranOut: boolean;
+/** What the player answered about the species. Without a taxon, they did not know. */
+type Naming = Pick<TypedSpecies, 'note' | 'hints'> & {
+  taxon: Taxon | null;
+  typed: string | null;
+};
+
+const unknown: Naming = { taxon: null, typed: null, note: null, hints: [] };
+
+function describeResult(answered: AnsweredQuestion): string {
+  if (isCorrect(answered)) return 'Correct!';
+  if (isPartlyRight(answered)) return 'Partly right.';
+  return answered.parts.some(({ outcome }) => outcome === 'wrong') ? 'Not quite.' : 'Now you know.';
 }
 
-function describeResult({ answered, ranOut }: Result): string {
-  if (isCorrect(answered)) return 'Correct!';
-  if (ranOut) return 'Time is up.';
-  if (knowsSpecies(answered)) return 'Right species, but not quite.';
-  return answered.answer ? 'Not quite.' : 'Not this time.';
+/** What the player said, or null when they knew nothing or everything. */
+function describeResponse(answered: AnsweredQuestion): string | null {
+  const { species, traits } = answered.response;
+  if (isCorrect(answered)) return null;
+  return describeBird(species?.commonName ?? null, traits);
+}
+
+function describeNote({ taxon, typed, note }: Naming): string | null {
+  if (!taxon || !typed || !note) return null;
+  return note === 'spelling'
+    ? `You typed “${typed.trim()}”. The correct name is ${taxon.commonName}.`
+    : `“${typed.trim()}” is another name for ${taxon.commonName}.`;
 }
 
 /** One card: the photo, the question, and the feedback. Use a new `key` for each question. */
-export function QuestionView({ question, isLast, streak, onAnswer, onNext }: QuestionViewProps) {
-  const { card, photo, taxon, traits, choices, format, names, timeLimitMs } = question;
-  const asked = allTraits.filter((trait) => traits[trait] !== undefined);
+export function QuestionView({
+  question,
+  names,
+  isLast,
+  streak,
+  onAnswer,
+  onNext,
+}: QuestionViewProps) {
+  const { card, source, taxon, choices, parts } = question;
+  const { photo } = source;
+  const asked = allTraits.filter((trait) => parts.some((part) => part.asked.subject === trait));
+  const expected = Object.fromEntries(
+    parts.map((part) => [part.asked.subject, part.expected]),
+  ) as Traits;
+  const way = parts[0]?.asked.way;
   const [shownAt, setShownAt] = useState<number | null>(null);
-  /** The species, while the player still has to answer about traits. */
-  const [species, setSpecies] = useState<Taxon | null>(null);
-  const [result, setResult] = useState<Result | null>(null);
+  /** The answer about the species, once the player has given one. */
+  const [naming, setNaming] = useState<Naming | null>(null);
+  const [answered, setAnswered] = useState<AnsweredQuestion | null>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
 
   // Moving the focus keeps screen readers and small screens at the part that just changed.
   useEffect(() => {
-    if (result) nextRef.current?.focus();
+    if (answered) nextRef.current?.focus();
     else headingRef.current?.focus();
-  }, [result, species]);
+  }, [answered, naming]);
 
-  /** Takes an answer. `answerTraits` is null when the player has not been asked about traits yet. */
-  function respond(answer: Taxon | null, answerTraits: Traits | null, ranOut = false) {
-    if (shownAt === null || result) return;
-    if (answer && !answerTraits && asked.length > 0) {
-      setSpecies(answer);
-      return;
-    }
-    const answered = { question, answer, traits: answerTraits ?? {} };
-    setResult({ answered, ranOut });
-    onAnswer(answered, performance.now() - shownAt);
+  /** Takes an answer. `traits` is null when the player has not been asked about them yet. */
+  function respond(given: Naming, traits: Traits | null) {
+    if (shownAt === null || answered) return;
+    setNaming(given);
+    if (!traits && asked.length > 0) return;
+    const { taxon: species, typed, hints } = given;
+    const graded = gradeResponse(question, { species, traits: traits ?? {}, typed, hints });
+    setAnswered(graded);
+    onAnswer(graded, performance.now() - shownAt);
   }
 
   function choiceClass(choice: Taxon): string {
-    if (!result) return 'choice';
+    if (!answered) return 'choice';
     if (choice.id === taxon.id) return 'choice choice--right';
-    return choice.id === result.answered.answer?.id ? 'choice choice--wrong' : 'choice';
+    return choice.id === answered.response.species?.id ? 'choice choice--wrong' : 'choice';
   }
 
-  const isAskingTraits = species !== null && !result;
+  const isNaming = naming === null;
+  const isAskingTraits = !isNaming && !answered;
+  const points = sumPoints(answered?.parts ?? []);
+  const said = answered && describeResponse(answered);
+  const note = naming && describeNote(naming);
 
   return (
     <>
       <h1 className="question__title" ref={headingRef} tabIndex={-1}>
         {isAskingTraits ? 'What else can you tell?' : 'What species is this?'}
       </h1>
-      {asked.length > 0 && !isAskingTraits && !result && (
+      {asked.length > 0 && isNaming && (
         <p className="question__next">
           Then: {asked.map((trait) => traitTexts[trait].topic).join(', ')}
         </p>
@@ -82,31 +123,23 @@ export function QuestionView({ question, isLast, streak, onAnswer, onNext }: Que
       <CardPhoto
         imageUrl={photo.imageUrl}
         crop={card.crop}
-        alt={result ? taxon.commonName : 'The bird to identify'}
+        alt={answered ? taxon.commonName : 'The bird to identify'}
         onReady={() => {
           setShownAt((time) => time ?? performance.now());
         }}
         onSkip={onNext}
       />
-      <PhotoCredit photo={photo} cropped={card.crop !== null} showSource={result !== null} />
-      {timeLimitMs !== null && shownAt !== null && !result && (
-        <Countdown
-          limitMs={timeLimitMs}
-          onExpire={() => {
-            respond(species, {}, true);
-          }}
-        />
-      )}
+      <PhotoCredit photo={photo} cropped={card.crop !== null} showSource={answered !== null} />
 
       {isAskingTraits && (
         <>
           <p className="question__species">
-            Your answer: <strong>{species.commonName}</strong>{' '}
+            Your answer: <strong>{naming.taxon?.commonName ?? 'I don’t know'}</strong>{' '}
             <button
               type="button"
               className="link-button"
               onClick={() => {
-                setSpecies(null);
+                setNaming(null);
               }}
             >
               Change
@@ -114,22 +147,22 @@ export function QuestionView({ question, isLast, streak, onAnswer, onNext }: Que
           </p>
           <TraitQuestions
             asked={asked}
-            onAnswer={(answerTraits) => {
-              respond(species, answerTraits);
+            onAnswer={(traits) => {
+              respond(naming, traits);
             }}
           />
         </>
       )}
-      {format === 'choice' && !isAskingTraits && (
+      {choices.length > 0 && !isAskingTraits && (
         <div className="choices" role="group" aria-label="Choices">
           {choices.map((choice) => (
             <button
               key={choice.id}
               type="button"
               className={choiceClass(choice)}
-              disabled={shownAt === null || result !== null}
+              disabled={shownAt === null || answered !== null}
               onClick={() => {
-                respond(choice, null);
+                respond({ ...unknown, taxon: choice }, null);
               }}
             >
               {choice.commonName}
@@ -137,31 +170,45 @@ export function QuestionView({ question, isLast, streak, onAnswer, onNext }: Que
           ))}
         </div>
       )}
-      {format === 'typed' && !isAskingTraits && !result && (
+      {choices.length === 0 && isNaming && (
         <TypedAnswer
           names={names}
+          suggest={way === 'typed-with-suggestions'}
           disabled={shownAt === null}
-          onAnswer={(answer) => {
-            respond(answer, null);
+          onAnswer={(given) => {
+            respond(given, null);
           }}
         />
       )}
+      {isNaming && (
+        <button
+          type="button"
+          className="button button--quiet"
+          disabled={shownAt === null}
+          onClick={() => {
+            respond(unknown, null);
+          }}
+        >
+          I don’t know
+        </button>
+      )}
 
       <div className="feedback" role="status">
-        {result && (
-          <p>
-            <strong>{describeResult(result)}</strong> The answer is{' '}
-            {describeBird(taxon.commonName, traits)}.
-            {result.answered.answer &&
-              !isCorrect(result.answered) &&
-              ` You chose ${describeBird(result.answered.answer.commonName, result.answered.traits)}.`}
-            {knowsSpecies(result.answered) && streak >= streakStart && (
-              <span className="feedback__streak"> Species streak: {streak} in a row!</span>
+        {answered && (
+          <>
+            <p>
+              <strong>{describeResult(answered)}</strong> The answer is{' '}
+              {describeBird(taxon.commonName, expected)}.{said && ` You said ${said}.`}{' '}
+              {points > 0 && <span className="feedback__points">+{describePoints(points)}</span>}
+            </p>
+            {note && <p>{note}</p>}
+            {knowsSpecies(answered) && streak >= streakStart && (
+              <p className="feedback__streak">Species streak: {streak} in a row!</p>
             )}
-          </p>
+          </>
         )}
       </div>
-      {result && (
+      {answered && (
         <button type="button" className="button" ref={nextRef} onClick={onNext}>
           {isLast ? 'See results' : 'Next card'}
         </button>

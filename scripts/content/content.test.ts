@@ -6,10 +6,9 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
 import { makeCuratedPhoto } from '../../src/content/fixtures';
 import { easiestRating } from '../../src/content/rating';
+import { createPlayer } from '../../src/engine/player';
 import { buildDeck } from '../../src/game/deck';
-import { newPlayer } from '../../src/game/elo';
 import { listFilterOptions, resolveFilters } from '../../src/game/filters';
-import { noProgress } from '../../src/game/progress';
 import { createRound } from '../../src/game/round';
 import { contentDir, loadContent } from './load';
 import { validateContent } from './validate';
@@ -141,7 +140,7 @@ describe('development pack', () => {
 
   it.each(flywayIds)('has enough photos and species for a round in the %s', (flyway) => {
     const filters = { flyways: [flyway], packs: ['development'], distantLookAlikes: false };
-    expect(createRound(buildDeck([manifest], filters))).toHaveLength(10);
+    expect(createRound(buildDeck([manifest], filters)).questions).toHaveLength(10);
   });
 });
 
@@ -163,10 +162,8 @@ describe('the core pack with only the Pacific Flyway selected', () => {
     const everything = resolveFilters(listFilterOptions([manifest]), null);
     const filters = { ...everything, flyways: ['pacific-flyway'], distantLookAlikes };
     const deck = buildDeck([manifest], filters);
-    // Beginners mostly get species without look-alikes among the choices.
-    const player = { ...newPlayer, overall: { rating: 1200, answers: 50 } };
-    const progress = { ...noProgress, player };
-    return Array.from({ length: 50 }, () => createRound(deck, { progress })).flat();
+    const player = createPlayer('average');
+    return Array.from({ length: 50 }, () => createRound(deck, { player }).questions).flat();
   }
 
   it('never shows or offers a species that is absent there, in 500 cards', () => {

@@ -166,15 +166,3 @@ export function suggestName<T extends Named>(taxa: readonly T[], text: string): 
   });
   return only && others.length === 0 ? only : null;
 }
-
-/** The species whose name has a word starting with each word typed, in alphabetical order. */
-export function findNames(names: readonly Taxon[], text: string): Taxon[] {
-  const typed = toWords(text);
-  if (typed.join('').length < minimumLetters) return [];
-  return names
-    .filter(({ commonName }) => {
-      const words = toWords(commonName);
-      return typed.every((start) => words.some((word) => word.startsWith(start)));
-    })
-    .sort((a, b) => a.commonName.localeCompare(b.commonName));
-}

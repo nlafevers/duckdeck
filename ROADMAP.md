@@ -440,7 +440,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A test shows that answers saved in both older formats still count
     - The code for the old ratings is gone
   - **Plan:**
-    - [ ] **DD-1.15.1** Hunters' names for every species, and judging typed names by the bird the player meant
+    - [x] **DD-1.15.1** Hunters' names for every species, and judging typed names by the bird the player meant (Commit: a4079b0)
     - [ ] **DD-1.15.2** Rounds, questions, points, and the new answer format on the engine, with older answers still counting
     - [ ] **DD-1.15.3** The screens: starting question, "I don't know", partly right answers, typed names, home, and summary
     - [ ] **DD-1.15.4** First guesses written in steps, and the old ratings removed

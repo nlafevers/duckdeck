@@ -1,25 +1,16 @@
-import { easiestRating } from '../content/rating';
 import type { Attempt } from './attempt';
+import { sumPoints } from './question';
 
-/* XP and streaks (DESIGN.md §2.4, D-035), worked out from the answer log. */
+/* Points and streaks (DESIGN.md §2.5, D-035, D-040), worked out from the answer log. */
 
-const leastXp = 10;
-const mostXp = 30;
-/** Rating points above the easiest question for each extra XP, up to the most. */
-const pointsPerXp = 35;
-/** A miss earns a little, because the player still learns from it. */
-const missXp = 2;
-
-/** Harder questions earn more. */
-export function xpFor(attempt: Attempt): number {
-  if (!attempt.correct) return missXp;
-  if (attempt.formatVersion === 1) return leastXp;
-  const extra = Math.floor((attempt.difficulty - easiestRating) / pointsPerXp);
-  return Math.max(leastXp, Math.min(mostXp, leastXp + extra));
-}
-
-export function totalXp(attempts: readonly Attempt[]): number {
-  return attempts.reduce((sum, attempt) => sum + xpFor(attempt), 0);
+/**
+ * The points that were saved with each answer. Answers from before DD-1.15 have none, because XP
+ * followed other rules (D-048).
+ */
+export function totalPoints(attempts: readonly Attempt[]): number {
+  return sumPoints(
+    attempts.flatMap((attempt) => (attempt.formatVersion === 3 ? attempt.parts : [])),
+  );
 }
 
 /** A streak survives one missed day at a time. */

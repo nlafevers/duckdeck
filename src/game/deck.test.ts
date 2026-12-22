@@ -27,12 +27,25 @@ describe('buildDeck', () => {
   });
 
   it('weights species by how common they are in the selected flyways', () => {
-    expect(weights({ flyways: ['east'] })).toMatchObject({ redhead: 1, bufflehead: 4, coot: 2 });
-    expect(weights({ flyways: ['west'] })).toMatchObject({ redhead: 4, bufflehead: 1, coot: 2 });
+    expect(weights({ flyways: ['east'] })).toMatchObject({
+      redhead: 1,
+      bufflehead: 4,
+      'american-coot': 2,
+    });
+    expect(weights({ flyways: ['west'] })).toMatchObject({
+      redhead: 4,
+      bufflehead: 1,
+      'american-coot': 2,
+    });
   });
 
   it('uses the flyway where a species is most common when several are selected', () => {
-    expect(weights({})).toMatchObject({ redhead: 4, bufflehead: 4, coot: 2, 'ruddy-duck': 1 });
+    expect(weights({})).toMatchObject({
+      redhead: 4,
+      bufflehead: 4,
+      'american-coot': 2,
+      'ruddy-duck': 1,
+    });
   });
 
   it('draws only from selected packs, and counts shared species and photos once', () => {

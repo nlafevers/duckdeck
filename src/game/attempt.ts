@@ -1,25 +1,26 @@
 import { z } from 'zod';
-import { idSchema } from '../content/schema';
-import type { QuestionType } from './difficulty';
-import { isCorrect, type AnsweredQuestion } from './question';
+import { appVersion } from '../app-version';
+import { idSchema, type Taxon } from '../content/schema';
+import { traits } from '../content/traits';
+import type { Answer } from '../engine/answer';
+import type { SpeciesWay } from '../engine/difficulty';
+import { engineVersion } from '../engine/version';
+import type { AnsweredQuestion } from './question';
 
 /*
- * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026). The Phase 3 server will accept
- * the same records, so any change to these fields needs a new format version.
+ * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026, D-037). The Phase 3 server will
+ * accept the same records, so any change to these fields needs a new format version.
  */
 
 const sharedFields = {
   id: z.uuid(),
   /** Shared by all answers in the same round. */
   round: z.uuid(),
-  mode: z.enum(['standard']),
   pack: idSchema,
   packVersion: z.string(),
   card: idSchema,
-  /** The right answer. */
+  /** The right species. */
   taxon: idSchema,
-  /** Whether every part of the answer was right. */
-  correct: z.boolean(),
   answeredAt: z.iso.datetime(),
   /** Time from the photo appearing to the answer. */
   responseMs: z.int().nonnegative(),
@@ -29,6 +30,9 @@ const sharedFields = {
 const attemptV1Schema = z.strictObject({
   formatVersion: z.literal(1),
   ...sharedFields,
+  mode: z.enum(['standard']),
+  /** Whether every part of the answer was right. */
+  correct: z.boolean(),
   /** Always 1. Levels were dropped before there was a second one. */
   level: z.int().min(1).max(5),
   choices: z.array(idSchema).min(2),
@@ -41,19 +45,16 @@ const traitsSchema = z.strictObject({
   eclipse: z.enum(['yes', 'no']).optional(),
 });
 
-const questionTypeSchema = z.enum([
-  'species',
-  'species-age',
-  'species-sex',
-  'full',
-]) satisfies z.ZodType<QuestionType>;
-
+/** Written from DD-1.8 until DD-1.15. */
 const attemptV2Schema = z.strictObject({
   formatVersion: z.literal(2),
   ...sharedFields,
+  mode: z.enum(['standard']),
+  /** Whether every part of the answer was right. */
+  correct: z.boolean(),
   /** What the question asked. */
-  type: questionTypeSchema,
-  /** How hard the question was, on the scale of ratings. */
+  type: z.enum(['species', 'species-age', 'species-sex', 'full']),
+  /** How hard the question was, on a scale that is no longer used. */
   difficulty: z.int(),
   /** The right answers about the traits asked for. */
   traits: traitsSchema,
@@ -67,44 +68,146 @@ const attemptV2Schema = z.strictObject({
   answer: idSchema.nullable(),
 });
 
+const attemptPartSchema = z.strictObject({
+  subject: z.enum(['species', ...traits]),
+  way: z.enum(['unlike', 'same-group', 'look-alikes', 'typed', 'typed-with-suggestions', 'both']),
+  /** The answers offered, in the order shown. Empty when the player types. */
+  choices: z.array(z.string()),
+  /** The right answer. */
+  expected: z.string(),
+  /** The player's answer, or null when they did not know. */
+  given: z.string().nullable(),
+  /** What the part earned. It never changes afterward, even when its difficulty does (D-040). */
+  points: z.number().nonnegative(),
+});
+
+const attemptV3Schema = z.strictObject({
+  formatVersion: z.literal(3),
+  ...sharedFields,
+  /** A random ID, the same for all answers from this device. It says nothing about the person. */
+  player: z.uuid(),
+  mode: z.enum(['learning']),
+  photo: idSchema,
+  parts: z.array(attemptPartSchema).min(1),
+  /** Exactly what the player typed, or null when they picked from choices. */
+  typed: z.string().nullable(),
+  /** Help that the player took. */
+  hints: z.array(z.enum(['suggestion', 'which-one'])),
+  /** How long the player could answer, and how long the photo showed. Null for no limit. */
+  answerLimitMs: z.int().positive().nullable(),
+  photoLimitMs: z.int().positive().nullable(),
+  appVersion: z.string(),
+  engineVersion: z.int().positive(),
+});
+
 export const attemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV1Schema,
   attemptV2Schema,
+  attemptV3Schema,
 ]);
 export type Attempt = z.infer<typeof attemptSchema>;
+type EarlierAttempt = Exclude<Attempt, { formatVersion: 3 }>;
 
 export interface AttemptContext {
+  player: string;
   round: string;
   responseMs: number;
   answeredAt: Date;
 }
 
-export function createAttempt(answered: AnsweredQuestion, context: AttemptContext): Attempt {
-  const { question, answer } = answered;
+export function createAttempt(
+  { question, response, parts }: AnsweredQuestion,
+  { player, round, responseMs, answeredAt }: AttemptContext,
+): Attempt {
+  const { card, source, taxon } = question;
   return {
-    formatVersion: 2,
+    formatVersion: 3,
     id: crypto.randomUUID(),
-    round: context.round,
-    mode: 'standard',
-    pack: question.pack,
-    packVersion: question.packVersion,
-    card: question.card.id,
-    taxon: question.taxon.id,
-    type: question.type,
-    difficulty: Math.round(question.difficulty),
-    traits: question.traits,
-    answerTraits: answered.traits,
-    format: question.format,
-    choices: question.choices.map(({ id }) => id),
-    timeLimitMs: question.timeLimitMs,
-    answer: answer?.id ?? null,
-    correct: isCorrect(answered),
-    answeredAt: context.answeredAt.toISOString(),
-    responseMs: Math.max(0, Math.round(context.responseMs)),
+    player,
+    round,
+    mode: 'learning',
+    pack: source.pack,
+    packVersion: source.packVersion,
+    card: card.id,
+    photo: card.photo,
+    taxon: taxon.id,
+    parts: parts.map(({ asked, choices, expected, given, points }) => ({
+      subject: asked.subject,
+      way: asked.way,
+      choices: [...choices],
+      expected,
+      given,
+      points,
+    })),
+    typed: response.typed,
+    hints: [...response.hints],
+    answerLimitMs: null,
+    photoLimitMs: null,
+    appVersion,
+    engineVersion,
+    answeredAt: answeredAt.toISOString(),
+    responseMs: Math.max(0, Math.round(responseMs)),
   };
 }
 
 /** Whether the species was right, even if another part of the answer was not. */
-export function namedSpecies({ answer, taxon }: Attempt): boolean {
-  return answer === taxon;
+export function namedSpecies(attempt: Attempt): boolean {
+  if (attempt.formatVersion !== 3) return attempt.answer === attempt.taxon;
+  return attempt.parts.some(
+    ({ subject, given }) => subject === 'species' && given === attempt.taxon,
+  );
+}
+
+type KnownTaxa = ReadonlyMap<string, Pick<Taxon, 'id' | 'group' | 'lookAlikes'>>;
+
+/** Turns a saved answer in any format into what the engine learns from. */
+export function toAnswer(attempt: Attempt, taxa: KnownTaxa): Answer {
+  return {
+    card: attempt.card,
+    mode: 'learning',
+    answeredAt: Date.parse(attempt.answeredAt),
+    parts:
+      attempt.formatVersion === 3
+        ? attempt.parts.map(({ subject, way, choices, expected, given }) => ({
+            asked: { subject, way, timed: attempt.answerLimitMs !== null },
+            choices,
+            given,
+            right: given === expected,
+          }))
+        : listEarlierParts(attempt, taxa),
+  };
+}
+
+function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['parts'] {
+  const { taxon, answer, choices } = attempt;
+  const timed = attempt.formatVersion === 2 && attempt.timeLimitMs !== null;
+  const species = {
+    asked: { subject: 'species', way: findEarlierWay(attempt, taxa), timed },
+    choices,
+    given: answer,
+    right: answer === taxon,
+  } as const;
+  if (attempt.formatVersion === 1) return [species];
+  const others = traits.flatMap((trait) => {
+    const given = attempt.answerTraits[trait];
+    // Players who did not know the species were not asked for more.
+    if (given === undefined) return [];
+    const asked = { subject: trait, way: 'both', timed } as const;
+    // Only the number of choices matters, and there were always two.
+    return [{ asked, choices: ['', ''], given, right: given === attempt.traits[trait] }];
+  });
+  return [species, ...others];
+}
+
+/** Earlier formats do not say how the wrong choices were drawn, but the choices show it. */
+function findEarlierWay({ taxon, choices }: EarlierAttempt, taxa: KnownTaxa): SpeciesWay {
+  // Typing always suggested names then.
+  if (choices.length === 0) return 'typed-with-suggestions';
+  const right = taxa.get(taxon);
+  const hasSimilar = choices.some((id) => {
+    const isSameGroup = right !== undefined && taxa.get(id)?.group === right.group;
+    return id !== taxon && (isSameGroup || right?.lookAlikes.includes(id));
+  });
+  if (!hasSimilar) return 'unlike';
+  return choices.length > 4 ? 'look-alikes' : 'same-group';
 }

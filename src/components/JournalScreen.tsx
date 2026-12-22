@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import type { KnownBird } from '../engine/learning-round';
 import { groupNames } from '../game/group-names';
 import {
   categoryNames,
@@ -8,7 +9,15 @@ import {
   type JournalSpecies,
 } from '../game/journal';
 
-function SpeciesEntry({ species }: { species: JournalSpecies }) {
+interface SpeciesEntryProps {
+  species: JournalSpecies;
+  /** Undefined when the player does not know the bird yet. */
+  state: KnownBird['state'] | undefined;
+}
+
+const stateNames = { sharp: 'Sharp', rusty: 'Rusty' };
+
+function SpeciesEntry({ species, state }: SpeciesEntryProps) {
   const { taxon, mastered, streak, categories, hasEnoughPhotos } = species;
   const known = categories.reduce((sum, category) => sum + category.known, 0);
   const needed = categories.length * photosPerCategory;
@@ -17,6 +26,7 @@ function SpeciesEntry({ species }: { species: JournalSpecies }) {
       <summary>
         <span>{taxon.commonName}</span>{' '}
         <span className={mastered ? 'journal__mastered' : 'journal__count'}>
+          {state && `${stateNames[state]} · `}
           {streak >= streakStart && `${String(streak)} in a row · `}
           {mastered ? 'Mastered' : `${String(known)} of ${String(needed)}`}
         </span>
@@ -42,16 +52,18 @@ function SpeciesEntry({ species }: { species: JournalSpecies }) {
 
 interface JournalScreenProps {
   groups: readonly JournalGroup[];
+  knownBirds: readonly KnownBird[];
   onDone: () => void;
 }
 
 /** The species the player has mastered, the ones still to learn, and the badges. */
-export function JournalScreen({ groups, onDone }: JournalScreenProps) {
+export function JournalScreen({ groups, knownBirds, onDone }: JournalScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
   }, []);
 
+  const states = new Map(knownBirds.map(({ taxon, state }) => [taxon.id, state]));
   const all = groups.flatMap(({ species }) => species);
 
   return (
@@ -71,7 +83,7 @@ export function JournalScreen({ groups, onDone }: JournalScreenProps) {
         <section key={group} className="journal__group" aria-labelledby={`group-${group}`}>
           <h2 id={`group-${group}`}>{groupNames[group]}</h2>
           {species.map((entry) => (
-            <SpeciesEntry key={entry.taxon.id} species={entry} />
+            <SpeciesEntry key={entry.taxon.id} species={entry} state={states.get(entry.taxon.id)} />
           ))}
           <ul className="journal__badges" aria-label={`${groupNames[group]} badges`}>
             {badges.map(({ flyway, mastered, total, earned }) => (

@@ -2,6 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { traitTexts } from '../../src/components/trait-texts';
 import { packManifestSchema } from '../../src/content/schema';
 import { readTraits, traits, type Traits } from '../../src/content/traits';
+import { scoreAnswer } from '../../src/engine/points';
 
 /** Stands in for every photo, so the tests do not depend on iNaturalist's servers. */
 const photoStandIn = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768">
@@ -33,19 +34,25 @@ async function loadAnswers(page: Page): Promise<Map<string, Answer>> {
   );
 }
 
-function countAttempts(page: Page): Promise<number> {
+/** What the browser tests need to know about a saved answer. */
+interface SavedAnswer {
+  card: string;
+  parts: { way: string; choices: string[]; given: string | null; points: number }[];
+}
+
+function readAttempts(page: Page): Promise<SavedAnswer[]> {
   return page.evaluate(
     () =>
-      new Promise<number>((resolve, reject) => {
+      new Promise<SavedAnswer[]>((resolve, reject) => {
         const opening = indexedDB.open('duckdeck');
         opening.onerror = () => {
           reject(new Error('The database could not be opened'));
         };
         opening.onsuccess = () => {
-          const count = opening.result.transaction('attempts').objectStore('attempts').count();
-          count.onsuccess = () => {
+          const reading = opening.result.transaction('attempts').objectStore('attempts').getAll();
+          reading.onsuccess = () => {
             opening.result.close();
-            resolve(count.result);
+            resolve(reading.result as SavedAnswer[]);
           };
         };
       }),
@@ -53,8 +60,8 @@ function countAttempts(page: Page): Promise<number> {
 }
 
 /**
- * Saves right answers to typed questions about every card in the pack, as an expert would give.
- * Reload to see the result.
+ * Saves right answers to typed questions about every card in the pack, in the format from before
+ * DD-1.15. Reload to see the result.
  */
 async function becomeExpert(page: Page): Promise<void> {
   const response = await page.request.get('packs/development.json');
@@ -126,9 +133,36 @@ async function answerTraits(page: Page, { traits: right }: Answer): Promise<void
 /** Names the species, by typing or by picking it, and answers the rest. */
 async function answerCorrectly(page: Page, answer: Answer): Promise<void> {
   const box = page.getByRole('textbox', { name: 'Species name' });
-  if (await box.isVisible()) await box.fill(answer.name);
-  await page.getByRole('button', { name: answer.name, exact: true }).click();
+  if (await box.isVisible()) {
+    await box.fill(answer.name);
+    await page.getByRole('button', { name: 'Answer', exact: true }).click();
+  } else {
+    await page.getByRole('button', { name: answer.name, exact: true }).click();
+  }
   await answerTraits(page, answer);
+}
+
+/** Starts the first round of a new player. */
+async function startAs(page: Page, level: 'new to ducks' | 'know them well'): Promise<void> {
+  await page.getByRole('button', { name: 'Start round' }).click();
+  await expect(page.getByRole('heading', { name: 'How well do you know ducks?' })).toBeVisible();
+  await page.getByRole('button', { name: level }).click();
+}
+
+/** Plays a round of 10 without a mistake. Returns how many names had to be typed. */
+async function playPerfectRound(page: Page, answers: Map<string, Answer>): Promise<number> {
+  let typed = 0;
+  for (let card = 1; card <= 10; card++) {
+    await expect(page.getByText(`Card ${String(card)} of 10`)).toBeVisible();
+    const right = await rightAnswer(page, answers);
+    if (await page.getByRole('textbox', { name: 'Species name' }).isVisible()) typed += 1;
+    await answerCorrectly(page, right);
+    await expect(page.getByRole('status')).toContainText(`Correct! The answer is ${right.name}`);
+    const next = page.getByRole('button', { name: /Next card|See results/ });
+    await expect(next).toBeInViewport({ ratio: 1 });
+    await next.click();
+  }
+  return typed;
 }
 
 test('home screen shows the DuckDeck name and a start button', async ({ page }) => {
@@ -139,7 +173,7 @@ test('home screen shows the DuckDeck name and a start button', async ({ page }) 
 
 test('a player plays a full round, and every answer is saved', async ({ page }) => {
   const answers = await loadAnswers(page);
-  await page.getByRole('button', { name: 'Start round' }).click();
+  await startAs(page, 'new to ducks');
 
   for (let card = 1; card <= 10; card++) {
     await expect(page.getByText(`Card ${String(card)} of 10`)).toBeVisible();
@@ -150,7 +184,6 @@ test('a player plays a full round, and every answer is saved', async ({ page }) 
     if (card % 5 === 0) {
       const choices = page.getByRole('group', { name: 'Choices' }).getByRole('button');
       await choices.filter({ hasNotText: right.name }).first().click();
-      await answerTraits(page, right);
       await expect(page.getByRole('status')).toContainText(
         `Not quite. The answer is ${right.name}`,
       );
@@ -168,7 +201,7 @@ test('a player plays a full round, and every answer is saved', async ({ page }) 
   await expect(page.getByRole('heading', { name: 'Round complete' })).toBeVisible();
   await expect(page.getByText('8 of 10 correct')).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Species to review' })).toBeVisible();
-  expect(await countAttempts(page)).toBe(10);
+  expect(await readAttempts(page)).toHaveLength(10);
 });
 
 test('flyway choices are kept after a reload, and the last one stays on', async ({ page }) => {
@@ -189,60 +222,74 @@ test('flyway choices are kept after a reload, and the last one stays on', async 
   await expect(page.getByRole('checkbox', { name: /look-alikes/ })).toBeChecked();
 });
 
-test('the rating rises after a good round, and is kept after a reload', async ({ page }) => {
+test('"I don\'t know" shows the bird and its name, and earns what a blind guess would', async ({
+  page,
+}) => {
   const answers = await loadAnswers(page);
-  await expect(page.getByText('Your rating 800')).toBeVisible();
-  await page.getByRole('button', { name: 'Start round' }).click();
-  for (let card = 1; card <= 10; card++) {
-    await expect(page.getByText(`Card ${String(card)} of 10`)).toBeVisible();
-    await answerCorrectly(page, await rightAnswer(page, answers));
-    await page.getByRole('button', { name: card === 10 ? 'See results' : 'Next card' }).click();
-  }
+  await startAs(page, 'new to ducks');
+  const right = await rightAnswer(page, answers);
+  const button = page.getByRole('button', { name: 'I don’t know' });
+  await expect(button).toBeInViewport({ ratio: 1 });
+  await button.click();
 
-  const summary = page.getByText(/^Your rating: /);
-  await expect(summary).toHaveText(/^Your rating: \d+ \(\+\d+\)/);
-  const rating = /\d+/.exec((await summary.textContent()) ?? '')?.[0] ?? '';
-  expect(Number(rating)).toBeGreaterThan(800);
-  await expect(page.getByText(/^\+1\d\d XP/)).toBeVisible();
+  const status = page.getByRole('status');
+  await expect(status).toContainText(`Now you know. The answer is ${right.name}.`);
+  await expect(page.getByRole('img', { name: right.name })).toBeVisible();
+
+  const response = await page.request.get('packs/development.json');
+  const manifest = packManifestSchema.parse(await response.json());
+  const [saved] = await readAttempts(page);
+  const [part] = saved?.parts ?? [];
+  const card = manifest.cards.find(({ id }) => id === saved?.card);
+  const photo = manifest.photos.find(({ id }) => id === card?.photo);
+  const taxon = manifest.taxa.find(({ id }) => id === photo?.taxon);
+  if (!part || !card || !photo || !taxon) throw new Error('The answer was not saved');
+  expect(part).toMatchObject({ way: 'unlike', given: null });
+  expect(part.choices).toHaveLength(3);
+  const points = scoreAnswer({ ...card, taxon, tags: photo.tags }, [
+    {
+      asked: { subject: 'species', way: 'unlike', timed: false },
+      choiceCount: 3,
+      outcome: 'unknown',
+    },
+  ]);
+  expect(points).toBeGreaterThan(0.3);
+  await expect(status).toContainText(`+${points.toFixed(1)} points`);
+  expect(part.points).toBeCloseTo(points, 1);
+});
+
+test('points and known birds are kept after a reload', async ({ page }) => {
+  const answers = await loadAnswers(page);
+  await startAs(page, 'new to ducks');
+  // A beginner never has to type in the first round.
+  expect(await playPerfectRound(page, answers)).toBe(0);
+  const points = await page.getByText(/^\+[\d.]+ points$/).textContent();
 
   await page.getByRole('button', { name: 'Home' }).click();
   await page.reload();
-  await expect(page.getByText(`Your rating ${rating}`)).toBeVisible();
+  await expect(page.getByText(`${(points ?? '').slice(1)} · 1-day streak`)).toBeVisible();
+  await expect(page.getByText(/^Sharp \(you know them now\): /)).toBeVisible();
   await page.getByRole('button', { name: 'Field journal' }).click();
   await expect(page.getByText('0 of 10 species mastered')).toBeVisible();
 });
 
-test('an expert types names, and tells sex, age, and plumage', async ({ page }) => {
+test('a player who says they know ducks well types most names', async ({ page }) => {
+  const answers = await loadAnswers(page);
+  await startAs(page, 'know them well');
+  const box = page.getByRole('textbox', { name: 'Species name' });
+  await expect(box).toBeInViewport({ ratio: 1 });
+  expect(await playPerfectRound(page, answers)).toBeGreaterThan(5);
+});
+
+test('answers from an earlier version still count', async ({ page }) => {
   const answers = await loadAnswers(page);
   await expect(page.getByRole('button', { name: 'Start round' })).toBeEnabled();
   await becomeExpert(page);
   await page.reload();
-  await page.getByRole('button', { name: 'Settings' }).click();
-  await page.getByRole('radio', { name: '20' }).check();
-  await page.getByRole('button', { name: 'Done' }).click();
+  // The app does not ask what the player knows, because their answers show it.
   await page.getByRole('button', { name: 'Start round' }).click();
-
-  // Rounds mix the ways of asking, so go through a whole round and look for both.
-  let typed = 0;
-  let full = 0;
-  for (let card = 1; card <= 20; card++) {
-    await expect(page.getByText(`Card ${String(card)} of 20`)).toBeVisible();
-    const right = await rightAnswer(page, answers);
-    if (await page.getByText(/^Then: .*eclipse plumage/).isVisible()) full += 1;
-    const box = page.getByRole('textbox', { name: 'Species name' });
-    if (await box.isVisible()) {
-      typed += 1;
-      await box.fill(right.name.slice(0, 5));
-      await expect(box).toBeInViewport({ ratio: 1 });
-      const suggestion = page.getByRole('button', { name: right.name, exact: true });
-      await expect(suggestion).toBeInViewport({ ratio: 1 });
-    }
-    await answerCorrectly(page, right);
-    await expect(page.getByRole('status')).toContainText(`Correct! The answer is ${right.name}`);
-    const next = page.getByRole('button', { name: /Next card|See results/ });
-    await expect(next).toBeInViewport({ ratio: 1 });
-    await next.click();
-  }
-  expect(typed).toBeGreaterThan(0);
-  expect(full).toBeGreaterThan(0);
+  await expect(page.getByRole('heading', { name: 'You have outgrown these birds' })).toBeVisible();
+  await page.getByRole('button', { name: 'Practice anyway' }).click();
+  expect(await playPerfectRound(page, answers)).toBeGreaterThan(5);
+  await expect(page.getByText(/You have outgrown learning mode/)).toBeVisible();
 });

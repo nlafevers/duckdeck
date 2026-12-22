@@ -1,10 +1,13 @@
 import { useEffect, useState } from 'react';
 import type { Taxon } from '../content/schema';
-import { isCorrect, type AnsweredQuestion, type Question } from '../game/question';
+import { sumPoints, type AnsweredQuestion, type Question } from '../game/question';
+import { formatPoints } from './describe-points';
 import { QuestionView } from './QuestionView';
 
 interface RoundScreenProps {
   questions: readonly Question[];
+  /** Every bird in the collection, to judge typed names. */
+  names: readonly Taxon[];
   /** Right answers in a row for a species, including the latest answer. */
   streakOf: (taxon: Taxon) => number;
   /** Called for every answer, as soon as it is given. */
@@ -13,11 +16,18 @@ interface RoundScreenProps {
   onQuit: () => void;
 }
 
-export function RoundScreen({ questions, streakOf, onAnswer, onFinish, onQuit }: RoundScreenProps) {
+export function RoundScreen({
+  questions,
+  names,
+  streakOf,
+  onAnswer,
+  onFinish,
+  onQuit,
+}: RoundScreenProps) {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<AnsweredQuestion[]>([]);
   const question = questions[index];
-  const nextImageUrl = questions[index + 1]?.photo.imageUrl;
+  const nextImageUrl = questions[index + 1]?.source.photo.imageUrl;
 
   // Fetch the next photo while the player looks at this one.
   useEffect(() => {
@@ -33,7 +43,7 @@ export function RoundScreen({ questions, streakOf, onAnswer, onFinish, onQuit }:
         <p>
           Card {index + 1} of {questions.length}
         </p>
-        <p>Score: {answers.filter(isCorrect).length}</p>
+        <p>Points: {formatPoints(sumPoints(answers.flatMap(({ parts }) => parts)))}</p>
         <button type="button" className="button button--quiet" onClick={onQuit}>
           End round
         </button>
@@ -41,6 +51,7 @@ export function RoundScreen({ questions, streakOf, onAnswer, onFinish, onQuit }:
       <QuestionView
         key={question.card.id}
         question={question}
+        names={names}
         isLast={isLast}
         streak={streakOf(question.taxon)}
         onAnswer={(answered, responseMs) => {

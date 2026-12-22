@@ -1,3 +1,4 @@
+import type { Taxon } from '../content/schema';
 import type { Subject } from '../content/traits';
 import { drawNormal, pickWeighted, shuffle, type Random } from '../game/random';
 import { chanceOfKnowing, chanceOfRight, gapForChance, luckyGuess } from './chance';
@@ -52,7 +53,7 @@ export interface LearningRound {
   questions: PlannedQuestion[];
   /**
    * Whether learning mode has too little left to teach. The round then holds only birds that are
-   * due for review, and may be empty.
+   * due for review, and may be empty, unless the player wants to practice anyway.
    */
   outgrown: boolean;
 }
@@ -62,6 +63,8 @@ export interface LearningRoundOptions {
   /** The current time, in milliseconds since 1970. */
   now: number;
   random: Random;
+  /** Fills the round even when the player has outgrown the birds, with the hardest questions. */
+  practiceAnyway?: boolean;
 }
 
 /** What else a question can ask, besides the species. */
@@ -131,6 +134,22 @@ function readStatus(bird: LearningBird, player: Player, now: number): Status {
   };
 }
 
+/** A bird that the player has practiced. A rusty one is due for review. */
+export interface KnownBird {
+  taxon: Taxon;
+  state: 'sharp' | 'rusty';
+}
+
+/** The birds that the player can name now, and those that they are about to forget. */
+export function listKnownBirds(deck: LearningDeck, player: Player, now: number): KnownBird[] {
+  return deck.flatMap((bird): KnownBird[] => {
+    const { taxon } = bird;
+    const { chance, due } = readStatus(bird, player, now);
+    if (due) return [{ taxon, state: 'rusty' }];
+    return player.birds.has(taxon.id) && chance >= dueChance ? [{ taxon, state: 'sharp' }] : [];
+  });
+}
+
 /** How many cards of a round these birds can fill. */
 function capacityOf(statuses: readonly Status[]): number {
   return statuses.reduce((sum, { bird }) => sum + Math.min(maxCardsPerBird, countPhotos(bird)), 0);
@@ -143,7 +162,7 @@ function countPhotos({ cards }: LearningBird): number {
 export function planLearningRound(
   deck: LearningDeck,
   player: Player,
-  { count, now, random }: LearningRoundOptions,
+  { count, now, random, practiceAnyway = false }: LearningRoundOptions,
 ): LearningRound {
   const statuses = deck.map((bird) => readStatus(bird, player, now));
   const toLearn = statuses.filter(({ outgrown }) => !outgrown);
@@ -181,7 +200,7 @@ export function planLearningRound(
   // The birds that the player is closest to forgetting come first.
   const due = statuses.filter((status) => status.due).sort((a, b) => a.chance - b.chance);
   for (const { bird } of due.slice(0, count)) add(bird, 'review');
-  if (outgrown) return { questions: interleave(round, random), outgrown };
+  if (outgrown && !practiceAnyway) return { questions: interleave(round, random), outgrown };
 
   const unmet = toLearn.filter(({ isNew }) => isNew);
   function addNewBird(): boolean {

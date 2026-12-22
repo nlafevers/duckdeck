@@ -1,36 +1,43 @@
 import { useEffect, useRef } from 'react';
+import type { StartingLevel } from '../engine/player';
 import type { FilterOptions, Filters } from '../game/filters';
-import { roundLengths, type RoundLength } from '../game/round';
+import { roundLengths } from '../game/round';
+import type { Preferences } from '../storage/saved-preferences';
 import { CheckboxGroup } from './CheckboxGroup';
+import { startingLevels, startingQuestion } from './starting-levels';
 
 interface SettingsScreenProps {
   options: FilterOptions;
   filters: Filters;
-  roundLength: RoundLength;
+  preferences: Preferences;
   /** How many species have photos under the current choices. */
   speciesCount: number;
   playable: boolean;
   saveFailed: boolean;
   onChange: (filters: Filters) => void;
-  onRoundLengthChange: (roundLength: RoundLength) => void;
+  onPreferencesChange: (preferences: Preferences) => void;
   onDone: () => void;
 }
 
 export function SettingsScreen({
   options,
   filters,
-  roundLength,
+  preferences,
   speciesCount,
   playable,
   saveFailed,
   onChange,
-  onRoundLengthChange,
+  onPreferencesChange,
   onDone,
 }: SettingsScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
   }, []);
+
+  function chooseLevel(startingLevel: StartingLevel) {
+    onPreferencesChange({ ...preferences, startingLevel });
+  }
 
   return (
     <main className="screen settings">
@@ -45,12 +52,31 @@ export function SettingsScreen({
               <input
                 type="radio"
                 name="round-length"
-                checked={length === roundLength}
+                checked={length === preferences.roundLength}
                 onChange={() => {
-                  onRoundLengthChange(length);
+                  onPreferencesChange({ ...preferences, roundLength: length });
                 }}
               />
               {length}
+            </label>
+          </div>
+        ))}
+      </fieldset>
+      <fieldset className="checkboxes">
+        <legend>{startingQuestion}</legend>
+        <p className="checkboxes__hint">Where you start. Your answers soon count for more.</p>
+        {startingLevels.map(({ level, label }) => (
+          <div key={level} className="checkboxes__option">
+            <label>
+              <input
+                type="radio"
+                name="starting-level"
+                checked={level === preferences.startingLevel}
+                onChange={() => {
+                  chooseLevel(level);
+                }}
+              />
+              {label}
             </label>
           </div>
         ))}
@@ -89,6 +115,22 @@ export function SettingsScreen({
           <p id="look-alikes-description" className="checkboxes__description">
             Wrong answers can include a similar bird that does not regularly occur in your flyways.
             This makes rounds harder.
+          </p>
+        </div>
+        <div className="checkboxes__option">
+          <label>
+            <input
+              type="checkbox"
+              checked={preferences.suggestNames}
+              aria-describedby="suggest-description"
+              onChange={() => {
+                onPreferencesChange({ ...preferences, suggestNames: !preferences.suggestNames });
+              }}
+            />
+            Suggest names while I type
+          </label>
+          <p id="suggest-description" className="checkboxes__description">
+            Shows a bird’s name once the letters fit no other bird.
           </p>
         </div>
       </div>

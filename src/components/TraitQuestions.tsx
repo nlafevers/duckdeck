@@ -5,10 +5,14 @@ import { traitTexts } from './trait-texts';
 interface TraitQuestionsProps {
   /** The traits to ask about, in order. */
   asked: readonly Trait[];
+  /** Called without the traits that the player does not know. */
   onAnswer: (traits: Traits) => void;
 }
 
-/** Asks about traits of the bird. The last answer finishes; the others can change until then. */
+/**
+ * Asks about traits of the bird. The last answer finishes; the others can change until then. A
+ * player who does not know can finish at any time.
+ */
 export function TraitQuestions({ asked, onAnswer }: TraitQuestionsProps) {
   const [chosen, setChosen] = useState<Traits>({});
 
@@ -39,6 +43,15 @@ export function TraitQuestions({ asked, onAnswer }: TraitQuestionsProps) {
           ))}
         </div>
       ))}
+      <button
+        type="button"
+        className="button button--quiet"
+        onClick={() => {
+          onAnswer(chosen);
+        }}
+      >
+        {Object.keys(chosen).length > 0 ? 'I don’t know the rest' : 'I don’t know'}
+      </button>
     </div>
   );
 }

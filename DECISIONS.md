@@ -200,7 +200,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-025: Build pack manifests with the site, and download them when the app starts (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-023 keeps built manifests out of the repository, so the app needs another way to get its pack.
 - **Decision:** A Vite plugin builds the manifests from the content files and serves them at `packs/<pack ID>.json`, in development and in the production build. The app downloads the manifest and validates it with the same schemas as the build. A content problem stops the build.
 - **Alternatives considered:** Bundling the manifest into the app's code (every player would download every pack); a separate script to run before each build (easy to forget).
@@ -208,8 +208,32 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-026: Log every answer in a versioned format in IndexedDB (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** `DESIGN.md` §5.1 records every answer on the device in the format that the Phase 3 server will accept, but does not define that format.
 - **Decision:** Each record has a format version, a random ID, a random round ID, the mode and level, the pack and its version, the card, the right answer, the choices in the order shown, the player's answer, whether it was correct, the time, and the response time measured from when the photo appears. The schema is in `src/game/attempt.ts`. It holds nothing that identifies the player. Records are stored in IndexedDB through the `idb` library (ISC license). Skipped photos are not logged.
 - **Alternatives considered:** `localStorage` (small and slow for a growing log); IndexedDB without a library (more code, and easy to get wrong).
 - **Consequences:** Ratings and reviews (DD-1.7) can be worked out from the log. Changing the fields needs a new format version.
+
+## D-027: Make look-alikes from other flyways a player option (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Flyway filters decide which species a round asks about. Wrong answers could follow the same filters, or include species the player is unlikely to meet.
+- **Decision:** Wrong answers come only from the selected flyways and packs by default. An option in the settings, off by default, adds look-alikes from other flyways. With it on, a card whose species has such a look-alike offers one of them as a wrong answer, at every level. These species are never the right answer.
+- **Alternatives considered:** Never offering them; offering them automatically from Level 3 on.
+- **Consequences:** The option replaces one wrong answer from another species group at Level 1, because the player asked for harder choices. DD-1.8 keeps the option when it adds more answer formats.
+
+## D-028: Draw common species four times as often as rare ones (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-018 says that abundance lowers how often rare species are drawn, but not by how much. Several rare species are protected look-alikes that hunters must recognize, so they should not disappear from rounds.
+- **Decision:** Each card's species is drawn with weight 4 for `common`, 2 for `uncommon`, and 1 for `rare`, and then one of its photos is drawn. With several flyways selected, the highest abundance counts. A species appears at most twice in a round unless too few others are left.
+- **Alternatives considered:** Weights that follow harvest numbers (rare species would almost never appear); equal weights (rare birds would seem as likely as Mallards).
+- **Consequences:** The number of photos a species has does not affect how often it appears. Adaptive selection (DD-1.7) builds on these weights.
+
+## D-029: Save the flyway and pack choices in local storage (2026-12-22)
+
+- **Status:** proposed
+- **Context:** The choices are small, and the home screen needs them as soon as it appears. IndexedDB, which holds the answer log (D-026), can only be read with a delay.
+- **Decision:** Save the choices in the browser's `localStorage`. When saved flyways or packs no longer exist, the app drops them, and selects everything if none are left.
+- **Alternatives considered:** IndexedDB, with a loading state on the home screen.
+- **Consequences:** Exporting or syncing player data later has to read both places.

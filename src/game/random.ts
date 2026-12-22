@@ -10,3 +10,13 @@ export function shuffle<T>(items: readonly T[], random: Random): T[] {
   }
   return result;
 }
+
+/** Picks one item, each in proportion to its weight. Returns undefined when there are none. */
+export function pickWeighted<T extends { weight: number }>(
+  items: readonly T[],
+  random: Random,
+): T | undefined {
+  const total = items.reduce((sum, { weight }) => sum + weight, 0);
+  let position = random() * total;
+  return items.find(({ weight }) => (position -= weight) < 0) ?? items.at(-1);
+}

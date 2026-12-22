@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { idSchema, type PackManifest } from '../content/schema';
+import { idSchema } from '../content/schema';
 import { isCorrect, type AnsweredQuestion } from './round';
 
 /**
@@ -31,7 +31,6 @@ export type Attempt = z.infer<typeof attemptSchema>;
 
 export interface AttemptContext {
   round: string;
-  manifest: PackManifest;
   responseMs: number;
   answeredAt: Date;
 }
@@ -44,8 +43,8 @@ export function createAttempt(answered: AnsweredQuestion, context: AttemptContex
     round: context.round,
     mode: 'standard',
     level: 1,
-    pack: context.manifest.pack.id,
-    packVersion: context.manifest.version,
+    pack: question.pack,
+    packVersion: question.packVersion,
     card: question.card.id,
     taxon: question.taxon.id,
     choices: question.choices.map(({ id }) => id),

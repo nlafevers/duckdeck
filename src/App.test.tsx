@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, within } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
@@ -20,6 +20,7 @@ beforeEach(() => {
 });
 
 afterEach(() => {
+  localStorage.clear();
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
 });
@@ -166,5 +167,57 @@ describe('playing a round', () => {
     await playRound(() => true);
     expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
     expect(screen.getByRole('alert')).toHaveTextContent('could not be saved');
+  });
+});
+
+describe('flyways and packs', () => {
+  async function openSettings() {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Flyways and packs' }));
+  }
+
+  it('starts with everything selected except look-alikes from other flyways', async () => {
+    await openSettings();
+    expect(screen.getByRole('checkbox', { name: 'East' })).toBeChecked();
+    expect(screen.getByRole('checkbox', { name: 'West' })).toBeChecked();
+    expect(screen.getByRole('checkbox', { name: 'Test pack' })).toBeChecked();
+    expect(screen.getByRole('checkbox', { name: /look-alikes/ })).not.toBeChecked();
+    expect(screen.getByRole('status')).toHaveTextContent('6 species');
+  });
+
+  it('keeps at least one flyway and one pack selected', async () => {
+    await openSettings();
+    expect(screen.getByRole('checkbox', { name: 'Test pack' })).toBeDisabled();
+    await userEvent.click(screen.getByRole('checkbox', { name: 'East' }));
+    expect(screen.getByRole('checkbox', { name: 'West' })).toBeDisabled();
+    await userEvent.click(screen.getByRole('checkbox', { name: 'East' }));
+    expect(screen.getByRole('checkbox', { name: 'West' })).toBeEnabled();
+  });
+
+  it('applies the choices and remembers them', async () => {
+    await openSettings();
+    await userEvent.click(screen.getByRole('checkbox', { name: 'East' }));
+    await userEvent.click(screen.getByRole('checkbox', { name: /look-alikes/ }));
+    expect(screen.getByRole('status')).toHaveTextContent('5 species');
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    expect(screen.getByText('West')).toBeInTheDocument();
+
+    cleanup();
+    await openSettings();
+    expect(screen.getByRole('checkbox', { name: 'East' })).not.toBeChecked();
+    expect(screen.getByRole('checkbox', { name: /look-alikes/ })).toBeChecked();
+  });
+
+  it('explains when the choices leave too few birds', async () => {
+    const taxonRegions = manifest.taxonRegions.filter(
+      ({ taxon, region }) => region === 'east' || taxon === 'mallard',
+    );
+    vi.mocked(fetch).mockResolvedValue(Response.json({ ...manifest, taxonRegions }));
+    await openSettings();
+    await userEvent.click(screen.getByRole('checkbox', { name: 'East' }));
+    expect(screen.getByRole('status')).toHaveTextContent('too few birds');
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    expect(screen.getByRole('button', { name: 'Start round' })).toBeDisabled();
+    expect(screen.getByText(/too few birds/)).toBeInTheDocument();
   });
 });

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { makePlayableManifest } from '../content/fixtures';
-import { createRound, isCorrect } from './round';
-import type { Random } from './shuffle';
+import { makeDeck } from '../content/fixtures';
+import type { Random } from './random';
+import { createRound, isCorrect, isPlayable } from './round';
 
 /** A small repeatable random number generator (mulberry32), so failures can be reproduced. */
 function seededRandom(seed: number): Random {
@@ -14,8 +14,8 @@ function seededRandom(seed: number): Random {
   };
 }
 
-const manifest = makePlayableManifest();
-const rounds = Array.from({ length: 300 }, (_, seed) => createRound(manifest, seededRandom(seed)));
+const deck = makeDeck();
+const rounds = Array.from({ length: 300 }, (_, seed) => createRound(deck, seededRandom(seed)));
 
 describe('createRound', () => {
   it('draws 10 cards from different photos', () => {
@@ -46,10 +46,10 @@ describe('createRound', () => {
     }
   });
 
-  it('shows a species at most twice in a round when the pack allows it', () => {
+  it('shows a species at most twice in a round when the deck allows it', () => {
     for (const round of rounds) {
-      for (const { id } of manifest.taxa) {
-        expect(round.filter(({ taxon }) => taxon.id === id).length).toBeLessThanOrEqual(2);
+      for (const { taxon } of deck.taxa) {
+        expect(round.filter((question) => question.taxon === taxon).length).toBeLessThanOrEqual(2);
       }
     }
   });
@@ -58,29 +58,70 @@ describe('createRound', () => {
     const questions = rounds.flat();
     const positions = new Set(questions.map(({ taxon, choices }) => choices.indexOf(taxon)));
     expect(positions).toEqual(new Set([0, 1, 2, 3]));
-    expect(new Set(questions.map(({ card }) => card.id)).size).toBe(manifest.cards.length);
+    expect(new Set(questions.map(({ card }) => card.id)).size).toBe(
+      deck.photos.flatMap(({ cards }) => cards).length,
+    );
   });
 
-  it('repeats a species more often when the pack is small', () => {
-    const taxa = ['mallard', 'redhead', 'bufflehead', 'ruddy-duck'];
-    const photos = manifest.photos.filter(({ taxon }) => taxa.includes(taxon));
-    expect(createRound({ ...manifest, photos })).toHaveLength(10);
+  it('draws common species more often than uncommon ones, and those more often than rare ones', () => {
+    const count = (id: string) => rounds.flat().filter(({ taxon }) => taxon.id === id).length;
+    // One species per abundance, so that the limit of two cards per round matters little.
+    expect(count('mallard')).toBeGreaterThan(count('coot') * 1.1);
+    expect(count('coot')).toBeGreaterThan(count('ruddy-duck') * 1.1);
+    expect(count('ruddy-duck')).toBeGreaterThan(0);
   });
 
-  it('refuses a pack with too few photos', () => {
-    const photos = manifest.photos.slice(0, 9);
-    expect(() => createRound({ ...manifest, photos })).toThrow('A round needs 10 photos');
+  it('repeats a species more often when the deck is small', () => {
+    const kept = ['mallard', 'redhead', 'bufflehead', 'ruddy-duck'];
+    const photos = deck.photos.filter(({ photo }) => kept.includes(photo.taxon));
+    expect(createRound({ ...deck, photos })).toHaveLength(10);
   });
 
-  it('refuses a pack with too few species groups', () => {
-    const taxa = manifest.taxa.map((taxon) => ({ ...taxon, group: 'dabbler' as const }));
-    expect(() => createRound({ ...manifest, taxa })).toThrow('too few species from other groups');
+  it("fills up with the answer's own species group when there are too few others", () => {
+    const taxa = deck.taxa.map(({ taxon, weight }) => ({
+      taxon: { ...taxon, group: 'goose' as const },
+      weight,
+    }));
+    for (const { taxon, choices } of createRound({ ...deck, taxa })) {
+      expect(new Set(choices.map(({ id }) => id)).size).toBe(4);
+      expect(choices).toContain(taxon);
+    }
+  });
+
+  it('offers a look-alike from another flyway only for the species it resembles', () => {
+    const [redhead] = deck.taxa.filter(({ taxon }) => taxon.id === 'redhead');
+    if (!redhead) throw new Error('The deck has no Redhead');
+    const canvasback = { ...redhead.taxon, id: 'canvasback', lookAlikes: ['redhead'] };
+    const taxa = deck.taxa.map((entry) =>
+      entry === redhead
+        ? { ...redhead, taxon: { ...redhead.taxon, lookAlikes: ['canvasback'] } }
+        : entry,
+    );
+    const questions = Array.from({ length: 50 }, (_, seed) =>
+      createRound({ ...deck, taxa, distantLookAlikes: [canvasback] }, seededRandom(seed)),
+    ).flat();
+
+    for (const { taxon, choices } of questions) {
+      expect(choices).toHaveLength(4);
+      expect(taxon.id).not.toBe('canvasback');
+      expect(choices.includes(canvasback)).toBe(taxon.id === 'redhead');
+    }
+  });
+
+  it('refuses a deck with too few photos or species', () => {
+    for (const small of [
+      { ...deck, photos: deck.photos.slice(0, 9) },
+      { ...deck, taxa: deck.taxa.slice(0, 3) },
+    ]) {
+      expect(isPlayable(small)).toBe(false);
+      expect(() => createRound(small)).toThrow('too few photos or species');
+    }
   });
 });
 
 describe('isCorrect', () => {
   it('compares the answer with the species on the card', () => {
-    const [question] = createRound(manifest);
+    const [question] = createRound(deck);
     if (!question) throw new Error('The round is empty');
     for (const answer of question.choices) {
       expect(isCorrect({ question, answer })).toBe(answer === question.taxon);

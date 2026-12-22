@@ -1,6 +1,6 @@
 import type { Taxon } from '../content/schema';
 import { readTraits, traits, type Traits } from '../content/traits';
-import type { Asked, EngineCard, SpeciesWay } from '../engine/difficulty';
+import type { Asked, EngineCard, SpeciesWay, Time } from '../engine/difficulty';
 import type { PlannedQuestion } from '../engine/learning-round';
 import { scoreAnswer, type Outcome } from '../engine/points';
 import type { Deck, DeckCard, DeckPhoto } from './deck';
@@ -24,6 +24,23 @@ export interface Question {
   choices: Taxon[];
   /** The species first, then anything else that the question asks. */
   parts: readonly QuestionPart[];
+}
+
+export interface Limits {
+  /** How long the player has to answer, or null for as long as they like. */
+  answerMs: number | null;
+  /** How long the photo shows, or null for as long as the question does. */
+  photoMs: number | null;
+}
+
+const limits: Record<Time, Limits> = {
+  free: { answerMs: null, photoMs: null },
+  timer: { answerMs: 15_000, photoMs: null },
+  flush: { answerMs: null, photoMs: 2_000 },
+};
+
+export function limitsOf({ parts }: Pick<Question, 'parts'>): Limits {
+  return limits[parts[0]?.asked.time ?? 'free'];
 }
 
 /** Help that the player took: a suggested name, or picking one of several birds that a name fits. */
@@ -53,6 +70,8 @@ export interface AnsweredQuestion {
   question: Question;
   response: Response;
   parts: readonly GradedPart[];
+  /** After a miss, a photo of the bird that the player named, if there is one. */
+  comparedWith: DeckPhoto | null;
 }
 
 /** Turns a planned question into one that can be shown. */
@@ -133,7 +152,11 @@ function toTenths(points: number): number {
 }
 
 /** Judges every part of an answer on its own, and gives points for it (D-040). */
-export function gradeResponse(question: Question, response: Response): AnsweredQuestion {
+export function gradeResponse(
+  question: Question,
+  response: Response,
+  comparedWith: DeckPhoto | null = null,
+): AnsweredQuestion {
   const parts = question.parts.map((part): GradedPart => {
     const { asked, choices, expected } = part;
     const { subject } = asked;
@@ -147,7 +170,7 @@ export function gradeResponse(question: Question, response: Response): AnsweredQ
       points: toTenths(scoreAnswer(question.card, [scored])),
     };
   });
-  return { question, response, parts };
+  return { question, response, parts, comparedWith };
 }
 
 /** Adds up points without leaving traces of rounding, such as 0.30000000000000004. */

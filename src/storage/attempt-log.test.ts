@@ -19,6 +19,8 @@ describe('attempt log', () => {
         hints: [],
       });
       return createAttempt(answered, {
+        mode: 'learning',
+        birdSet: null,
         player,
         round,
         responseMs: 1234.56,
@@ -33,6 +35,8 @@ describe('attempt log', () => {
     for (const attempt of saved) {
       expect(attemptSchema.parse(attempt)).toEqual(attempt);
       expect(attempt).toMatchObject({
+        mode: 'learning',
+        birdSet: null,
         player,
         round,
         pack: 'test-pack',

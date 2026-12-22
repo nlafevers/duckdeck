@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { makeAttempt, makeAttemptV2, makePlayableManifest } from '../content/fixtures';
+import {
+  makeAttempt,
+  makeAttemptV2,
+  makeAttemptV3,
+  makePlayableManifest,
+} from '../content/fixtures';
 import type { PackManifest } from '../content/schema';
 import { attemptSchema, toAnswer, type Attempt } from './attempt';
 import { noAwards } from './journal';
@@ -38,7 +43,12 @@ function skillAfter(attempts: Attempt[], manifests: PackManifest[] = [manifest])
 describe('measure', () => {
   it('learns skill and memory from answers in every format', () => {
     const before = skillAfter([]);
-    for (const attempt of [makeAttemptV1(), makeAttemptV2({ card }), makeAttempt({ card })]) {
+    for (const attempt of [
+      makeAttemptV1(),
+      makeAttemptV2({ card }),
+      makeAttemptV3({ card }),
+      makeAttempt({ card }),
+    ]) {
       expect(attemptSchema.parse(attempt)).toEqual(attempt);
       const { player } = measure([attempt], [manifest], options);
       expect(player.skill.overall.value).toBeGreaterThan(before);
@@ -64,14 +74,60 @@ describe('measure', () => {
       tags: { ...entry.tags, distance: 'far', light: 'backlit', pose: 'flying' } as const,
     }));
     const harder = { ...manifest, photos };
-    expect(measure(attempts, [manifest], options).points).toBe(2.6);
-    expect(measure(attempts, [harder], options).points).toBe(2.6);
+    expect(measure(attempts, [manifest], options).modes.learning.points).toBe(2.6);
+    expect(measure(attempts, [harder], options).modes.learning.points).toBe(2.6);
     // Skill does follow the difficulty.
     expect(skillAfter(attempts, [harder])).toBeGreaterThan(skillAfter(attempts));
   });
 });
 
+describe('answers from ID Challenge Mode', () => {
+  const challenge = { card, mode: 'id-challenge', birdSet: 'scaup' } as const;
+
+  it('leave skill and the field journal alone, and have a total of their own', () => {
+    const before = [makeAttempt({ card })];
+    const attempts = [
+      ...before,
+      makeAttempt({ ...challenge, given: 'redhead' }),
+      makeAttempt(challenge),
+    ];
+    const stats = measure(attempts, [manifest], options);
+    const without = measure(before, [manifest], options);
+    expect(stats.player.skill).toEqual(without.player.skill);
+    expect(stats.player.birds).toEqual(without.player.birds);
+    expect(stats.modes.learning).toEqual(without.modes.learning);
+    expect(stats.awards).toEqual(without.awards);
+    expect(stats.modes['id-challenge'].points).toBe(1.3);
+    expect(stats.modes['id-challenge'].records.get('mallard')?.streak).toBe(1);
+  });
+
+  it('make a missed bird rusty, until the player reviews it in learning mode', () => {
+    const deck = buildReferenceDeck([manifest]);
+    const now = Date.parse('2026-01-01T13:00:00.000Z');
+    const statesAfter = (attempts: Attempt[]) =>
+      listBirdStates(deck, measure(attempts, [manifest], options), now).map(
+        ({ taxon, state }) => `${taxon.id} ${state}`,
+      );
+    const missed = makeAttempt({ ...challenge, given: 'redhead' });
+    const review = makeAttempt({ card, answeredAt: '2026-01-01T12:30:00.000Z' });
+    expect(statesAfter([missed])).toEqual(['mallard rusty']);
+    expect(statesAfter([missed, review])).toEqual(['mallard sharp']);
+  });
+});
+
 describe('toAnswer', () => {
+  it('reads the time limit, the mode, and the photo shown for comparison', () => {
+    const read = (attempt: Attempt) => {
+      const { parts, mode, comparedWith } = toAnswer(attempt, taxa);
+      return [parts[0]?.asked.time, mode, comparedWith];
+    };
+    expect(read(makeAttempt())).toEqual(['free', 'learning', null]);
+    expect(read(makeAttempt({ answerLimitMs: 15_000 }))).toEqual(['timer', 'learning', null]);
+    expect(
+      read(makeAttempt({ mode: 'id-challenge', photoLimitMs: 2_000, comparedWith: 'photo-2' })),
+    ).toEqual(['flush', 'challenge', 'photo-2']);
+  });
+
   it('works out how earlier questions were asked from their choices', () => {
     const wayOf = (choices: string[]) =>
       toAnswer(makeAttemptV2({ choices }), taxa).parts[0]?.asked.way;

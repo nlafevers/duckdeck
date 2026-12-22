@@ -192,8 +192,9 @@ export function makePlayableManifest(): PackManifest {
 
 type AttemptV2 = Extract<Attempt, { formatVersion: 2 }>;
 type AttemptV3 = Extract<Attempt, { formatVersion: 3 }>;
+type AttemptV4 = Extract<Attempt, { formatVersion: 4 }>;
 
-interface AttemptOptions extends Partial<AttemptV3> {
+interface AttemptOptions extends Partial<AttemptV4> {
   /** The taxon ID that the player answered, or null for "I don't know". Right by default. */
   given?: string | null;
 }
@@ -203,13 +204,15 @@ export function makeAttempt({
   taxon = 'mallard',
   given = taxon,
   ...overrides
-}: AttemptOptions = {}): AttemptV3 {
+}: AttemptOptions = {}): AttemptV4 {
   return {
-    formatVersion: 3,
+    formatVersion: 4,
     id: crypto.randomUUID(),
     player: '00000000-0000-4000-8000-000000000000',
     round: crypto.randomUUID(),
     mode: 'learning',
+    birdSet: null,
+    comparedWith: null,
     pack: 'test-pack',
     packVersion: '0.1.0',
     card: 'card',
@@ -234,6 +237,18 @@ export function makeAttempt({
     answeredAt: '2026-01-01T12:00:00.000Z',
     responseMs: 1000,
     ...overrides,
+  };
+}
+
+/** The same answer as DD-1.15 saved it. */
+export function makeAttemptV3(options: AttemptOptions = {}): AttemptV3 {
+  const attempt: Partial<AttemptV4> = makeAttempt(options);
+  delete attempt.birdSet;
+  delete attempt.comparedWith;
+  return {
+    ...(attempt as Omit<AttemptV4, 'birdSet' | 'comparedWith'>),
+    formatVersion: 3,
+    mode: 'learning',
   };
 }
 

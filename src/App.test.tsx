@@ -179,7 +179,7 @@ describe('playing a round', () => {
     expect(new Set(saved.map(({ round }) => round)).size).toBe(1);
     expect(saved.filter(namedSpecies)).toHaveLength(7);
     expect(
-      new Set(saved.map((attempt) => attempt.formatVersion === 3 && attempt.player)).size,
+      new Set(saved.map((attempt) => attempt.formatVersion === 4 && attempt.player)).size,
     ).toBe(1);
 
     await userEvent.click(screen.getByRole('button', { name: 'Play again' }));

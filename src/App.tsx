@@ -68,7 +68,7 @@ function describeRewards(
       ({ id }) => after.awards.badges.includes(id) && !before.awards.badges.includes(id),
     ),
     speciesStreaks: [...answered.values()]
-      .map((taxon) => ({ taxon, streak: after.records.get(taxon.id)?.streak ?? 0 }))
+      .map((taxon) => ({ taxon, streak: after.modes.learning.records.get(taxon.id)?.streak ?? 0 }))
       .filter((entry) => entry.streak >= streakStart),
   };
 }
@@ -152,7 +152,7 @@ export function App() {
           selection={describeSelection(options, filters)}
           playable={playable}
           hasUnverified={deck.photos.some(({ photo }) => photo.labelStatus === 'unverified')}
-          points={stats.points}
+          points={stats.modes.learning.points}
           knownBirds={knownBirds}
           streak={streak}
           onStart={startRound}
@@ -185,7 +185,7 @@ export function App() {
     case 'journal':
       return (
         <JournalScreen
-          groups={listJournal(manifests, stats.records, stats.awards)}
+          groups={listJournal(manifests, stats.modes.learning.records, stats.awards)}
           knownBirds={knownBirds}
           onDone={goHome}
         />
@@ -211,9 +211,11 @@ export function App() {
           key={screen.id}
           questions={screen.questions}
           names={collection}
-          streakOf={({ id }) => stats.records.get(id)?.streak ?? 0}
+          streakOf={({ id }) => stats.modes.learning.records.get(id)?.streak ?? 0}
           onAnswer={(answered, responseMs) => {
             const attempt = createAttempt(answered, {
+              mode: 'learning',
+              birdSet: null,
               player: playerId,
               round: screen.id,
               responseMs,

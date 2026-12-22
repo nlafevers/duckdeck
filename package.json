@@ -18,11 +18,14 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "content:validate": "tsx scripts/content/validate-cli.ts",
+    "content:report": "tsx scripts/content/report-cli.ts"
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -41,6 +44,7 @@
     "globals": "^17.15.1",
     "jsdom": "^31.3.0",
     "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.77.0",
     "vite": "^8.4.5",

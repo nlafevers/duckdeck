@@ -1,0 +1,687 @@
+{
+  "id": "north-american-flyways",
+  "name": "North American flyways",
+  "note": "Administrative flyway membership. The U.S. Fish and Wildlife Service lists the states, and the Canadian members of the Atlantic, Mississippi, and Central Flyways; the Pacific Flyway Council bylaws list its Canadian members. Four states are divided at the Continental Divide. Provinces and territories that belong to two flyway councils are listed in both. Hawaii, Puerto Rico, and the U.S. Virgin Islands are not included.",
+  "sources": ["fws-flyways", "pacific-flyway-bylaws"],
+  "regions": [
+    {
+      "id": "atlantic-flyway",
+      "name": "Atlantic Flyway",
+      "kind": "flyway",
+      "parents": []
+    },
+    {
+      "id": "mississippi-flyway",
+      "name": "Mississippi Flyway",
+      "kind": "flyway",
+      "parents": []
+    },
+    {
+      "id": "central-flyway",
+      "name": "Central Flyway",
+      "kind": "flyway",
+      "parents": []
+    },
+    {
+      "id": "pacific-flyway",
+      "name": "Pacific Flyway",
+      "kind": "flyway",
+      "parents": []
+    },
+    {
+      "id": "us-al",
+      "name": "Alabama",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ak",
+      "name": "Alaska",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-az",
+      "name": "Arizona",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ar",
+      "name": "Arkansas",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ca",
+      "name": "California",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-co",
+      "name": "Colorado",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway",
+          "part": "East of the Continental Divide"
+        },
+        {
+          "region": "pacific-flyway",
+          "part": "West of the Continental Divide"
+        }
+      ]
+    },
+    {
+      "id": "us-ct",
+      "name": "Connecticut",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-de",
+      "name": "Delaware",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-fl",
+      "name": "Florida",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ga",
+      "name": "Georgia",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-id",
+      "name": "Idaho",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-il",
+      "name": "Illinois",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-in",
+      "name": "Indiana",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ia",
+      "name": "Iowa",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ks",
+      "name": "Kansas",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ky",
+      "name": "Kentucky",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-la",
+      "name": "Louisiana",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-me",
+      "name": "Maine",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-md",
+      "name": "Maryland",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ma",
+      "name": "Massachusetts",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-mi",
+      "name": "Michigan",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-mn",
+      "name": "Minnesota",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ms",
+      "name": "Mississippi",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-mo",
+      "name": "Missouri",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-mt",
+      "name": "Montana",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway",
+          "part": "East of the Continental Divide"
+        },
+        {
+          "region": "pacific-flyway",
+          "part": "West of the Continental Divide"
+        }
+      ]
+    },
+    {
+      "id": "us-ne",
+      "name": "Nebraska",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-nv",
+      "name": "Nevada",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-nh",
+      "name": "New Hampshire",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-nj",
+      "name": "New Jersey",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-nm",
+      "name": "New Mexico",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway",
+          "part": "East of the Continental Divide"
+        },
+        {
+          "region": "pacific-flyway",
+          "part": "West of the Continental Divide"
+        }
+      ]
+    },
+    {
+      "id": "us-ny",
+      "name": "New York",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-nc",
+      "name": "North Carolina",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-nd",
+      "name": "North Dakota",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-oh",
+      "name": "Ohio",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ok",
+      "name": "Oklahoma",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-or",
+      "name": "Oregon",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-pa",
+      "name": "Pennsylvania",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ri",
+      "name": "Rhode Island",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-sc",
+      "name": "South Carolina",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-sd",
+      "name": "South Dakota",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-tn",
+      "name": "Tennessee",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-tx",
+      "name": "Texas",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-ut",
+      "name": "Utah",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-vt",
+      "name": "Vermont",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-va",
+      "name": "Virginia",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-wa",
+      "name": "Washington",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-wv",
+      "name": "West Virginia",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-wi",
+      "name": "Wisconsin",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "us-wy",
+      "name": "Wyoming",
+      "kind": "state",
+      "parents": [
+        {
+          "region": "central-flyway",
+          "part": "East of the Continental Divide"
+        },
+        {
+          "region": "pacific-flyway",
+          "part": "West of the Continental Divide"
+        }
+      ]
+    },
+    {
+      "id": "ca-ab",
+      "name": "Alberta",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "central-flyway"
+        },
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-bc",
+      "name": "British Columbia",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-mb",
+      "name": "Manitoba",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-nb",
+      "name": "New Brunswick",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-nl",
+      "name": "Newfoundland and Labrador",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-nt",
+      "name": "Northwest Territories",
+      "kind": "territory",
+      "parents": [
+        {
+          "region": "central-flyway"
+        },
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-ns",
+      "name": "Nova Scotia",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-nu",
+      "name": "Nunavut",
+      "kind": "territory",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        },
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-on",
+      "name": "Ontario",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        },
+        {
+          "region": "mississippi-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-pe",
+      "name": "Prince Edward Island",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-qc",
+      "name": "Quebec",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "atlantic-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-sk",
+      "name": "Saskatchewan",
+      "kind": "province",
+      "parents": [
+        {
+          "region": "mississippi-flyway"
+        },
+        {
+          "region": "central-flyway"
+        }
+      ]
+    },
+    {
+      "id": "ca-yt",
+      "name": "Yukon",
+      "kind": "territory",
+      "parents": [
+        {
+          "region": "pacific-flyway"
+        }
+      ]
+    }
+  ]
+}

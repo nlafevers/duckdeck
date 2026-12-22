@@ -16,6 +16,7 @@ Commands (full list in `AGENTS.md`):
 ```bash
 npm ci
 npm run lint && npm run format:check && npm run typecheck
+npm run content:validate   # content files
 npm test        # unit tests
 npm run e2e     # browser tests against the production build
 npm run dev     # local preview at http://localhost:5173/duckdeck/
@@ -85,7 +86,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Add automated dependency update pull requests (e.g. Dependabot) for npm packages and GitHub Actions.
     - Move to TypeScript 7 when typescript-eslint supports it (D-019).
 
-- [ ] **DD-1.2** Content schema and core taxa data
+- [x] **DD-1.2** Content schema and core taxa data (Branch: milestone/dd-1.2-content-schema, PR: #4)
   - **Detail:** ready
   - **Goal:** The Ducks & Coots pack's taxa, look-alikes, and flyway data exist as validated data files.
   - **Repos:** duckdeck
@@ -111,7 +112,23 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A test confirms that a split state (e.g. Montana) belongs to both the Central and Pacific Flyways
     - Every Canadian province and territory belongs to at least one flyway
     - Eurasian Wigeon is present with abundance `rare`
-  - **Notes:** Administrative flyway membership is published by the U.S. Fish and Wildlife Service; cite it in the region data's source note.
+  - **Plan:**
+    - [x] **DD-1.2.1** Schemas and types for every content entity, with runtime validation (Commit: 37bb749)
+    - [x] **DD-1.2.2** Integrity checks across content files, with tests on deliberately broken fixtures (Commit: 37bb749)
+    - [x] **DD-1.2.3** North American flyway region set: flyways, states, provinces, and territories (Commit: b80b6f5)
+    - [x] **DD-1.2.4** Core pack taxa with look-alikes and field-mark notes, and the documented rule for "regular" (Commit: 0edee9e)
+    - [x] **DD-1.2.5** Abundance per flyway for every core taxon, each with a source note (Commit: b3a1d6f)
+    - [x] **DD-1.2.6** `content:validate` and `content:report` commands, run in CI and documented (Commit: 278ce0e)
+  - **Notes:**
+    - Administrative flyway membership is published by the U.S. Fish and Wildlife Service; cite it in the region data's source note.
+    - The Service's page does not name the Pacific Flyway's Canadian members, so those come from the Pacific Flyway Council bylaws.
+    - Tasks 1 and 2 share a commit because the test data uses both.
+    - The rule for "regular" and the abundance method are in `content/README.md` (D-021).
+  - **Follow-ups:**
+    - Have a knowledgeable person review the field-mark notes and the list of left-out rarities before release (could join the label review in DD-1.12).
+    - Fill in the optional `seasons` field on taxon-region records (`DESIGN.md` §3.3) once a source is chosen.
+    - Refine abundance values that rest on a single state's records, and add Canadian harvest data.
+    - Packs do not yet mark which taxa are game and which are protected look-alikes. DD-1.12 relies on that split, and it needs official sources.
 
 - [ ] **DD-1.3** Photo candidate pipeline and development pack
   - **Detail:** ready

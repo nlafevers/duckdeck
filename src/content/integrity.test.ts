@@ -1,0 +1,103 @@
+import { describe, expect, it } from 'vitest';
+import { makeLibrary, makeTaxon } from './fixtures';
+import { findIntegrityProblems, type ContentLibrary } from './integrity';
+
+/** Applies one deliberate mistake to a valid library and returns the problems found. */
+function problemsAfter(breakIt: (library: ContentLibrary) => void): string[] {
+  const library = makeLibrary();
+  breakIt(library);
+  return findIntegrityProblems(library);
+}
+
+function at<T>(items: T[], index: number): T {
+  const item = items[index];
+  if (item === undefined) throw new Error(`No fixture item at ${String(index)}`);
+  return item;
+}
+
+describe('findIntegrityProblems', () => {
+  it('finds nothing wrong with a valid library', () => {
+    expect(findIntegrityProblems(makeLibrary())).toEqual([]);
+  });
+
+  it('reports a look-alike that does not exist', () => {
+    const problems = problemsAfter((library) => {
+      at(library.taxa, 0).lookAlikes.push('phantom-duck');
+    });
+    expect(problems).toEqual(['Taxon mallard: look-alike phantom-duck does not exist']);
+  });
+
+  it('reports a look-alike pair listed on one side only', () => {
+    const problems = problemsAfter((library) => {
+      at(library.taxa, 1).lookAlikes = [];
+    });
+    expect(problems).toEqual(['Taxon mallard: look-alike mottled-duck does not list mallard back']);
+  });
+
+  it('reports duplicate IDs', () => {
+    const problems = problemsAfter((library) => {
+      library.sources.push(at(library.sources, 0));
+    });
+    expect(problems).toEqual(['Duplicate source ID: survey']);
+  });
+
+  it('accepts a subspecies of an existing species', () => {
+    const problems = problemsAfter((library) => {
+      library.taxa.push(makeTaxon('mallard-island', { rank: 'subspecies', parent: 'mallard' }));
+      at(library.packs, 0).taxa.push('mallard-island');
+      library.taxonRegions.push({ ...at(library.taxonRegions, 0), taxon: 'mallard-island' });
+    });
+    expect(problems).toEqual([]);
+  });
+
+  it('reports a missing parent', () => {
+    const problems = problemsAfter((library) => {
+      Object.assign(at(library.taxa, 0), { rank: 'subspecies', parent: 'phantom-duck' });
+    });
+    expect(problems).toEqual(['Taxon mallard: parent phantom-duck does not exist']);
+  });
+
+  it('reports a pack taxon that occurs in no flyway', () => {
+    const problems = problemsAfter((library) => {
+      library.taxonRegions.pop();
+    });
+    expect(problems).toEqual(['Pack ducks: taxon mottled-duck does not occur in any flyway']);
+  });
+
+  it('reports a pack taxon that does not exist', () => {
+    const problems = problemsAfter((library) => {
+      at(library.packs, 0).taxa.push('phantom-duck');
+    });
+    expect(problems).toEqual(['Pack ducks: taxon phantom-duck does not exist']);
+  });
+
+  it('reports a state outside every flyway', () => {
+    const problems = problemsAfter((library) => {
+      at(at(library.regionSets, 0).regions, 2).parents = [];
+    });
+    expect(problems).toEqual(['Region us-xx: a state needs at least one parent region']);
+  });
+
+  it('reports abundance records with unknown regions or sources', () => {
+    const problems = problemsAfter((library) => {
+      library.taxonRegions.push({
+        taxon: 'mallard',
+        region: 'north',
+        abundance: 'common',
+        sources: ['hearsay'],
+        note: 'Note.',
+      });
+    });
+    expect(problems).toEqual([
+      'Abundance record: region north does not exist',
+      'Abundance of mallard in north: source hearsay does not exist',
+    ]);
+  });
+
+  it('reports two abundance records for the same taxon and region', () => {
+    const problems = problemsAfter((library) => {
+      library.taxonRegions.push(at(library.taxonRegions, 0));
+    });
+    expect(problems).toEqual(['Duplicate abundance record: mallard in east']);
+  });
+});

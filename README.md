@@ -25,6 +25,7 @@ Checks and tests:
 
 ```bash
 npm run lint && npm run format:check && npm run typecheck
+npm run content:validate
 npm test
 npx playwright install chromium   # first time only
 npm run e2e
@@ -35,6 +36,7 @@ npm run e2e
 - [`DESIGN.md`](DESIGN.md): what DuckDeck is and why: game design, content model, difficulty model, and architecture
 - [`DECISIONS.md`](DECISIONS.md): numbered records of settled decisions
 - [`ROADMAP.md`](ROADMAP.md): phases and milestones, with progress
+- [`content/README.md`](content/README.md): species, region, and abundance data, and the rules behind it
 - [`AGENTS.md`](AGENTS.md): conventions for contributors, including content licensing rules
 
 ## Photos

@@ -26,7 +26,7 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 
 ### 2.1 Core loop
 
-A **round** is 10–15 cards. Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, XP earned, streak, and species to review.
+A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, XP earned, streak, and species to review.
 
 ### 2.2 Levels
 

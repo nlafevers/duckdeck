@@ -258,3 +258,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - Photos from the last 20 answers are avoided when enough others are left.
 - **Alternatives considered:** Storing ratings next to the log (they could disagree, and a change to the formula would not reach past answers); choosing each card after the previous answer (more responsive, but the next photo could not be loaded ahead).
 - **Consequences:** Changing the formula updates every player's ratings the next time they play. Answers to cards that are no longer in any pack stop counting, so published cards should keep their IDs. Players who miss many cards collect more reviews than two per round can clear.
+
+## D-032: Let players choose rounds of 5, 10, or 20 cards (2026-12-22)
+
+- **Status:** accepted
+- **Context:** DD-1.4 fixed rounds at 10 cards, while the design said 10 to 15. Players have different amounts of time, from a short break to a long practice session.
+- **Decision:** A setting offers rounds of 5, 10, or 20 cards, with 10 as the default. XP counts cards answered, not rounds finished, so that short rounds are not the quickest way to earn it. DD-1.8 adds both.
+- **Alternatives considered:** Always 10 cards; endless rounds that the player stops (no natural moment for the score and the review list).
+- **Consequences:** Card selection has to work for each length, including how many missed cards a round brings back.

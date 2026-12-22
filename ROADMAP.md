@@ -326,7 +326,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Detail:** sketch
   - **Goal:** Players progress through the five levels in `DESIGN.md` §2.2 and earn XP, streaks, and field-journal badges.
   - **Depends on:** DD-1.7
-  - **Scope:** Per-level answer formats (choice counts, look-alike wrong answers, type-in with suggestions, timer at Level 5); mastery-based unlocking; XP and streaks; field journal.
+  - **Scope:** Per-level answer formats (choice counts, look-alike wrong answers, type-in with suggestions, timer at Level 5); mastery-based unlocking; XP and streaks; field journal. A round length setting of 5, 10, or 20 cards, with 10 as the default (D-032). XP counts cards answered, not rounds finished.
   - **Out of scope:** daily challenge (Phase 3)
   - **Decisions needed:** exact mastery threshold (default: 80% over the last 30 cards)
   - **Done when:** browser tests cover unlocking Level 2 and answering a type-in card; the field journal shows mastered species.

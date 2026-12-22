@@ -171,14 +171,36 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - DD-1.12 adds source rules for Wikimedia Commons and the U.S. Fish and Wildlife Service. Until then, validation refuses photos from them.
     - The Black-bellied Whistling-Duck and American Coot photos have no sex tag because the sexes look alike; DD-1.6 ratings should not treat `unknown` as harder for them.
 
-- [ ] **DD-1.4** Play a basic round
-  - **Detail:** sketch
+- [-] **DD-1.4** Play a basic round
+  - **Detail:** ready
   - **Goal:** A player can start a round of 10 cards from the development pack, answer multiple-choice questions, and see their score.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.3
-  - **Scope:** Level 1 rules (4 choices, wrong answers from other species groups); correct/incorrect feedback naming the right answer; end-of-round summary; every answer recorded on the device in the attempt-log format (`DESIGN.md` §5.1).
-  - **Out of scope:** filters, levels, adaptive selection, teaching comparisons
-  - **Decisions needed:** none yet
-  - **Done when:** a browser test plays a full round to the summary screen, and the attempt log holds 10 entries afterward.
+  - **Scope:**
+    - The site build produces the development pack's manifest, and the app downloads and validates it
+    - Level 1 rules: 10 cards, 4 choices, wrong answers only from other species groups. Cards come from the whole development pack, with no photo used twice in a round.
+    - Card photos shown with their crop, each with its credit. Nothing on the page gives away the species before the player answers.
+    - Correct/incorrect feedback naming the right answer
+    - End-of-round summary with the score and the species to review
+    - Every answer recorded on the device in the attempt-log format (`DESIGN.md` §5.1), which this milestone defines
+    - Clear messages when the pack, a photo, or storage is unavailable
+  - **Constraints:** D-005, D-016, D-022, D-023. The maintainer has approved showing the development photos on the live site while their labels are unverified.
+  - **Out of scope:** filters and abundance weighting (DD-1.5); ratings and adaptive selection (DD-1.6, DD-1.7); levels, XP, and streaks (DD-1.8); teaching comparisons; offline play (DD-1.10)
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of a question, the feedback for a right and a wrong answer, and the summary, on a phone-sized screen
+  - **Done when:**
+    - A browser test plays a full round to the summary screen, and the attempt log holds 10 entries afterward
+    - Tests over many random rounds show 10 cards from different photos, 4 different choices each, and no wrong answer from the right answer's species group
+    - Every card shows its photo credit
+    - A test confirms that a round can still be played when answers cannot be saved
+  - **Plan:**
+    - [ ] **DD-1.4.1** Development pack built with the site, and downloaded and validated by the app
+    - [ ] **DD-1.4.2** Round rules: card drawing, answer choices, and scoring, with tests
+    - [ ] **DD-1.4.3** Attempt-log format and storage on the device
+    - [ ] **DD-1.4.4** Screens: home, question with feedback, and summary
+    - [ ] **DD-1.4.5** Browser tests that play a full round, and documentation
 
 - [ ] **DD-1.5** Flyway and pack filters
   - **Detail:** sketch

@@ -1,25 +1,30 @@
 import { useEffect, useRef } from 'react';
 import type { FilterOptions, Filters } from '../game/filters';
+import { roundLengths, type RoundLength } from '../game/round';
 import { CheckboxGroup } from './CheckboxGroup';
 
 interface SettingsScreenProps {
   options: FilterOptions;
   filters: Filters;
+  roundLength: RoundLength;
   /** How many species have photos under the current choices. */
   speciesCount: number;
   playable: boolean;
   saveFailed: boolean;
   onChange: (filters: Filters) => void;
+  onRoundLengthChange: (roundLength: RoundLength) => void;
   onDone: () => void;
 }
 
 export function SettingsScreen({
   options,
   filters,
+  roundLength,
   speciesCount,
   playable,
   saveFailed,
   onChange,
+  onRoundLengthChange,
   onDone,
 }: SettingsScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -30,8 +35,26 @@ export function SettingsScreen({
   return (
     <main className="screen settings">
       <h1 ref={headingRef} tabIndex={-1}>
-        Flyways and packs
+        Settings
       </h1>
+      <fieldset className="checkboxes checkboxes--row">
+        <legend>Cards per round</legend>
+        {roundLengths.map((length) => (
+          <div key={length} className="checkboxes__option">
+            <label>
+              <input
+                type="radio"
+                name="round-length"
+                checked={length === roundLength}
+                onChange={() => {
+                  onRoundLengthChange(length);
+                }}
+              />
+              {length}
+            </label>
+          </div>
+        ))}
+      </fieldset>
       <CheckboxGroup
         legend="Flyways"
         hint="Practice birds that regularly occur in these flyways. At least one stays on."
@@ -72,7 +95,7 @@ export function SettingsScreen({
       <p role="status">
         {playable
           ? `Rounds draw from ${String(speciesCount)} species.`
-          : 'These choices leave too few birds for a round. Turn on another flyway or pack.'}
+          : 'These choices leave too few birds for a round. Turn on another flyway or pack, or play shorter rounds.'}
       </p>
       {saveFailed && (
         <p className="notice" role="alert">

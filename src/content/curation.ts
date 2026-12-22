@@ -19,7 +19,7 @@ export function toCards(curations: readonly Curation[], taxa: readonly Taxon[]):
         id: `${photo.id}-${id}`,
         photo: photo.id,
         crop,
-        rating: rateCard(photo.tags, crop, taxon),
+        ratings: rateCard(photo.tags, crop, taxon),
       })),
     );
   });

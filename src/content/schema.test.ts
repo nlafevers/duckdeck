@@ -30,7 +30,12 @@ const photo = {
   },
 };
 
-const card = { id: 'mallard-001-full', photo: 'mallard-001', crop: null, rating: 1000 };
+const card = {
+  id: 'mallard-001-full',
+  photo: 'mallard-001',
+  crop: null,
+  ratings: { species: 1000, sex: 900, age: 900, eclipse: null },
+};
 
 describe('taxonSchema', () => {
   it('accepts a complete taxon', () => {
@@ -89,7 +94,7 @@ describe('packManifestSchema', () => {
   it('accepts a manifest with photos and cards', () => {
     const { packs, sources, taxa, regionSets, taxonRegions } = makeLibrary();
     const manifest = {
-      schemaVersion: 1,
+      schemaVersion: 2,
       version: '0.1.0',
       pack: packs[0],
       sources,

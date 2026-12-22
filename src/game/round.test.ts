@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { makeDeck } from '../content/fixtures';
 import { seededRandom } from './random';
-import { createRound, isCorrect, isPlayable } from './round';
+import { createRound, isPlayable, roundLengths } from './round';
 
 const deck = makeDeck();
 const rounds = Array.from({ length: 300 }, (_, seed) =>
@@ -16,6 +16,17 @@ describe('createRound', () => {
     }
   });
 
+  it.each(roundLengths)('makes a round of %i cards when the deck has enough photos', (length) => {
+    const photos = [0, 1].flatMap((copy) =>
+      deck.photos.map((source) => {
+        const photo = { ...source.photo, id: `${source.photo.id}-${String(copy)}` };
+        return { ...source, photo };
+      }),
+    );
+    const round = createRound({ ...deck, photos }, { length });
+    expect(new Set(round.map(({ photo }) => photo.id)).size).toBe(length);
+  });
+
   it('matches every card with its photo and species', () => {
     for (const { card, photo, taxon } of rounds.flat()) {
       expect(card.photo).toBe(photo.id);
@@ -23,18 +34,20 @@ describe('createRound', () => {
     }
   });
 
-  it('offers 4 different choices, including the right answer', () => {
+  it('offers a new player 4 different choices, including the right answer', () => {
     for (const { taxon, choices } of rounds.flat()) {
       expect(new Set(choices.map(({ id }) => id)).size).toBe(4);
       expect(choices).toContain(taxon);
     }
   });
 
-  it('never offers a wrong answer from the same species group', () => {
-    for (const { taxon, choices } of rounds.flat()) {
-      const wrong = choices.filter(({ id }) => id !== taxon.id);
-      expect(wrong.map(({ group }) => group)).not.toContain(taxon.group);
-    }
+  it('offers a new player mostly species from other groups', () => {
+    const unlike = rounds
+      .flat()
+      .filter(({ taxon, choices }) =>
+        choices.every(({ id, group }) => id === taxon.id || group !== taxon.group),
+      );
+    expect(unlike.length).toBeGreaterThan(rounds.flat().length / 2);
   });
 
   it('shows a species at most twice in a round when the deck allows it', () => {
@@ -107,18 +120,8 @@ describe('createRound', () => {
       { ...deck, photos: deck.photos.slice(0, 9) },
       { ...deck, taxa: deck.taxa.slice(0, 3) },
     ]) {
-      expect(isPlayable(small)).toBe(false);
+      expect(isPlayable(small, 10)).toBe(false);
       expect(() => createRound(small)).toThrow('too few photos or species');
-    }
-  });
-});
-
-describe('isCorrect', () => {
-  it('compares the answer with the species on the card', () => {
-    const [question] = createRound(deck);
-    if (!question) throw new Error('The round is empty');
-    for (const answer of question.choices) {
-      expect(isCorrect({ question, answer })).toBe(answer === question.taxon);
     }
   });
 });

@@ -3,15 +3,20 @@ import { makeDeck } from '../content/fixtures';
 import type { Deck } from './deck';
 import { newPlayer } from './elo';
 import { noProgress, type Progress } from './progress';
+import type { Question } from './question';
 import { seededRandom } from './random';
-import { selectCards } from './selection';
+import { selectQuestions } from './selection';
 
-/** A deck with easy, medium, and hard photos of each species: rated 800, 1100, and 1400. */
+/** A deck with easy, medium, and hard photos of each species: rated 800, 1100, and 1400,
+ * whatever the question asks. */
 function makeMixedDeck(): Deck {
   const deck = makeDeck();
   const photos = deck.photos.map((source, index) => ({
     ...source,
-    cards: source.cards.map((card) => ({ ...card, rating: 800 + (index % 3) * 300 })),
+    cards: source.cards.map((card) => {
+      const rating = 800 + (index % 3) * 300;
+      return { ...card, ratings: { species: rating, sex: rating, age: rating, eclipse: rating } };
+    }),
   }));
   return { ...deck, photos };
 }
@@ -19,23 +24,98 @@ function makeMixedDeck(): Deck {
 const deck = makeMixedDeck();
 const now = Date.UTC(2026, 0, 1);
 
-function select(progress: Partial<Progress>, seed: number) {
-  return selectCards(deck, { ...noProgress, ...progress }, 10, now, seededRandom(seed));
+function select(progress: Partial<Progress>, seed: number, count = 10) {
+  const options = { count, now, random: seededRandom(seed) };
+  return selectQuestions(deck, { ...noProgress, ...progress }, options);
 }
 
-function playerOfSkill(rating: number) {
+function playerRated(rating: number) {
   return { ...newPlayer, overall: { rating, answers: 50 } };
+}
+
+function mean(values: readonly number[]): number {
+  return values.reduce((sum, value) => sum + value, 0) / values.length;
 }
 
 const seeds = Array.from({ length: 50 }, (_, seed) => seed);
 
-describe('selectCards', () => {
-  it('gives stronger players harder cards', () => {
-    const difficulty = (rating: number) =>
-      seeds
-        .flatMap((seed) => select({ player: playerOfSkill(rating) }, seed))
-        .reduce((sum, { card }) => sum + card.rating, 0);
-    expect(difficulty(1600)).toBeGreaterThan(difficulty(1000) * 1.2);
+describe('selectQuestions', () => {
+  it('builds rounds that are as hard as the rating of the player', () => {
+    for (const rating of [1100, 1300, 1500]) {
+      for (const seed of seeds) {
+        const round = select({ player: playerRated(rating) }, seed);
+        expect(Math.abs(mean(round.map(({ difficulty }) => difficulty)) - rating)).toBeLessThan(30);
+      }
+    }
+  });
+
+  it('mixes easier and harder questions in every round', () => {
+    for (const seed of seeds) {
+      const round = select({ player: playerRated(1300) }, seed);
+      const differences = round.map(({ difficulty }) => difficulty - 1300);
+      expect(Math.min(...differences)).toBeLessThan(-40);
+      expect(Math.max(...differences)).toBeGreaterThan(40);
+    }
+  });
+
+  it('leans harder after good rounds, and easier after bad ones', () => {
+    const average = (form: number) =>
+      mean(
+        seeds.flatMap((seed) =>
+          select({ player: playerRated(1300), form }, seed).map(({ difficulty }) => difficulty),
+        ),
+      );
+    expect(average(0.1)).toBeGreaterThan(average(0) + 15);
+    expect(average(-0.1)).toBeLessThan(average(0) - 15);
+  });
+
+  it('asks new players easy questions, about the species only', () => {
+    for (const question of seeds.flatMap((seed) => select({}, seed))) {
+      expect(question).toMatchObject({ type: 'species', format: 'choice' });
+    }
+  });
+
+  it('asks stronger players for more than the species, and to type more often', () => {
+    const share = (rating: number, matches: (question: Question) => boolean) => {
+      const asked = seeds.flatMap((seed) => select({ player: playerRated(rating) }, seed));
+      return asked.filter(matches).length / asked.length;
+    };
+    for (const matches of [
+      ({ type }: Question) => type === 'full',
+      ({ format }: Question) => format === 'typed',
+    ]) {
+      expect(share(1200, matches)).toBeGreaterThan(0);
+      expect(share(1500, matches)).toBeGreaterThan(share(1200, matches) + 0.1);
+      expect(share(1500, matches)).toBeLessThan(0.95);
+    }
+  });
+
+  it('does not ask what the photo does not settle', () => {
+    const photos = deck.photos.map((source) => ({
+      ...source,
+      cards: source.cards.map((card) => ({ ...card, ratings: { ...card.ratings, sex: null } })),
+    }));
+    const progress = { ...noProgress, player: playerRated(1500) };
+    const types = seeds.flatMap((seed) =>
+      selectQuestions({ ...deck, photos }, progress, {
+        count: 10,
+        now,
+        random: seededRandom(seed),
+      }).map(({ type }) => type),
+    );
+    expect(new Set(types)).toEqual(new Set(['species', 'species-age']));
+  });
+
+  it('asks an easy question about a missed card when the player is weak', () => {
+    const [card] = deck.photos.flatMap(({ cards }) =>
+      cards.filter(({ ratings }) => ratings.species === 800),
+    );
+    if (!card) throw new Error('The deck has no easy card');
+    const reviews = new Map([[card.id, { step: 0, due: now }]]);
+    for (const seed of seeds) {
+      const review = select({ reviews }, seed).find((question) => question.card === card);
+      expect(review?.difficulty).toBeLessThanOrEqual(1000);
+    }
   });
 
   it('includes a missed card that is due, even when its photo was just seen', () => {
@@ -68,40 +148,18 @@ describe('selectCards', () => {
     // Every species still has a photo that is not recent, but too few to fill the round.
     for (const seed of seeds) {
       const selected = select({ recentPhotos }, seed);
-      const recent = selected.filter(({ source }) => recentPhotos.has(source.photo.id));
+      const recent = selected.filter(({ photo }) => recentPhotos.has(photo.id));
       expect(recent.length).toBeLessThanOrEqual(2);
-      expect(new Set(selected.map(({ source }) => source)).size).toBe(10);
+      expect(new Set(selected.map(({ photo }) => photo)).size).toBe(10);
     }
   });
 
-  it('expects cards to be harder when look-alikes from other flyways are added', () => {
-    const [entry] = deck.taxa;
-    if (!entry) throw new Error('The deck is empty');
-    const visitor = { ...entry.taxon, id: 'visitor' };
-    const taxa = deck.taxa.map((other) =>
-      other === entry ? { ...entry, taxon: { ...entry.taxon, lookAlikes: ['visitor'] } } : other,
-    );
-    const chances = (selected: ReturnType<typeof selectCards>) =>
-      new Map(selected.map(({ card, chance }) => [card.id, chance]));
-    const all = { ...deck, taxa };
-    const plain = chances(selectCards(all, noProgress, 10, now, seededRandom(1)));
-    const harder = seeds.flatMap((seed) => [
-      ...chances(
-        selectCards(
-          { ...all, distantLookAlikes: [visitor] },
-          noProgress,
-          10,
-          now,
-          seededRandom(seed),
-        ),
-      ),
-    ]);
-    for (const [id, chance] of harder) {
-      const before = plain.get(id);
-      const source = deck.photos.find(({ cards }) => cards.some((card) => card.id === id));
-      if (before === undefined) continue;
-      if (source?.photo.taxon === entry.taxon.id) expect(chance).toBeLessThan(before);
-      else expect(chance).toBe(before);
+  it('brings back a missed card even in a round of 5', () => {
+    const missed = deck.photos.flatMap(({ cards }) => cards.slice(0, 1)).slice(0, 6);
+    const reviews = new Map(missed.map(({ id }) => [id, { step: 0, due: now }]));
+    for (const seed of seeds) {
+      const ids = select({ reviews }, seed, 5).map(({ card }) => card.id);
+      expect(ids.filter((id) => reviews.has(id)).length).toBeGreaterThanOrEqual(1);
     }
   });
 });

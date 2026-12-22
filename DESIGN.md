@@ -1,6 +1,6 @@
 # DuckDeck Design
 
-DuckDeck is a game for practicing waterfowl identification, built mainly for waterfowl hunters. Players identify birds in real photographs, flash-card style, across difficulty levels that run from close-up drakes in breeding plumage to distant, backlit birds in flight. It ships as an installable web app that works offline in the field.
+DuckDeck is a game for practicing waterfowl identification, built mainly for waterfowl hunters. Players identify birds in real photographs, flash-card style, from close-up drakes in breeding plumage to distant, backlit birds in flight. It ships as an installable web app that works offline in the field.
 
 This document describes what DuckDeck is and why. Settled choices are recorded in [`DECISIONS.md`](DECISIONS.md) and cited here by ID; the build order is in [`ROADMAP.md`](ROADMAP.md).
 
@@ -28,25 +28,23 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 
 A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, XP earned, streak, and species to review.
 
-### 2.2 Levels
+### 2.2 Rating and questions
 
-Levels are bands of **question difficulty** (§4) with their own format rules. A photo can appear at several levels with different crops and answer formats.
+Each player has a **rating**, shown on the home screen, that rises and falls with their answers. There are no levels. The app builds every round around the rating (§4.3, D-034), and three things make a question easier or harder:
 
-| Level | Name            | Typical cards                                                      | Answer format                                        |
-| :---: | :-------------- | :----------------------------------------------------------------- | :--------------------------------------------------- |
-|   1   | Drakes up close | Sharp, close photos of males in breeding plumage, on water or land | 3–4 choices; wrong answers from other species groups |
-|   2   | Hens & drakes   | Females added; still close and clear                               | 4 choices; wrong answers from the same group         |
-|   3   | On the wing     | Tightly cropped flight shots; eclipse plumage                      | 4–6 choices including known look-alikes              |
-|   4   | At a distance   | Far away, backlit, silhouettes, unusual angles                     | 6 choices or type the name                           |
-|   5   | Expert          | Juveniles, mixed flocks, poor light, brief glimpses                | Type the name, timed                                 |
+| Part            | From easiest to hardest                                                                                                     |
+| :-------------- | :-------------------------------------------------------------------------------------------------------------------------- |
+| **Photo**       | Close side views of drakes in breeding plumage, up to far, backlit birds in flight, eclipse plumage, and young birds        |
+| **What to say** | The species; the species and age or sex; the species, sex, age, and eclipse plumage together                                |
+| **How to say**  | Pick from four unlike species; four of the same group; six with look-alikes; type the name; type the name against the clock |
 
-A level unlocks by **mastery, not volume**: for example, at least 80% correct over the last 30 cards at the current level. Players can always return to earlier levels.
+Beginners mostly pick the species of a close drake from four unlike birds. Stronger players also get those photos, but have to tell more about them, or type the answer.
 
 ### 2.3 Modes
 
 | Mode                 | Description                                                                      | Phase |
 | :------------------- | :------------------------------------------------------------------------------- | :---: |
-| Standard round       | Adaptive mix at the player's current level                                       |   1   |
+| Standard round       | Questions that match the player's rating                                         |   1   |
 | Look-alike challenge | "Boss" rounds built from one confusion group (e.g. Scaup Showdown, Teal Trouble) |   1   |
 | Review               | Spaced repetition of cards the player missed                                     |   1   |
 | Hen or drake         | Sex identification, which drives bag limits for several species                  |   2   |
@@ -56,10 +54,11 @@ A level unlocks by **mastery, not volume**: for example, at least 80% correct ov
 
 ### 2.4 Motivation
 
-- **XP and streaks** for regular play, without punishing missed days harshly.
-- **Field journal**: a collection of species the player has mastered, with badges per group (dabblers, divers, sea ducks, and so on).
+- **XP and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035).
+- **Species streaks** for five or more right answers in a row for one species.
+- **Field journal**: a collection of species the player has mastered, by knowing drakes, hens, eclipse drakes, and young birds, on the water and in flight. Mastering a species group (dabblers, divers, sea ducks, and so on) in a flyway earns a badge. The player keeps what they earn (D-035).
 - **Teaching feedback** on every miss, so mistakes turn into learning.
-- **Adaptive difficulty** (§4) keeps most cards in a band the player gets right about 75–85% of the time.
+- **Adaptive difficulty** (§4) builds rounds that the player gets about 80% right, with easier and harder questions mixed in.
 
 ---
 
@@ -115,31 +114,55 @@ Content ships as **versioned content packs**: a JSON manifest (taxa, regions, ca
 
 Three separate quantities (D-015):
 
-| Quantity                | Meaning                                                                                              | Source                                              |
-| :---------------------- | :--------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-| **Card rating**         | How hard this photo and crop is to identify                                                          | Initial estimate from tags, then calibrated by play |
-| **Question difficulty** | Card rating plus the question format: number of choices, similarity of wrong answers, timer, type-in | Computed by the game                                |
-| **Player rating**       | How skilled this player is, overall and per species group                                            | Updated after every answer                          |
+| Quantity                | Meaning                                                                                                | Source                                              |
+| :---------------------- | :----------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
+| **Card rating**         | How hard it is to tell the species, sex, age, and eclipse plumage from this photo and crop             | Initial estimate from tags, then calibrated by play |
+| **Question difficulty** | Card rating plus points for the question and answer type                                               | Computed by the game                                |
+| **Player rating**       | The difficulty of questions that this player gets right 80% of the time, overall and per species group | Updated after every answer                          |
 
-### 4.1 Initial card ratings
+### 4.1 Question difficulty
 
-No one rates cards by hand (D-006). During curation each photo is tagged (sex, plumage, pose, distance, light, view, visible field marks), with AI vision assistance and spot checks. A formula turns the tags plus a per-taxon baseline (how often that taxon is confused with others) into a starting rating (D-030).
+No one rates cards by hand (D-006). During curation each photo is tagged (sex, plumage, pose, distance, light, view, visible field marks), with AI vision assistance and spot checks. A formula turns the tags into starting ratings, one for each thing that a question can ask (D-030, D-034). The easiest photo has 800 points. Flight, distance, poor light, and unusual angles add the same points whatever is asked. What the bird looks like adds points that depend on it:
+
+| The bird is                      | Species | Sex | Age | Eclipse plumage |
+| :------------------------------- | ------: | --: | --: | --------------: |
+| A drake in breeding plumage      |       0 |   0 |   0 |               0 |
+| A hen                            |     100 |  75 | 125 |             150 |
+| In eclipse plumage               |     150 | 225 | 150 |             200 |
+| Young                            |     150 | 200 | 200 |             200 |
+| Between plumages                 |     150 | 150 | 150 |             150 |
+| In a plumage that is hard to see |      75 |  75 | 125 |             150 |
+
+The species also gets points for how often the taxon is confused with others and for few visible field marks. When a question asks for several things, the hardest one counts.
+
+The question and answer types then add:
+
+| Question                               | Four unlike | Four of the group | Six with look-alikes | Typed | Typed, timed |
+| :------------------------------------- | ----------: | ----------------: | -------------------: | ----: | -----------: |
+| Species                                |           0 |                75 |                  125 |   200 |          250 |
+| Species and age, or species and sex    |          75 |               150 |                  200 |   275 |          325 |
+| Species, sex, age, and eclipse plumage |         200 |               275 |                  325 |   400 |          450 |
 
 ### 4.2 Calibration by play
 
 Ratings use an Elo-style update. The expected chance that a player answers correctly is
 
-`P(correct) = 1 / (1 + 10^((question difficulty − player rating) / 400))`
+`P(correct) = 4 / (4 + 10^((question difficulty − player rating) / 400))`
+
+which is 80% when the two are equal.
 
 After each answer, the player's rating and the card's rating both move toward the observed result, with a step size that shrinks as each accumulates answers (D-031). In Phase 1 this happens on each device; in Phase 3 card ratings are recalculated from all players' results.
 
 ### 4.3 Card selection
 
-Each round mixes (D-031):
+The app builds each round for the player (D-034):
 
-- Cards whose predicted chance of a correct answer is about 75–85% for this player
-- Spaced-repetition reviews of cards the player missed
-- A few easier "confidence" cards and occasional stretch cards
+1. It draws a target difficulty for every card from a normal distribution around the player's rating, so that some questions are easier and some harder.
+2. It normalizes the targets, so that the average of the round matches the rating for any number of cards.
+3. It leans the distribution harder when the player did better than expected in the last 30 answers, and easier when they did worse.
+4. For each target it picks a card, a question type, and an answer type that together come closest. Common species are drawn more often (D-028), and photos seen lately are avoided.
+
+Up to one card in five is a **review** of a card the player missed (D-031), asked in the way that fits the round best.
 
 Wrong answer choices come from hand-made look-alike lists at first. They stay within the player's flyways and packs, unless the player turns on look-alikes from other flyways (D-027). Every miss is logged as "answered X when the answer was Y"; in Phase 3 this confusion data drives answer choices instead.
 
@@ -181,19 +204,19 @@ The pipeline is scripts in the same repository. Candidates that fail the license
 ### 5.3 Later phases
 
 - **Phase 3, shared results**: accounts, attempt-log sync, server-side calibration of card ratings, confusion data, leaderboards.
-- **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community and moderators, and new cards starting as "provisional" until enough players have answered them.
+- **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 
 ---
 
 ## 6. Content Sources
 
-| Source                         | License handling                                    | Notes                                                                                                                     |
-| :----------------------------- | :-------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------ |
-| iNaturalist                    | Filter to CC0 and CC BY; keep per-photo attribution | Large variety, including imperfect photos that suit hard levels. Use research-grade observations and still verify labels. |
-| USFWS National Digital Library | Mostly public domain; check each image              | High quality                                                                                                              |
-| Wikimedia Commons              | Public domain, CC0, and CC BY only                  | Excellent featured photos                                                                                                 |
-| U.S. federal government works  | Public domain                                       | Includes the USFWS "Ducks at a Distance" flight illustrations                                                             |
+| Source                         | License handling                                    | Notes                                                                                                                          |
+| :----------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------- |
+| iNaturalist                    | Filter to CC0 and CC BY; keep per-photo attribution | Large variety, including imperfect photos that suit stronger players. Use research-grade observations and still verify labels. |
+| USFWS National Digital Library | Mostly public domain; check each image              | High quality                                                                                                                   |
+| Wikimedia Commons              | Public domain, CC0, and CC BY only                  | Excellent featured photos                                                                                                      |
+| U.S. federal government works  | Public domain                                       | Includes the USFWS "Ducks at a Distance" flight illustrations                                                                  |
 
 Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, ND, or SA-licensed material (D-005).
 

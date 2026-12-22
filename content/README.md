@@ -108,7 +108,9 @@ Each crop becomes one card, so one photo can give an easy card and a hard one. `
 
 ### Difficulty Ratings
 
-Nobody rates cards by hand (D-006). Building a pack calculates each card's starting rating from the photo's tags, the crop, and the taxon's confusion baseline. The points are in `src/content/rating.ts` (D-030). The easiest cards get 800, and higher is harder.
+Nobody rates cards by hand (D-006). Building a pack calculates each card's starting ratings from the photo's tags, the crop, and the taxon's confusion baseline: one each for telling the species, sex, age, and eclipse plumage. The points are in `src/content/rating.ts` (D-030, D-034). The easiest cards get 800, and higher is harder.
+
+The tags for sex, age, and plumage are also the right answers when a question asks about them (`src/content/traits.ts`), so tag only what can be seen, and use `unknown` when in doubt. A photo gets no question about something that is unknown. The tags also decide which category it counts toward when a player masters the species (`src/game/journal.ts`, D-035).
 
 To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the points to fix a single card.
 

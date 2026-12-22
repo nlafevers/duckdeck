@@ -2,7 +2,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
-import { makePlayableManifest } from './content/fixtures';
+import { makeAttempt, makePlayableManifest } from './content/fixtures';
 import type { Attempt } from './game/attempt';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 
@@ -51,9 +51,24 @@ function choices() {
 async function answer(correctly: boolean): Promise<string> {
   const right = rightAnswer();
   fireEvent.load(photo());
-  const choice = choices().find((button) => (button.textContent === right) === correctly);
-  if (!choice) throw new Error('No such choice');
-  await userEvent.click(choice);
+  const nameBox = screen.queryByRole('textbox', { name: 'Species name' });
+  if (nameBox) {
+    const wrong = [...names.values()].find((name) => name !== right) ?? '';
+    await userEvent.type(nameBox, `${correctly ? right : wrong}{Enter}`);
+  } else {
+    const choice = choices().find((button) => (button.textContent === right) === correctly);
+    if (!choice) throw new Error('No such choice');
+    await userEvent.click(choice);
+  }
+  // Every photo in the fixture shows an adult drake in breeding plumage.
+  for (const [question, trait] of [
+    ['Drake or hen?', 'Drake'],
+    ['Adult or young?', 'Adult'],
+    ['Eclipse plumage?', 'No'],
+  ] as const) {
+    const options = screen.queryByRole('group', { name: question });
+    if (options) await userEvent.click(within(options).getByRole('button', { name: trait }));
+  }
   return right;
 }
 
@@ -93,7 +108,7 @@ describe('playing a round', () => {
   it('says so when the answer is right', async () => {
     await startRound();
     const name = await answer(true);
-    expect(screen.getByRole('status')).toHaveTextContent(`Correct! The answer is ${name}.`);
+    expect(screen.getByRole('status')).toHaveTextContent(`Correct! The answer is ${name}`);
     expect(screen.getByText('Score: 1')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Next card' })).toHaveFocus();
   });
@@ -101,7 +116,7 @@ describe('playing a round', () => {
   it('names the right answer when the answer is wrong', async () => {
     await startRound();
     const name = await answer(false);
-    expect(screen.getByRole('status')).toHaveTextContent(`Not quite. The answer is ${name}.`);
+    expect(screen.getByRole('status')).toHaveTextContent(`Not quite. The answer is ${name}`);
     expect(screen.getByText('Score: 0')).toBeInTheDocument();
     for (const choice of choices()) expect(choice).toBeDisabled();
   });
@@ -171,10 +186,10 @@ describe('playing a round', () => {
   });
 });
 
-describe('flyways and packs', () => {
+describe('settings', () => {
   async function openSettings() {
     render(<App />);
-    await userEvent.click(await screen.findByRole('button', { name: 'Flyways and packs' }));
+    await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
   }
 
   it('starts with everything selected except look-alikes from other flyways', async () => {
@@ -273,5 +288,87 @@ describe('adapting to the player', () => {
     await startRound();
     await playRound(() => true);
     expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
+  });
+});
+
+describe('rating and rewards', () => {
+  it('shows the rating, and how a round changed it', async () => {
+    render(<App />);
+    expect(await screen.findByText('Your rating')).toHaveTextContent('Your rating 800');
+    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    await playRound(() => true);
+    const [, rating, change] =
+      /Your rating: (\d+) \(\+(\d+)\)\. These cards averaged \d+\./.exec(
+        screen.getByText(/^Your rating/).textContent,
+      ) ?? [];
+    expect(Number(change)).toBeGreaterThan(0);
+    expect(Number(rating)).toBe(800 + Number(change));
+    expect(screen.getByText(/^\+1\d\d XP · 1-day streak$/)).toBeInTheDocument();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    expect(screen.getByText('Your rating')).toHaveTextContent(`Your rating ${String(rating)}`);
+  });
+
+  it('shows species streaks after an answer, in the summary, and in the journal', async () => {
+    const coot = manifest.photos.find(({ taxon }) => taxon === 'coot');
+    const card = manifest.cards.find(({ photo }) => photo === coot?.id);
+    if (!card) throw new Error('The fixture has no coot');
+    vi.mocked(listAttempts).mockResolvedValue(
+      Array.from({ length: 7 }, () =>
+        makeAttempt({ card: card.id, taxon: 'coot', answer: 'coot', choices: ['coot'] }),
+      ),
+    );
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));
+    const rails = screen.getByRole('region', { name: 'Rails and coots' });
+    expect(rails).toHaveTextContent('7 in a row · 1 of 9');
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+
+    await userEvent.click(screen.getByRole('button', { name: 'Start round' }));
+    let best = 7;
+    for (let number = 1; number <= 10; number++) {
+      if ((await answer(true)) === 'American Coot') {
+        best += 1;
+        expect(screen.getByRole('status')).toHaveTextContent(
+          `Species streak: ${String(best)} in a row!`,
+        );
+      }
+      await userEvent.click(screen.getByRole('button', { name: /Next card|See results/ }));
+    }
+    if (best > 7) {
+      expect(screen.getByText(/Species streaks:/)).toHaveTextContent(
+        `American Coot ${String(best)}`,
+      );
+    }
+  });
+
+  it('keeps mastered species and badges that were earned before', async () => {
+    localStorage.setItem(
+      'duckdeck.awards',
+      JSON.stringify({ mastered: ['redhead'], badges: ['east/diver'] }),
+    );
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));
+    expect(screen.getByText('1 of 6 species mastered')).toBeInTheDocument();
+    const divers = screen.getByRole('region', { name: 'Diving ducks' });
+    expect(within(divers).getByText('Mastered')).toBeInTheDocument();
+    expect(divers).toHaveTextContent('East: badge earned');
+    expect(screen.getByRole('region', { name: 'Dabbling ducks' })).toHaveTextContent(
+      'East: 0 of 2',
+    );
+  });
+
+  it('plays rounds of the length that the player chose, and remembers it', async () => {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
+    expect(screen.getByRole('radio', { name: '10' })).toBeChecked();
+    await userEvent.click(screen.getByRole('radio', { name: '20' }));
+    expect(screen.getByRole('status')).toHaveTextContent('play shorter rounds');
+    await userEvent.click(screen.getByRole('radio', { name: '5' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+
+    cleanup();
+    await startRound();
+    expect(screen.getByText('Card 1 of 5')).toBeInTheDocument();
   });
 });

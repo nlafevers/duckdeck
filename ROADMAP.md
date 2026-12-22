@@ -385,8 +385,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Simulated players for each situation in §4.8, except the hunt
   - **Constraints:** D-028, D-031, D-032, D-036 to D-040. The engine has no user interface and does not depend on React or storage. Other code asks it only for chances, rounds, and points.
   - **Out of scope:** using the engine in the app, and the new answer format (DD-1.15); sharing answers between players (DD-1.16); hunting scores (DD-2.4)
-  - **Decisions needed:**
-    - Where do the first guesses come from: the points of D-030 and D-034, converted at 120 points per step (recommended, because they already hold an order and rough distances), or equal steps between easier and harder tags?
+  - **Decisions needed:** none. First guesses come from the points of D-030 and D-034, at 120 points per step (D-045)
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: a report of the simulated players, set against the results in D-037 to D-040
@@ -400,11 +399,18 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.14.2** Skill and memory, worked out by replaying answers (Commit: 2595f31)
     - [x] **DD-1.14.3** Learning rounds: reviews, new birds, practice, and outgrowing the mode (Commit: 49abb64)
     - [x] **DD-1.14.4** Difficulty fitted from many players' answers, and the check for wrong labels (Commit: c3599b4)
-    - [ ] **DD-1.14.5** Simulated players for every situation, and a report of their results
+    - [x] **DD-1.14.5** Simulated players for every situation, and a report of their results (Commit: ce1ae79)
     - [ ] **DD-1.14.6** Decisions and documentation
   - **Notes:**
     - Beginners and experts fall outside the target with too few easy or hard cards. In simulation, beginners reached about 77% and experts stayed above 90%.
     - Random simulations need fixed seeds, so that the tests do not fail by chance.
+    - The engine is in `src/engine/`. `npm run engine:report` prints the results of the simulated players in about half a minute.
+    - Average players get 83% right after their first 10 rounds, and 180 more with other seeds did too. Beginners get 77% to 81% from the start. Experts begin at 76% and reach 90%, and most of their rounds come after they have outgrown learning mode.
+    - The skill of a new player settles more slowly than in the earlier simulation: 1.3 steps off after 30 answers and 0.9 after 100, instead of 0.8 and 0.4. These players also know some birds better than others, and remember birds and photos.
+    - The first version overrated players who had seen every photo, and their skill pulled the whole scale along. Fading memory is now uncertain, and the scale is fixed (D-047).
+  - **Follow-ups:**
+    - With few photos, players who remember all of them still look too skilled, by about 2 steps after five years with 120 photos. Rounds prefer photos the player has not seen, so more photos (DD-1.12) are the remedy.
+    - Check the zero of the scale when the core pack is complete (DD-1.12).
 
 - [ ] **DD-1.15** Learning mode on the new engine
   - **Detail:** ready

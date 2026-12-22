@@ -405,3 +405,34 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** Capitals and hyphens do not matter. Hunters' names count, and the app shows the standard name. Common misspellings and names a letter or two off count, with a note that shows the spelling. When a name fits several birds, the app asks which one, whether or not either is right. An answer that fits no bird is asked again and does not count as a miss. Suggested names are an option, and appear only once the letters fit a single bird in the whole collection.
 - **Alternatives considered:** Suggesting all matching names, as in DD-1.8 (it turns typing into picking from choices).
 - **Consequences:** Each species needs a list of hunters' names and expected misspellings, and the app must check that a misspelling is not closer to another species.
+
+## D-045: Take first guesses about difficulty from the earlier points (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-037 needs a first guess for birds, views, and questions, before there are answers from many players. D-030 and D-034 already have points for tags and for ways of asking.
+- **Decision:** 120 of those points are one step. A card with 200 points, named from unlike choices, is zero on the scale. That is about the average of the photos collected so far. Typing starts at the same guess with and without suggested names. Together, first guesses are assumed to be about one step off: birds account for 30% of that uncertainty, views for 20%, the photo itself for 40%, and the way of asking for 10%.
+- **Alternatives considered:** Equal steps between easier and harder tags (it would throw away the rough distances that the points hold).
+- **Consequences:** Zero has to be checked again when the core pack is complete (DD-1.12). In simulation, answers corrected a wrong guess about typing from 1.67 to 2.21 steps, where 2.27 was true.
+
+## D-046: Fill in the rules for memory and learning rounds (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-038 and D-039 describe memory and learning rounds, but leave some rules open.
+- **Decision:**
+  - **Memory of a bird** is kept per species, and helps to name it. Telling its sex, age, or plumage depends on skill alone.
+  - **Practice** closes half of the distance to full memory, which is worth 4 steps. Memory first halves after 2 days. After a right answer, that time grows by up to three times, depending on how much had faded, so repeating a bird within minutes gains nothing. A miss shortens it to 60%.
+  - **Uncertainty of memory** grows as it fades, because some people forget more slowly than others.
+  - **A bird is due** when the chance of naming it (four choices, same group) is below 85% and less than 60% of the memory is left.
+  - **New birds** count as new only if skill alone is not enough to name them 80% of the time. Players who already know ducks therefore do not have to wait for them.
+  - **The sex, age, and eclipse plumage** are asked only when the player is likely enough (80%) to name the bird. The target of 80% is the average over the parts of a question.
+  - **Outgrown** means that the birds with a question at or below 80% cannot fill a round, with two cards each.
+- **Alternatives considered:** Memory per species and plumage (four to six times as many birds to learn and review); asking beginners for everything at once (easy questions about the sex would have hidden that they cannot name the bird).
+- **Consequences:** A player who learned the drake is expected to know the hen better than they may. The first miss corrects that. The numbers for memory come from simulation, and need real answers to correct.
+
+## D-047: Keep the average card and the easiest question fixed when fitting difficulty (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-037 fits all answers together. Answers alone cannot tell harder photos from stronger players, so the whole scale could drift with every fit, and points with it.
+- **Decision:** After each fit, the average photo and the easiest way of asking keep their first guesses, separately for each subject. What the player remembers of the bird is taken into account. A photo is flagged for label review when more than half of the stronger half of its players pick the same other bird, out of at least five who could.
+- **Alternatives considered:** Keeping the average player fixed (players come and go, photos stay).
+- **Consequences:** In simulation, five years of yearly reviews moved the average photo by 0.00 steps. Before this rule, and the uncertain memory of D-046, it moved by 1.2 steps.

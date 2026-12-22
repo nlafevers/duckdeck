@@ -168,7 +168,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-021: Define "regular" by yearly occurrence and start abundance from harvest share (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-018 includes regular rarities and leaves out true vagrants, but needs a rule for "regular". Abundance per flyway also needs a basis that can be checked and repeated.
 - **Decision:** A taxon is regular in a flyway if a cited source shows it there every year or nearly every year. Abundance starts from the species' share of the flyway's duck harvest in the U.S. Fish and Wildlife Service harvest report (`common` from 1%, or 0.5% for sea ducks and mergansers; `uncommon` from 0.1%; otherwise `rare`), and regional sources replace that value where they give a clearer picture. The full rules are in `content/README.md`.
 - **Alternatives considered:** American Birding Association rarity codes, which rate the whole continent and not each flyway; abundance from eBird data (its terms restrict redistribution); expert judgment without sources.
@@ -176,7 +176,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-022: Validate content with Zod and run content scripts with tsx (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Content files need runtime validation and matching TypeScript types, and content scripts are TypeScript run with Node.js (D-013). Node.js 22 releases before 22.18 cannot run TypeScript directly.
 - **Decision:** Define content schemas with Zod in `src/content/schema.ts` and derive the types from them. Run content scripts with `tsx`. Both are MIT-licensed.
 - **Alternatives considered:** JSON Schema with Ajv (types would be generated or written twice); hand-written checks; requiring a newer Node.js.

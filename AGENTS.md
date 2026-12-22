@@ -71,9 +71,11 @@ npm run format:check   # Prettier, check only (CI)
 npm run typecheck      # TypeScript type check
 npm test               # unit tests (Vitest)
 npm run e2e            # browser tests (Playwright) against the production build
+npm run content:validate   # check content files: schemas and references
+npm run content:report     # taxa per pack, group, and flyway
 ```
 
-Run `npm run lint && npm run format:check && npm run typecheck && npm test && npm run e2e` before every commit that changes code. CI runs the same checks on every pull request.
+Run `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e` before every commit that changes code or content. CI runs the same checks on every pull request.
 
 Browser tests need a Chromium build matching `@playwright/test` (pinned to an exact version). Install it with `npx playwright install chromium` if it is missing.
 
@@ -91,6 +93,7 @@ DuckDeck is public, so every piece of content must be legally redistributable an
 
 ### Species and Regulation Data
 
+- Content files and the rules for adding taxa and setting abundance are described in `content/README.md`.
 - Species identity must come from a reliable source (e.g. an iNaturalist "research grade" observation, or an agency or expert label). Flag uncertain labels for review rather than guessing.
 - Regulation status (huntable, restricted, closed or protected) is stored per species, state, and hunting season, with a link to the official source for each entry.
 - The app presents regulation information as training material only and always tells players to check their state's current regulations.

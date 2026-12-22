@@ -16,6 +16,7 @@ Commands (full list in `AGENTS.md`):
 ```bash
 npm ci
 npm run lint && npm run format:check && npm run typecheck
+npm run content:validate   # content files
 npm test        # unit tests
 npm run e2e     # browser tests against the production build
 npm run dev     # local preview at http://localhost:5173/duckdeck/

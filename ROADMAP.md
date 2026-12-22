@@ -76,7 +76,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.1.3** Unit tests (Vitest + Testing Library) and browser tests (Playwright) for the home screen (Commit: 323be26)
     - [x] **DD-1.1.4** CI workflow running every check on pull requests and `main` (Commit: 8469e17)
     - [x] **DD-1.1.5** GitHub Pages deploy workflow for `main` (Commit: 2f319fd)
-    - [ ] **DD-1.1.6** `README.md`, `AGENTS.md` commands and code style, and this roadmap's commands block
+    - [x] **DD-1.1.6** `README.md`, `AGENTS.md` commands and code style, and this roadmap's commands block (Commit: 88233ff)
 
 - [ ] **DD-1.2** Content schema and core taxa data
   - **Detail:** ready

@@ -1,5 +1,6 @@
 import type { PackManifest } from '../content/schema';
 import { buildLearningDeck, type LearningDeck } from '../engine/learning-deck';
+import { listKnownBirds, type KnownBird } from '../engine/learning-round';
 import { replayAnswers, type Player, type StartingLevel } from '../engine/player';
 import { toAnswer, type Attempt } from './attempt';
 import { listEngineCards } from './deck';
@@ -43,4 +44,18 @@ export function buildReferenceDeck(manifests: readonly PackManifest[]): Learning
     taxa: [...taxa.values()].map((taxon) => ({ taxon, weight: 1 })),
     cards: [...listEngineCards(manifests).values()],
   });
+}
+
+/**
+ * The birds to show as sharp or rusty. Right after a miss, the player has just seen the name and
+ * would get it right, but does not know the bird yet, so it is not sharp.
+ */
+export function listBirdStates(
+  deck: LearningDeck,
+  { player, records }: Pick<Stats, 'player' | 'records'>,
+  now: number,
+): KnownBird[] {
+  return listKnownBirds(deck, player, now).filter(
+    ({ taxon, state }) => state === 'rusty' || (records.get(taxon.id)?.streak ?? 0) > 0,
+  );
 }

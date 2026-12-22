@@ -7,7 +7,6 @@ import { SettingsScreen } from './components/SettingsScreen';
 import { StartingScreen } from './components/StartingScreen';
 import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest } from './content/schema';
-import { listKnownBirds } from './engine/learning-round';
 import { createPlayer, type StartingLevel } from './engine/player';
 import { createAttempt, type Attempt } from './game/attempt';
 import { buildDeck } from './game/deck';
@@ -21,7 +20,7 @@ import { listBadges, listJournal, streakStart } from './game/journal';
 import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
-import { buildReferenceDeck, measure, type Stats } from './game/stats';
+import { buildReferenceDeck, listBirdStates, measure, type Stats } from './game/stats';
 import { collection } from './packs/collection';
 import { usePacks } from './packs/use-packs';
 import { loadPlayerId } from './storage/player-id';
@@ -101,7 +100,7 @@ export function App() {
 
   const now = new Date();
   const referenceDeck = useMemo(() => buildReferenceDeck(manifests), [manifests]);
-  const knownBirds = listKnownBirds(referenceDeck, stats.player, now.getTime());
+  const knownBirds = listBirdStates(referenceDeck, stats, now.getTime());
   const playable = isPlayable(deck, roundLength);
   const streak = practiceStreak(attempts ?? noAttempts, now);
 

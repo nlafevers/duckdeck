@@ -1,10 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { makeAttempt, makeAttemptV2, makePlayableManifest } from '../content/fixtures';
 import type { PackManifest } from '../content/schema';
-import { listKnownBirds } from '../engine/learning-round';
 import { attemptSchema, toAnswer, type Attempt } from './attempt';
 import { noAwards } from './journal';
-import { buildReferenceDeck, measure } from './stats';
+import { buildReferenceDeck, listBirdStates, measure } from './stats';
 
 const manifest = makePlayableManifest();
 const taxa = new Map(manifest.taxa.map((taxon) => [taxon.id, taxon]));
@@ -107,9 +106,9 @@ describe('the birds that a player knows', () => {
   const attempts = [0, 1, 3, 6].map((days) =>
     makeAttempt({ card, answeredAt: new Date(start + days * day).toISOString() }),
   );
-  const { player } = measure(attempts, [manifest], options);
+  const stats = measure(attempts, [manifest], options);
   const statesAfter = (days: number) =>
-    listKnownBirds(deck, player, start + days * day).map(({ taxon, state }) => [taxon.id, state]);
+    listBirdStates(deck, stats, start + days * day).map(({ taxon, state }) => [taxon.id, state]);
 
   it('are sharp after practice, and get rusty when it is due for review', () => {
     expect(statesAfter(6)).toEqual([['mallard', 'sharp']]);
@@ -117,7 +116,9 @@ describe('the birds that a player knows', () => {
   });
 
   it('leave out birds that the player has never met, or does not know yet', () => {
-    const missed = measure([makeAttempt({ card, given: null })], [manifest], options);
-    expect(listKnownBirds(deck, missed.player, start)).toEqual([]);
+    for (const given of [null, 'redhead']) {
+      const missed = measure([makeAttempt({ card, given })], [manifest], options);
+      expect(listBirdStates(deck, missed, start)).toEqual([]);
+    }
   });
 });

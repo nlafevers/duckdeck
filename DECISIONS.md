@@ -275,28 +275,31 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Alternatives considered:** 80% over the last 30 cards; a number of cards played (volume, not mastery).
 - **Consequences:** Skilled players move up quickly. The app has to show the player's skill and the next mark, so that unlocking makes sense.
 
-## D-034: Set the rules of the five levels (2026-12-22)
+## D-034: Mix photo levels and answer types by skill (2026-12-22)
 
 - **Status:** proposed
-- **Context:** `DESIGN.md` §2.2 describes the five levels in general terms. The app needs exact rules for which cards a level shows, how it asks, how hard that is, and when it unlocks.
+- **Context:** `DESIGN.md` §2.2 describes five levels that raise the difficulty of photos and answers together. Moving up would then make every card harder in two ways at once, and earlier photos and answer types would disappear.
 - **Decision:**
-  - A photo's tags decide the first level that shows it. Level 1: close side views of drakes, or of birds whose sexes look alike. Level 2: hens, and other angles and distances. Level 3: birds in flight and dull plumages. Level 4: far or backlit birds. Level 5: young birds and poor light. Higher levels keep the earlier photos, but every other card chosen for its difficulty is new to the level when possible. A level with too few photos borrows from the next one.
-  - Level 1 offers four unlike species, Level 2 four of the same group, and Level 3 six with look-alikes. Level 4 asks the player to type the name on about half of its cards, and Level 5 on all of them, within 30 seconds. Typing suggests matching names, so spelling does not matter, and "I don't know" counts as a miss.
-  - The way of asking adds to a card's rating: 75 points for a similar wrong answer, 50 for more than four choices, 200 for typing, and 50 for the timer.
-  - Levels 2 to 5 unlock at a skill of 1150, 1300, 1450, and 1600, after at least 20 answers at the level below.
+  - Photos and answer types each have their own five levels. A photo's tags decide its level: (1) close side views of drakes, or of birds whose sexes look alike; (2) hens, and other angles and distances; (3) birds in flight and dull plumages; (4) far or backlit birds; (5) young birds and poor light. The answer types are: (1) four unlike species; (2) four of the same group; (3) six with look-alikes; (4) typing the name; (5) typing it within 30 seconds.
+  - The player's level sets the hardest photo and the hardest answer type that a round may use. Within that, the app pairs them card by card, so that the pair suits the player's skill (D-031). An easy photo can come with a hard answer type, and the other way around.
+  - Among the pairs that suit the player, higher levels are drawn more often: each pair's weight is its photo level times its answer level. Earlier photos and answer types become less common with skill, but never disappear.
+  - The answer type adds to a card's rating: 75 points for a similar wrong answer, 50 for more than four choices, 200 for typing, and 50 for the timer.
+  - Levels 2 to 5 unlock at a skill of 1150, 1300, 1450, and 1600, after at least 20 answers at the level below. A level with too few photos for a round borrows from the next one.
+  - Typing suggests matching names, so spelling does not matter. "I don't know" counts as a miss.
   - The answer log gets a second format version (D-026) with the answer format, the time limit, and unanswered questions. Answers in the first version still count.
-- **Alternatives considered:** Showing only a level's own photos (small packs would repeat too much); typing without suggestions (tests spelling more than identification); a shorter timer (hard on a phone keyboard).
-- **Consequences:** Simulated players settle at the level that suits their skill. A player who never misses needs about 15 rounds of 10 to reach Level 5. The numbers are easy to change, because skill is worked out again from the log.
+- **Alternatives considered:** Harder photos and harder answers together at each level (too big a step); more than five levels that raise one of them at a time (every player would get the same fixed order, whatever they find hard); typing without suggestions (tests spelling more than identification).
+- **Consequences:** Two players at the same level can get different mixes. The numbers are easy to change, because skill is worked out again from the log.
 
-## D-035: Set the rules for XP, streaks, and mastered species (2026-12-22)
+## D-035: Set the rules for XP, streaks, mastery, and badges (2026-12-22)
 
 - **Status:** proposed
 - **Context:** `DESIGN.md` §2.4 asks for XP, streaks that forgive missed days, and a field journal with badges, but gives no rules.
 - **Decision:**
-  - A right answer earns 10 XP at Level 1 and 5 more for each higher level, up to 30. A miss earns 2.
-  - A streak counts the days with at least one answer. One missed day in a row does not end it, but two do.
-  - A species is mastered when the player gets 4 of its last 5 cards right, and has been right on at least 3 different photos of it, or on all of them if it has fewer. It then stays mastered.
-  - A species group's badge needs every species of the group that the player's flyways and packs include.
-  - All of it is worked out from the answer log, like ratings (D-031).
-- **Alternatives considered:** Equal XP at every level (staying at Level 1 would pay best); streaks that end after one missed day (harsh); badges for every species in a group anywhere (out of reach for hunters who practice one flyway).
-- **Consequences:** Turning on another flyway can take a badge away until its new species are mastered. Mastery does not depend on the level, so a species can be mastered from easy photos alone.
+  - **XP** is a simple running total. A right answer earns 10 XP at Level 1 and 5 more for each higher level, up to 30. A miss earns 2.
+  - **Practice streaks** count the days with at least one answer. One missed day does not end a streak, but two in a row do.
+  - **Species streaks** start to show after 5 right answers in a row for a species, and go on until the player gets it wrong.
+  - **Mastery** needs right answers on 3 different photos in each of six categories: drakes on the water, drakes in flight, hens on the water, hens in flight, drakes in eclipse plumage, and young birds. Whistling-ducks, geese, swans, cranes, rails, coots, and shorebirds have three: adults on the water, adults in flight, and young birds, because their sexes look alike. Birds on land, mixed pairs, and birds of unknown age or sex count toward none.
+  - **Badges** are given per species group and flyway, for mastering every species of the group that regularly occurs there.
+  - Mastered species and badges are saved on the device once earned, so that new content or rules never take them away. Everything else is worked out from the answer log, like ratings (D-031).
+- **Alternatives considered:** Mastery from the last few answers (too easy, and possible from easy photos alone); badges that follow the player's flyway settings (they could be lost by adding a flyway); ranks earned with XP.
+- **Consequences:** Mastering a duck takes at least 18 suitable photos, so no species can be mastered until packs have them. Rare species may never have enough openly licensed photos of eclipse drakes or young birds.

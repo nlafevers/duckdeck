@@ -11,7 +11,15 @@ This roadmap takes DuckDeck from an empty repository to a public, installable, o
 
 ## How To Use This Roadmap
 
-The app is not scaffolded yet. DD-1.1 adds the standard commands here and in `AGENTS.md`.
+Commands (full list in `AGENTS.md`):
+
+```bash
+npm ci
+npm run lint && npm run format:check && npm run typecheck
+npm test        # unit tests
+npm run e2e     # browser tests against the production build
+npm run dev     # local preview at http://localhost:5173/duckdeck/
+```
 
 Implement the next milestone:
 
@@ -67,7 +75,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.1.2** Lint, format check, and type check scripts (ESLint, Prettier, `tsc`) (Commit: 26ed405)
     - [x] **DD-1.1.3** Unit tests (Vitest + Testing Library) and browser tests (Playwright) for the home screen (Commit: 323be26)
     - [x] **DD-1.1.4** CI workflow running every check on pull requests and `main` (Commit: 8469e17)
-    - [ ] **DD-1.1.5** GitHub Pages deploy workflow for `main`
+    - [x] **DD-1.1.5** GitHub Pages deploy workflow for `main` (Commit: 2f319fd)
     - [ ] **DD-1.1.6** `README.md`, `AGENTS.md` commands and code style, and this roadmap's commands block
 
 - [ ] **DD-1.2** Content schema and core taxa data

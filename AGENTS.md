@@ -57,7 +57,24 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
 
 ## Commands
 
-The app has not been scaffolded yet. The first milestone adds the install, test, build, and preview commands here.
+Requires Node.js 22 or later (CI uses the current LTS release).
+
+```bash
+npm ci                 # install dependencies from the lockfile
+npm run dev            # development server at http://localhost:5173/duckdeck/
+npm run build          # production build into dist/
+npm run preview        # serve the production build at http://localhost:4173/duckdeck/
+npm run lint           # ESLint
+npm run format         # Prettier, rewriting files
+npm run format:check   # Prettier, check only (CI)
+npm run typecheck      # TypeScript type check
+npm test               # unit tests (Vitest)
+npm run e2e            # browser tests (Playwright) against the production build
+```
+
+Run `npm run lint && npm run format:check && npm run typecheck && npm test && npm run e2e` before every commit that changes code. CI runs the same checks on every pull request.
+
+Browser tests need a Chromium build matching `@playwright/test` (pinned to an exact version). Install it with `npx playwright install chromium` if it is missing.
 
 ## Content Rules
 
@@ -88,4 +105,10 @@ In addition to the `roadmap-implementer` defaults, stop and ask the maintainer b
 
 ## Code Style
 
-To be defined by the first milestone, along with the tech stack. Record stack choices in `DECISIONS.md`.
+- **Stack:** TypeScript, React, and Vite (D-013), with TypeScript pinned to 6.0 for now (D-019). Record new stack choices in `DECISIONS.md`.
+- **Formatting:** Prettier decides formatting (`.prettierrc.json`): single quotes, trailing commas, 100-character lines. Markdown files are formatted too.
+- **Linting:** ESLint with typescript-eslint's strict type-checked rules. Fix lint errors rather than disabling rules; if a rule must be disabled, disable it on one line with a comment explaining why.
+- **TypeScript:** `strict` plus `noUncheckedIndexedAccess`. Avoid `any`; validate external data at runtime before trusting its type.
+- **React:** function components and hooks only. Named exports. One component per file, named after the component.
+- **Tests:** unit tests sit next to the code as `*.test.ts(x)`; browser tests live in `tests/e2e/` as `*.spec.ts`. Query the page by role and accessible name, as a player using a screen reader would.
+- **Accessibility:** every interactive element has an accessible name; pages work on a phone-sized screen.

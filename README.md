@@ -1,0 +1,46 @@
+# DuckDeck
+
+DuckDeck is a game for practicing waterfowl identification, built for waterfowl hunters. Players identify birds in real photographs, flash-card style, across difficulty levels that run from close-up drakes in breeding plumage to distant, backlit birds in flight. Rounds adapt to each player, and filters focus practice on the North American flyways and species packs that matter to them.
+
+DuckDeck is an installable web app that will work offline in the field.
+
+**Live site:** https://nlafevers.github.io/duckdeck/
+
+## Status
+
+Early development. The site currently shows a placeholder home screen; the first playable rounds arrive in later Phase 1 milestones. See [`ROADMAP.md`](ROADMAP.md) for progress.
+
+## Run It Locally
+
+Requires [Node.js](https://nodejs.org/) 22 or later.
+
+```bash
+npm ci
+npm run dev
+```
+
+Then open http://localhost:5173/duckdeck/.
+
+Checks and tests:
+
+```bash
+npm run lint && npm run format:check && npm run typecheck
+npm test
+npx playwright install chromium   # first time only
+npm run e2e
+```
+
+## Documentation
+
+- [`DESIGN.md`](DESIGN.md): what DuckDeck is and why: game design, content model, difficulty model, and architecture
+- [`DECISIONS.md`](DECISIONS.md): numbered records of settled decisions
+- [`ROADMAP.md`](ROADMAP.md): phases and milestones, with progress
+- [`AGENTS.md`](AGENTS.md): conventions for contributors, including content licensing rules
+
+## Photos
+
+DuckDeck uses only public domain, CC0, and CC BY photographs, each credited in the app. Photos are not stored in this repository.
+
+## License
+
+DuckDeck's code is licensed under the [GNU General Public License v3.0](LICENSE). Photos keep their own licenses, listed in the app's credits.

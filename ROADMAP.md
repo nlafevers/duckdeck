@@ -322,7 +322,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Follow-ups:**
     - Players who miss many cards collect more reviews than rounds can clear. A separate review mode (`DESIGN.md` §2.3) would help.
 
-- [-] **DD-1.8** Levels, progression, and rewards
+- [x] **DD-1.8** Levels, progression, and rewards (Branch: milestone/dd-1.8-levels-rewards, PR: #10)
   - **Detail:** ready
   - **Goal:** Players progress through the five levels in `DESIGN.md` §2.2 and earn XP, streaks, and field-journal badges.
   - **Repos:** duckdeck
@@ -348,11 +348,19 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The field journal shows mastered species
     - A test shows that answers saved before this milestone still count
   - **Plan:**
-    - [ ] **DD-1.8.1** Level rules, card levels, and unlocking from the answer log
-    - [ ] **DD-1.8.2** Answer formats, question difficulty, and the new log format
-    - [ ] **DD-1.8.3** XP, streaks, and species mastery from the answer log
-    - [ ] **DD-1.8.4** Typed answers, the timer, the level picker, round length, summary, and field journal in the app
-    - [ ] **DD-1.8.5** Simulations, browser tests, and documentation
+    - [x] **DD-1.8.1** Level rules, card levels, and unlocking from the answer log (Commit: 8ac29eb)
+    - [x] **DD-1.8.2** Answer formats, question difficulty, and the new log format (Commit: 8ac29eb)
+    - [x] **DD-1.8.3** XP, streaks, and species mastery from the answer log (Commit: 8ac29eb)
+    - [x] **DD-1.8.4** Typed answers, the timer, the level picker, round length, summary, and field journal in the app (Commit: 8ac29eb)
+    - [x] **DD-1.8.5** Simulations, browser tests, and documentation (Commit: 8ac29eb, 8385b83)
+  - **Notes:**
+    - The level rules are in D-034 and the reward rules in D-035 (both proposed).
+    - Tasks 1 to 4 share a commit because the question format connects levels, the answer log, and the screens.
+    - Simulated players of skill 1000 stay at Levels 1 and 2, players of skill 1350 reach Levels 3 and 4, and players of skill 1900 reach Level 5 within 60 rounds.
+    - The development pack has only 14 photos for Level 1, so its photos repeat quickly. DD-1.12 adds more.
+  - **Follow-ups:**
+    - Suggest species by hunters' nicknames too, such as "bluebill" for scaup.
+    - Consider a longer or optional timer at Level 5 for players who type slowly or use assistive technology.
 
 - [ ] **DD-1.9** Teaching feedback and look-alike challenges
   - **Detail:** sketch

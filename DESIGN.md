@@ -12,7 +12,7 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 - **Train the identifications hunters actually need.** Birds in flight and at a distance, hens as well as drakes, and protected or restricted look-alikes of legal game (D-002).
 - **Work in the field.** Installable on a phone and fully playable offline once content is downloaded (D-003).
 - **Be freely redistributable.** Open-source code (D-010) and only public domain, CC0, or CC BY photos (D-005), so anyone can use the app without sourcing photos themselves.
-- **Grow with its players.** Card difficulty is calibrated by real play (D-006), first on each device and later across all players (Phase 3), with community-submitted cards after that (Phase 4).
+- **Grow with its players.** Each player's skill is worked out on their own device, and the difficulty of photos comes from many players' answers (D-037), first from shared answer files and later through a server (Phase 3), with community-submitted cards after that (Phase 4).
 
 ### Non-goals (for now)
 
@@ -26,39 +26,57 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 
 ### 2.1 Core loop
 
-A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, XP earned, streak, and species to review.
+A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, points earned, streak, and species to review.
 
-### 2.2 Rating and questions
+### 2.2 Modes
 
-Each player has a **rating**, shown on the home screen, that rises and falls with their answers. There are no levels. The app builds every round around the rating (§4.3, D-034), and three things make a question easier or harder:
+There is one mode for learning and there are three challenges (D-041). All of them use the same game engine (§4).
 
-| Part            | From easiest to hardest                                                                                                     |
-| :-------------- | :-------------------------------------------------------------------------------------------------------------------------- |
-| **Photo**       | Close side views of drakes in breeding plumage, up to far, backlit birds in flight, eclipse plumage, and young birds        |
-| **What to say** | The species; the species and age or sex; the species, sex, age, and eclipse plumage together                                |
-| **How to say**  | Pick from four unlike species; four of the same group; six with look-alikes; type the name; type the name against the clock |
+|                                    | Learning mode                              | Hunting                                         | Survey (scouting)                                   | Fine details                                                |
+| :--------------------------------- | :----------------------------------------- | :---------------------------------------------- | :-------------------------------------------------- | :---------------------------------------------------------- |
+| What the player does               | Answers questions about one bird at a time | Fires or holds on each bird, within a bag limit | Watches several photos, then reports what was there | Identifies the hardest birds, down to sex, age, and plumage |
+| What it tests                      | Knowing the bird                           | Judgment that adds up over a hunt               | Quick recognition and counting                      | Small differences between look-alikes                       |
+| Who sets the difficulty            | The app                                    | The player                                      | The player                                          | The player                                                  |
+| Teaching techniques (§4.6)         | Yes                                        | No                                              | No                                                  | No                                                          |
+| Changes skill and photo difficulty | Yes                                        | No                                              | No                                                  | No                                                          |
+| Phase                              | 1                                          | 2                                               | 2                                                   | 1                                                           |
 
-Beginners mostly pick the species of a close drake from four unlike birds. Stronger players also get those photos, but have to tell more about them, or type the answer.
+- Any mode can add a timer, for the answer or for how long the photo shows. A photo that shows for a second or two is called a **flush**.
+- Every mode has points, badges, and streaks, and keeps its own total.
+- **Photo review** is separate (Phase 4): reviewers answer the full question about photos without a confirmed label, and their answers are counted like a poll.
+- The **daily challenge** is the same short round for everyone (Phase 3).
 
-### 2.3 Modes
+### 2.3 Questions and answers
 
-| Mode                 | Description                                                                      | Phase |
-| :------------------- | :------------------------------------------------------------------------------- | :---: |
-| Standard round       | Questions that match the player's rating                                         |   1   |
-| Look-alike challenge | "Boss" rounds built from one confusion group (e.g. Scaup Showdown, Teal Trouble) |   1   |
-| Review               | Spaced repetition of cards the player missed                                     |   1   |
-| Hen or drake         | Sex identification, which drives bag limits for several species                  |   2   |
-| Shoot / Don't shoot  | Is this bird legal to take in the player's home state this season?               |   2   |
-| Flush                | The photo shows for about 1.5 seconds before the choices appear                  |   2   |
-| Daily challenge      | The same short round for everyone each day                                       |   3   |
+A question asks for one or more **subjects**: species, species group, sex, age, plumage, whether to harvest, and number. Not every mode asks for every subject, and number is only for the survey. A subject can also be given: "This is a Mallard. Drake or hen?"
 
-### 2.4 Motivation
+A species is answered by picking from three to six choices, by picking the right photo, or by typing the name. The choices can be unlike birds, birds of the same group, or look-alikes. "I don't know" is always possible.
 
-- **XP and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035).
+**Typed names** are judged by the bird the player meant (D-044). Capitals and hyphens do not matter, hunters' names such as "greenhead" count, and common misspellings are right, with a note that shows the correct spelling. The app asks which bird was meant when a name fits several. Suggested names are an option: a name appears only once the letters fit a single bird in the whole collection.
+
+### 2.4 Hunting challenge
+
+The goal is to fill a legal bag in the fewest cards (D-042). The player builds the hunt from a menu: whether the bag count is shown, whether to name each bird after the shot, how long the photo shows, how long there is to decide, and how many cards there are (no end, or a lull of 5, a trickle of 10, or a peak migration of 20). A bad shot does not end the hunt unless the player turns on **strict hunt**. The app shows a score for the hunt, the session, and a lifetime.
+
+```math
+\text{score} = V\left[\frac{h}{B}\cdot\frac{h}{n} - c\,w\right]
+```
+
+- `V` is the value of a perfect hunt, and grows with the difficulty of the chosen options.
+- `h` of the `B` birds in the limit were taken, and `n` birds were legal at the moment they were shown. The score is how full the bag is, times the share of legal birds taken.
+- Each of the `w` bad shots costs `c` perfect hunts. The player sets `c` to 1, 2, or 3. It does not change `V`, because a perfect hunt has no bad shots.
+
+On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 for a shot to pay off. With a 6-duck limit and `c` = 1, that means being 87.5% sure.
+
+**Bag limits** come from a table that the player confirms before the hunt (D-043). Picking a state fills it in, and every number can be changed, so states without stored limits are playable too.
+
+### 2.5 Motivation
+
+- **Points and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035). Points for learning mode are described in §4.7.
 - **Species streaks** for five or more right answers in a row for one species.
 - **Field journal**: a collection of species the player has mastered, by knowing drakes, hens, eclipse drakes, and young birds, on the water and in flight. Mastering a species group (dabblers, divers, sea ducks, and so on) in a flyway earns a badge. The player keeps what they earn (D-035).
 - **Teaching feedback** on every miss, so mistakes turn into learning.
-- **Adaptive difficulty** (§4) builds rounds that the player gets about 80% right, with easier and harder questions mixed in.
+- **A path onward**: players who outgrow learning mode are pointed to the challenges (§4.6).
 
 ---
 
@@ -94,13 +112,13 @@ A **taxon–region** record gives each taxon's abundance (common, uncommon, rare
 
 ### 3.4 Regulation status
 
-Regulation status is stored per **taxon × state × hunting season** (e.g. 2026–27), with a link to the official source for every entry (D-009). Statuses are broad: `huntable`, `restricted` (special bag limits or permits), `closed`, or `protected`. Example: Maine lists Barrow's Goldeneye with a closed season while Common Goldeneye is legal. The status table is updated every season as data, not code. Phase 1 stores no regulation data; Phase 2 adds it with the Shoot / Don't shoot mode.
+Regulation status is stored per **taxon × state × hunting season** (e.g. 2026–27), with a link to the official source for every entry (D-009). Statuses are broad: `huntable`, `restricted` (special bag limits or permits), `closed`, or `protected`. Example: Maine lists Barrow's Goldeneye with a closed season while Common Goldeneye is legal. The status table is updated every season as data, not code. Phase 1 stores no regulation data; Phase 2 adds it, together with bag limits, for the hunting challenge (§2.4).
 
 ### 3.5 Photos and cards
 
 A **photo** record holds: source and source URL, author, license, attribution text, the taxon shown, and descriptive tags: sex, age, plumage (breeding, eclipse, juvenile), pose (swimming, standing, flying), view angle, light quality, distance, and visible field marks.
 
-A **card** is a photo plus a crop. One photo can yield several cards: a tight crop is easier than the full frame. Each card has a difficulty rating (§4).
+A **card** is a photo plus a crop. One photo can yield several cards: a tight crop is easier than the full frame. Each photo has a difficulty for every subject that a question can ask about (§4.2).
 
 Photos come only from approved sources under approved licenses (D-005; see `AGENTS.md`). The app's credits screen is generated from photo records.
 
@@ -110,65 +128,131 @@ Content ships as **versioned content packs**: a JSON manifest (taxa, regions, ca
 
 ---
 
-## 4. Difficulty Model
+## 4. Game Engine
 
-Three separate quantities (D-015):
+One engine serves every mode (D-036). It rests on one rule: the chance of a right answer depends on the gap between what the player brings and what the card demands. Rounds and points only ask the engine for that chance, so its inner workings can improve without changing them.
 
-| Quantity                | Meaning                                                                                                | Source                                              |
-| :---------------------- | :----------------------------------------------------------------------------------------------------- | :-------------------------------------------------- |
-| **Card rating**         | How hard it is to tell the species, sex, age, and eclipse plumage from this photo and crop             | Initial estimate from tags, then calibrated by play |
-| **Question difficulty** | Card rating plus points for the question and answer type                                               | Computed by the game                                |
-| **Player rating**       | The difficulty of questions that this player gets right 80% of the time, overall and per species group | Updated after every answer                          |
+### 4.1 The rule
 
-### 4.1 Question difficulty
+Difficulty is measured in **steps**. One step harder means that the odds of knowing the answer are cut in half.
 
-No one rates cards by hand (D-006). During curation each photo is tagged (sex, plumage, pose, distance, light, view, visible field marks), with AI vision assistance and spot checks. A formula turns the tags into starting ratings, one for each thing that a question can ask (D-030, D-034). The easiest photo has 800 points. Flight, distance, poor light, and unusual angles add the same points whatever is asked. What the bird looks like adds points that depend on it:
+```math
+P(\text{right}) = g + (1 - g)\,\frac{2^{x}}{1 + 2^{x}}, \qquad x = \text{player} - \text{card}
+```
 
-| The bird is                      | Species | Sex | Age | Eclipse plumage |
-| :------------------------------- | ------: | --: | --: | --------------: |
-| A drake in breeding plumage      |       0 |   0 |   0 |               0 |
-| A hen                            |     100 |  75 | 125 |             150 |
-| In eclipse plumage               |     150 | 225 | 150 |             200 |
-| Young                            |     150 | 200 | 200 |             200 |
-| Between plumages                 |     150 | 150 | 150 |             150 |
-| In a plumage that is hard to see |      75 |  75 | 125 |             150 |
+`g` is the chance of a lucky guess: 1 divided by the number of choices, or 0 for a typed name. The number of choices therefore needs no difficulty of its own. Neither do questions with several parts, because each part is an answer with its own chance.
 
-The species also gets points for how often the taxon is confused with others and for few visible field marks. When a question asks for several things, the hardest one counts.
+| The card, compared with the player | Odds of knowing | Right with a typed name | Right with four choices |
+| :--------------------------------- | :-------------: | :---------------------: | :---------------------: |
+| 2 steps harder                     |     1 to 4      |           20%           |           40%           |
+| 1 step harder                      |     1 to 2      |           33%           |           50%           |
+| Equal                              |     1 to 1      |           50%           |           63%           |
+| 1 step easier                      |     2 to 1      |           67%           |           75%           |
+| 2 steps easier                     |     4 to 1      |           80%           |           85%           |
 
-The question and answer types then add:
+Zero on the scale is the average card of the core pack.
 
-| Question                               | Four unlike | Four of the group | Six with look-alikes | Typed | Typed, timed |
-| :------------------------------------- | ----------: | ----------------: | -------------------: | ----: | -----------: |
-| Species                                |           0 |                75 |                  125 |   200 |          250 |
-| Species and age, or species and sex    |          75 |               150 |                  200 |   275 |          325 |
-| Species, sex, age, and eclipse plumage |         200 |               275 |                  325 |   400 |          450 |
+### 4.2 What a card demands
 
-### 4.2 Calibration by play
+A card's difficulty is a sum of four parts (D-037), each rated once for every subject:
 
-Ratings use an Elo-style update. The expected chance that a player answers correctly is
+| Part         | What it covers                                                            | Shared by                        |
+| :----------- | :------------------------------------------------------------------------ | :------------------------------- |
+| **Bird**     | The species, and whether it is a drake, hen, eclipse drake, or young bird | Every photo of that kind of bird |
+| **View**     | Distance, pose, angle, light, and sharpness                               | Every photo with that view       |
+| **Photo**    | Whatever else makes this photo harder or easier than it looks             | This photo alone                 |
+| **Question** | How similar the wrong choices are, typing or choosing, hints, and time    | Every card asked that way        |
 
-`P(correct) = 4 / (4 + 10^((question difficulty − player rating) / 400))`
+The app keeps mixing photos with kinds of questions. A photo that is missed more than expected, whatever is asked about it, is hard. A kind of question that is missed more than expected, whatever photo it comes with, is hard.
 
-which is 80% when the two are equal.
+No one rates cards by hand (D-006). Birds, views, and questions start with first guesses from the photo's tags, and a photo's own part starts at zero. Many players' answers then correct all of them (§4.5).
 
-After each answer, the player's rating and the card's rating both move toward the observed result, with a step size that shrinks as each accumulates answers (D-031). In Phase 1 this happens on each device; in Phase 3 card ratings are recalculated from all players' results.
+### 4.3 What a player brings
 
-### 4.3 Card selection
+A player brings the sum of three things (D-038):
 
-The app builds each round for the player (D-034):
+- **Skill**: one overall value, with adjustments per species group and per subject. It changes slowly.
+- **Memory of this bird**: practice adds it, and it fades. It halves after a certain time, and that time grows with each successful review.
+- **Memory of this photo**: kept apart, so that recognizing a picture is not mistaken for knowing a bird.
 
-1. It draws a target difficulty for every card from a normal distribution around the player's rating, so that some questions are easier and some harder.
-2. It normalizes the targets, so that the average of the round matches the rating for any number of cards.
-3. It leans the distribution harder when the player did better than expected in the last 30 answers, and easier when they did worse.
-4. For each target it picks a card, a question type, and an answer type that together come closest. Common species are drawn more often (D-028), and photos seen lately are avoided.
-
-Up to one card in five is a **review** of a card the player missed (D-031), asked in the way that fits the round best.
-
-Wrong answer choices come from hand-made look-alike lists at first. They stay within the player's flyways and packs, unless the player turns on look-alikes from other flyways (D-027). Every miss is logged as "answered X when the answer was Y"; in Phase 3 this confusion data drives answer choices instead.
+Memory by bird decides which birds come back for review, when new ones are added, which wrong choices to offer, and which birds the player is shown as sharp or rusty.
 
 ### 4.4 Label quality
 
-A mislabeled photo teaches the wrong answer, and unlike a mis-rated card it does not fix itself. Cards that strong players consistently "miss" with the same answer are flagged for label review. Hard cards (subspecies, hens of similar species) get review by a knowledgeable person before release.
+A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged for label review. Hard cards (subspecies, hens of similar species) get review by a knowledgeable person before release.
+
+### 4.5 How estimates learn
+
+Every estimate carries its own uncertainty, and a surprising answer moves the least certain estimate the most. A new player on a well-known photo learns about the player; a well-known player on a new photo tells about the photo.
+
+An answer counts toward a photo's difficulty only if all of these are true:
+
+- It comes from learning mode.
+- The player has never seen the photo before, in any mode.
+- The player's skill is known well enough, after about 30 answers. Their earlier first answers then count too.
+
+Photos never change on a player's own device, because one person cannot tell a hard photo from a personal weak spot. All counted answers from all players are fitted together from time to time, and the new difficulties ship with the next photo pack.
+
+### 4.6 Learning rounds
+
+The app aims for 80% right answers (D-039). It fills a round from three sources, in this order: birds due for **review**, one or two **new** birds if enough earlier ones are holding, and **practice** that matches the player's skill. It picks the bird first, then a photo, and then the way of asking that brings the chance closest to the target. Difficulties in a round follow a normal distribution, centered on the target and one step wide. Common species are drawn more often (D-028), and photos seen lately are avoided.
+
+| Teaching technique | How the engine does it                                                                                     |
+| :----------------- | :--------------------------------------------------------------------------------------------------------- |
+| Spaced repetition  | A bird comes back when the player's memory of it is about to fall below the target                         |
+| Interleaving       | Look-alikes are mixed within a round, not shown one species at a time                                      |
+| Microlearning      | Rounds are short, with one or two new birds at most                                                        |
+| Scaffolding        | The way of asking follows the target: unlike choices while a bird is new, typing the name once it is known |
+
+- **Starting out:** the app asks once, "How well do you know ducks?", to set the first estimate. Answers soon outweigh it.
+- **"I don't know"** shows the bird and its name. It counts as a miss without a lucky guess.
+- **Outgrowing learning mode:** a bird needs no practice while even its hardest card is predicted above the target. When too few other birds are left to fill a round, learning mode only brings back birds due for review, and points the player to the challenges.
+
+Wrong choices come from hand-made look-alike lists at first. They stay within the player's flyways and packs, unless the player turns on look-alikes from other flyways (D-027). Every miss is logged as "answered X when the answer was Y"; later this confusion data drives the choices instead.
+
+### 4.7 Points in learning mode
+
+A right answer earns 1 divided by the chance that a **typical player** gets it right (D-040). The typical player is a fixed yardstick, not a measurement: someone who gets the average photo right 80% of the time, with four choices from the same species group.
+
+| The typical player gets it right | Points |
+| :------------------------------- | -----: |
+| Nearly always                    |      1 |
+| Half the time                    |      2 |
+| 1 time in 4                      |      4 |
+
+Each part of a question is scored on its own, and the points are added. A wrong answer earns nothing and costs nothing. "I don't know" earns what a blind guess would earn on average, so guessing has no advantage. There are no multipliers. Points are saved with the answer and never change afterward.
+
+### 4.8 Situations the engine must handle
+
+These are automatic tests with simulated players. A change to the engine must keep passing them.
+
+| Situation                                                         | What should happen                                                |
+| :---------------------------------------------------------------- | :---------------------------------------------------------------- |
+| Players review the same photos every year and remember them       | The photos' difficulty stays put                                  |
+| The same photo is asked in easy and hard ways                     | Photo and question are told apart                                 |
+| Some views hurt some birds more than others                       | Photos still settle                                               |
+| A new player starts                                               | Photos are not disturbed, and skill settles within a few rounds   |
+| A player first sees a photo in a challenge, then in learning mode | The later answer does not count toward the photo                  |
+| A player returns after ten months                                 | Average players are near the target again within two rounds       |
+| A player learns a bird, then stops reviewing it                   | It comes back before it is forgotten                              |
+| Someone guesses every answer                                      | Skill stays low, and points are no better than for "I don't know" |
+| A player's skill suddenly changes                                 | Rounds follow within a few rounds                                 |
+| A photo has the wrong label                                       | It is flagged, not just rated hard                                |
+| Someone fires at every bird in a hunt                             | The score is clearly negative                                     |
+
+### 4.9 Every number and where it comes from
+
+| Number                                                             | Kind                               |
+| :----------------------------------------------------------------- | :--------------------------------- |
+| One step = half the odds; zero = the average card of the core pack | Definition                         |
+| The typical player's 80%                                           | Definition                         |
+| Chance of a lucky guess                                            | Follows from the question          |
+| Difficulty of birds, views, photos, and questions                  | Learned from all players           |
+| Skill, uncertainty, and strength and half-life of memory           | Learned from this player           |
+| Target of 80% right                                                | Choice, between published findings |
+| Spread of a round: one step                                        | Choice, to be tested for feel      |
+| About 30 answers before a new player counts                        | Choice, from simulation            |
+| Cost of a bad shot in hunting: 1, 2, or 3                          | The player's choice                |
 
 ---
 
@@ -180,7 +264,7 @@ A mislabeled photo teaches the wrong answer, and unlike a mis-rated card it does
 GitHub repo ──CI──▶ GitHub Pages            (app code: HTML, JS, CSS, pack manifests)
                     Cloudflare R2            (resized photos, from DD-1.13 on)
 Player's phone ◀── browser loads app, installs to home screen, downloads packs
-                   IndexedDB: progress, ratings, attempt log
+                   IndexedDB: attempt log
                    Service worker cache: app shell and downloaded packs
 ```
 
@@ -188,7 +272,8 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2 (D-004). No server code in Phase 1.
 - **Offline**: a service worker caches the app; players download packs per flyway for offline play.
 - **Storage**: all player data stays on the device in Phase 1. Players are prompted to install to the home screen, because some browsers clear data for sites that are not installed and not used for several weeks.
-- **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log.
+- **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037).
+- **Shared answers before Phase 3**: beta testers can send in their answer file, and a script fits the difficulties for the next photo pack (DD-1.16).
 
 ### 5.2 Content pipeline
 
@@ -203,7 +288,7 @@ The pipeline is scripts in the same repository. Candidates that fail the license
 
 ### 5.3 Later phases
 
-- **Phase 3, shared results**: accounts, attempt-log sync, server-side calibration of card ratings, confusion data, leaderboards.
+- **Phase 3, shared results**: accounts, attempt-log sync, server-side fitting of photo and question difficulty, confusion data, leaderboards.
 - **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 
@@ -224,9 +309,9 @@ Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, 
 
 ## 7. Phases
 
-| Phase | Outcome                                                                                                                         |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------ |
-|   1   | Playable, installable, offline single-player game with the core Ducks & Coots pack; first public release                        |
-|   2   | Geese & Brant, Swans & Cranes, and Marsh Birds packs; Hen or Drake, Shoot / Don't Shoot, and Flush modes; state regulation data |
-|   3   | Accounts, shared results, calibration across all players, daily challenge, leaderboards                                         |
-|   4   | Community-submitted cards with license grants and review                                                                        |
+| Phase | Outcome                                                                                                                                                 |
+| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
+|   1   | Playable, installable, offline single-player game with the core Ducks & Coots pack, learning mode, and the fine details challenge; first public release |
+|   2   | Geese & Brant, Swans & Cranes, and Marsh Birds packs; hunting and survey challenges; bag limits and state regulation data                               |
+|   3   | Accounts, shared results, difficulty fitted across all players, daily challenge, leaderboards                                                           |
+|   4   | Community-submitted cards with license grants and review                                                                                                |

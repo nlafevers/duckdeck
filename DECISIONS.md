@@ -274,3 +274,29 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** The next level unlocks when the player's estimated skill reaches a set mark for that level. The marks are part of the level rules (D-034).
 - **Alternatives considered:** 80% over the last 30 cards; a number of cards played (volume, not mastery).
 - **Consequences:** Skilled players move up quickly. The app has to show the player's skill and the next mark, so that unlocking makes sense.
+
+## D-034: Set the rules of the five levels (2026-12-22)
+
+- **Status:** proposed
+- **Context:** `DESIGN.md` §2.2 describes the five levels in general terms. The app needs exact rules for which cards a level shows, how it asks, how hard that is, and when it unlocks.
+- **Decision:**
+  - A photo's tags decide the first level that shows it. Level 1: close side views of drakes, or of birds whose sexes look alike. Level 2: hens, and other angles and distances. Level 3: birds in flight and dull plumages. Level 4: far or backlit birds. Level 5: young birds and poor light. Higher levels keep the earlier photos, but every other card chosen for its difficulty is new to the level when possible. A level with too few photos borrows from the next one.
+  - Level 1 offers four unlike species, Level 2 four of the same group, and Level 3 six with look-alikes. Level 4 asks the player to type the name on about half of its cards, and Level 5 on all of them, within 30 seconds. Typing suggests matching names, so spelling does not matter, and "I don't know" counts as a miss.
+  - The way of asking adds to a card's rating: 75 points for a similar wrong answer, 50 for more than four choices, 200 for typing, and 50 for the timer.
+  - Levels 2 to 5 unlock at a skill of 1150, 1300, 1450, and 1600, after at least 20 answers at the level below.
+  - The answer log gets a second format version (D-026) with the answer format, the time limit, and unanswered questions. Answers in the first version still count.
+- **Alternatives considered:** Showing only a level's own photos (small packs would repeat too much); typing without suggestions (tests spelling more than identification); a shorter timer (hard on a phone keyboard).
+- **Consequences:** Simulated players settle at the level that suits their skill. A player who never misses needs about 15 rounds of 10 to reach Level 5. The numbers are easy to change, because skill is worked out again from the log.
+
+## D-035: Set the rules for XP, streaks, and mastered species (2026-12-22)
+
+- **Status:** proposed
+- **Context:** `DESIGN.md` §2.4 asks for XP, streaks that forgive missed days, and a field journal with badges, but gives no rules.
+- **Decision:**
+  - A right answer earns 10 XP at Level 1 and 5 more for each higher level, up to 30. A miss earns 2.
+  - A streak counts the days with at least one answer. One missed day in a row does not end it, but two do.
+  - A species is mastered when the player gets 4 of its last 5 cards right, and has been right on at least 3 different photos of it, or on all of them if it has fewer. It then stays mastered.
+  - A species group's badge needs every species of the group that the player's flyways and packs include.
+  - All of it is worked out from the answer log, like ratings (D-031).
+- **Alternatives considered:** Equal XP at every level (staying at Level 1 would pay best); streaks that end after one missed day (harsh); badges for every species in a group anywhere (out of reach for hunters who practice one flyway).
+- **Consequences:** Turning on another flyway can take a badge away until its new species are mastered. Mastery does not depend on the level, so a species can be mastered from easy photos alone.

@@ -454,7 +454,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Have a knowledgeable person review the hunters' names in `content/taxa/`, together with the labels (DD-1.12).
     - Point players who have outgrown learning mode to the challenges (DD-1.9).
 
-- [-] **DD-1.9** Teaching feedback and ID Challenge Mode
+- [x] **DD-1.9** Teaching feedback and ID Challenge Mode (Branch: milestone/dd-1.9-id-challenge, PR: #14)
   - **Detail:** ready
   - **Goal:** Every miss teaches the difference, and players who outgrow Learning Mode can take on the hardest identifications.
   - **Repos:** duckdeck
@@ -483,7 +483,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.9.3** The new answer format, and points, streaks, and records per mode (Commit: 72ab439)
     - [x] **DD-1.9.4** The comparison after a miss (Commit: c1e089e)
     - [x] **DD-1.9.5** The screens: choosing a mode, setting up a challenge, timer and flush, and the summary (Commit: 71c4280)
-    - [ ] **DD-1.9.6** Browser tests, decisions, and documentation
+    - [x] **DD-1.9.6** Browser tests, decisions, and documentation (Commit: 17f5ff5)
   - **Notes:**
     - The names, the points, and the review of missed birds are the maintainer's choices (D-053). The new decisions are D-054 to D-057 (proposed).
     - Two older tests failed at random, and no longer do: one took close to its time limit, and one expected three choices where a round may offer four.

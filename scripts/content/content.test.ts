@@ -1,0 +1,125 @@
+// @vitest-environment node
+import { cp, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { contentDir, loadContent } from './load';
+import { validateContent } from './validate';
+
+const { library } = await loadContent();
+const flywayIds = ['atlantic-flyway', 'mississippi-flyway', 'central-flyway', 'pacific-flyway'];
+
+function corePack() {
+  const pack = library.packs.find(({ id }) => id === 'ducks-and-coots');
+  if (!pack) throw new Error('The core pack is missing');
+  return pack;
+}
+
+function parentsOf(regionId: string): string[] {
+  const regions = library.regionSets.flatMap((set) => set.regions);
+  return regions.find(({ id }) => id === regionId)?.parents.map(({ region }) => region) ?? [];
+}
+
+describe('repository content', () => {
+  it('is valid', async () => {
+    expect(await validateContent()).toEqual([]);
+  });
+
+  it('covers all four flyways with the core pack', () => {
+    const core = new Set(corePack().taxa);
+    for (const flyway of flywayIds) {
+      const taxa = library.taxonRegions.filter(
+        ({ taxon, region }) => region === flyway && core.has(taxon),
+      );
+      expect(taxa.length, flyway).toBeGreaterThan(0);
+    }
+  });
+
+  it.each([
+    'stellers-eider',
+    'spectacled-eider',
+    'barrows-goldeneye',
+    'common-goldeneye',
+    'harlequin-duck',
+    'mottled-duck',
+    'mexican-duck',
+    'mallard',
+    'american-black-duck',
+    'fulvous-whistling-duck',
+    'black-bellied-whistling-duck',
+  ])('includes %s, a look-alike named in DESIGN.md §3.2', (id) => {
+    expect(corePack().taxa).toContain(id);
+    expect(library.taxa.find((taxon) => taxon.id === id)?.lookAlikes).not.toEqual([]);
+  });
+
+  it('lists Eurasian Wigeon as rare wherever it occurs', () => {
+    const records = library.taxonRegions.filter(({ taxon }) => taxon === 'eurasian-wigeon');
+    expect(records.length).toBeGreaterThan(0);
+    expect(new Set(records.map(({ abundance }) => abundance))).toEqual(new Set(['rare']));
+  });
+
+  it.each(['us-mt', 'us-wy', 'us-co', 'us-nm'])(
+    'places %s in both the Central and Pacific Flyways',
+    (state) => {
+      expect(parentsOf(state)).toEqual(['central-flyway', 'pacific-flyway']);
+    },
+  );
+
+  it('places every Canadian province and territory in at least one flyway', () => {
+    const codes = 'ab bc mb nb nl ns nt nu on pe qc sk yt'.split(' ');
+    for (const code of codes) {
+      expect(parentsOf(`ca-${code}`), code).not.toEqual([]);
+    }
+  });
+
+  it('includes every U.S. state except Hawaii, which is in no flyway', () => {
+    const states = library.regionSets
+      .flatMap((set) => set.regions)
+      .filter(({ kind }) => kind === 'state');
+    expect(states).toHaveLength(49);
+    expect(states.map(({ name }) => name)).not.toContain('Hawaii');
+  });
+});
+
+describe('validateContent on a broken copy', () => {
+  let dir: string;
+
+  beforeEach(async () => {
+    dir = await mkdtemp(path.join(tmpdir(), 'duckdeck-content-'));
+    await cp(contentDir, dir, { recursive: true });
+  });
+
+  afterEach(async () => {
+    await rm(dir, { recursive: true, force: true });
+  });
+
+  async function edit(file: string, from: string, to: string) {
+    const target = path.join(dir, file);
+    const text = await readFile(target, 'utf8');
+    expect(text).toContain(from);
+    await writeFile(target, text.replace(from, to));
+  }
+
+  it('fails on a look-alike that does not exist', async () => {
+    await edit('taxa/ducks-and-coots.json', '"barrows-goldeneye"', '"phantom-duck"');
+    expect(await validateContent(dir)).toContain(
+      'Taxon common-goldeneye: look-alike phantom-duck does not exist',
+    );
+  });
+
+  it('fails on a value outside the schema, naming the file and field', async () => {
+    await edit(
+      'taxon-regions/ducks-and-coots.json',
+      '"abundance": "rare"',
+      '"abundance": "scarce"',
+    );
+    const problems = await validateContent(dir);
+    expect(problems).toHaveLength(1);
+    expect(problems[0]).toMatch(/^taxon-regions\/ducks-and-coots\.json: \[\d+\]\.abundance: /);
+  });
+
+  it('fails on a file that is not JSON', async () => {
+    await writeFile(path.join(dir, 'sources.json'), '{');
+    expect((await validateContent(dir))[0]).toMatch(/^sources\.json: /);
+  });
+});

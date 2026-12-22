@@ -18,7 +18,9 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "content:validate": "tsx scripts/content/validate-cli.ts",
+    "content:report": "tsx scripts/content/report-cli.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

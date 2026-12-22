@@ -22,7 +22,8 @@
     "content:validate": "tsx scripts/content/validate-cli.ts",
     "content:report": "tsx scripts/content/report-cli.ts",
     "content:candidates": "tsx scripts/content/candidates-cli.ts",
-    "content:build": "tsx scripts/content/build-cli.ts"
+    "content:build": "tsx scripts/content/build-cli.ts",
+    "engine:report": "tsx scripts/engine/report-cli.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",

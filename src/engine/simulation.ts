@@ -13,6 +13,7 @@ import {
   type DifficultyPart,
   type EngineCard,
 } from './difficulty';
+import { day } from './fixtures';
 import { buildLearningDeck, type LearningDeck } from './learning-deck';
 import { planLearningRound, type LearningRound, type PlannedQuestion } from './learning-round';
 import { createPlayer, learnFrom, type Player, type StartingLevel } from './player';
@@ -23,8 +24,6 @@ import { scoreAnswer, type ScoredPart } from './points';
  * every photo and the real skill of every player are known here. The engine sees only answers.
  */
 
-export const day = 24 * 60 * 60 * 1000;
-
 export interface World {
   taxa: { taxon: Taxon; weight: number }[];
   cards: EngineCard[];
@@ -33,6 +32,8 @@ export interface World {
   difficultyOf: (card: EngineCard, asked: Asked) => number;
   /** How far the photo really is from what its tags say: the view, the bird, and the photo. */
   errorOf: (card: EngineCard, asked: Asked) => number;
+  /** The bird that is really in the photo, for photos with the wrong label. By photo ID. */
+  mislabeled: Map<string, Taxon>;
 }
 
 export interface WorldOptions {
@@ -118,6 +119,7 @@ export function makeWorld(random: Random, options: WorldOptions = {}): World {
     deck: buildLearningDeck({ taxa, cards }, corrections),
     difficultyOf,
     errorOf,
+    mislabeled: new Map(),
   };
 }
 
@@ -238,13 +240,18 @@ function answerPart(
     0,
     Math.max(1, choiceCount - 1),
   );
-  const gap = realGap(world, player, card, asked, random, now);
-  const knows = !player.guesses && random() < chanceOfKnowing(gap);
+  const choices = choiceCount > 0 ? shuffle([truth, ...wrong], random) : [];
+  const inPhoto = (isSpecies && world.mislabeled.get(card.photo)) || card.taxon;
+  const gap = realGap(world, player, { ...card, taxon: inPhoto }, asked, random, now);
+  const known = inPhoto === card.taxon ? truth : inPhoto.id;
+  const canPick = choices.length === 0 || choices.includes(known);
+  const knows = !player.guesses && canPick && random() < chanceOfKnowing(gap);
   const isLucky = random() < luckyGuess(choiceCount);
-  const given = knows || isLucky ? truth : pick(wrong, random);
+  const unknown = isLucky ? truth : pick(wrong, random);
+  const given = knows ? known : unknown;
   return {
     asked,
-    choices: choiceCount > 0 ? shuffle([truth, ...wrong], random) : [],
+    choices,
     given,
     right: given === truth,
   };

@@ -7,7 +7,7 @@ export interface Estimate {
   variance: number;
 }
 
-/** Certain estimates add up, and so do their variances. */
+/** Adds up estimates that do not depend on each other. */
 export function sum(estimates: readonly Estimate[]): Estimate {
   return {
     value: estimates.reduce((total, { value }) => total + value, 0),

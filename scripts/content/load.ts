@@ -3,6 +3,7 @@ import path from 'node:path';
 import { z } from 'zod';
 import type { ContentLibrary } from '../../src/content/integrity';
 import {
+  curationSchema,
   packSchema,
   regionSetSchema,
   sourceSchema,
@@ -59,12 +60,13 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     return records.flat();
   }
 
-  const [sources, taxa, packs, regionSets, taxonRegions] = await Promise.all([
+  const [sources, taxa, packs, regionSets, taxonRegions, curations] = await Promise.all([
     readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
     readFolder('taxa', z.array(taxonSchema)),
     readFolder('packs', packSchema),
     readFolder('region-sets', regionSetSchema),
     readFolder('taxon-regions', z.array(taxonRegionSchema)),
+    readFolder('curation', curationSchema),
   ]);
 
   return {
@@ -74,6 +76,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
       packs,
       regionSets,
       taxonRegions: taxonRegions.flat(),
+      curations,
     },
     problems,
   };

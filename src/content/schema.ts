@@ -158,6 +158,7 @@ export const photoSourceSchema = z.enum([
   'wikimedia-commons',
   'us-government',
 ]);
+export type PhotoSource = z.infer<typeof photoSourceSchema>;
 
 /** Descriptive tags that later produce a card's starting difficulty (DESIGN.md §4.1). */
 export const photoTagsSchema = z.strictObject({
@@ -213,6 +214,19 @@ export const cardSchema = z.strictObject({
   rating: z.number().nullable(),
 });
 export type Card = z.infer<typeof cardSchema>;
+
+/** A photo accepted during curation, with the crops that become its cards. */
+export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
+  crops: z.array(z.strictObject({ id: idSchema, crop: cropSchema.nullable() })).min(1),
+});
+export type CuratedPhoto = z.infer<typeof curatedPhotoSchema>;
+
+/** The accepted photos of one taxon, kept in the repository (DESIGN.md §5.2). */
+export const curationSchema = z.strictObject({
+  taxon: idSchema,
+  photos: z.array(curatedPhotoSchema).min(1),
+});
+export type Curation = z.infer<typeof curationSchema>;
 
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({

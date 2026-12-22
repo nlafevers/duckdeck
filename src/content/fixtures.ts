@@ -1,5 +1,5 @@
 import type { ContentLibrary } from './integrity';
-import type { Taxon } from './schema';
+import type { CuratedPhoto, Taxon } from './schema';
 
 /** Test data: a small, valid content library that tests can break on purpose. */
 
@@ -15,6 +15,35 @@ export function makeTaxon(id: string, overrides: Partial<Taxon> = {}): Taxon {
     inaturalistTaxonId: null,
     lookAlikes: [],
     fieldMarks: ['A field mark.'],
+    ...overrides,
+  };
+}
+
+export function makeCuratedPhoto(
+  number: number,
+  overrides: Partial<CuratedPhoto> = {},
+): CuratedPhoto {
+  const id = String(number);
+  return {
+    id: `inat-${id}`,
+    source: 'inaturalist',
+    sourceUrl: `https://www.inaturalist.org/observations/${id}`,
+    imageUrl: `https://inaturalist-open-data.s3.amazonaws.com/photos/${id}/large.jpg`,
+    author: 'A. Photographer',
+    license: 'CC-BY-4.0',
+    attribution: '(c) A. Photographer, some rights reserved (CC BY)',
+    labelStatus: 'unverified',
+    tags: {
+      sex: 'male',
+      age: 'adult',
+      plumage: 'breeding',
+      pose: 'swimming',
+      view: 'side',
+      light: 'good',
+      distance: 'close',
+      visibleFieldMarks: ['green head'],
+    },
+    crops: [{ id: 'full', crop: null }],
     ...overrides,
   };
 }
@@ -67,6 +96,10 @@ export function makeLibrary(): ContentLibrary {
         sources: ['survey'],
         note: 'Note.',
       },
+    ],
+    curations: [
+      { taxon: 'mallard', photos: [makeCuratedPhoto(1)] },
+      { taxon: 'mottled-duck', photos: [makeCuratedPhoto(2)] },
     ],
   };
 }

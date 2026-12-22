@@ -1,0 +1,193 @@
+{
+  "taxon": "hooded-merganser",
+  "photos": [
+    {
+      "id": "hooded-merganser-inat-243821460",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142235980",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243821460/large.jpg",
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crest with a black border",
+          "two black breast bars",
+          "rusty sides",
+          "thin bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-365544882",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/206704863",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/365544882/large.jpg",
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crest with a black border", "thin bill", "rusty sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-614251296",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337846158",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614251296/large.jpg",
+      "author": "Kevin Anderson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kevin Anderson, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["loose cinnamon crest", "thin bill", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.225,
+            "y": 0.256,
+            "width": 0.708,
+            "height": 0.396
+          }
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-259230558",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150348851",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259230558/large.jpeg",
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["raised cinnamon crest", "thin bill with yellow", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-446289115",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249637307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446289115/large.jpg",
+      "author": "Derek Spencer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Derek Spencer, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["white crest with a black border", "thin bill", "striped back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.344,
+            "width": 0.217,
+            "height": 0.229
+          }
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-772822682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419360327",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772822682/large.jpg",
+      "author": "Sam",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["cinnamon crest", "small, low body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "pair",
+          "crop": {
+            "x": 0.358,
+            "y": 0.442,
+            "width": 0.299,
+            "height": 0.164
+          }
+        }
+      ]
+    }
+  ]
+}

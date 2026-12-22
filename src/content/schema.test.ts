@@ -87,12 +87,15 @@ describe('regulationStatusSchema', () => {
 
 describe('packManifestSchema', () => {
   it('accepts a manifest with photos and cards', () => {
-    const { packs, ...library } = makeLibrary();
+    const { packs, sources, taxa, regionSets, taxonRegions } = makeLibrary();
     const manifest = {
       schemaVersion: 1,
       version: '0.1.0',
       pack: packs[0],
-      ...library,
+      sources,
+      taxa,
+      regionSets,
+      taxonRegions,
       photos: [photo],
       cards: [card],
     };

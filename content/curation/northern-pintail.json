@@ -1,0 +1,188 @@
+{
+  "taxon": "northern-pintail",
+  "photos": [
+    {
+      "id": "northern-pintail-inat-259562762",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150520493",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259562762/large.jpg",
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["brown head", "white neck stripe", "long pointed tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-774247924",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420056683",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774247924/large.jpg",
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["plain tan head", "gray bill", "pointed tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-348380745",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197755985",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348380745/large.jpg",
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["plain tan head", "gray bill", "long slim neck", "pointed tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-148576686",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/89940405",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/148576686/large.jpg",
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["slim neck", "pointed tail", "white breast", "narrow wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "group",
+          "crop": {
+            "x": 0.28,
+            "y": 0.26,
+            "width": 0.345,
+            "height": 0.292
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-774260668",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420062572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774260668/large.jpg",
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["slim neck", "pointed tail", "gray bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.225,
+            "y": 0.25,
+            "width": 0.385,
+            "height": 0.229
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-79010308",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/49768594",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/79010308/large.jpg",
+      "author": "Kristy Morley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kristy Morley, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown head", "white neck stripe", "long pointed tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.437,
+            "y": 0.366,
+            "width": 0.299,
+            "height": 0.259
+          }
+        }
+      ]
+    }
+  ]
+}

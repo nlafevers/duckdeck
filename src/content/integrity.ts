@@ -1,12 +1,25 @@
-import type { Pack, Region, RegionKind, RegionSet, Source, Taxon, TaxonRegion } from './schema';
+import { findCardProblems, findPhotoProblems } from './photos';
+import { toCards, toPhotos } from './curation';
+import type {
+  Curation,
+  Pack,
+  Region,
+  RegionKind,
+  RegionSet,
+  Source,
+  Taxon,
+  TaxonRegion,
+} from './schema';
+import { findDuplicates } from './duplicates';
 
-/** All authored content, before photos and cards are added to a pack. */
+/** All authored content, from which packs are built. */
 export interface ContentLibrary {
   sources: Source[];
   taxa: Taxon[];
   packs: Pack[];
   regionSets: RegionSet[];
   taxonRegions: TaxonRegion[];
+  curations: Curation[];
 }
 
 const allowedParentKinds: Record<RegionKind, readonly RegionKind[]> = {
@@ -16,16 +29,6 @@ const allowedParentKinds: Record<RegionKind, readonly RegionKind[]> = {
   territory: ['flyway'],
   zone: ['state', 'province', 'territory'],
 };
-
-function findDuplicates(values: readonly (string | number)[]): (string | number)[] {
-  const seen = new Set<string | number>();
-  const duplicates = new Set<string | number>();
-  for (const value of values) {
-    if (seen.has(value)) duplicates.add(value);
-    seen.add(value);
-  }
-  return [...duplicates];
-}
 
 /**
  * Checks everything a schema cannot see in one record: unique IDs and references between records.
@@ -39,6 +42,7 @@ export function findIntegrityProblems(library: ContentLibrary): string[] {
     ...findTaxonRegionProblems(library),
     ...findPackProblems(library),
     ...findSourceProblems(library),
+    ...findCurationProblems(library),
   ];
 }
 
@@ -173,6 +177,17 @@ function findSourceProblems({ sources, regionSets, taxonRegions }: ContentLibrar
   return citations.flatMap(([label, ids]) =>
     ids.filter((id) => !sourceIds.has(id)).map((id) => `${label}: source ${id} does not exist`),
   );
+}
+
+function findCurationProblems({ taxa, curations }: ContentLibrary): string[] {
+  const photos = curations.flatMap(toPhotos);
+  return [
+    ...findDuplicates(curations.map((curation) => curation.taxon)).map(
+      (taxon) => `Curation: taxon ${String(taxon)} has more than one file`,
+    ),
+    ...findPhotoProblems(photos, taxa),
+    ...findCardProblems(curations.flatMap(toCards), photos),
+  ];
 }
 
 export function getFlyways(library: Pick<ContentLibrary, 'regionSets'>): Region[] {

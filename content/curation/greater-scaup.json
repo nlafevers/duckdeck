@@ -1,0 +1,157 @@
+{
+  "taxon": "greater-scaup",
+  "photos": [
+    {
+      "id": "greater-scaup-inat-117021529",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71836700",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117021529/large.jpg",
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["smoothly rounded head", "gray back", "white sides", "blue-gray bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-63948815",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40255831",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63948815/large.jpeg",
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["rounded head", "white patch around the bill", "wide bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-266226290",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/154096262",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/266226290/large.jpeg",
+      "author": "Steven Joyner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Steven Joyner, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "smoothly rounded head",
+          "wide blue-gray bill",
+          "patchy gray and brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-263204981",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/152466775",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263204981/large.jpg",
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["dark front", "white belly", "white on the wing"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "flock",
+          "crop": {
+            "x": 0.091,
+            "y": 0.283,
+            "width": 0.723,
+            "height": 0.236
+          }
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-354028177",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200639433",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354028177/large.jpg",
+      "author": "Declan McCabe",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Declan McCabe, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["dark head and rear", "white sides", "rounded head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "group",
+          "crop": {
+            "x": 0.39,
+            "y": 0.22,
+            "width": 0.22,
+            "height": 0.147
+          }
+        }
+      ]
+    }
+  ]
+}

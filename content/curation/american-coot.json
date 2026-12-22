@@ -1,0 +1,174 @@
+{
+  "taxon": "american-coot",
+  "photos": [
+    {
+      "id": "american-coot-inat-537536643",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/298422383",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/537536643/large.jpg",
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short white bill", "red eye", "gray-black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-coot-inat-260262560",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150889918",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260262560/large.jpeg",
+      "author": "Benoit Renaud",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Benoit Renaud, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["lobed toes", "white bill", "gray-black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-coot-inat-111931446",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69036215",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111931446/large.jpg",
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short white bill", "gray-black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-coot-inat-179757221",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106940009",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179757221/large.jpg",
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white bill on the adult",
+          "gray, downy young bird",
+          "gray-black body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-coot-inat-620040823",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340695111",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/620040823/large.jpg",
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["white bills", "dark, tightly packed flock"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-coot-inat-190264689",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112636938",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/190264689/large.jpg",
+      "author": "Hawk T.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hawk T., some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white bill", "gray-black body", "small head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.453,
+            "y": 0.415,
+            "width": 0.173,
+            "height": 0.177
+          }
+        }
+      ]
+    }
+  ]
+}

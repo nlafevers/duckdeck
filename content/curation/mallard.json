@@ -1,0 +1,170 @@
+{
+  "taxon": "mallard",
+  "photos": [
+    {
+      "id": "mallard-inat-253191313",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147171419",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253191313/large.jpeg",
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["green head", "white neck ring", "chestnut breast", "yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "head",
+          "crop": {
+            "x": 0.531,
+            "y": 0.216,
+            "width": 0.315,
+            "height": 0.398
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-476349977",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265221098",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476349977/large.jpeg",
+      "author": "Skyler Principe",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Skyler Principe, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "mottled brown body",
+          "blue wing patch with a white bar",
+          "orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.205,
+            "y": 0.194,
+            "width": 0.577,
+            "height": 0.562
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-636713732",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/349069913",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/636713732/large.jpg",
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["mottled brown body", "orange and black bill", "dark eye line"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.233,
+            "y": 0.267,
+            "width": 0.424,
+            "height": 0.424
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-62736971",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39537693",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62736971/large.jpeg",
+      "author": "Nathan Earley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan Earley, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["patchy green head", "yellow bill", "mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-449725540",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/251354947",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449725540/large.png",
+      "author": "Robbie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robbie, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "blue wing patch with two white bars",
+          "white neck ring",
+          "white outer tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

@@ -78,8 +78,8 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.1.5** GitHub Pages deploy workflow for `main` (Commit: 2f319fd)
     - [x] **DD-1.1.6** `README.md`, `AGENTS.md` commands and code style, and this roadmap's commands block (Commit: 88233ff)
   - **Notes:**
-    - All checks passed locally from a clean install and in CI on PR #2. The deploy criterion can only be checked after merge: confirm the "Deploy to GitHub Pages" workflow succeeds and the placeholder loads at the Pages URL.
-    - TypeScript is pinned to 6.0 because typescript-eslint does not support TypeScript 7 yet (D-019, proposed).
+    - All checks passed locally from a clean install and in CI on PR #2. After merge, the "Deploy to GitHub Pages" workflow succeeded (build and deploy jobs), and https://nlafevers.github.io/duckdeck/ serves the placeholder home screen.
+    - TypeScript is pinned to 6.0 because typescript-eslint does not support TypeScript 7 yet (D-019).
   - **Follow-ups:**
     - The deploy workflow does not wait for CI; consider requiring the CI checks to pass (branch protection on `main`) so a failing build is never merged.
     - Add automated dependency update pull requests (e.g. Dependabot) for npm packages and GitHub Actions.

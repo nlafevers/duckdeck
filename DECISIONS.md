@@ -152,8 +152,16 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-019: Pin TypeScript 6.0 until typescript-eslint supports TypeScript 7 (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-013 chose TypeScript and ESLint. TypeScript 7 (the native compiler) is the current release, but typescript-eslint 8.77 supports TypeScript only below 6.1, because its type-aware rules need the JavaScript compiler API.
 - **Decision:** Pin `typescript` to `~6.0` and keep type-aware linting. Move to TypeScript 7 once typescript-eslint supports it.
 - **Alternatives considered:** TypeScript 7 with linting that is not type-aware; TypeScript 7 with `--legacy-peer-deps` (unsupported combination).
 - **Consequences:** Type checking uses the slower JavaScript compiler for now; no language features used here differ between 6.0 and 7.
+
+## D-020: Merge pull requests with merge commits only (2026-12-22)
+
+- **Status:** proposed
+- **Context:** The roadmap records each task's commit hash (for example `(Commit: b6a5b42)`). Squash merges and rebase merges create new commits on `main`, so those hashes would no longer appear in `main`'s history.
+- **Decision:** Merge pull requests with a merge commit. Disable squash and rebase merging in the repository settings, and allow only the merge method in the `main` branch ruleset.
+- **Alternatives considered:** Squash merging (cleaner history, but breaks the roadmap's commit trail); rebase merging (same problem).
+- **Consequences:** `main` keeps every task commit plus one merge commit per pull request. Linear history cannot be required.

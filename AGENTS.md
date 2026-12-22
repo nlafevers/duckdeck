@@ -41,6 +41,7 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
 - Single repository. The default branch is `main`.
 - Never commit directly to `main`. Work on a branch per milestone, named `milestone/dd-<phase>.<milestone>-<slug>` (e.g. `milestone/dd-1.2-flyway-filters`). Use `fix/<slug>` or `docs/<slug>` for work outside a milestone.
 - Every change reaches `main` through a reviewed pull request. Do not merge without the maintainer's approval.
+- Pull requests are merged with a merge commit, never squashed or rebased, so the commit hashes recorded in `ROADMAP.md` stay in `main`'s history (D-020).
 - Commits and pull requests follow the `conventional-committer` skill: `type(scope): subject`, imperative mood, at most 72 characters, no trailing period.
 - **Commit identity.** Every commit's author and committer is the maintainer: `nlafevers <92284173+nlafevers@users.noreply.github.com>`. Before committing, check `git config user.name` and `git config user.email`. If either is unset or names an AI agent, model, tool, or bot, set this repository's local identity:
 

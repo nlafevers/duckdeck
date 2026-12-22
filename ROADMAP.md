@@ -38,7 +38,7 @@ Also stop if a milestone would require committing image files to the repository.
 
 Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coots pack for their flyways, and play adaptive identification rounds offline.
 
-- [ ] **DD-1.1** Project scaffold, CI, and deployment
+- [-] **DD-1.1** Project scaffold, CI, and deployment
   - **Detail:** ready
   - **Goal:** An empty DuckDeck app builds, passes checks in CI, and deploys to GitHub Pages.
   - **Repos:** duckdeck
@@ -62,6 +62,13 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A browser test confirms the home screen shows the DuckDeck name
     - After merge, the deploy workflow succeeds and the placeholder site loads at the Pages URL
     - `AGENTS.md` and this roadmap list the real commands
+  - **Plan:**
+    - [ ] **DD-1.1.1** Vite + React + TypeScript app with the placeholder home screen, served under `/duckdeck/`
+    - [ ] **DD-1.1.2** Lint, format check, and type check scripts (ESLint, Prettier, `tsc`)
+    - [ ] **DD-1.1.3** Unit tests (Vitest + Testing Library) and browser tests (Playwright) for the home screen
+    - [ ] **DD-1.1.4** CI workflow running every check on pull requests and `main`
+    - [ ] **DD-1.1.5** GitHub Pages deploy workflow for `main`
+    - [ ] **DD-1.1.6** `README.md`, `AGENTS.md` commands and code style, and this roadmap's commands block
 
 - [ ] **DD-1.2** Content schema and core taxa data
   - **Detail:** ready

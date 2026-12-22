@@ -247,7 +247,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - When a second pack is added, show the selected packs on the home screen next to the flyways.
     - When subspecies are added (Phase 2), make sure a parent species and its subspecies are never offered as choices for the same card.
 
-- [-] **DD-1.6** Photo tags and initial card ratings
+- [x] **DD-1.6** Photo tags and initial card ratings (Branch: milestone/dd-1.6-card-ratings, PR: #8)
   - **Detail:** ready
   - **Goal:** Every card has a starting difficulty rating derived from its photo's tags.
   - **Repos:** duckdeck
@@ -271,10 +271,18 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Tests confirm that a tight crop of a distant bird rates easier than the whole photo
     - Every core taxon has a confusion baseline
   - **Plan:**
-    - [ ] **DD-1.6.1** Confusion baselines for the core taxa
-    - [ ] **DD-1.6.2** Rating module, with tests
-    - [ ] **DD-1.6.3** Ratings in built packs and in the pack report
-    - [ ] **DD-1.6.4** Tag review of every card in order of rating, and documentation
+    - [x] **DD-1.6.1** Confusion baselines for the core taxa (Commit: a80e35f)
+    - [x] **DD-1.6.2** Rating module, with tests (Commit: a80e35f)
+    - [x] **DD-1.6.3** Ratings in built packs and in the pack report (Commit: a80e35f)
+    - [x] **DD-1.6.4** Tag review of every card in order of rating, and documentation (Commit: 9bef177)
+  - **Notes:**
+    - The development pack's 78 cards rate from 800 to 1325. They were viewed in order of rating, which led to three corrected light tags.
+    - The photos were tagged in DD-1.3, and 24 of them already had a second, tighter crop, so no new crops were needed.
+    - Tasks 1 to 3 share a commit because a built pack needs both the baselines and the ratings.
+    - The rating method is recorded in D-030 (proposed). Nothing changes for players until DD-1.7 uses the ratings.
+  - **Follow-ups:**
+    - Have a knowledgeable person review the confusion baselines together with the field marks (could join the label review in DD-1.12).
+    - DD-1.8 can use ratings to limit Level 1 to its typical cards.
 
 - [ ] **DD-1.7** Adaptive card selection and on-device calibration
   - **Detail:** sketch

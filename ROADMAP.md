@@ -318,18 +318,41 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Simulated players of skill 1000 to 1600 end up within about 60 points of their real skill on average after 400 answers, and 53% to 68% of their cards fall in the target band. Reviews and the easier and harder cards account for most of the rest.
     - Tasks 1 to 4 share a commit because the simulation tests cover all of them.
     - The development pack's hardest card rates 1325, so strong players run out of hard cards. DD-1.8's harder answer formats and DD-1.12's larger pack address this.
-    - The method is recorded in D-031 (proposed).
+    - The method is recorded in D-031.
   - **Follow-ups:**
     - Players who miss many cards collect more reviews than rounds can clear. A separate review mode (`DESIGN.md` §2.3) would help.
 
-- [ ] **DD-1.8** Levels, progression, and rewards
-  - **Detail:** sketch
+- [-] **DD-1.8** Levels, progression, and rewards
+  - **Detail:** ready
   - **Goal:** Players progress through the five levels in `DESIGN.md` §2.2 and earn XP, streaks, and field-journal badges.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.7
-  - **Scope:** Per-level answer formats (choice counts, look-alike wrong answers, type-in with suggestions, timer at Level 5); mastery-based unlocking; XP and streaks; field journal. A round length setting of 5, 10, or 20 cards, with 10 as the default (D-032). XP counts cards answered, not rounds finished.
-  - **Out of scope:** daily challenge (Phase 3)
-  - **Decisions needed:** exact mastery threshold (default: 80% over the last 30 cards)
-  - **Done when:** browser tests cover unlocking Level 2 and answering a type-in card; the field journal shows mastered species.
+  - **Scope:**
+    - Five levels, each with its own cards (worked out from photo tags) and answer format: choice counts, look-alike wrong answers, typing the name with suggestions, and a timer at Level 5
+    - Answer formats count toward question difficulty, in card selection and in ratings
+    - Levels unlock when the player's estimated skill reaches a set mark (D-033). Players can return to earlier levels, and an unlocked level never locks again
+    - The home screen shows the level, the player's skill, and what the next level needs
+    - A round length setting of 5, 10, or 20 cards, with 10 as the default (D-032)
+    - XP, which counts cards answered, not rounds finished; and a streak of practice days that forgives a missed day
+    - A field journal of mastered species, with a badge per species group
+    - A new version of the answer log format for typed and unanswered questions. Answers in the first version still count
+  - **Constraints:** D-007, D-026, D-027, D-030, D-031, D-032, D-033
+  - **Out of scope:** daily challenge (Phase 3); teaching feedback and look-alike challenge rounds (DD-1.9)
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the home screen, a typed card, the summary, and the field journal
+  - **Done when:**
+    - A browser test unlocks Level 2 by playing
+    - A browser test answers a type-in card
+    - The field journal shows mastered species
+    - A test shows that answers saved before this milestone still count
+  - **Plan:**
+    - [ ] **DD-1.8.1** Level rules, card levels, and unlocking from the answer log
+    - [ ] **DD-1.8.2** Answer formats, question difficulty, and the new log format
+    - [ ] **DD-1.8.3** XP, streaks, and species mastery from the answer log
+    - [ ] **DD-1.8.4** Typed answers, the timer, the level picker, round length, summary, and field journal in the app
+    - [ ] **DD-1.8.5** Simulations, browser tests, and documentation
 
 - [ ] **DD-1.9** Teaching feedback and look-alike challenges
   - **Detail:** sketch

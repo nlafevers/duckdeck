@@ -57,8 +57,8 @@ function ask({
   const planned = {
     card: toEngineCard(card, photo, taxon),
     parts: [
-      plan({ subject: 'species', way, timed: false }, choiceCount),
-      ...others.map((subject) => plan({ subject, way: 'both', timed: false }, 2)),
+      plan({ subject: 'species', way, time: 'free' }, choiceCount),
+      ...others.map((subject) => plan({ subject, way: 'both', time: 'free' }, 2)),
     ],
     reason: 'practice' as const,
   };

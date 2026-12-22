@@ -248,7 +248,7 @@ test('"I don\'t know" shows the bird and its name, and earns what a blind guess 
   expect(part.choices).toHaveLength(3);
   const points = scoreAnswer({ ...card, taxon, tags: photo.tags }, [
     {
-      asked: { subject: 'species', way: 'unlike', timed: false },
+      asked: { subject: 'species', way: 'unlike', time: 'free' },
       choiceCount: 3,
       outcome: 'unknown',
     },

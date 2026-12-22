@@ -90,7 +90,7 @@ function mean(values: readonly number[]): number {
   return values.reduce((sum, value) => sum + value, 0) / values.length;
 }
 
-const averageQuestion: Asked = { subject: 'species', way: 'same-group', timed: false };
+const averageQuestion: Asked = { subject: 'species', way: 'same-group', time: 'free' };
 
 /** Works out the difficulty of everything once, because it does not change while playing. */
 export function buildLearningDeck(
@@ -115,11 +115,11 @@ export function buildLearningDeck(
       cards: own.map((card) => ({
         card,
         species: possible.map(({ way, choiceCount }) =>
-          rate(card, { subject: 'species', way, timed: false }, choiceCount),
+          rate(card, { subject: 'species', way, time: 'free' }, choiceCount),
         ),
         traits: knownSubjects(card)
           .filter((subject) => subject !== 'species')
-          .map((subject) => rate(card, { subject, way: 'both', timed: false }, 2)),
+          .map((subject) => rate(card, { subject, way: 'both', time: 'free' }, 2)),
       })),
     };
   });

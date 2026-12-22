@@ -30,9 +30,9 @@ function show({ way = 'typed', others = [], streak = 0 }: ShowOptions = {}) {
   const planned = {
     card: toEngineCard(card, source.photo, taxon),
     parts: [
-      { asked: { subject: 'species', way, timed: false } as const, choiceCount, ...estimate },
+      { asked: { subject: 'species', way, time: 'free' } as const, choiceCount, ...estimate },
       ...others.map((subject) => ({
-        asked: { subject, way: 'both', timed: false } as const,
+        asked: { subject, way: 'both', time: 'free' } as const,
         choiceCount: 2,
         ...estimate,
       })),

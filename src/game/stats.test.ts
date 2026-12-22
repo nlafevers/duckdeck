@@ -90,7 +90,7 @@ describe('toAnswer', () => {
       timeLimitMs: 40_000,
     });
     expect(toAnswer(partly, taxa).parts).toMatchObject([
-      { asked: { subject: 'species', timed: true }, right: true },
+      { asked: { subject: 'species', time: 'timer' }, right: true },
       { asked: { subject: 'sex', way: 'both' }, given: 'hen', right: false },
       { asked: { subject: 'age' }, right: true },
     ]);

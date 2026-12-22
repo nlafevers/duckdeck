@@ -24,18 +24,23 @@ describe('rateDifficulty', () => {
     expect(Math.abs(rateDifficulty(average, askSpecies('unlike')).value)).toBeLessThan(0.15);
   });
 
-  it('gets harder from unlike choices to typing, and with a time limit', () => {
+  it('gets harder from unlike choices to typing', () => {
     const ways = (['unlike', 'same-group', 'look-alikes', 'typed'] as const).map(
       (way) => rateDifficulty(drake, askSpecies(way)).value,
     );
     expect(ways).toEqual([...ways].sort((a, b) => a - b));
-    expect(rateDifficulty(drake, { ...askSpecies('typed'), timed: true }).value).toBeGreaterThan(
-      ways.at(-1) ?? 0,
+  });
+
+  it('gets harder with a timer, and harder still with a flush', () => {
+    const times = (['free', 'timer', 'flush'] as const).map(
+      (time) => rateDifficulty(drake, { ...askSpecies(), time }).value,
     );
+    expect(times).toEqual([...times].sort((a, b) => a - b));
+    expect(new Set(times).size).toBe(3);
   });
 
   it('depends on what is asked', () => {
-    const sex: Asked = { subject: 'sex', way: 'both', timed: false };
+    const sex: Asked = { subject: 'sex', way: 'both', time: 'free' };
     expect(rateDifficulty(hen, sex).value).toBeLessThan(rateDifficulty(hen, askSpecies()).value);
   });
 

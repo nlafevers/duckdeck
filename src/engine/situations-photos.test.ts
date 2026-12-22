@@ -81,7 +81,7 @@ describe('answers that say nothing about a photo', () => {
   });
 
   it('from challenges, do not move it', () => {
-    const asked = { subject: 'species', way: 'typed', timed: true } as const;
+    const asked = { subject: 'species', way: 'typed', time: 'timer' } as const;
     const parts = [{ asked, choiceCount: 0, difficulty: 0, chance: 0 }];
     const challenged = players.map((player) => {
       const copy = {
@@ -110,7 +110,7 @@ describe('answers that say nothing about a photo', () => {
         known: structuredClone(player.known),
       };
       // The player answers every photo again that they have seen in learning mode.
-      const asked = { subject: 'species', way: 'typed', timed: false } as const;
+      const asked = { subject: 'species', way: 'typed', time: 'free' } as const;
       const parts = [{ asked, choiceCount: 0, difficulty: 0, chance: 0 }];
       for (const card of world.cards.filter(({ photo }) => player.known.photos.has(photo))) {
         ask(world, copy, { card, parts }, { random, now: 1e10 });

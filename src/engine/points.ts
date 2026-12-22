@@ -31,7 +31,7 @@ export interface ScoredPart {
 }
 
 /** The question that the typical player's 80% is defined by. */
-const typicalQuestion: Asked = { subject: 'species', way: 'same-group', timed: false };
+const typicalQuestion: Asked = { subject: 'species', way: 'same-group', time: 'free' };
 
 /** What a right answer to one part of a question is worth. */
 export function worthOf(

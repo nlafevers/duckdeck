@@ -3,7 +3,7 @@ import { appVersion } from '../app-version';
 import { idSchema, type Taxon } from '../content/schema';
 import { traits } from '../content/traits';
 import type { Answer } from '../engine/answer';
-import type { SpeciesWay } from '../engine/difficulty';
+import type { SpeciesWay, Time } from '../engine/difficulty';
 import { engineVersion } from '../engine/version';
 import type { AnsweredQuestion } from './question';
 
@@ -169,7 +169,7 @@ export function toAnswer(attempt: Attempt, taxa: KnownTaxa): Answer {
     parts:
       attempt.formatVersion === 3
         ? attempt.parts.map(({ subject, way, choices, expected, given }) => ({
-            asked: { subject, way, timed: attempt.answerLimitMs !== null },
+            asked: { subject, way, time: attempt.answerLimitMs === null ? 'free' : 'timer' },
             choices,
             given,
             right: given === expected,
@@ -180,9 +180,10 @@ export function toAnswer(attempt: Attempt, taxa: KnownTaxa): Answer {
 
 function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['parts'] {
   const { taxon, answer, choices } = attempt;
-  const timed = attempt.formatVersion === 2 && attempt.timeLimitMs !== null;
+  const isTimed = attempt.formatVersion === 2 && attempt.timeLimitMs !== null;
+  const time: Time = isTimed ? 'timer' : 'free';
   const species = {
-    asked: { subject: 'species', way: findEarlierWay(attempt, taxa), timed },
+    asked: { subject: 'species', way: findEarlierWay(attempt, taxa), time },
     choices,
     given: answer,
     right: answer === taxon,
@@ -192,7 +193,7 @@ function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['par
     const given = attempt.answerTraits[trait];
     // Players who did not know the species were not asked for more.
     if (given === undefined) return [];
-    const asked = { subject: trait, way: 'both', timed } as const;
+    const asked = { subject: trait, way: 'both', time } as const;
     // Only the number of choices matters, and there were always two.
     return [{ asked, choices: ['', ''], given, right: given === attempt.traits[trait] }];
   });

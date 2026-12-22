@@ -23,13 +23,18 @@ export interface EngineCard {
 export type SpeciesWay =
   'unlike' | 'same-group' | 'look-alikes' | 'typed' | 'typed-with-suggestions';
 
+/**
+ * How much time the player has: as long as they like, a limited time to answer, or a flush, which
+ * shows the photo only for a moment.
+ */
+export type Time = 'free' | 'timer' | 'flush';
+
 /** One subject that a question asks about, and how. */
 export interface Asked {
   subject: Subject;
   /** `both` offers the two possible answers about the sex, age, or eclipse plumage. */
   way: SpeciesWay | 'both';
-  /** Whether time to answer is limited. */
-  timed: boolean;
+  time: Time;
 }
 
 export const difficultyParts = ['bird', 'view', 'photo', 'question'] as const;
@@ -56,8 +61,8 @@ export const noCorrections: Corrections = {
   question: new Map(),
 };
 
-function questionKey({ subject, way, timed }: Asked): string {
-  return `${subject}:${way}${timed ? '/timed' : ''}`;
+function questionKey({ subject, way, time }: Asked): string {
+  return `${subject}:${way}${time === 'free' ? '' : `/${time}`}`;
 }
 
 /** Names each part of a card's difficulty. Cards that share a part share its key. */

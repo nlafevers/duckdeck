@@ -75,6 +75,23 @@ describe('replayAnswers', () => {
     expect(player.photos.has(first.photo)).toBe(true);
   });
 
+  it('remembers a bird missed in a challenge until learning mode asks about it', () => {
+    const missed = makeAnswer(first, { mode: 'challenge', given: 'teal' });
+    const later = { answeredAt: day };
+    expect(replay([missed]).toReview).toEqual(new Set(['mallard']));
+    // Getting it right in another challenge is not a review.
+    expect(
+      replay([missed, makeAnswer(second, { ...later, mode: 'challenge' })]).toReview.size,
+    ).toBe(1);
+    expect(replay([missed, makeAnswer(second, later)]).toReview.size).toBe(0);
+    expect(replay([makeAnswer(first, { mode: 'challenge' })]).toReview.size).toBe(0);
+  });
+
+  it('counts a photo shown for comparison as seen', () => {
+    const player = replay([{ ...makeAnswer(first, { given: 'teal' }), comparedWith: 'teal-1' }]);
+    expect([...player.photos.keys()].sort()).toEqual([first.photo, 'teal-1'].sort());
+  });
+
   it('does not depend on the order in which answers are given to it', () => {
     const answers = mallards.map((card, index) => makeAnswer(card, { answeredAt: index * day }));
     expect(replay([...answers].reverse())).toEqual(replay(answers));
@@ -95,7 +112,7 @@ describe('replayAnswers', () => {
   it('learns about every part of a question', () => {
     const answer = makeAnswer(first);
     const sex = {
-      asked: { subject: 'sex', way: 'both', timed: false },
+      asked: { subject: 'sex', way: 'both', time: 'free' },
       choices: ['drake', 'hen'],
       given: 'hen',
       right: false,

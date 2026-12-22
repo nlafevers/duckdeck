@@ -1,6 +1,6 @@
 import type { Confusion, Crop, PhotoTags, Taxon } from '../content/schema';
 import type { Subject } from '../content/traits';
-import type { Asked } from './difficulty';
+import type { Asked, Time } from './difficulty';
 
 /*
  * First guesses about difficulty, in steps (DESIGN.md §4.2, D-045, D-050). They depend on what a
@@ -77,7 +77,8 @@ const ways: Record<Asked['way'], number> = {
   typed: 1.7,
   'typed-with-suggestions': 1.7,
 };
-const timeLimit = 0.4;
+/** A glimpse makes a bird about as hard as seeing it in flight. */
+const times: Record<Time, number> = { free: 0, timer: 0.4, flush: 1 };
 
 /** The kind of bird: its species, and what this bird of the species looks like. */
 export function guessBird(
@@ -107,6 +108,6 @@ export function guessView(tags: PhotoTags, crop: Crop | null, subject: Subject):
   );
 }
 
-export function guessQuestion({ way, timed }: Asked): number {
-  return ways[way] + (timed ? timeLimit : 0);
+export function guessQuestion({ way, time }: Asked): number {
+  return ways[way] + times[time];
 }

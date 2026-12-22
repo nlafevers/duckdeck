@@ -111,6 +111,7 @@ interface Status {
   bird: LearningBird;
   /** The chance of naming the bird on an average card, from choices of the same group. */
   chance: number;
+  /** About to be forgotten, or missed in a challenge (D-053). */
   due: boolean;
   /** Never asked before, and the player's skill alone is not enough to name it. */
   isNew: boolean;
@@ -126,7 +127,9 @@ function readStatus(bird: LearningBird, player: Player, now: number): Status {
   return {
     bird,
     chance,
-    due: memory !== undefined && chance < dueChance && shareLeft(memory, now) < dueShareLeft,
+    due:
+      player.toReview.has(taxon.id) ||
+      (memory !== undefined && chance < dueChance && shareLeft(memory, now) < dueShareLeft),
     isNew: memory === undefined && chance < targetChance,
     outgrown: cards.every((card) =>
       listQuestions(card, player, now).every((parts) => shareRight(parts) > targetChance),
@@ -134,13 +137,13 @@ function readStatus(bird: LearningBird, player: Player, now: number): Status {
   };
 }
 
-/** A bird that the player has practiced. A rusty one is due for review. */
+/** A bird that the player has met. A rusty one is due for review. */
 export interface KnownBird {
   taxon: Taxon;
   state: 'sharp' | 'rusty';
 }
 
-/** The birds that the player can name now, and those that they are about to forget. */
+/** The birds that the player can name now, and those that are due for review. */
 export function listKnownBirds(deck: LearningDeck, player: Player, now: number): KnownBird[] {
   return deck.flatMap((bird): KnownBird[] => {
     const { taxon } = bird;

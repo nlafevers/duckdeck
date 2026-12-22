@@ -1,19 +1,18 @@
 import 'fake-indexeddb/auto';
 import { describe, expect, it } from 'vitest';
-import { makePlayableManifest } from '../content/fixtures';
+import { makeDeck } from '../content/fixtures';
 import { attemptSchema, createAttempt } from '../game/attempt';
 import { createRound } from '../game/round';
 import { listAttempts, recordAttempt } from './attempt-log';
 
 describe('attempt log', () => {
   it('keeps every answer, oldest first, in the attempt format', async () => {
-    const manifest = makePlayableManifest();
     const round = crypto.randomUUID();
-    const attempts = createRound(manifest).map((question, index) => {
+    const attempts = createRound(makeDeck()).map((question, index) => {
       const answer = question.choices[index % 4] ?? question.taxon;
       return createAttempt(
         { question, answer },
-        { round, manifest, responseMs: 1234.56, answeredAt: new Date(2026, 0, 1, 12, index) },
+        { round, responseMs: 1234.56, answeredAt: new Date(2026, 0, 1, 12, index) },
       );
     });
 
@@ -23,7 +22,13 @@ describe('attempt log', () => {
     expect(saved).toEqual(attempts);
     for (const attempt of saved) {
       expect(attemptSchema.parse(attempt)).toEqual(attempt);
-      expect(attempt).toMatchObject({ round, pack: 'test-pack', level: 1, responseMs: 1235 });
+      expect(attempt).toMatchObject({
+        round,
+        pack: 'test-pack',
+        packVersion: '0.1.0',
+        level: 1,
+        responseMs: 1235,
+      });
       expect(attempt.correct).toBe(attempt.answer === attempt.taxon);
       expect(attempt.choices).toContain(attempt.answer);
     }

@@ -1,6 +1,8 @@
+import { buildDeck, type Deck } from '../game/deck';
+import { listFilterOptions, resolveFilters } from '../game/filters';
 import { toCards, toPhotos } from './curation';
 import type { ContentLibrary } from './integrity';
-import type { CuratedPhoto, PackManifest, SpeciesGroup, Taxon } from './schema';
+import type { Abundance, CuratedPhoto, PackManifest, SpeciesGroup, Taxon } from './schema';
 
 /** Test data: a small, valid content library that tests can break on purpose. */
 
@@ -105,19 +107,44 @@ export function makeLibrary(): ContentLibrary {
   };
 }
 
-const playableTaxa: readonly [id: string, commonName: string, group: SpeciesGroup][] = [
-  ['mallard', 'Mallard', 'dabbler'],
-  ['wood-duck', 'Wood Duck', 'dabbler'],
-  ['redhead', 'Redhead', 'diver'],
-  ['bufflehead', 'Bufflehead', 'sea-duck'],
-  ['ruddy-duck', 'Ruddy Duck', 'stiff-tail'],
-  ['american-coot', 'American Coot', 'rail'],
+interface PlayableTaxon {
+  id: string;
+  commonName: string;
+  group: SpeciesGroup;
+  /** One of its look-alikes in the pack. */
+  lookAlike?: string;
+  /** Null where the species does not occur. */
+  east: Abundance | null;
+  west: Abundance | null;
+}
+
+const playableTaxa: readonly PlayableTaxon[] = [
+  {
+    id: 'mallard',
+    commonName: 'Mallard',
+    group: 'dabbler',
+    lookAlike: 'wood-duck',
+    east: 'common',
+    west: 'common',
+  },
+  {
+    id: 'wood-duck',
+    commonName: 'Wood Duck',
+    group: 'dabbler',
+    lookAlike: 'mallard',
+    east: 'common',
+    west: null,
+  },
+  { id: 'redhead', commonName: 'Redhead', group: 'diver', east: 'rare', west: 'common' },
+  { id: 'bufflehead', commonName: 'Bufflehead', group: 'sea-duck', east: 'common', west: 'rare' },
+  { id: 'ruddy-duck', commonName: 'Ruddy Duck', group: 'stiff-tail', east: 'rare', west: 'rare' },
+  { id: 'coot', commonName: 'American Coot', group: 'rail', east: 'uncommon', west: 'uncommon' },
 ];
 
 /** A pack with enough photos and species groups to play: three photos of each of six species. */
 export function makePlayableManifest(): PackManifest {
   const { sources, regionSets } = makeLibrary();
-  const curations = playableTaxa.map(([taxon], index) => ({
+  const curations = playableTaxa.map(({ id: taxon }, index) => ({
     taxon,
     photos: [1, 2, 3].map((photo) =>
       makeCuratedPhoto(index * 10 + photo, {
@@ -135,13 +162,24 @@ export function makePlayableManifest(): PackManifest {
       id: 'test-pack',
       name: 'Test pack',
       description: 'For tests.',
-      taxa: playableTaxa.map(([id]) => id),
+      taxa: playableTaxa.map(({ id }) => id),
     },
     sources,
     regionSets,
-    taxa: playableTaxa.map(([id, commonName, group]) => makeTaxon(id, { commonName, group })),
-    taxonRegions: [],
+    taxa: playableTaxa.map(({ id, commonName, group, lookAlike }) =>
+      makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
+    ),
+    taxonRegions: playableTaxa.flatMap(({ id, east, west }) =>
+      Object.entries({ east, west }).flatMap(([region, abundance]) =>
+        abundance ? [{ taxon: id, region, abundance, sources: ['survey'], note: 'Note.' }] : [],
+      ),
+    ),
     photos: curations.flatMap(toPhotos),
     cards: curations.flatMap(toCards),
   };
+}
+
+/** Every flyway and pack selected, as when the player has not chosen any. */
+export function makeDeck(manifest: PackManifest = makePlayableManifest()): Deck {
+  return buildDeck([manifest], resolveFilters(listFilterOptions([manifest]), null));
 }

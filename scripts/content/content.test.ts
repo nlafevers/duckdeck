@@ -4,6 +4,9 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
+import { makeCuratedPhoto } from '../../src/content/fixtures';
+import { buildDeck } from '../../src/game/deck';
+import { listFilterOptions, resolveFilters } from '../../src/game/filters';
 import { createRound } from '../../src/game/round';
 import { contentDir, loadContent } from './load';
 import { validateContent } from './validate';
@@ -109,8 +112,52 @@ describe('development pack', () => {
     expect(taxa.find(({ id }) => id === 'greater-scaup')?.lookAlikes).toContain('lesser-scaup');
   });
 
-  it('has enough photos and species groups to play a round', () => {
-    expect(createRound(manifest)).toHaveLength(10);
+  it.each(flywayIds)('has enough photos and species for a round in the %s', (flyway) => {
+    const filters = { flyways: [flyway], packs: ['development'], distantLookAlikes: false };
+    expect(createRound(buildDeck([manifest], filters))).toHaveLength(10);
+  });
+});
+
+describe('the core pack with only the Pacific Flyway selected', () => {
+  // Most core species have no photos yet, so each gets three made-up ones.
+  const curations = corePack().taxa.map((taxon, index) => ({
+    taxon,
+    photos: [1, 2, 3].map((photo) => makeCuratedPhoto(index * 10 + photo)),
+  }));
+  const manifest = buildPackManifest({ ...library, curations }, 'ducks-and-coots', '0.1.0');
+  const pacific = new Set(
+    library.taxonRegions
+      .filter(({ region }) => region === 'pacific-flyway')
+      .map(({ taxon }) => taxon),
+  );
+  const absent = corePack().taxa.filter((id) => !pacific.has(id));
+
+  function drawQuestions(distantLookAlikes: boolean) {
+    const everything = resolveFilters(listFilterOptions([manifest]), null);
+    const filters = { ...everything, flyways: ['pacific-flyway'], distantLookAlikes };
+    const deck = buildDeck([manifest], filters);
+    return Array.from({ length: 50 }, () => createRound(deck)).flat();
+  }
+
+  it('never shows or offers a species that is absent there, in 500 cards', () => {
+    expect(absent).toContain('american-black-duck');
+    const questions = drawQuestions(false);
+    expect(questions).toHaveLength(500);
+    const seen = new Set(questions.flatMap(({ choices }) => choices.map(({ id }) => id)));
+    expect(absent.filter((id) => seen.has(id))).toEqual([]);
+  });
+
+  it('offers absent species only as look-alikes when the player adds them', () => {
+    const questions = drawQuestions(true);
+    let offered = 0;
+    for (const { taxon, choices } of questions) {
+      expect(absent).not.toContain(taxon.id);
+      for (const { id } of choices.filter((choice) => absent.includes(choice.id))) {
+        expect(taxon.lookAlikes).toContain(id);
+        offered += 1;
+      }
+    }
+    expect(offered).toBeGreaterThan(0);
   });
 });
 

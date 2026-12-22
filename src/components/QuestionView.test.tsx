@@ -269,7 +269,7 @@ describe('after a miss', () => {
     show();
     await userEvent.type(nameBox(), 'king eider{Enter}');
     const chosen = within(screen.getByRole('article', { name: 'You said: King Eider' }));
-    expect(chosen.getByText('No photo yet')).toBeInTheDocument();
+    expect(chosen.getByText('No photo to show')).toBeInTheDocument();
     expect(chosen.getAllByRole('listitem').length).toBeGreaterThan(1);
   });
 

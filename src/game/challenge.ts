@@ -14,7 +14,7 @@ import { buildQuestion, type Question } from './question';
 import { pickWeighted, shuffle, type Random } from './random';
 
 /*
- * Rounds in ID Challenge Mode (DESIGN.md §2.4, D-053, D-054). The player sets the difficulty by
+ * Rounds in ID Challenge Mode (DESIGN.md §2.6, D-053, D-054). The player sets the difficulty by
  * choosing the birds, how much to name, how to answer, and the time.
  */
 

@@ -587,10 +587,15 @@ a:focus-visible {
 }
 
 /* Keeps the way forward on screen while the player reads. */
-.button--sticky {
+.sticky-bar {
   position: sticky;
-  bottom: 0.75rem;
-  box-shadow: 0 0 0 0.375rem var(--color-water);
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.625rem 0;
+  background: var(--color-water);
 }
 
 .comparison {

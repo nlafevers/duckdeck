@@ -279,9 +279,11 @@ export function QuestionView({
         </section>
       )}
       {answered && (
-        <button type="button" className="button button--sticky" ref={nextRef} onClick={onNext}>
-          {isLast ? 'See results' : 'Next card'}
-        </button>
+        <div className="sticky-bar">
+          <button type="button" className="button" ref={nextRef} onClick={onNext}>
+            {isLast ? 'See results' : 'Next card'}
+          </button>
+        </div>
       )}
     </>
   );

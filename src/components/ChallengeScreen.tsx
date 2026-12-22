@@ -115,12 +115,14 @@ export function ChallengeScreen({
       {cards < roundLength && (
         <p>There are {cards} photos of these birds, so the round is that long.</p>
       )}
-      <button type="button" className="button button--sticky" onClick={onStart}>
-        Start challenge
-      </button>
-      <button type="button" className="button button--quiet" onClick={onBack}>
-        Back
-      </button>
+      <div className="sticky-bar">
+        <button type="button" className="button" onClick={onStart}>
+          Start challenge
+        </button>
+        <button type="button" className="button button--quiet" onClick={onBack}>
+          Back
+        </button>
+      </div>
     </main>
   );
 }

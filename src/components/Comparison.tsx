@@ -6,7 +6,7 @@ import { PhotoCredit } from './PhotoCredit';
 
 interface ComparedBird {
   taxon: Taxon;
-  /** Null when no pack has a photo to show. */
+  /** Null when there is no photo, or only ones that the round still asks about. */
   source: DeckPhoto | null;
   crop: Crop | null;
 }
@@ -43,7 +43,7 @@ function Bird({
           <PhotoCredit photo={source.photo} cropped={crop !== null} showSource />
         </>
       ) : (
-        <p className="photo photo--none">No photo yet</p>
+        <p className="photo photo--none">No photo to show</p>
       )}
       <FieldMarks taxon={taxon} />
     </article>

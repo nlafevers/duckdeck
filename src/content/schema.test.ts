@@ -30,7 +30,7 @@ const photo = {
   },
 };
 
-const card = { id: 'mallard-001-full', photo: 'mallard-001', crop: null, rating: null };
+const card = { id: 'mallard-001-full', photo: 'mallard-001', crop: null, rating: 1000 };
 
 describe('taxonSchema', () => {
   it('accepts a complete taxon', () => {

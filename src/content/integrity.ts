@@ -186,7 +186,7 @@ function findCurationProblems({ taxa, curations }: ContentLibrary): string[] {
       (taxon) => `Curation: taxon ${String(taxon)} has more than one file`,
     ),
     ...findPhotoProblems(photos, taxa),
-    ...findCardProblems(curations.flatMap(toCards), photos),
+    ...findCardProblems(toCards(curations, taxa), photos),
   ];
 }
 

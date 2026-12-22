@@ -17,6 +17,7 @@ export function makeTaxon(id: string, overrides: Partial<Taxon> = {}): Taxon {
     bandingCode: null,
     inaturalistTaxonId: null,
     lookAlikes: [],
+    confusion: { breedingMale: 'low', other: 'medium' },
     fieldMarks: ['A field mark.'],
     ...overrides,
   };
@@ -155,6 +156,9 @@ export function makePlayableManifest(): PackManifest {
       }),
     ),
   }));
+  const taxa = playableTaxa.map(({ id, commonName, group, lookAlike }) =>
+    makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
+  );
   return {
     schemaVersion: 1,
     version: '0.1.0',
@@ -166,16 +170,14 @@ export function makePlayableManifest(): PackManifest {
     },
     sources,
     regionSets,
-    taxa: playableTaxa.map(({ id, commonName, group, lookAlike }) =>
-      makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
-    ),
+    taxa,
     taxonRegions: playableTaxa.flatMap(({ id, east, west }) =>
       Object.entries({ east, west }).flatMap(([region, abundance]) =>
         abundance ? [{ taxon: id, region, abundance, sources: ['survey'], note: 'Note.' }] : [],
       ),
     ),
     photos: curations.flatMap(toPhotos),
-    cards: curations.flatMap(toCards),
+    cards: toCards(curations, taxa),
   };
 }
 

@@ -43,6 +43,10 @@ export const speciesGroupSchema = z.enum([
 ]);
 export type SpeciesGroup = z.infer<typeof speciesGroupSchema>;
 
+/** How easily a bird is mistaken for another species: a rough estimate, corrected by play. */
+export const confusionSchema = z.enum(['low', 'medium', 'high']);
+export type Confusion = z.infer<typeof confusionSchema>;
+
 /** Anything a card can name as the answer (DESIGN.md §3.1). */
 export const taxonSchema = z.strictObject({
   id: idSchema,
@@ -62,6 +66,12 @@ export const taxonSchema = z.strictObject({
   /** iNaturalist taxon ID, or null for populations that iNaturalist does not list. */
   inaturalistTaxonId: z.int().positive().nullable(),
   lookAlikes: z.array(idSchema),
+  confusion: z.strictObject({
+    /** For males in breeding plumage. */
+    breedingMale: confusionSchema,
+    /** For females, young birds, and other plumages, and wherever the sex is unknown. */
+    other: confusionSchema,
+  }),
   /** Short notes shown by teaching feedback, written in the project's own words. */
   fieldMarks: z.array(textSchema).min(1),
 });
@@ -210,8 +220,8 @@ export const cardSchema = z.strictObject({
   photo: idSchema,
   /** Null shows the whole photo. */
   crop: cropSchema.nullable(),
-  /** Starting difficulty; null until cards are rated (D-006). */
-  rating: z.number().nullable(),
+  /** Starting difficulty on the Elo scale, calculated in rating.ts (D-006, D-015). */
+  rating: z.int().positive(),
 });
 export type Card = z.infer<typeof cardSchema>;
 

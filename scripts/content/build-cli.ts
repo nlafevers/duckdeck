@@ -2,9 +2,10 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { buildPackManifest, PackBuildError } from '../../src/content/manifest';
 import { formatManifestReport } from '../../src/content/manifest-report';
+import { sitePackVersion } from '../../src/packs/site-packs';
 import { contentDir, loadContent } from './load';
 
-const [packId, version = '0.1.0'] = process.argv.slice(2);
+const [packId, version = sitePackVersion] = process.argv.slice(2);
 if (!packId) {
   console.error('Usage: npm run content:build -- <pack ID> [version]');
   process.exit(1);

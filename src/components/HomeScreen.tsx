@@ -82,8 +82,8 @@ export function HomeScreen({
       )}
       {hasUnverified && (
         <p className="home__status">
-          Early preview: the species names have not been checked by an expert yet, so some may be
-          wrong.
+          Early preview: the species, sex, age, and plumage of these birds have not been checked by
+          an expert yet, so some answers may be wrong.
         </p>
       )}
     </main>

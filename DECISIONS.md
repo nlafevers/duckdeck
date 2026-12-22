@@ -408,7 +408,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-045: Take first guesses about difficulty from the earlier points (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-037 needs a first guess for birds, views, and questions, before there are answers from many players. D-030 and D-034 already have points for tags and for ways of asking.
 - **Decision:** The engine measures difficulty only in steps (D-036). The earlier points for difficulty serve once, to fill in the first guesses: 120 of them are one step. A card with 200 points, named from unlike choices, is zero on the scale. That is about the average of the photos collected so far. Typing starts at the same guess with and without suggested names. Together, first guesses are assumed to be about one step off: birds account for 30% of that uncertainty, views for 20%, the photo itself for 40%, and the way of asking for 10%.
 - **Alternatives considered:** Equal steps between easier and harder tags (it would throw away the rough distances that the points hold).

@@ -1,0 +1,182 @@
+import type { Pack, Region, RegionKind, RegionSet, Source, Taxon, TaxonRegion } from './schema';
+
+/** All authored content, before photos and cards are added to a pack. */
+export interface ContentLibrary {
+  sources: Source[];
+  taxa: Taxon[];
+  packs: Pack[];
+  regionSets: RegionSet[];
+  taxonRegions: TaxonRegion[];
+}
+
+const allowedParentKinds: Record<RegionKind, readonly RegionKind[]> = {
+  flyway: [],
+  state: ['flyway'],
+  province: ['flyway'],
+  territory: ['flyway'],
+  zone: ['state', 'province', 'territory'],
+};
+
+function findDuplicates(values: readonly (string | number)[]): (string | number)[] {
+  const seen = new Set<string | number>();
+  const duplicates = new Set<string | number>();
+  for (const value of values) {
+    if (seen.has(value)) duplicates.add(value);
+    seen.add(value);
+  }
+  return [...duplicates];
+}
+
+/**
+ * Checks everything a schema cannot see in one record: unique IDs and references between records.
+ * Returns one message per problem; an empty list means the content is consistent.
+ */
+export function findIntegrityProblems(library: ContentLibrary): string[] {
+  return [
+    ...findDuplicateProblems(library),
+    ...findTaxonProblems(library.taxa),
+    ...library.regionSets.flatMap(findRegionProblems),
+    ...findTaxonRegionProblems(library),
+    ...findPackProblems(library),
+    ...findSourceProblems(library),
+  ];
+}
+
+function findDuplicateProblems({ sources, taxa, packs, regionSets }: ContentLibrary): string[] {
+  const collections: [string, (string | number)[]][] = [
+    ['source ID', sources.map((source) => source.id)],
+    ['taxon ID', taxa.map((taxon) => taxon.id)],
+    ['pack ID', packs.map((pack) => pack.id)],
+    ['region set ID', regionSets.map((set) => set.id)],
+    ['region ID', regionSets.flatMap((set) => set.regions.map((region) => region.id))],
+    ['common name', taxa.map((taxon) => taxon.commonName)],
+    ['scientific name', taxa.map((taxon) => taxon.scientificName)],
+    ['banding code', taxa.map((taxon) => taxon.bandingCode).filter((value) => value !== null)],
+    [
+      'iNaturalist taxon ID',
+      taxa.map((taxon) => taxon.inaturalistTaxonId).filter((value) => value !== null),
+    ],
+  ];
+  return collections.flatMap(([label, values]) =>
+    findDuplicates(values).map((value) => `Duplicate ${label}: ${String(value)}`),
+  );
+}
+
+function findTaxonProblems(taxa: readonly Taxon[]): string[] {
+  const problems: string[] = [];
+  const byId = new Map(taxa.map((taxon) => [taxon.id, taxon]));
+
+  for (const taxon of taxa) {
+    const label = `Taxon ${taxon.id}`;
+
+    if (taxon.rank === 'species') {
+      if (taxon.parent !== null) problems.push(`${label}: a species cannot have a parent`);
+    } else if (taxon.parent === null) {
+      problems.push(`${label}: a ${taxon.rank} needs a parent species`);
+    } else {
+      const parent = byId.get(taxon.parent);
+      if (!parent) problems.push(`${label}: parent ${taxon.parent} does not exist`);
+      else if (parent.rank !== 'species')
+        problems.push(`${label}: parent ${taxon.parent} is not a species`);
+    }
+
+    for (const duplicate of findDuplicates(taxon.lookAlikes)) {
+      problems.push(`${label}: look-alike ${String(duplicate)} is listed twice`);
+    }
+    for (const id of taxon.lookAlikes) {
+      const lookAlike = byId.get(id);
+      if (id === taxon.id) problems.push(`${label}: is listed as its own look-alike`);
+      else if (!lookAlike) problems.push(`${label}: look-alike ${id} does not exist`);
+      else if (!lookAlike.lookAlikes.includes(taxon.id))
+        problems.push(`${label}: look-alike ${id} does not list ${taxon.id} back`);
+    }
+  }
+  return problems;
+}
+
+function findRegionProblems({ regions }: RegionSet): string[] {
+  const problems: string[] = [];
+  const byId = new Map(regions.map((region) => [region.id, region]));
+
+  for (const region of regions) {
+    const label = `Region ${region.id}`;
+    const allowed = allowedParentKinds[region.kind];
+
+    if (allowed.length > 0 && region.parents.length === 0) {
+      problems.push(`${label}: a ${region.kind} needs at least one parent region`);
+    }
+    for (const duplicate of findDuplicates(region.parents.map((parent) => parent.region))) {
+      problems.push(`${label}: parent ${String(duplicate)} is listed twice`);
+    }
+    for (const { region: parentId } of region.parents) {
+      const parent = byId.get(parentId);
+      if (!parent) problems.push(`${label}: parent ${parentId} does not exist in its region set`);
+      else if (!allowed.includes(parent.kind))
+        problems.push(`${label}: a ${region.kind} cannot be inside a ${parent.kind}`);
+    }
+  }
+  return problems;
+}
+
+function findTaxonRegionProblems({ taxa, regionSets, taxonRegions }: ContentLibrary): string[] {
+  const taxonIds = new Set(taxa.map((taxon) => taxon.id));
+  const regionIds = new Set(regionSets.flatMap((set) => set.regions.map((region) => region.id)));
+  const keys = taxonRegions.map(({ taxon, region }) => `${taxon} in ${region}`);
+
+  return [
+    ...findDuplicates(keys).map((key) => `Duplicate abundance record: ${String(key)}`),
+    ...taxonRegions.flatMap(({ taxon, region }) => [
+      ...(taxonIds.has(taxon) ? [] : [`Abundance record: taxon ${taxon} does not exist`]),
+      ...(regionIds.has(region) ? [] : [`Abundance record: region ${region} does not exist`]),
+    ]),
+  ];
+}
+
+function findPackProblems(library: ContentLibrary): string[] {
+  const problems: string[] = [];
+  const taxonIds = new Set(library.taxa.map((taxon) => taxon.id));
+  const flywayIds = new Set(getFlyways(library).map((flyway) => flyway.id));
+  const taxaInFlyways = new Set(
+    library.taxonRegions
+      .filter((record) => flywayIds.has(record.region))
+      .map((record) => record.taxon),
+  );
+
+  for (const pack of library.packs) {
+    const label = `Pack ${pack.id}`;
+    for (const duplicate of findDuplicates(pack.taxa)) {
+      problems.push(`${label}: taxon ${String(duplicate)} is listed twice`);
+    }
+    for (const id of pack.taxa) {
+      if (!taxonIds.has(id)) problems.push(`${label}: taxon ${id} does not exist`);
+      else if (!taxaInFlyways.has(id))
+        problems.push(`${label}: taxon ${id} does not occur in any flyway`);
+    }
+  }
+
+  const packedTaxa = new Set(library.packs.flatMap((pack) => pack.taxa));
+  for (const id of taxonIds) {
+    if (!packedTaxa.has(id)) problems.push(`Taxon ${id}: is not in any pack`);
+  }
+  return problems;
+}
+
+function findSourceProblems({ sources, regionSets, taxonRegions }: ContentLibrary): string[] {
+  const sourceIds = new Set(sources.map((source) => source.id));
+  const citations: [string, string[]][] = [
+    ...regionSets.map((set): [string, string[]] => [`Region set ${set.id}`, set.sources]),
+    ...taxonRegions.map((record): [string, string[]] => [
+      `Abundance of ${record.taxon} in ${record.region}`,
+      record.sources,
+    ]),
+  ];
+  return citations.flatMap(([label, ids]) =>
+    ids.filter((id) => !sourceIds.has(id)).map((id) => `${label}: source ${id} does not exist`),
+  );
+}
+
+export function getFlyways(library: Pick<ContentLibrary, 'regionSets'>): Region[] {
+  return library.regionSets.flatMap((set) =>
+    set.regions.filter((region) => region.kind === 'flyway'),
+  );
+}

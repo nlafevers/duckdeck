@@ -1,0 +1,229 @@
+import { z } from 'zod';
+
+/*
+ * The content model from DESIGN.md §3. Each schema validates data at runtime and is also the
+ * source of the matching TypeScript type. Cross-references between entities (for example, that a
+ * look-alike exists) are checked in integrity.ts.
+ */
+
+/** Stable kebab-case ID, such as `mallard` or `canada-goose-dusky` (D-014). */
+export const idSchema = z
+  .string()
+  .regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'must be a kebab-case ID, such as "mallard"');
+
+const textSchema = z.string().trim().min(1);
+const httpsUrlSchema = z.url({ protocol: /^https$/, error: 'must be an https URL' });
+const dateSchema = z.iso.date();
+
+/** A publication or web page that content records cite. */
+export const sourceSchema = z.strictObject({
+  id: idSchema,
+  title: textSchema,
+  publisher: textSchema,
+  url: httpsUrlSchema,
+  accessed: dateSchema,
+});
+export type Source = z.infer<typeof sourceSchema>;
+
+export const taxonRankSchema = z.enum(['species', 'subspecies', 'population']);
+export type TaxonRank = z.infer<typeof taxonRankSchema>;
+
+export const speciesGroupSchema = z.enum([
+  'whistling-duck',
+  'dabbler',
+  'diver',
+  'sea-duck',
+  'merganser',
+  'stiff-tail',
+  'goose',
+  'swan',
+  'crane',
+  'rail',
+  'shorebird',
+]);
+export type SpeciesGroup = z.infer<typeof speciesGroupSchema>;
+
+/** Anything a card can name as the answer (DESIGN.md §3.1). */
+export const taxonSchema = z.strictObject({
+  id: idSchema,
+  commonName: textSchema,
+  scientificName: z
+    .string()
+    .regex(/^[A-Z][a-z]+( [a-z]+){1,2}$/, 'must be a two- or three-part scientific name'),
+  rank: taxonRankSchema,
+  /** The species a subspecies or population belongs to; null for a species. */
+  parent: idSchema.nullable(),
+  group: speciesGroupSchema,
+  /** 4-letter banding code, or null where none exists. */
+  bandingCode: z
+    .string()
+    .regex(/^[A-Z]{4}$/, 'must be a 4-letter banding code')
+    .nullable(),
+  /** iNaturalist taxon ID, or null for populations that iNaturalist does not list. */
+  inaturalistTaxonId: z.int().positive().nullable(),
+  lookAlikes: z.array(idSchema),
+  /** Short notes shown by teaching feedback, written in the project's own words. */
+  fieldMarks: z.array(textSchema).min(1),
+});
+export type Taxon = z.infer<typeof taxonSchema>;
+
+/** A group of taxa the player turns on or off (DESIGN.md §3.2). */
+export const packSchema = z.strictObject({
+  id: idSchema,
+  name: textSchema,
+  description: textSchema,
+  taxa: z.array(idSchema).min(1),
+});
+export type Pack = z.infer<typeof packSchema>;
+
+export const regionKindSchema = z.enum(['flyway', 'state', 'province', 'territory', 'zone']);
+export type RegionKind = z.infer<typeof regionKindSchema>;
+
+export const regionParentSchema = z.strictObject({
+  region: idSchema,
+  /** For a region split between parents: which part of it lies in this one. */
+  part: textSchema.optional(),
+});
+
+/** A flyway, or a state, province, territory, or zone inside one or more parents. */
+export const regionSchema = z.strictObject({
+  id: idSchema,
+  name: textSchema,
+  kind: regionKindSchema,
+  parents: z.array(regionParentSchema),
+});
+export type Region = z.infer<typeof regionSchema>;
+
+/** A hierarchy of regions for one part of the world (D-008). */
+export const regionSetSchema = z.strictObject({
+  id: idSchema,
+  name: textSchema,
+  note: textSchema,
+  sources: z.array(idSchema).min(1),
+  regions: z.array(regionSchema).min(1),
+});
+export type RegionSet = z.infer<typeof regionSetSchema>;
+
+export const abundanceSchema = z.enum(['common', 'uncommon', 'rare']);
+export type Abundance = z.infer<typeof abundanceSchema>;
+
+export const seasonSchema = z.enum(['spring', 'summer', 'fall', 'winter']);
+export type Season = z.infer<typeof seasonSchema>;
+
+/** How often a taxon occurs in a region. No record means it does not regularly occur there. */
+export const taxonRegionSchema = z.strictObject({
+  taxon: idSchema,
+  region: idSchema,
+  abundance: abundanceSchema,
+  /** Seasons when the taxon is present; left out until sourced. */
+  seasons: z.array(seasonSchema).min(1).optional(),
+  sources: z.array(idSchema).min(1),
+  note: textSchema,
+});
+export type TaxonRegion = z.infer<typeof taxonRegionSchema>;
+
+export const regulationStatusValueSchema = z.enum([
+  'huntable',
+  'restricted',
+  'closed',
+  'protected',
+]);
+
+/** Broad legal status, as training material only (D-009). No data is stored until Phase 2. */
+export const regulationStatusSchema = z.strictObject({
+  taxon: idSchema,
+  region: idSchema,
+  /** Hunting season, such as `2026-27`. */
+  season: z.string().regex(/^\d{4}-\d{2}$/, 'must be a hunting season, such as "2026-27"'),
+  status: regulationStatusValueSchema,
+  sourceUrl: httpsUrlSchema,
+});
+export type RegulationStatus = z.infer<typeof regulationStatusSchema>;
+
+/** The only licenses DuckDeck accepts (D-005). Do not extend this list without a new decision. */
+export const photoLicenseSchema = z.enum([
+  'public-domain',
+  'CC0-1.0',
+  'CC-BY-1.0',
+  'CC-BY-2.0',
+  'CC-BY-2.5',
+  'CC-BY-3.0',
+  'CC-BY-4.0',
+]);
+export type PhotoLicense = z.infer<typeof photoLicenseSchema>;
+
+export const photoSourceSchema = z.enum([
+  'inaturalist',
+  'usfws',
+  'wikimedia-commons',
+  'us-government',
+]);
+
+/** Descriptive tags that later produce a card's starting difficulty (DESIGN.md §4.1). */
+export const photoTagsSchema = z.strictObject({
+  sex: z.enum(['male', 'female', 'mixed', 'unknown']),
+  age: z.enum(['adult', 'juvenile', 'mixed', 'unknown']),
+  plumage: z.enum(['breeding', 'eclipse', 'juvenile', 'other', 'unknown']),
+  pose: z.enum(['swimming', 'standing', 'flying', 'other']),
+  view: z.enum(['side', 'front', 'back', 'above', 'below']),
+  light: z.enum(['good', 'flat', 'backlit', 'low']),
+  distance: z.enum(['close', 'medium', 'far']),
+  visibleFieldMarks: z.array(textSchema),
+});
+export type PhotoTags = z.infer<typeof photoTagsSchema>;
+
+export const photoSchema = z.strictObject({
+  id: idSchema,
+  taxon: idSchema,
+  source: photoSourceSchema,
+  /** The page the photo came from, such as an iNaturalist observation. */
+  sourceUrl: httpsUrlSchema,
+  /** The image file itself (D-016). */
+  imageUrl: httpsUrlSchema,
+  author: textSchema,
+  license: photoLicenseSchema,
+  attribution: textSchema,
+  labelStatus: z.enum(['verified', 'unverified']),
+  tags: photoTagsSchema,
+});
+export type Photo = z.infer<typeof photoSchema>;
+
+const fractionSchema = z.number().min(0).max(1);
+
+/** Part of a photo, as fractions of its width and height from the top left corner. */
+export const cropSchema = z
+  .strictObject({
+    x: fractionSchema,
+    y: fractionSchema,
+    width: fractionSchema.positive(),
+    height: fractionSchema.positive(),
+  })
+  .refine((crop) => crop.x + crop.width <= 1 && crop.y + crop.height <= 1, {
+    error: 'must lie inside the photo',
+  });
+export type Crop = z.infer<typeof cropSchema>;
+
+/** A photo plus a crop (DESIGN.md §3.5). */
+export const cardSchema = z.strictObject({
+  id: idSchema,
+  photo: idSchema,
+  /** Null shows the whole photo. */
+  crop: cropSchema.nullable(),
+  /** Starting difficulty; null until cards are rated (D-006). */
+  rating: z.number().nullable(),
+});
+export type Card = z.infer<typeof cardSchema>;
+
+/** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
+export const packManifestSchema = z.strictObject({
+  schemaVersion: z.literal(1),
+  version: z.string().regex(/^\d+\.\d+\.\d+$/, 'must be a version, such as "1.0.0"'),
+  pack: packSchema,
+  sources: z.array(sourceSchema),
+  regionSets: z.array(regionSetSchema).min(1),
+  taxa: z.array(taxonSchema).min(1),
+  taxonRegions: z.array(taxonRegionSchema),
+  photos: z.array(photoSchema),
+  cards: z.array(cardSchema),
+});
+export type PackManifest = z.infer<typeof packManifestSchema>;

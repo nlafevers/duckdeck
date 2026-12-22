@@ -284,14 +284,36 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Have a knowledgeable person review the confusion baselines together with the field marks (could join the label review in DD-1.12).
     - DD-1.8 can use ratings to limit Level 1 to its typical cards.
 
-- [ ] **DD-1.7** Adaptive card selection and on-device calibration
-  - **Detail:** sketch
+- [-] **DD-1.7** Adaptive card selection and on-device calibration
+  - **Detail:** ready
   - **Goal:** Rounds adapt to the player, and card and player ratings improve with play.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.4, DD-1.6
-  - **Scope:** Elo-style updates (D-015); selection targeting a 75–85% predicted success rate; spaced review of missed cards; per-group player ratings.
-  - **Out of scope:** server-side calibration (Phase 3)
-  - **Decisions needed:** none yet
-  - **Done when:** a simulation test with synthetic players of known skill shows player ratings converging and selection landing mostly in the target band.
+  - **Scope:**
+    - One module with the Elo-style maths (D-015): the expected chance of a right answer, and updates to player and card ratings with steps that shrink as answers accumulate
+    - An overall player rating, and one per species group
+    - Ratings worked out from the saved answer log, so nothing else has to be stored
+    - Card selection aimed at cards the player has a 75–85% chance of getting right, with a few easier and harder ones
+    - Missed cards come back in the next round, and again after longer breaks once the player gets them right
+    - Photos seen in the last two rounds are avoided when enough others are left
+    - Flyway and pack filters, abundance weights, and the limit of two cards per species still apply
+  - **Constraints:** D-015, D-026, D-027, D-028, D-030
+  - **Out of scope:** server-side calibration (Phase 3); levels, XP, and showing ratings to the player (DD-1.8); a separate review mode
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: results of simulated players of known skill
+  - **Done when:**
+    - A simulation test with synthetic players of known skill shows player ratings converging and selection landing mostly in the target band
+    - A test shows that a player who is weaker in one species group gets a lower rating for that group
+    - A test shows that a missed card comes back in the next round
+    - Rounds can still be played when the answer log cannot be read
+  - **Plan:**
+    - [ ] **DD-1.7.1** Rating maths, and player and card ratings from the answer log, with tests
+    - [ ] **DD-1.7.2** Review schedule for missed cards
+    - [ ] **DD-1.7.3** Card selection by predicted chance of success
+    - [ ] **DD-1.7.4** Simulation tests with synthetic players, and tuning
+    - [ ] **DD-1.7.5** Adaptive rounds in the app, and documentation
 
 - [ ] **DD-1.8** Levels, progression, and rewards
   - **Detail:** sketch

@@ -189,3 +189,27 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** Keep one curation file per taxon in `content/curation/` as the source of truth, with crops listed under each photo. A build command combines it with the other content files into a pack manifest. Built manifests are not committed. Photo IDs combine the taxon, the source, and the source's photo ID, and card IDs add the crop's ID. Photos count as `verified` only after a person who knows waterfowl confirms them, so iNaturalist's research grade alone is `unverified`.
 - **Alternatives considered:** Editing pack manifests by hand (repeats data and drifts); one curation file per pack (a photo shared by two packs would be listed twice); treating research grade as verified.
 - **Consequences:** DD-1.4 needs a build step to give the app its pack. Every development photo needs a label review before it can be used in a release (DD-1.12).
+
+## D-024: Show the development pack on the live site while its labels are unverified (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Merging to `main` deploys the site, and the first playable round uses the development pack, whose species labels no expert has checked. A wrong label teaches the wrong answer (`DESIGN.md` §4.4).
+- **Decision:** Show the development pack on the live site for now. The home screen tells players that the labels have not been checked, as long as the pack contains unverified photos.
+- **Alternatives considered:** Showing the photos only in local builds until the label review.
+- **Consequences:** The game can be tried on a phone now. The first release pack still needs a label review (DD-1.12).
+
+## D-025: Build pack manifests with the site, and download them when the app starts (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-023 keeps built manifests out of the repository, so the app needs another way to get its pack.
+- **Decision:** A Vite plugin builds the manifests from the content files and serves them at `packs/<pack ID>.json`, in development and in the production build. The app downloads the manifest and validates it with the same schemas as the build. A content problem stops the build.
+- **Alternatives considered:** Bundling the manifest into the app's code (every player would download every pack); a separate script to run before each build (easy to forget).
+- **Consequences:** A new pack is added to the site in `vite.config.ts`. Zod is now part of the app's download, as D-022 expected.
+
+## D-026: Log every answer in a versioned format in IndexedDB (2026-12-22)
+
+- **Status:** proposed
+- **Context:** `DESIGN.md` §5.1 records every answer on the device in the format that the Phase 3 server will accept, but does not define that format.
+- **Decision:** Each record has a format version, a random ID, a random round ID, the mode and level, the pack and its version, the card, the right answer, the choices in the order shown, the player's answer, whether it was correct, the time, and the response time measured from when the photo appears. The schema is in `src/game/attempt.ts`. It holds nothing that identifies the player. Records are stored in IndexedDB through the `idb` library (ISC license). Skipped photos are not logged.
+- **Alternatives considered:** `localStorage` (small and slow for a growing log); IndexedDB without a library (more code, and easy to get wrong).
+- **Consequences:** Ratings and reviews (DD-1.7) can be worked out from the log. Changing the fields needs a new format version.

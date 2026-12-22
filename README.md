@@ -8,7 +8,7 @@ DuckDeck is an installable web app that will work offline in the field.
 
 ## Status
 
-Early development. The site currently shows a placeholder home screen; the first playable rounds arrive in later Phase 1 milestones. See [`ROADMAP.md`](ROADMAP.md) for progress.
+Early development. You can play rounds of 10 cards from a small set of photos. The species labels on these photos have not been checked by an expert yet. See [`ROADMAP.md`](ROADMAP.md) for progress.
 
 ## Run It Locally
 

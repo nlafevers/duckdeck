@@ -107,4 +107,6 @@ Each crop becomes one card, so one photo can give an easy card and a hard one. `
 
 ### Development Pack
 
-`packs/development.json` is a small set for building and testing the game. It has about five photos for each of ten taxa from all seven species groups, including the Greater and Lesser Scaup look-alike pair. It points at images on iNaturalist's servers and none of its labels have been verified, so it is not for release.
+`packs/development.json` is a small set for building and testing the game. It has about five photos for each of ten taxa from all seven species groups, including the Greater and Lesser Scaup look-alike pair. The live site uses it until the first release pack is ready (D-024). It points at images on iNaturalist's servers, and none of its labels have been verified, which the home screen tells players.
+
+The site build turns it into `packs/development.json`, so it needs no separate build step. The development server rebuilds it on every page load.

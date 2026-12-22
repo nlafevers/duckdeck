@@ -171,7 +171,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - DD-1.12 adds source rules for Wikimedia Commons and the U.S. Fish and Wildlife Service. Until then, validation refuses photos from them.
     - The Black-bellied Whistling-Duck and American Coot photos have no sex tag because the sexes look alike; DD-1.6 ratings should not treat `unknown` as harder for them.
 
-- [-] **DD-1.4** Play a basic round
+- [x] **DD-1.4** Play a basic round (Branch: milestone/dd-1.4-basic-round, PR: #6)
   - **Detail:** ready
   - **Goal:** A player can start a round of 10 cards from the development pack, answer multiple-choice questions, and see their score.
   - **Repos:** duckdeck
@@ -196,11 +196,20 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Every card shows its photo credit
     - A test confirms that a round can still be played when answers cannot be saved
   - **Plan:**
-    - [ ] **DD-1.4.1** Development pack built with the site, and downloaded and validated by the app
-    - [ ] **DD-1.4.2** Round rules: card drawing, answer choices, and scoring, with tests
-    - [ ] **DD-1.4.3** Attempt-log format and storage on the device
-    - [ ] **DD-1.4.4** Screens: home, question with feedback, and summary
-    - [ ] **DD-1.4.5** Browser tests that play a full round, and documentation
+    - [x] **DD-1.4.1** Development pack built with the site, and downloaded and validated by the app (Commit: 71ecb9d)
+    - [x] **DD-1.4.2** Round rules: card drawing, answer choices, and scoring, with tests (Commit: 3541782)
+    - [x] **DD-1.4.3** Attempt-log format and storage on the device (Commit: 4da2d60)
+    - [x] **DD-1.4.4** Screens: home, question with feedback, and summary (Commit: c70012b)
+    - [x] **DD-1.4.5** Browser tests that play a full round, and documentation (Commit: 6d6f288, 46ebb4a)
+  - **Notes:**
+    - This milestone was a sketch. The maintainer approved starting it without a separate plan review, after settling the one open choice (D-024).
+    - Browser tests use stand-in images, so they do not depend on iNaturalist's servers. Rounds with the real photos were checked by eye.
+    - Pack loading and the attempt-log format are recorded in D-025 and D-026 (proposed).
+  - **Follow-ups:**
+    - Cards come from the whole development pack, so a first round can include distant and flying birds. DD-1.8 should limit Level 1 to its typical cards.
+    - Wrong answers from other species groups make look-alikes such as the two scaup easy for now. DD-1.8 adds look-alike choices.
+    - Vite warns that a future version will need file extensions in the imports that `vite.config.ts` reaches. Fix this before the next major Vite upgrade.
+    - The app has no icon yet, so browsers show a default one (DD-1.10).
 
 - [ ] **DD-1.5** Flyway and pack filters
   - **Detail:** sketch

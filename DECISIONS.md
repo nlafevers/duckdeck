@@ -184,7 +184,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-023: Keep photo choices in curation files and build packs from them (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Accepted photos need a reviewable record with credits, tags, and crops. Packs need a complete manifest, which mostly repeats data that is already in the content files.
 - **Decision:** Keep one curation file per taxon in `content/curation/` as the source of truth, with crops listed under each photo. A build command combines it with the other content files into a pack manifest. Built manifests are not committed. Photo IDs combine the taxon, the source, and the source's photo ID, and card IDs add the crop's ID. Photos count as `verified` only after a person who knows waterfowl confirms them, so iNaturalist's research grade alone is `unverified`.
 - **Alternatives considered:** Editing pack manifests by hand (repeats data and drifts); one curation file per pack (a photo shared by two packs would be listed twice); treating research grade as verified.

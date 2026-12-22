@@ -211,14 +211,33 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Vite warns that a future version will need file extensions in the imports that `vite.config.ts` reaches. Fix this before the next major Vite upgrade.
     - The app has no icon yet, so browsers show a default one (DD-1.10).
 
-- [ ] **DD-1.5** Flyway and pack filters
-  - **Detail:** sketch
+- [-] **DD-1.5** Flyway and pack filters
+  - **Detail:** ready
   - **Goal:** Players choose which flyways and packs a round draws from.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.4
-  - **Scope:** Settings with a checkbox per flyway and per pack (at least one of each stays selected); card drawing honors the selection and weights taxa by abundance; selections persist on the device.
-  - **Out of scope:** home state and regulation data (Phase 2); offline downloads (DD-1.10)
-  - **Decisions needed:** Should taxa outside the selected flyways ever appear as wrong answer choices? (options: never; only at Level 3 and above)
-  - **Done when:** a test shows that with only the Pacific Flyway selected, no taxon absent from it appears in 200 drawn cards; selections survive a reload.
+  - **Scope:**
+    - A settings screen with a checkbox per flyway and per pack. At least one of each stays selected.
+    - Cards are drawn only from species that regularly occur in a selected flyway and belong to a selected pack
+    - Common species are drawn more often than uncommon ones, and uncommon ones more often than rare ones. With several flyways selected, a species counts as common if it is common in any of them.
+    - Wrong answers follow the same selection
+    - Selections persist on the device
+    - A clear message when a selection has too few species or photos for a round
+  - **Constraints:** D-007, D-008, D-018, D-021, D-023
+  - **Out of scope:** home state and regulation data (Phase 2); offline downloads (DD-1.10); new packs or photos (DD-1.12); levels (DD-1.8)
+  - **Decisions needed:** Should taxa outside the selected flyways ever appear as wrong answer choices? (options: never; only at Level 3 and above). Both options play the same until DD-1.8 adds Level 3, so work can go on.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the home and settings screens on a phone-sized screen
+  - **Done when:**
+    - A test with the core pack's real flyway data shows that with only the Pacific Flyway selected, no taxon absent from it appears in 200 drawn cards or their choices
+    - A test shows that common species are drawn more often than uncommon ones, and uncommon ones more often than rare ones
+    - A browser test shows that selections survive a reload, and that the last selected flyway cannot be turned off
+  - **Plan:**
+    - [ ] **DD-1.5.1** Deck building from the selected flyways and packs, and weighted card drawing, with tests
+    - [ ] **DD-1.5.2** Filter choices saved on the device
+    - [ ] **DD-1.5.3** Settings screen, and the selection shown on the home screen
+    - [ ] **DD-1.5.4** Browser test and documentation
 
 - [ ] **DD-1.6** Photo tags and initial card ratings
   - **Detail:** sketch

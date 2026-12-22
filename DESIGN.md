@@ -123,7 +123,7 @@ Three separate quantities (D-015):
 
 ### 4.1 Initial card ratings
 
-No one rates cards by hand (D-006). During curation each photo is tagged (sex, plumage, pose, distance, light, view, visible field marks), with AI vision assistance and spot checks. A formula turns the tags plus a per-taxon baseline (how often that taxon is confused with others) into a starting rating.
+No one rates cards by hand (D-006). During curation each photo is tagged (sex, plumage, pose, distance, light, view, visible field marks), with AI vision assistance and spot checks. A formula turns the tags plus a per-taxon baseline (how often that taxon is confused with others) into a starting rating (D-030).
 
 ### 4.2 Calibration by play
 

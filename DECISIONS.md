@@ -51,6 +51,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Status:** accepted
 - **Context:** The maintainer is not an identification expert, and one person's play is a thin signal.
 - **Decision:** Initial card ratings come from photo tags (assigned with AI vision assistance and spot checks) and per-taxon confusion baselines, then are calibrated by play. The maintainer play-tests levels rather than rating individual cards.
+- **Changed by D-037:** ratings are now a sum of parts, corrected by many players' answers.
 - **Alternatives considered:** The maintainer rates every card by hand.
 - **Consequences:** Ratings will be rough until enough play data exists; a small beta group would speed calibration.
 
@@ -120,7 +121,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-015: Use Elo-style ratings for cards and players (2026-12-22)
 
-- **Status:** accepted
+- **Status:** superseded by D-036, D-037, and D-038
 - **Context:** The game needs a difficulty estimate that starts rough and improves with play, on one device now and across players later.
 - **Decision:** Cards and players carry Elo-style ratings updated after every answer, with question-format modifiers added to card ratings (`DESIGN.md` §4). Rating maths lives in one module with tests.
 - **Alternatives considered:** Fixed difficulty tiers; full item response theory models (better suited to the Phase 3 server).
@@ -220,7 +221,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Context:** Flyway filters decide which species a round asks about. Wrong answers could follow the same filters, or include species the player is unlikely to meet.
 - **Decision:** Wrong answers come only from the selected flyways and packs by default. An option in the settings, off by default, adds look-alikes from other flyways. With it on, a card whose species has such a look-alike offers one of them as a wrong answer whenever the player picks from choices. These species are never the right answer.
 - **Alternatives considered:** Never offering them; offering them automatically on harder cards.
-- **Consequences:** The option replaces one wrong answer even when the others come from other species groups, because the player asked for harder choices. The question then counts as harder (D-034).
+- **Consequences:** The option replaces one wrong answer even when the others come from other species groups, because the player asked for harder choices. The question then counts as harder (D-037).
 
 ## D-028: Draw common species four times as often as rare ones (2026-12-22)
 
@@ -240,7 +241,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-030: Add up points from tags and a confusion baseline for starting ratings (2026-12-22)
 
-- **Status:** accepted
+- **Status:** superseded by D-037. Its points can still serve as first guesses
 - **Context:** D-006 derives starting ratings from photo tags and confusion baselines, and D-015 puts them on an Elo scale, but neither gives numbers. No play data exists yet.
 - **Decision:** A close, sharp, side view of an unmistakable drake in breeding plumage rates 800. Points are added for a bird that is easily confused with others, female, or in dull plumage; for flight, distance, poor light, and unusual angles; and for few visible field marks. A crop removes up to half of the points for distance, because the bird gets larger but not sharper. Each taxon has two hand-set confusion baselines, one for drakes in breeding plumage and one for all other birds. Ratings are calculated whenever a pack is built, and are not stored in the content files.
 - **Alternatives considered:** Counting look-alikes as the baseline (a drake Mallard has five and is easy, while Barrow's Goldeneye has one and is hard); asking for a rating per photo during curation.
@@ -257,6 +258,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - A missed card is due in the next round. After a right answer it comes back a day later, and then a week later.
   - Photos from the last 20 answers are avoided when enough others are left.
 - **Alternatives considered:** Storing ratings next to the log (they could disagree, and a change to the formula would not reach past answers); choosing each card after the previous answer (more responsive, but the next photo could not be loaded ahead).
+- **Changed by D-038 and D-039:** ratings, the review schedule, and how a round is put together. Replaying the log and avoiding recent photos stay the same.
 - **Changed by D-034:** the starting rating, the meaning of a rating, and how a round is put together. Replaying the log, the reviews, and avoiding recent photos stay the same.
 - **Consequences:** Changing the formula updates every player's ratings the next time they play. Answers to cards that are no longer in any pack stop counting, so published cards should keep their IDs. Players who miss many cards collect more reviews than two per round can clear.
 
@@ -264,7 +266,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 - **Status:** accepted
 - **Context:** DD-1.4 fixed rounds at 10 cards, while the design said 10 to 15. Players have different amounts of time, from a short break to a long practice session.
-- **Decision:** A setting offers rounds of 5, 10, or 20 cards, with 10 as the default. XP counts cards answered, not rounds finished, so that short rounds are not the quickest way to earn it. DD-1.8 adds both.
+- **Decision:** A setting offers rounds of 5, 10, or 20 cards, with 10 as the default. Points count cards answered, not rounds finished, so that short rounds are not the quickest way to earn it. DD-1.8 adds both.
 - **Alternatives considered:** Always 10 cards; endless rounds that the player stops (no natural moment for the score and the review list).
 - **Consequences:** Card selection has to work for each length, including how many missed cards a round brings back.
 
@@ -278,11 +280,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-034: Build each round around the player's rating, without levels (2026-12-22)
 
-- **Status:** proposed
+- **Status:** superseded by D-036 to D-040 and D-044 before it was accepted. There are still no levels
 - **Context:** Players already have an Elo-style rating (D-015), so levels on top of it add a second, coarser scale. Photo ratings (D-030) also assume that every question is about the species, while what makes a photo hard depends on what is asked.
 - **Decision:**
   - **No levels.** Players see their rating. A rating is the difficulty of questions that the player gets right 80% of the time. New players start at 800, the difficulty of the easiest question.
-  - **A question's difficulty** is the photo's points plus points from a matrix of question and answer types. Both matrices are in `DESIGN.md` §4.1.
+  - **A question's difficulty** is the photo's points plus points from a matrix of question and answer types. Both matrices are in the code of DD-1.8.
   - **Question types:** the species; the species and age; the species and sex; or everything together: species, sex, age, and eclipse plumage. Every part has to be right. Species streaks and mastery (D-035) need only the species.
   - **Answer types:** four unlike species; four of the same group; six with look-alikes; typing the name; typing it within 30 seconds, or 40 when the question asks for more than the species. Typing suggests matching names, so spelling does not matter. "I don't know" counts as a miss.
   - **Photo points** depend on what is asked: a hen is easy to recognize as a hen, but harder to name. When a question has several parts, the hardest one decides. A photo gets only questions that its tags answer. Groups whose sexes look alike get no questions about sex or eclipse plumage.
@@ -304,5 +306,102 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - **Mastery** needs the right species on 3 different photos in each of six categories: drakes on the water, drakes in flight, hens on the water, hens in flight, drakes in eclipse plumage, and young birds. Whistling-ducks, geese, swans, cranes, rails, coots, and shorebirds have three: adults on the water, adults in flight, and young birds, because their sexes look alike. Birds on land, mixed pairs, and birds of unknown age or sex count toward none.
   - **Badges** are given per species group and flyway, for mastering every species of the group that regularly occurs there.
   - Mastered species and badges are saved on the device once earned, so that new content or rules never take them away. Everything else is worked out from the answer log, like ratings (D-031).
+- **Changed by D-040:** points for learning mode replace the XP rule. Streaks, mastery, and badges stay the same.
 - **Alternatives considered:** Mastery from the last few answers (too easy, and possible from easy photos alone); badges that follow the player's flyway settings (they could be lost by adding a flyway); ranks earned with XP.
 - **Consequences:** Mastering a duck takes at least 18 suitable photos, so no species can be mastered until packs have them. Rare species may never have enough openly licensed photos of eclipse drakes or young birds. XP may later help weight players' contributions (DD-4.2).
+
+## D-036: Rest every mode on one rule for the chance of a right answer (2026-12-22)
+
+- **Status:** accepted
+- **Context:** D-034 added up fixed points for photos and questions on an Elo scale. The numbers had no meaning of their own, the chance of a lucky guess was the same for every question, and the planned modes would each have needed their own system.
+- **Decision:**
+  - One engine serves every mode. Rounds and points ask it only for the chance of a right answer.
+  - Difficulty is measured in steps. One step harder cuts the odds of knowing the answer in half.
+  - `P(right) = g + (1 − g) · 2^x / (1 + 2^x)`, where x is the player minus the card, and g is the chance of a lucky guess.
+  - Zero is the average card of the core pack.
+  - The engine must keep passing the situations in `DESIGN.md` §4.8, as automatic tests with simulated players.
+- **Alternatives considered:** Elo points (the same curve, at about 120 points per step, but without guessing or uncertainty); difficulty points set by hand.
+- **Consequences:** The number of choices and questions with several parts need no difficulty of their own. This is a standard model in educational testing, so it can be reviewed by someone from that field.
+
+## D-037: Rate the photo and the question separately, from many players' first answers (2026-12-22)
+
+- **Status:** accepted
+- **Context:** A missed card can mean a hard photo or a hard question. Players who review the same photos every year remember them, and would wear a photo's rating down.
+- **Decision:**
+  - A card's difficulty is the sum of bird, view, photo, and question, each rated once per subject (species, sex, age, plumage). A photo gets only questions that its tags answer.
+  - Birds, views, and questions start with first guesses from tags. A photo's own part starts at zero.
+  - An answer counts toward a photo only if it comes from learning mode, the player has never seen the photo in any mode, and the player's skill is known (after about 30 answers, when their earlier first answers count too).
+  - Photos never change on a player's device. Counted answers from all players are fitted together, and the results ship with the next photo pack.
+  - Every saved answer holds: the player's random ID, the photo, the mode, and the date; what was asked and given, and the choices shown; the exact answer, hints, time taken, and points earned; time limits for the answer and for the photo; and the versions of the app, the pack, and the engine.
+- **Alternatives considered:** One rating per card, moved after every answer. In a simulation of yearly reviewers, it made photos look 0.9 steps too easy, while first answers alone moved them 0.0.
+- **Consequences:** The four parts may not simply add up. A part for a combination can be added later: in a simulation, refitting the same answers barely changed players' skill. This only works if answers are saved in full from the start. Tags alone put a photo about 1 step off; 120 first answers bring that to about 0.5. A photo keeps its ID when its crop or tags change.
+
+## D-038: Track skill and memory apart (2026-12-22)
+
+- **Status:** accepted
+- **Context:** A player who returns after months has lost some birds but not their eye for birds. One rating cannot show that.
+- **Decision:** What a player brings is skill, plus memory of the bird, plus memory of the photo. Skill has one overall value with adjustments per species group and per subject. Memory halves after a time that grows with each successful review. By bird, the engine tracks only memory. Every estimate has its own uncertainty, and a surprise moves the least certain one most.
+- **Alternatives considered:** A skill for each bird (most birds would never get enough answers); uncertainty that grows with time away (made no difference in simulation).
+- **Consequences:** In simulation, an average player gets 73% right in the first round after ten months, and 77% in the second. Without memory it was 53%, then 69%. The strength of memory and how fast it fades start as guesses, and need repeated answers to correct.
+
+## D-039: Aim learning rounds at 80%, and let players outgrow them (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Learning mode should use spaced repetition, interleaving, short lessons, and support that fades (`DESIGN.md` §4.6), without busy work for players who already know ducks.
+- **Decision:**
+  - Rounds aim for 80% right answers, with difficulties in a normal distribution one step wide.
+  - Recent scores do not skew a round separately, because each round already follows from the last one.
+  - The app asks new players once, "How well do you know ducks?", to set the first estimate.
+  - "I don't know" is always possible. It shows the bird and its name, and counts as a miss without a lucky guess. There are no separate cards that introduce new birds.
+  - Beginners get unlike choices. A player whose hardest cards are all predicted above 80% is pointed to the challenges, and learning mode only brings back birds due for review.
+- **Alternatives considered:** Skewing by the last 30 answers, as in D-034 (within a point or two of the same result in simulation); showing each new bird with its name first (added a point or two for beginners, and work for everyone).
+- **Consequences:** The target is a choice between two findings: a similar learning system aimed for 75%, and a theoretical study found about 85%. Being off target does not bias the photos, because each answer is compared with the chance predicted for that player.
+
+## D-040: Pay points in learning mode by fair odds (2026-12-22)
+
+- **Status:** accepted
+- **Context:** D-035 paid 10 to 30 XP from the points of D-034, which no longer exist.
+- **Decision:**
+  - A right answer earns 1 divided by the typical player's chance of getting it right. The typical player is defined as someone who gets the average photo right 80% of the time, with four choices from the same species group.
+  - Each part of a question is scored on its own, and the points are added.
+  - A wrong answer earns nothing and costs nothing. "I don't know" earns the chance of a lucky guess times the points, so that blind guessing has no advantage.
+  - Streaks and full rounds do not multiply points.
+  - Points are saved with the answer and never change afterward. Each mode keeps its own total.
+- **Alternatives considered:** Fixed points per level of difficulty; points based on the player's own chance (the same feat would earn players different amounts).
+- **Consequences:** Early on, points are only as good as the first guess about a card's difficulty. In simulated rounds of 10, beginners earned about 8 to 10 points, average players 12 to 23, and experts 22 to 44.
+
+## D-041: Have one learning mode and three challenges (2026-12-22)
+
+- **Status:** accepted
+- **Context:** One identification mode tried to let both the app and the player control the difficulty.
+- **Decision:** In learning mode the app controls difficulty and progress, and only this mode uses teaching techniques. In the challenges the player controls the difficulty: hunting, survey (scouting), and fine details, which is for difficult identifications. Any mode can be timed. All modes have points, badges, and streaks, each with its own total. Only learning mode changes a player's skill or a photo's difficulty.
+- **Alternatives considered:** Separate modes for hen or drake, shoot or don't shoot, and flush, as planned before. The first becomes a question, the second becomes hunting, and the third a timer.
+- **Consequences:** The names of the challenges are not final. A photo first seen in a challenge no longer counts toward its difficulty, so challenges should prefer photos whose difficulty is settled.
+
+## D-042: Score hunts by a full bag, legal birds taken, and bad shots (2026-12-22)
+
+- **Status:** accepted
+- **Context:** A hunt should reward filling a legal bag quickly, and punish shooting the wrong bird as seriously as it deserves.
+- **Decision:**
+  - The score is `V · [(h/B) · (h/n) − c·w]`, explained in `DESIGN.md` §2.4.
+  - The player sets the cost c of a bad shot to 1, 2, or 3 perfect hunts. It does not change V.
+  - A hunt goes on after a bad shot, and the score can go negative. In a strict hunt, which is an option, one bad shot ends it.
+  - Hunts have no end, or a set number of cards. The app shows a score for the hunt, the session, and a lifetime.
+- **Alternatives considered:** A floor of 1/3 or 1/2 for a full bag, however long it took. It asks for the same caution as a higher cost for bad shots, so one of the two is enough.
+- **Consequences:** Firing at everything loses. A cost below about 0.4 would make it profitable, so the cost never goes below 1. A slow, clean hunt earns little: a full bag after three times the limit scores 33%.
+
+## D-043: Let players confirm an editable table of bag limits (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Limits differ by state and change every season. Waiting for every state's data would delay the hunting challenge.
+- **Decision:** Choosing a state fills in a table of limits. The player can change every number, and has to confirm the table at the bottom before hunting. A state without stored limits starts with an empty table. The first states are Maine, Arkansas, and Texas, then Louisiana, California, and Minnesota, which have the next highest duck harvests in the [federal report for 2023–24 and 2024–25](https://www.fws.gov/sites/default/files/documents/2025-09/migratory-bird-hunting-activity-and-harvest-during-2023-24-and-2024-25-hunting-seasons.pdf). All states are the goal.
+- **Alternatives considered:** Only states with checked limits.
+- **Consequences:** Stored limits need an official source link for every entry (D-009) and a check every season. The disclaimer appears with the table.
+
+## D-044: Judge typed names by the bird the player meant (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Typing should test identification, not spelling.
+- **Decision:** Capitals and hyphens do not matter. Hunters' names count, and the app shows the standard name. Common misspellings and names a letter or two off count, with a note that shows the spelling. When a name fits several birds, the app asks which one, whether or not either is right. An answer that fits no bird is asked again and does not count as a miss. Suggested names are an option, and appear only once the letters fit a single bird in the whole collection.
+- **Alternatives considered:** Suggesting all matching names, as in DD-1.8 (it turns typing into picking from choices).
+- **Consequences:** Each species needs a list of hunters' names and expected misspellings, and the app must check that a misspelling is not closer to another species.

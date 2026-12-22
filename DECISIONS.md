@@ -1,0 +1,151 @@
+# DuckDeck Decisions
+
+Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID. Never delete an entry; supersede it with a new one.
+
+**Status** is `accepted`, `proposed` (awaiting the maintainer's confirmation), or `superseded by D-NNN`.
+
+---
+
+## D-001: Name the project DuckDeck (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Candidates were DuckDeck, FowlDeck, Decoy Deck, Flyway Deck, Flight Deck, and Wingbeat. Searches found no bird or flash-card app named DuckDeck, but the name is shared by an unrelated Windows app (duckdeck.app), an audio plugin, and a GitHub user. A "DUCK DECKS" trademark application exists for toys (fingerboards). "WINGBEATS" has a pending Class 41 (education and entertainment) application.
+- **Decision:** DuckDeck, repository `nlafevers/duckdeck`.
+- **Alternatives considered:** Wingbeat (Class 41 trademark conflict risk), FowlDeck, Decoy Deck, Flyway Deck, Flight Deck (too generic).
+- **Consequences:** The `duckdeck.app` domain is likely unavailable; choose another domain if one is wanted (see DD-1.13).
+
+## D-002: Audience is waterfowl hunters (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Hunters and birders need different emphasis: hunters need flight and distance identification, hen-versus-drake, and legal-versus-protected look-alikes, organized by flyway.
+- **Decision:** Design for waterfowl hunters. A birding-oriented version would be a separate fork.
+- **Alternatives considered:** A general birding audience.
+- **Consequences:** Content is organized by flyway and state; regulation-related modes are first-class features.
+
+## D-003: Ship as an installable web app first (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Existing photo quiz apps are iPhone-only, defunct, or paywalled. A web app reaches Android, iPhone, and desktop at once, at no cost.
+- **Decision:** Build a Progressive Web App that installs to the home screen and works offline. Consider wrapping it for app stores (e.g. with Capacitor) later, if players ask for it.
+- **Alternatives considered:** Native apps; React Native or Expo from day one.
+- **Consequences:** No app store discoverability at first. Some browsers clear data for sites that are not installed, so the app prompts players to install it.
+
+## D-004: Host the app on GitHub Pages and photos on Cloudflare R2 (2026-12-22)
+
+- **Status:** accepted
+- **Context:** GitHub Pages limits published sites to 1 GB and has a soft limit of 100 GB of traffic a month. The full photo set may be several hundred MB, so a few hundred full downloads a month would exceed the traffic limit. Cloudflare R2 has 10 GB of free storage and no charge for downloads.
+- **Decision:** Serve the app from GitHub Pages and the photos from Cloudflare R2.
+- **Alternatives considered:** Photos on GitHub Pages; Git LFS; a paid CDN.
+- **Consequences:** Requires a Cloudflare account before the first public release (DD-1.13). Until then, development uses photos from their original source URLs (D-016).
+
+## D-005: Accept only public domain, CC0, and CC BY photos (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The app is public and redistributes its photos. Share-alike (SA) licenses would bind cropped images as derivative works; NC and ND licenses restrict use and modification.
+- **Decision:** Accept only public domain, CC0, and CC BY images, from the approved sources listed in `AGENTS.md`. Every photo keeps its source URL, author, license, and attribution text.
+- **Alternatives considered:** Also accepting CC BY-SA; licensing from Macaulay Library.
+- **Consequences:** Some species, especially subspecies, will have fewer usable photos. The credits screen is generated from photo records.
+
+## D-006: Set initial card difficulty automatically (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The maintainer is not an identification expert, and one person's play is a thin signal.
+- **Decision:** Initial card ratings come from photo tags (assigned with AI vision assistance and spot checks) and per-taxon confusion baselines, then are calibrated by play. The maintainer play-tests levels rather than rating individual cards.
+- **Alternatives considered:** The maintainer rates every card by hand.
+- **Consequences:** Ratings will be rough until enough play data exists; a small beta group would speed calibration.
+
+## D-007: Organize species into optional packs (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Players want all huntable waterfowl, optional marsh and webless game birds, and the protected look-alikes of each.
+- **Decision:** Packs: Ducks & Coots (core), Geese & Brant, Swans & Cranes (optional), Marsh Birds (optional). Each pack includes its protected or restricted look-alikes. Pack selection works alongside the region filters.
+- **Alternatives considered:** A single species list.
+- **Consequences:** Packs are data, so new packs need no code changes.
+
+## D-008: Model regions as region sets, flyway to state (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Flyway filtering is a core feature, regulations are set by state, and other parts of the world may be added later.
+- **Decision:** Regions are hierarchical (flyway → state or province → optional zone) and grouped into region sets. The first set is the four North American flyways. A state may belong to more than one flyway.
+- **Alternatives considered:** Flyways only.
+- **Consequences:** Adding a new part of the world is a data change.
+
+## D-009: Store regulation status per taxon, state, and season, as training material only (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Legal status differs by state and changes yearly; for example, Barrow's Goldeneye has a closed season in Maine while Common Goldeneye is legal.
+- **Decision:** Store broad statuses (`huntable`, `restricted`, `closed`, `protected`) per taxon × state × hunting season, each with a link to its official source. The app always tells players to check their state's current regulations and never presents itself as legal guidance.
+- **Alternatives considered:** Flyway-level status; no regulation data.
+- **Consequences:** The table needs a yearly data update. Regulation data arrives in Phase 2.
+
+## D-010: License the code under GPL-3.0 (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The repository was created with GPL-3.0, matching most of the maintainer's public projects.
+- **Decision:** DuckDeck's code is GPL-3.0. Photos keep their individual licenses (D-005).
+- **Alternatives considered:** AGPL-3.0; MIT.
+- **Consequences:** Whether DuckDeck's own content data (taxa, field-mark notes, difficulty data) gets a separate content license is open (see DD-1.13).
+
+## D-011: Use the workflow skills from `nlafevers/agents` without copying them (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The roadmap-writer, roadmap-implementer, and conventional-committer skills are maintained in the private `nlafevers/agents` repository.
+- **Decision:** Reference the skills from that repository; do not copy them into DuckDeck. Sessions that use them attach both repositories.
+- **Alternatives considered:** Vendoring the skills into this repository.
+- **Consequences:** Contributors without access to `nlafevers/agents` follow the rules in `AGENTS.md` alone.
+
+## D-012: No AI attribution in commits, pull requests, or branch names (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The maintainer wants the project history to read as the project's own.
+- **Decision:** Commit messages, pull request titles and descriptions, and branch names never mention or link to AI agents, models, tools, or sessions.
+- **Alternatives considered:** Default tool attribution.
+- **Consequences:** Tools that add attribution automatically must have it removed before merge.
+
+## D-013: Tech stack (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The maintainer has no stack preference. The app is an offline-capable, mostly client-side game with a content pipeline.
+- **Decision:** TypeScript throughout; Vite for building; React for the UI; Vitest for unit tests; Playwright for browser tests; ESLint and Prettier; a Workbox-based service worker (e.g. `vite-plugin-pwa`); IndexedDB for on-device storage; npm with the current Node.js LTS release; GitHub Actions for CI and deployment. Content pipeline scripts are TypeScript run with Node.js.
+- **Alternatives considered:** Svelte or Preact (smaller, fewer contributors know them); Flutter (not web-first).
+- **Consequences:** One language for app and pipeline. React's ecosystem makes later app-store wrapping and contributions easier.
+
+## D-014: Use stable kebab-case IDs for taxa (2026-12-22)
+
+- **Status:** accepted
+- **Context:** 4-letter banding codes are familiar to hunters but do not exist for most subspecies and populations.
+- **Decision:** Each taxon's ID is a stable kebab-case slug of its common name (e.g. `mallard`, `canada-goose-dusky`). The banding code is stored as an attribute when one exists.
+- **Alternatives considered:** Banding codes as IDs; iNaturalist taxon IDs as IDs (stored as an attribute instead).
+- **Consequences:** IDs never change once published; renamed taxa keep their old IDs.
+
+## D-015: Use Elo-style ratings for cards and players (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The game needs a difficulty estimate that starts rough and improves with play, on one device now and across players later.
+- **Decision:** Cards and players carry Elo-style ratings updated after every answer, with question-format modifiers added to card ratings (`DESIGN.md` §4). Rating maths lives in one module with tests.
+- **Alternatives considered:** Fixed difficulty tiers; full item response theory models (better suited to the Phase 3 server).
+- **Consequences:** Phase 3 can recalibrate server-side using the same model or replace it behind the same interface.
+
+## D-016: Content packs reference images by URL (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Photos must not be committed to the repository (`AGENTS.md`), and R2 hosting needs a Cloudflare account that is not set up yet.
+- **Decision:** Pack manifests reference each image by URL. During development, manifests may point at the original source URLs (for example iNaturalist's open-data images). Release builds point at resized copies on R2 (DD-1.13).
+- **Alternatives considered:** Committing a small development photo set; setting up R2 first.
+- **Consequences:** Development builds need network access to source hosts; offline play is only guaranteed for release packs.
+
+## D-017: Include Canadian provinces and territories in flyway regions, without regulation data (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The administrative flyways extend into Canada, and many birds hunted in the U.S. breed or stage there. Canadian hunting regulations are set federally and provincially, separately from U.S. state regulations.
+- **Decision:** The North American flyway region set includes Canadian provinces and territories, so flyway filters cover them. Regulation status data stays U.S.-only for now.
+- **Alternatives considered:** U.S. states only; Canada with regulation data.
+- **Consequences:** Canadian players can filter by flyway; the Shoot / Don't Shoot mode (Phase 2) is unavailable for Canadian home regions until Canadian regulation data is added. Mexico is not included yet.
+
+## D-018: Include regular rarities, leave out true vagrants (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Some species, such as Eurasian Wigeon, appear rarely but regularly in North American flyways; others are true vagrants seen only a handful of times.
+- **Decision:** Include regular rarities with abundance `rare`, which lowers how often they are drawn. Leave true vagrants out for now.
+- **Alternatives considered:** Only common and uncommon taxa; every recorded species.
+- **Consequences:** The taxa list needs a documented rule for "regular" (for example, recorded in most recent years in at least one flyway), applied in DD-1.2.

@@ -1,0 +1,306 @@
+# DuckDeck Implementation Roadmap
+
+This roadmap takes DuckDeck from an empty repository to a public, installable, offline waterfowl identification game (Phase 1), then through the hunter-focused packs and modes (Phase 2), shared results (Phase 3), and community cards (Phase 4). What DuckDeck is and why is in [`DESIGN.md`](DESIGN.md); settled choices are in [`DECISIONS.md`](DECISIONS.md).
+
+## Workspace and Git Rules
+
+- Single repository: `nlafevers/duckdeck`. Full conventions are in [`AGENTS.md`](AGENTS.md).
+- One branch per milestone, named `milestone/dd-<phase>.<milestone>-<slug>` (e.g. `milestone/dd-1.2-content-schema`), created from `main`.
+- Each milestone is reviewed as a pull request; only the maintainer merges into `main`. Merging to `main` deploys the site once deployment is enabled (DD-1.1).
+- Commits and pull requests follow the `conventional-committer` skill, with no AI attribution (D-012).
+
+## How To Use This Roadmap
+
+The app is not scaffolded yet. DD-1.1 adds the standard commands here and in `AGENTS.md`.
+
+Implement the next milestone:
+
+```text
+Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
+```
+
+**How the maintainer reviews a milestone:** each pull request includes screenshots of anything visible and the steps to see it. After merge, the live site at `https://nlafevers.github.io/duckdeck/` updates (from DD-1.1 on).
+
+## Stop Conditions
+
+Use the roadmap-implementer defaults, plus the project stop conditions in `AGENTS.md`:
+
+- Adding a photo source or changing the accepted license list
+- Adding or changing regulation or protected-species data without an official source link
+- Changing the project license or the license of content packs
+- Making anything public beyond merging to `main`: publishing a release, a content pack, or a custom domain
+
+Also stop if a milestone would require committing image files to the repository.
+
+---
+
+## Phase 1: Playable Single-Player Game
+
+Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coots pack for their flyways, and play adaptive identification rounds offline.
+
+- [ ] **DD-1.1** Project scaffold, CI, and deployment
+  - **Detail:** ready
+  - **Goal:** An empty DuckDeck app builds, passes checks in CI, and deploys to GitHub Pages.
+  - **Repos:** duckdeck
+  - **Depends on:** none
+  - **Scope:**
+    - App scaffold per D-013 showing a placeholder home screen: the DuckDeck name, a one-line description, and a disabled "Start round" button marked "coming soon"
+    - Scripts for development server, build, preview, lint, format check, type check, unit tests, and browser tests
+    - A GitHub Actions workflow that runs on every pull request and on `main`: install, lint, type check, unit tests, build, browser tests
+    - A GitHub Actions workflow that deploys `main` to GitHub Pages at the `/duckdeck/` base path
+    - `README.md`: what DuckDeck is, project status, how to run it locally, license (GPL-3.0), links to `DESIGN.md`, `ROADMAP.md`, and `AGENTS.md`
+    - Fill in the **Commands** and **Code Style** sections of `AGENTS.md`, and the commands block of **How To Use This Roadmap** above
+  - **Constraints:** D-012, D-013; no image files committed. GitHub Pages is already set to deploy from GitHub Actions.
+  - **Out of scope:** game logic and content (DD-1.2 onward); installable app and offline support (DD-1.10)
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm ci && npm run lint && npm run typecheck && npm test && npm run build && npm run e2e` (or the equivalent scripts this milestone defines)
+    - CI passes on the milestone's pull request
+    - Demo: `npm run dev` and open the home screen; after merge, open `https://nlafevers.github.io/duckdeck/`
+  - **Done when:**
+    - Every check script passes locally and in CI on the pull request
+    - A browser test confirms the home screen shows the DuckDeck name
+    - After merge, the deploy workflow succeeds and the placeholder site loads at the Pages URL
+    - `AGENTS.md` and this roadmap list the real commands
+
+- [ ] **DD-1.2** Content schema and core taxa data
+  - **Detail:** ready
+  - **Goal:** The Ducks & Coots pack's taxa, look-alikes, and flyway data exist as validated data files.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-1.1
+  - **Scope:**
+    - Types and runtime validation for every content entity in `DESIGN.md` §3: taxa, packs, region sets and regions, taxon–region records, photos, cards, and the pack manifest. Regulation status may be defined as a type but holds no data yet.
+    - Core pack taxa: every duck, whistling-duck, merganser, and stiff-tail that occurs regularly in the four flyways, plus American Coot, plus every core-pack look-alike listed in `DESIGN.md` §3.2. Each taxon has common and scientific names, rank, parent (for subspecies and populations), species group, banding code where one exists, iNaturalist taxon ID, look-alike list, and short field-mark notes for teaching feedback.
+    - Region data: the North American flyway region set, its four flyways, and the U.S. states and Canadian provinces and territories in each (D-017). States and provinces split between flyways belong to every flyway they are in.
+    - Taxon–region records giving each core taxon's abundance (`common`, `uncommon`, `rare`) per flyway, each with a source note.
+    - A validation command run in CI, and integrity tests: every look-alike and parent exists, every pack taxon occurs in at least one flyway, IDs are unique and follow D-014.
+    - A content report command printing taxa counts per pack, group, and flyway.
+  - **Constraints:** D-007, D-008, D-014, D-017, D-018. Regular rarities are included as `rare` and true vagrants are left out, using a documented rule for "regular". Field-mark notes are written in the project's own words, not copied from field guides.
+  - **Out of scope:** photos and cards (DD-1.3); regulation data (Phase 2); other packs (Phase 2); any user interface
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run content:validate` (or the equivalent script this milestone defines)
+    - `npm test`
+    - Demo: run the content report and read its output in the pull request
+  - **Done when:**
+    - Validation passes in CI, and a deliberately broken fixture (missing look-alike) fails validation in a test
+    - The report shows the core pack across all four flyways
+    - Every core-pack look-alike named in `DESIGN.md` §3.2 is present
+    - A test confirms that a split state (e.g. Montana) belongs to both the Central and Pacific Flyways
+    - Every Canadian province and territory belongs to at least one flyway
+    - Eurasian Wigeon is present with abundance `rare`
+  - **Notes:** Administrative flyway membership is published by the U.S. Fish and Wildlife Service; cite it in the region data's source note.
+
+- [ ] **DD-1.3** Photo candidate pipeline and development pack
+  - **Detail:** ready
+  - **Goal:** A script gathers license-checked photo candidates, and a small development pack of real photos is built from them.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-1.2
+  - **Scope:**
+    - A command that fetches candidate photos from iNaturalist for a list of taxon IDs: research-grade observations only, photo licenses CC0 and CC BY only, recording observation URL, photo URL, author, license, and attribution text
+    - License enforcement in two places: the fetch filter and pack validation. Any other license is rejected, with tests.
+    - A curation file format, kept in the repository, listing accepted photos per taxon with their tags (sex, age, plumage, pose, view, distance, light), crops, and a label status of `verified` or `unverified`
+    - A pack build command that turns curation files into a validated pack manifest
+    - A development pack: about 10 core taxa chosen for variety, including at least one look-alike pair (for example Greater and Lesser Scaup), with about 5 photos each, using source image URLs (D-016)
+  - **Constraints:** D-005, D-016, and the content rules in `AGENTS.md`. Image files are never committed; any local downloads go in a git-ignored folder.
+  - **Out of scope:** Wikimedia Commons and USFWS sources (DD-1.12); R2 hosting (DD-1.13); difficulty ratings (DD-1.6); any user interface
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm test`
+    - `npm run content:validate`
+    - Demo: run the candidate command for one taxon and the pack build for the development pack, and show the report with sample attribution lines in the pull request
+  - **Done when:**
+    - Tests show that CC BY-SA, CC BY-NC, and "all rights reserved" candidates are rejected
+    - The development pack manifest validates, with at least 40 photos across at least 10 taxa
+    - Every photo in the pack has source URL, author, license, and attribution text
+    - `git ls-files` lists no image files
+  - **Notes:** The fetch command needs network access to `api.inaturalist.org`. iNaturalist's CC0 and CC BY images are also mirrored in its open-data bucket on AWS.
+
+- [ ] **DD-1.4** Play a basic round
+  - **Detail:** sketch
+  - **Goal:** A player can start a round of 10 cards from the development pack, answer multiple-choice questions, and see their score.
+  - **Depends on:** DD-1.3
+  - **Scope:** Level 1 rules (4 choices, wrong answers from other species groups); correct/incorrect feedback naming the right answer; end-of-round summary; every answer recorded on the device in the attempt-log format (`DESIGN.md` §5.1).
+  - **Out of scope:** filters, levels, adaptive selection, teaching comparisons
+  - **Decisions needed:** none yet
+  - **Done when:** a browser test plays a full round to the summary screen, and the attempt log holds 10 entries afterward.
+
+- [ ] **DD-1.5** Flyway and pack filters
+  - **Detail:** sketch
+  - **Goal:** Players choose which flyways and packs a round draws from.
+  - **Depends on:** DD-1.4
+  - **Scope:** Settings with a checkbox per flyway and per pack (at least one of each stays selected); card drawing honors the selection and weights taxa by abundance; selections persist on the device.
+  - **Out of scope:** home state and regulation data (Phase 2); offline downloads (DD-1.10)
+  - **Decisions needed:** Should taxa outside the selected flyways ever appear as wrong answer choices? (options: never; only at Level 3 and above)
+  - **Done when:** a test shows that with only the Pacific Flyway selected, no taxon absent from it appears in 200 drawn cards; selections survive a reload.
+
+- [ ] **DD-1.6** Photo tags and initial card ratings
+  - **Detail:** sketch
+  - **Goal:** Every card has a starting difficulty rating derived from its photo's tags.
+  - **Depends on:** DD-1.3
+  - **Scope:** Tag every development-pack photo (AI vision assistance with spot checks, D-006); per-taxon confusion baselines; a rating formula module with tests; crops that turn one photo into several cards of different difficulty.
+  - **Out of scope:** calibration by play (DD-1.7)
+  - **Decisions needed:** none yet
+  - **Done when:** every card in the development pack has a rating; tests confirm that a distant, backlit flight photo rates harder than a close, sharp, swimming drake of the same species.
+
+- [ ] **DD-1.7** Adaptive card selection and on-device calibration
+  - **Detail:** sketch
+  - **Goal:** Rounds adapt to the player, and card and player ratings improve with play.
+  - **Depends on:** DD-1.4, DD-1.6
+  - **Scope:** Elo-style updates (D-015); selection targeting a 75–85% predicted success rate; spaced review of missed cards; per-group player ratings.
+  - **Out of scope:** server-side calibration (Phase 3)
+  - **Decisions needed:** none yet
+  - **Done when:** a simulation test with synthetic players of known skill shows player ratings converging and selection landing mostly in the target band.
+
+- [ ] **DD-1.8** Levels, progression, and rewards
+  - **Detail:** sketch
+  - **Goal:** Players progress through the five levels in `DESIGN.md` §2.2 and earn XP, streaks, and field-journal badges.
+  - **Depends on:** DD-1.7
+  - **Scope:** Per-level answer formats (choice counts, look-alike wrong answers, type-in with suggestions, timer at Level 5); mastery-based unlocking; XP and streaks; field journal.
+  - **Out of scope:** daily challenge (Phase 3)
+  - **Decisions needed:** exact mastery threshold (default: 80% over the last 30 cards)
+  - **Done when:** browser tests cover unlocking Level 2 and answering a type-in card; the field journal shows mastered species.
+
+- [ ] **DD-1.9** Teaching feedback and look-alike challenges
+  - **Detail:** sketch
+  - **Goal:** Every miss teaches the difference, and players can drill one confusion group.
+  - **Depends on:** DD-1.8
+  - **Scope:** Side-by-side comparison of the chosen and correct taxa with field-mark notes; look-alike challenge rounds built from look-alike lists; miss logging in the "answered X when the answer was Y" format.
+  - **Out of scope:** confusion-data-driven answer choices (Phase 3)
+  - **Decisions needed:** none yet
+  - **Done when:** a browser test answers wrongly and sees both taxa compared; a Scaup challenge round draws only scaup and their look-alikes.
+
+- [ ] **DD-1.10** Install and offline play
+  - **Detail:** sketch
+  - **Goal:** DuckDeck installs to the home screen and plays fully offline with downloaded packs.
+  - **Depends on:** DD-1.5
+  - **Scope:** Web app manifest and icons; service worker caching the app; install prompt and guidance for iPhone; per-flyway pack downloads with sizes shown; a persistent-storage request.
+  - **Out of scope:** R2 hosting (DD-1.13)
+  - **Decisions needed:** none yet
+  - **Done when:** a browser test downloads a pack, switches the browser offline, reloads, and plays a full round.
+
+- [ ] **DD-1.11** Credits, about, and disclaimers
+  - **Detail:** sketch
+  - **Goal:** Every photo is credited and the app explains what it is and is not.
+  - **Depends on:** DD-1.4
+  - **Scope:** Credits screen generated from photo records; about screen; regulation disclaimer; privacy note (Phase 1 data never leaves the device).
+  - **Out of scope:** none
+  - **Decisions needed:** none yet
+  - **Done when:** a test confirms every photo in the installed packs appears on the credits screen with its license.
+
+- [ ] **DD-1.12** Full Ducks & Coots pack content
+  - **Detail:** sketch
+  - **Goal:** The core pack has enough verified, tagged photos to play all five levels.
+  - **Depends on:** DD-1.3, DD-1.6
+  - **Scope:** Candidates from Wikimedia Commons and the USFWS National Digital Library in addition to iNaturalist; a target of about 15 photos per game taxon across poses, sexes, and distances (fewer where photos are scarce); label verification; a coverage report showing gaps.
+  - **Out of scope:** other packs (Phase 2)
+  - **Decisions needed:** who reviews labels on the hardest cards (e.g. a biologist or experienced guide)?
+  - **Done when:** the coverage report shows every core game taxon with photos at Levels 1–3 and every protected look-alike with at least a few photos; all hard-card labels are `verified`.
+
+- [ ] **DD-1.13** Photo hosting and first public release
+  - **Detail:** sketch
+  - **Goal:** Release packs are served from Cloudflare R2, and DuckDeck 1.0 is announced publicly.
+  - **Depends on:** DD-1.10, DD-1.11, DD-1.12
+  - **Scope:** R2 bucket and upload pipeline for resized images; release manifests pointing at R2 (D-004, D-016); pack versioning; release notes and a `v1.0.0` tag.
+  - **Out of scope:** app store wrapping (D-003)
+  - **Decisions needed:**
+    - Create the Cloudflare account (free tier) — maintainer action
+    - Use a custom domain? If so, which one (`duckdeck.app` is likely taken)?
+    - License for DuckDeck's own content data (taxa, field-mark notes, difficulty data): keep GPL-3.0, or use a content license such as CC BY 4.0?
+  - **Done when:** the live site plays offline using only R2-hosted photos, and the release is tagged.
+
+Acceptance criteria for Phase 1:
+
+- The site installs to a phone home screen and plays full rounds offline after downloading packs
+- All five levels are playable with the Ducks & Coots pack
+- Every photo is credited, and all checks pass in CI
+
+---
+
+## Phase 2: Hunter Packs and Modes
+
+Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trains the decisions hunters make: hen or drake, and shoot or don't shoot.
+
+- [ ] **DD-2.1** Geese & Brant pack
+  - **Detail:** sketch
+  - **Goal:** Players can turn on a Geese & Brant pack that includes regulation-relevant subspecies.
+  - **Depends on:** DD-1.13
+  - **Scope:** Taxa (including Dusky Canada Goose and the Cackling and Brant forms), photos, and partial credit for a correct parent species.
+  - **Decisions needed:** which subspecies and populations to include
+  - **Done when:** the pack plays at Levels 1–3, and a subspecies card gives partial credit for the parent species.
+
+- [ ] **DD-2.2** Swans & Cranes and Marsh Birds packs
+  - **Detail:** sketch
+  - **Goal:** Players can turn on the two optional packs, each with its protected look-alikes.
+  - **Depends on:** DD-2.1
+  - **Decisions needed:** add a non-game waterbird pack (loons, grebes, cormorants) as look-alikes?
+  - **Done when:** both packs play at Levels 1–3 and include Trumpeter Swan, Whooping Crane, Black Rail, and Ridgway's Rail.
+
+- [ ] **DD-2.3** State regulation data and home state
+  - **Detail:** sketch
+  - **Goal:** Players can set a home state, and the app knows each taxon's broad status there this season.
+  - **Depends on:** DD-2.1
+  - **Scope:** Regulation status per taxon × state × season with official source links (D-009); a yearly update procedure; home-state setting.
+  - **Decisions needed:** which states to cover first
+  - **Done when:** validation rejects any status entry without a source link, and the app shows each covered state's statuses with the disclaimer.
+
+- [ ] **DD-2.4** Hen or Drake, Shoot / Don't Shoot, and Flush modes
+  - **Detail:** sketch
+  - **Goal:** Three hunter-focused modes are playable.
+  - **Depends on:** DD-2.3
+  - **Done when:** each mode plays a full round in browser tests; Shoot / Don't Shoot uses the home state's statuses and shows the disclaimer.
+
+Acceptance criteria for Phase 2:
+
+- All four packs are playable, and the hunter modes work with at least one state's regulation data
+
+---
+
+## Phase 3: Shared Results
+
+Goal: players can sync their results, and card difficulty is calibrated from everyone's play.
+
+- [ ] **DD-3.1** Results service and accounts
+  - **Detail:** sketch
+  - **Goal:** A hosted service accepts attempt logs from signed-in players.
+  - **Decisions needed:** hosting provider and cost limits; sign-in method; privacy policy
+  - **Done when:** a player can sign in and upload their existing on-device attempt log.
+
+- [ ] **DD-3.2** Shared calibration and confusion-driven answer choices
+  - **Detail:** sketch
+  - **Goal:** Card ratings and wrong answer choices come from all players' results.
+  - **Depends on:** DD-3.1
+  - **Done when:** a card most players miss rises in difficulty after recalculation, and suspected mislabels are flagged for review (`DESIGN.md` §4.4).
+
+- [ ] **DD-3.3** Daily challenge and leaderboards
+  - **Detail:** sketch
+  - **Goal:** Everyone can play the same daily round and compare scores.
+  - **Depends on:** DD-3.1
+  - **Done when:** two accounts receive the same daily round and appear on the leaderboard.
+
+---
+
+## Phase 4: Community Cards
+
+Goal: players can contribute new cards safely.
+
+- [ ] **DD-4.1** Card submissions with license grants
+  - **Detail:** sketch
+  - **Goal:** Signed-in players can upload photos under CC0 or CC BY.
+  - **Done when:** uploads without a license grant are rejected.
+
+- [ ] **DD-4.2** Identification review and provisional cards
+  - **Detail:** sketch
+  - **Goal:** Submitted cards are reviewed, then played as provisional until calibrated.
+  - **Depends on:** DD-4.1
+  - **Done when:** a submitted card passes review, appears as provisional, and loses that status after enough answers.
+
+---
+
+## Notes For Future Implementers
+
+- Photos are never committed to the repository; packs reference images by URL (D-016).
+- Regulation content is training material only and must always carry the disclaimer (D-009).
+- Never rate cards by hand to "fix" difficulty; fix tags, baselines, or the formula (D-006, D-015).
+- Taxon IDs never change once published (D-014).
+- The attempt-log format is the Phase 3 upload format; change it only with a migration.

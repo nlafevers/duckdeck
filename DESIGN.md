@@ -131,11 +131,11 @@ Ratings use an Elo-style update. The expected chance that a player answers corre
 
 `P(correct) = 1 / (1 + 10^((question difficulty − player rating) / 400))`
 
-After each answer, the player's rating and the card's rating both move toward the observed result, with a step size that shrinks as each accumulates answers. In Phase 1 this happens on each device; in Phase 3 card ratings are recalculated from all players' results.
+After each answer, the player's rating and the card's rating both move toward the observed result, with a step size that shrinks as each accumulates answers (D-031). In Phase 1 this happens on each device; in Phase 3 card ratings are recalculated from all players' results.
 
 ### 4.3 Card selection
 
-Each round mixes:
+Each round mixes (D-031):
 
 - Cards whose predicted chance of a correct answer is about 75–85% for this player
 - Spaced-repetition reviews of cards the player missed

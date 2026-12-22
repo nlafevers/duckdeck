@@ -245,3 +245,16 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** A close, sharp, side view of an unmistakable drake in breeding plumage rates 800. Points are added for a bird that is easily confused with others, female, or in dull plumage; for flight, distance, poor light, and unusual angles; and for few visible field marks. A crop removes up to half of the points for distance, because the bird gets larger but not sharper. Each taxon has two hand-set confusion baselines, one for drakes in breeding plumage and one for all other birds. Ratings are calculated whenever a pack is built, and are not stored in the content files.
 - **Alternatives considered:** Counting look-alikes as the baseline (a drake Mallard has five and is easy, while Barrow's Goldeneye has one and is hard); asking for a rating per photo during curation.
 - **Consequences:** Changing the points changes every card at the next build. The baselines and points are estimates that calibration by play corrects (DD-1.7). A knowledgeable person should review the baselines together with the field marks.
+
+## D-031: Work out ratings and reviews by replaying the answer log (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-015 chose Elo-style ratings, and `DESIGN.md` §4 describes adaptive rounds, but neither says how ratings are stored, how fast they move, or how a round is put together.
+- **Decision:**
+  - The app replays the answer log (D-026) before each round to get the player's ratings, card ratings, and reviews. Nothing else is stored.
+  - A new player starts at 1000, which gives about a 76% chance on the easiest cards (800). A player has an overall rating plus an adjustment per species group. Card ratings move slowly, because one player's answers say little about a card.
+  - A round of 10 has up to two missed cards that are due, one easier card, one harder card, and otherwise cards with a 75–85% expected chance of success. When too few cards fit, the closest ones fill in.
+  - A missed card is due in the next round. After a right answer it comes back a day later, and then a week later.
+  - Photos from the last 20 answers are avoided when enough others are left.
+- **Alternatives considered:** Storing ratings next to the log (they could disagree, and a change to the formula would not reach past answers); choosing each card after the previous answer (more responsive, but the next photo could not be loaded ahead).
+- **Consequences:** Changing the formula updates every player's ratings the next time they play. Answers to cards that are no longer in any pack stop counting, so published cards should keep their IDs. Players who miss many cards collect more reviews than two per round can clear.

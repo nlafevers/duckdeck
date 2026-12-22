@@ -247,14 +247,34 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - When a second pack is added, show the selected packs on the home screen next to the flyways.
     - When subspecies are added (Phase 2), make sure a parent species and its subspecies are never offered as choices for the same card.
 
-- [ ] **DD-1.6** Photo tags and initial card ratings
-  - **Detail:** sketch
+- [-] **DD-1.6** Photo tags and initial card ratings
+  - **Detail:** ready
   - **Goal:** Every card has a starting difficulty rating derived from its photo's tags.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.3
-  - **Scope:** Tag every development-pack photo (AI vision assistance with spot checks, D-006); per-taxon confusion baselines; a rating formula module with tests; crops that turn one photo into several cards of different difficulty.
-  - **Out of scope:** calibration by play (DD-1.7)
-  - **Decisions needed:** none yet
-  - **Done when:** every card in the development pack has a rating; tests confirm that a distant, backlit flight photo rates harder than a close, sharp, swimming drake of the same species.
+  - **Scope:**
+    - Confusion baselines for every core taxon: how easily it is mistaken for another species, separately for drakes in breeding plumage and for all other birds
+    - One module that turns a photo's tags, a card's crop, and the taxon's baseline into a rating on the Elo scale (`DESIGN.md` §4), with tests
+    - Ratings calculated whenever a pack is built, so a pack cannot contain an unrated card
+    - A cropped card of a distant bird rates easier than the whole photo, but harder than a bird that was close to begin with
+    - Ratings in the pack report: the spread, and the easiest and hardest cards
+    - A second look at every development-pack card in order of rating, correcting tags that are off
+  - **Constraints:** D-006, D-015. The maintainer does not rate cards.
+  - **Out of scope:** calibration by play and card selection by rating (DD-1.7); the effect of answer formats (DD-1.7, DD-1.8); limiting levels to certain cards (DD-1.8)
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: the pack report with ratings, and a sheet of the cards from easiest to hardest
+  - **Done when:**
+    - Every card in the development pack has a rating
+    - Tests confirm that a distant, backlit flight photo rates harder than a close, sharp, swimming drake of the same species
+    - Tests confirm that a tight crop of a distant bird rates easier than the whole photo
+    - Every core taxon has a confusion baseline
+  - **Plan:**
+    - [ ] **DD-1.6.1** Confusion baselines for the core taxa
+    - [ ] **DD-1.6.2** Rating module, with tests
+    - [ ] **DD-1.6.3** Ratings in built packs and in the pack report
+    - [ ] **DD-1.6.4** Tag review of every card in order of rating, and documentation
 
 - [ ] **DD-1.7** Adaptive card selection and on-device calibration
   - **Detail:** sketch

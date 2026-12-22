@@ -2,16 +2,13 @@ import { useEffect, useRef } from 'react';
 import type { Taxon } from '../content/schema';
 import { groupNames } from '../game/group-names';
 import type { Badge } from '../game/journal';
-import { isCorrect, type AnsweredQuestion } from '../game/question';
+import { isCorrect, isPartlyRight, sumPoints, type AnsweredQuestion } from '../game/question';
+import { describePoints } from './describe-points';
 
 /** What a round changed for the player. */
 export interface RoundRewards {
-  xp: number;
   /** Days of practice in a row. */
   streak: number;
-  /** The player's rating after the round, and how much the round changed it. */
-  rating: number;
-  ratingChange: number;
   /** Species that the round's answers mastered. */
   mastered: Taxon[];
   badges: Badge[];
@@ -22,6 +19,8 @@ export interface RoundRewards {
 interface SummaryScreenProps {
   answers: readonly AnsweredQuestion[];
   rewards: RoundRewards;
+  /** Whether learning mode has too little left to teach with these birds. */
+  outgrown: boolean;
   /** Whether some of this round's answers could not be saved on the device. */
   saveFailed: boolean;
   onPlayAgain: () => void;
@@ -31,14 +30,14 @@ interface SummaryScreenProps {
 export function SummaryScreen({
   answers,
   rewards,
+  outgrown,
   saveFailed,
   onPlayAgain,
   onHome,
 }: SummaryScreenProps) {
-  const { xp, streak, rating, ratingChange, mastered, badges, speciesStreaks } = rewards;
-  const averageDifficulty = Math.round(
-    answers.reduce((sum, { question }) => sum + question.difficulty, 0) / answers.length,
-  );
+  const { streak, mastered, badges, speciesStreaks } = rewards;
+  const points = sumPoints(answers.flatMap(({ parts }) => parts));
+  const partlyRight = answers.filter(isPartlyRight).length;
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
@@ -53,22 +52,17 @@ export function SummaryScreen({
         Round complete
       </h1>
       {answers.length > 0 ? (
-        <p className="summary__score">
-          {answers.length - missed.length} of {answers.length} correct
-        </p>
+        <>
+          <p className="summary__score">
+            {answers.length - missed.length} of {answers.length} correct
+          </p>
+          {partlyRight > 0 && <p>{partlyRight} partly right</p>}
+          <p>
+            <strong>+{describePoints(points)}</strong> · {streak}-day streak
+          </p>
+        </>
       ) : (
         <p>You skipped every photo this time.</p>
-      )}
-      {answers.length > 0 && (
-        <p>
-          Your rating: <strong>{rating}</strong> ({ratingChange < 0 ? '−' : '+'}
-          {Math.abs(ratingChange)}). These cards averaged {averageDifficulty}.
-        </p>
-      )}
-      {xp > 0 && (
-        <p>
-          +{xp} XP · {streak}-day streak
-        </p>
       )}
       {mastered.length > 0 && (
         <p className="summary__award">
@@ -103,6 +97,12 @@ export function SummaryScreen({
             ))}
           </ul>
         </section>
+      )}
+      {outgrown && (
+        <p className="summary__award">
+          You have outgrown learning mode with these birds. Add a flyway or a pack in the settings
+          for more to learn.
+        </p>
       )}
       {saveFailed && (
         <p className="notice" role="alert">

@@ -20,6 +20,16 @@ describe('findIntegrityProblems', () => {
     expect(findIntegrityProblems(makeLibrary())).toEqual([]);
   });
 
+  it('reports another name that is listed twice or belongs to another species', () => {
+    const problems = problemsAfter(({ taxa }) => {
+      at(taxa, 0).otherNames.push('Greenhead', 'Greenhead', 'mottled-duck');
+    });
+    expect(problems).toEqual([
+      'Taxon mallard: other name Greenhead is listed twice',
+      'Taxon mallard: other name mottled-duck is the common name of a species',
+    ]);
+  });
+
   it('reports a look-alike that does not exist', () => {
     const problems = problemsAfter((library) => {
       at(library.taxa, 0).lookAlikes.push('phantom-duck');

@@ -1,18 +1,20 @@
 import { describe, expect, it } from 'vitest';
-import { makeAttempt } from '../content/fixtures';
-import { practiceStreak, totalXp, xpFor } from './rewards';
+import { makeAttempt, makeAttemptV2 } from '../content/fixtures';
+import { practiceStreak, totalPoints } from './rewards';
 
 /** Answers at noon on these days of January 2026, in the device's time zone. */
 function practiceOn(...days: number[]) {
   return days.map((day) => makeAttempt({ answeredAt: new Date(2026, 0, day, 12).toISOString() }));
 }
 
-describe('XP', () => {
-  it('rewards right answers more when the question is harder, and misses a little', () => {
-    const rightAt = (difficulty: number) => xpFor(makeAttempt({ difficulty }));
-    expect([700, 800, 1150, 1500, 1900].map(rightAt)).toEqual([10, 10, 20, 30, 30]);
-    expect(xpFor(makeAttempt({ correct: false, difficulty: 1500 }))).toBe(2);
-    expect(totalXp([makeAttempt({ correct: true }), makeAttempt({ correct: false })])).toBe(12);
+describe('totalPoints', () => {
+  it('adds up the points that were saved with each answer', () => {
+    const attempts = [makeAttempt(), makeAttempt({ given: 'redhead' }), makeAttempt()];
+    expect(totalPoints(attempts)).toBe(2.6);
+  });
+
+  it('gives none for answers from before points were saved', () => {
+    expect(totalPoints([makeAttemptV2()])).toBe(0);
   });
 });
 

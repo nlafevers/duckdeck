@@ -1,6 +1,6 @@
 # DuckDeck Design
 
-DuckDeck is a game for practicing waterfowl identification, built mainly for waterfowl hunters. Players identify birds in real photographs, flash-card style, from close-up drakes in breeding plumage to distant, backlit birds in flight. It ships as an installable web app that works offline in the field.
+DuckDeck is a game for practicing waterfowl identification, built for hunters, birders, and surveyors. Players identify birds in real photographs, flash-card style, from close-up drakes in breeding plumage to distant, backlit birds in flight. It ships as an installable web app that works offline in the field.
 
 This document describes what DuckDeck is and why. Settled choices are recorded in [`DECISIONS.md`](DECISIONS.md) and cited here by ID; the build order is in [`ROADMAP.md`](ROADMAP.md).
 
@@ -50,9 +50,9 @@ There is one mode for learning and there are three challenges (D-041). All of th
 
 A question asks for one or more **subjects**: species, species group, sex, age, plumage, whether to harvest, and number. Not every mode asks for every subject, and number is only for the survey. A subject can also be given: "This is a Mallard. Drake or hen?"
 
-A species is answered by picking from three to six choices, by picking the right photo, or by typing the name. The choices can be unlike birds, birds of the same group, or look-alikes. "I don't know" is always possible.
+A species is answered by picking from three to six choices, by picking the right photo, or by typing the name. The choices can be unlike birds, birds of the same group, or look-alikes. "I don't know" is always possible, for every part of a question (D-052).
 
-**Typed names** are judged by the bird the player meant (D-044). Capitals and hyphens do not matter, hunters' names such as "greenhead" count, and common misspellings are right, with a note that shows the correct spelling. The app asks which bird was meant when a name fits several. Suggested names are an option: a name appears only once the letters fit a single bird in the whole collection.
+**Typed names** are judged by the bird the player meant (D-044). Capitals and hyphens do not matter, hunters' names such as "greenhead" count, and common misspellings are right, with a note that shows the correct spelling. The app asks which bird was meant when a name fits several (D-051). Suggested names are an option: a name appears only once the letters fit a single bird in the whole collection.
 
 ### 2.4 Hunting challenge
 
@@ -73,6 +73,7 @@ On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 
 ### 2.5 Motivation
 
 - **Points and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035). Points for learning mode are described in §4.7.
+- **Sharp and rusty birds**: the home screen shows which birds the player knows now, and which are due for review. There is no number for skill (D-048).
 - **Species streaks** for five or more right answers in a row for one species.
 - **Field journal**: a collection of species the player has mastered, by knowing drakes, hens, eclipse drakes, and young birds, on the water and in flight. Mastering a species group (dabblers, divers, sea ducks, and so on) in a flyway earns a badge. The player keeps what they earn (D-035).
 - **Teaching feedback** on every miss, so mistakes turn into learning.
@@ -86,7 +87,7 @@ On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 
 
 A **taxon** is anything a card can name as the answer: a species, a subspecies, or a population that matters for regulations (e.g. Dusky Canada Goose). Taxa form a tree, so answering with the parent species of a correct subspecies can earn partial credit.
 
-Fields: stable ID (D-014), common and scientific names, rank (`species`, `subspecies`, `population`), parent, species group (dabbler, diver, sea duck, merganser, stiff-tail, whistling-duck, goose, swan, crane, rail, and so on), 4-letter banding code where one exists, look-alike taxa, and field-mark notes used by teaching feedback.
+Fields: stable ID (D-014), common and scientific names, the names that hunters use, rank (`species`, `subspecies`, `population`), parent, species group (dabbler, diver, sea duck, merganser, stiff-tail, whistling-duck, goose, swan, crane, rail, and so on), 4-letter banding code where one exists, look-alike taxa, and field-mark notes used by teaching feedback.
 
 ### 3.2 Packs
 
@@ -208,7 +209,7 @@ The app aims for 80% right answers (D-039). It fills a round from three sources,
 
 - **Starting out:** the app asks once, "How well do you know ducks?", to set the first estimate. Answers soon outweigh it.
 - **"I don't know"** shows the bird and its name. It counts as a miss without a lucky guess.
-- **Outgrowing learning mode:** a bird needs no practice while even its hardest card is predicted above the target. When too few other birds are left to fill a round, learning mode only brings back birds due for review, and points the player to the challenges.
+- **Outgrowing learning mode:** a bird needs no practice while even its hardest card is predicted above the target. When too few other birds are left to fill a round, learning mode only brings back birds due for review, and points the player to the challenges. Players can also choose to practice anyway (D-049).
 
 Wrong choices come from hand-made look-alike lists at first. They stay within the player's flyways and packs, unless the player turns on look-alikes from other flyways (D-027). Every miss is logged as "answered X when the answer was Y"; later this confusion data drives the choices instead.
 

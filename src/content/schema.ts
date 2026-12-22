@@ -51,6 +51,8 @@ export type Confusion = z.infer<typeof confusionSchema>;
 export const taxonSchema = z.strictObject({
   id: idSchema,
   commonName: textSchema,
+  /** Names that hunters use, as typed answers. Several species can share one, such as "Bluebill". */
+  otherNames: z.array(textSchema),
   scientificName: z
     .string()
     .regex(/^[A-Z][a-z]+( [a-z]+){1,2}$/, 'must be a two- or three-part scientific name'),
@@ -214,24 +216,12 @@ export const cropSchema = z
   });
 export type Crop = z.infer<typeof cropSchema>;
 
-const ratingSchema = z.int().positive();
-
 /** A photo plus a crop (DESIGN.md §3.5). */
 export const cardSchema = z.strictObject({
   id: idSchema,
   photo: idSchema,
   /** Null shows the whole photo. */
   crop: cropSchema.nullable(),
-  /**
-   * Starting difficulty of telling each thing about the bird, on the Elo scale, calculated in
-   * rating.ts (D-006, D-015, D-034). Null where the photo's tags do not settle the answer.
-   */
-  ratings: z.strictObject({
-    species: ratingSchema,
-    sex: ratingSchema.nullable(),
-    age: ratingSchema.nullable(),
-    eclipse: ratingSchema.nullable(),
-  }),
 });
 export type Card = z.infer<typeof cardSchema>;
 
@@ -250,7 +240,7 @@ export type Curation = z.infer<typeof curationSchema>;
 
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({
-  schemaVersion: z.literal(2),
+  schemaVersion: z.literal(3),
   version: z.string().regex(/^\d+\.\d+\.\d+$/, 'must be a version, such as "1.0.0"'),
   pack: packSchema,
   sources: z.array(sourceSchema),

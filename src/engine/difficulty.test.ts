@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
 import { makeTaxon } from '../content/fixtures';
-import { rateCard } from '../content/rating';
 import {
   difficultyParts,
   firstGuess,
@@ -18,18 +17,11 @@ const hen = makeEngineCard('hen', { tags: { sex: 'female' } });
 const flying = makeEngineCard('flying', { tags: { pose: 'flying', distance: 'far' } });
 
 describe('rateDifficulty', () => {
-  it('starts one step apart where the ratings from tags are 120 points apart', () => {
-    const rating = ({ tags, crop, taxon }: typeof drake) => rateCard(tags, crop, taxon).species;
-    const steps = (card: typeof drake) => rateDifficulty(card, askSpecies()).value;
-    expect(steps(hen) - steps(drake)).toBeCloseTo((rating(hen) - rating(drake)) / 120);
-    expect(steps(flying) - steps(drake)).toBeCloseTo((rating(flying) - rating(drake)) / 120);
-  });
-
-  it('is zero for a card with average points and unlike choices', () => {
-    // 75 points for distance, 75 for a species confused with others, and 50 for one field mark.
+  it('is zero for the average card with unlike choices', () => {
+    // A medium distance, one field mark, and a species that is sometimes confused with others.
     const taxon = makeTaxon('gadwall', { confusion: { breedingMale: 'medium', other: 'high' } });
     const average = makeEngineCard('average', { taxon, tags: { distance: 'medium' } });
-    expect(rateDifficulty(average, askSpecies('unlike')).value).toBeCloseTo(0);
+    expect(Math.abs(rateDifficulty(average, askSpecies('unlike')).value)).toBeLessThan(0.15);
   });
 
   it('gets harder from unlike choices to typing, and with a time limit', () => {

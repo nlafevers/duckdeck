@@ -1,111 +1,157 @@
-import type { Card, Photo, Taxon } from '../content/schema';
+import type { Taxon } from '../content/schema';
 import { readTraits, traits, type Traits } from '../content/traits';
+import type { Asked, SpeciesWay } from '../engine/difficulty';
+import type { PlannedQuestion } from '../engine/learning-round';
+import { scoreAnswer, type Outcome } from '../engine/points';
 import type { Deck, DeckPhoto } from './deck';
-import { questionTypes, type AnswerRules, type QuestionType } from './difficulty';
 import { shuffle, type Random } from './random';
 
-export interface Question {
-  card: Card;
-  photo: Photo;
-  pack: string;
-  packVersion: string;
-  /** What the question asks. */
-  type: QuestionType;
-  /** The right species. */
-  taxon: Taxon;
-  /** The right answers about the traits that the question asks for. */
-  traits: Traits;
-  /** Whether the player picks one of the choices or types a name. */
-  format: 'choice' | 'typed';
-  /** The right species and the wrong ones, in the order shown. Empty when the player types. */
-  choices: Taxon[];
-  /** Every species that typing can suggest. */
-  names: readonly Taxon[];
-  timeLimitMs: number | null;
-  /** How hard the question is, on the scale of player ratings. */
-  difficulty: number;
+export interface QuestionPart {
+  asked: Asked;
+  /** The answers offered, in the order shown: taxon IDs for the species. Empty when typing. */
+  choices: readonly string[];
+  /** The right answer. */
+  expected: string;
 }
 
-/** Extra time against the clock when a question also asks about traits. */
-const extraTimeMs = 10_000;
+/** One card and everything that the player is asked about it. */
+export interface Question {
+  card: PlannedQuestion['card'];
+  source: DeckPhoto;
+  /** The right species. */
+  taxon: Taxon;
+  /** The species to choose from, in the order shown. Empty when the player types the name. */
+  choices: Taxon[];
+  /** The species first, then anything else that the question asks. */
+  parts: readonly QuestionPart[];
+}
+
+/** Help that the player took: a suggested name, or picking one of several birds that a name fits. */
+export type Hint = 'suggestion' | 'which-one';
+
+export type NamedTaxon = Pick<Taxon, 'id' | 'commonName'>;
+
+/** What the player answered. */
+export interface Response {
+  /** Null when the player did not know. */
+  species: NamedTaxon | null;
+  /** Without the ones that the player did not know. */
+  traits: Traits;
+  /** Exactly what the player typed, or null when they picked from choices. */
+  typed: string | null;
+  hints: readonly Hint[];
+}
+
+export interface GradedPart extends QuestionPart {
+  given: string | null;
+  outcome: Outcome;
+  /** In tenths. */
+  points: number;
+}
 
 export interface AnsweredQuestion {
   question: Question;
-  /** The species, or null when the player did not know, or ran out of time. */
-  answer: Taxon | null;
-  /** The player's answers about traits, as far as the question asked and they answered. */
-  traits: Traits;
+  response: Response;
+  parts: readonly GradedPart[];
 }
 
-export function knowsSpecies({ question, answer }: Omit<AnsweredQuestion, 'traits'>): boolean {
-  return answer?.id === question.taxon.id;
-}
-
-/** Whether every part of the answer is right. */
-export function isCorrect(answered: AnsweredQuestion): boolean {
-  const right = answered.question.traits;
-  return knowsSpecies(answered) && traits.every((trait) => right[trait] === answered.traits[trait]);
-}
-
-/** Asks about one card. */
+/** Turns a planned question into one that can be shown. */
 export function createQuestion(
-  card: Card,
+  { card, parts }: PlannedQuestion,
   { source, taxon }: { source: DeckPhoto; taxon: Taxon },
-  type: QuestionType,
-  rules: AnswerRules,
-  difficulty: number,
-  deck: Deck,
+  deck: Pick<Deck, 'taxa' | 'distantLookAlikes'>,
   random: Random,
 ): Question {
-  const known = readTraits(source.photo.tags, taxon);
-  const asked = questionTypes[type];
-  const right = traits.filter((trait) => asked.some((subject) => subject === trait));
-  return {
-    card,
-    photo: source.photo,
-    pack: source.pack,
-    packVersion: source.packVersion,
-    type,
-    taxon,
-    traits: Object.fromEntries(right.map((trait) => [trait, known[trait]])),
-    format: rules.format,
-    choices: drawChoices(taxon, rules, deck, random),
-    names: [...deck.taxa.map((entry) => entry.taxon), ...deck.distantLookAlikes],
-    timeLimitMs:
-      rules.timeLimitMs === null || right.length === 0
-        ? rules.timeLimitMs
-        : rules.timeLimitMs + extraTimeMs,
-    difficulty,
-  };
+  const known = readTraits(card.tags, taxon);
+  let choices: Taxon[] = [];
+  const shown = parts.map(({ asked, choiceCount }): QuestionPart => {
+    const { subject, way } = asked;
+    if (subject !== 'species') {
+      return { asked, choices: traitValues[subject], expected: known[subject] ?? '' };
+    }
+    if (choiceCount > 0 && way !== 'both') {
+      choices = drawChoices(taxon, way, choiceCount, deck, random);
+    }
+    return { asked, choices: choices.map(({ id }) => id), expected: taxon.id };
+  });
+  return { card, source, taxon, choices, parts: shown };
 }
 
+/** The possible answers about each trait, in the order shown. */
+const traitValues = {
+  sex: ['drake', 'hen'],
+  age: ['adult', 'young'],
+  eclipse: ['yes', 'no'],
+} as const satisfies Record<(typeof traits)[number], readonly string[]>;
+
 /**
- * Wrong answers come from where the answer type says, and then from the next best place when the
+ * Wrong answers come from where the way of asking says, and then from the next best place when the
  * player's filters leave too few. When the player asks for look-alikes from other flyways, one of
  * them takes the place of a wrong answer if the species has any (D-027).
  */
 export function drawChoices(
   taxon: Taxon,
-  { type, format, choiceCount }: AnswerRules,
-  deck: Deck,
+  way: SpeciesWay,
+  count: number,
+  { taxa, distantLookAlikes }: Pick<Deck, 'taxa' | 'distantLookAlikes'>,
   random: Random,
 ): Taxon[] {
-  if (format === 'typed') return [];
-  const distant = deck.distantLookAlikes.filter(({ id }) => taxon.lookAlikes.includes(id));
-  const others = deck.taxa.map((entry) => entry.taxon).filter(({ id }) => id !== taxon.id);
+  const distant = distantLookAlikes.filter(({ id }) => taxon.lookAlikes.includes(id));
+  const others = taxa.map((entry) => entry.taxon).filter(({ id }) => id !== taxon.id);
 
   /** Lower ranks are used first. */
   function rank(other: Taxon): number {
     const lookAlike = taxon.lookAlikes.includes(other.id);
     const sameGroup = other.group === taxon.group;
-    if (type === 'unlike') return sameGroup || lookAlike ? 1 : 0;
-    if (type === 'same-group') return sameGroup ? 0 : lookAlike ? 1 : 2;
+    if (way === 'unlike') return sameGroup || lookAlike ? 1 : 0;
+    if (way === 'same-group') return sameGroup ? 0 : lookAlike ? 1 : 2;
     return lookAlike ? 0 : sameGroup ? 1 : 2;
   }
 
   const wrong = [
     ...shuffle(distant, random).slice(0, 1),
     ...shuffle(others, random).sort((a, b) => rank(a) - rank(b)),
-  ].slice(0, choiceCount - 1);
+  ].slice(0, count - 1);
   return shuffle([taxon, ...wrong], random);
+}
+
+function toTenths(points: number): number {
+  return Math.round(points * 10) / 10;
+}
+
+/** Judges every part of an answer on its own, and gives points for it (D-040). */
+export function gradeResponse(question: Question, response: Response): AnsweredQuestion {
+  const parts = question.parts.map((part): GradedPart => {
+    const { asked, choices, expected } = part;
+    const { subject } = asked;
+    const given = (subject === 'species' ? response.species?.id : response.traits[subject]) ?? null;
+    const outcome = given === null ? 'unknown' : given === expected ? 'right' : 'wrong';
+    const scored = { asked, choiceCount: choices.length, outcome } as const;
+    return {
+      ...part,
+      given,
+      outcome,
+      points: toTenths(scoreAnswer(question.card, [scored])),
+    };
+  });
+  return { question, response, parts };
+}
+
+/** Adds up points without leaving traces of rounding, such as 0.30000000000000004. */
+export function sumPoints(parts: readonly { points: number }[]): number {
+  return toTenths(parts.reduce((sum, { points }) => sum + points, 0));
+}
+
+/** Whether every part of the answer is right. */
+export function isCorrect({ parts }: AnsweredQuestion): boolean {
+  return parts.every(({ outcome }) => outcome === 'right');
+}
+
+/** Whether some parts of the answer are right, but not all. */
+export function isPartlyRight(answered: AnsweredQuestion): boolean {
+  return !isCorrect(answered) && answered.parts.some(({ outcome }) => outcome === 'right');
+}
+
+export function knowsSpecies({ question, response }: AnsweredQuestion): boolean {
+  return response.species?.id === question.taxon.id;
 }

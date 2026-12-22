@@ -1,4 +1,5 @@
 import type { Abundance, Card, PackManifest, Photo, Taxon } from '../content/schema';
+import type { EngineCard } from '../engine/difficulty';
 import type { Filters } from './filters';
 
 /**
@@ -71,4 +72,23 @@ export function buildDeck(manifests: readonly PackManifest[], filters: Filters):
     photos: [...photos.values()],
     distantLookAlikes: [...distantLookAlikes.values()],
   };
+}
+
+export function toEngineCard({ id, crop }: Card, photo: Photo, taxon: Taxon): EngineCard {
+  return { id, photo: photo.id, taxon, tags: photo.tags, crop };
+}
+
+/** Every card of the packs, by ID, whatever the player's filters are. */
+export function listEngineCards(manifests: readonly PackManifest[]): Map<string, EngineCard> {
+  const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
+  const photos = new Map(manifests.flatMap((manifest) => manifest.photos).map((p) => [p.id, p]));
+  return new Map(
+    manifests
+      .flatMap(({ cards }) => cards)
+      .flatMap((card) => {
+        const photo = photos.get(card.photo);
+        const taxon = photo && taxa.get(photo.taxon);
+        return taxon ? [[card.id, toEngineCard(card, photo, taxon)] as const] : [];
+      }),
+  );
 }

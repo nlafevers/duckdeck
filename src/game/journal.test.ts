@@ -42,8 +42,7 @@ function makeFullManifest(): PackManifest {
       })),
     ),
   );
-  const ratings = { species: 1000, sex: null, age: null, eclipse: null };
-  const cards = photos.map(({ id }) => ({ id, photo: id, crop: null, ratings }));
+  const cards = photos.map(({ id }) => ({ id, photo: id, crop: null }));
   return { ...small, photos, cards };
 }
 
@@ -53,7 +52,7 @@ const manifest = makeFullManifest();
 function knowAll(...taxa: string[]): Attempt[] {
   return manifest.photos
     .filter(({ taxon }) => taxa.includes(taxon))
-    .map(({ id, taxon }) => makeAttempt({ card: id, taxon, answer: taxon }));
+    .map(({ id, taxon }) => makeAttempt({ card: id, taxon }));
 }
 
 function awardsFor(attempts: Attempt[], earlier = noAwards) {
@@ -87,7 +86,7 @@ describe('species streaks', () => {
   it('count right answers in a row, and end with a miss', () => {
     const streakAfter = (...results: boolean[]) =>
       recordSpecies(
-        results.map((right) => makeAttempt({ correct: right, answer: right ? 'mallard' : 'coot' })),
+        results.map((right) => makeAttempt({ given: right ? 'mallard' : 'american-coot' })),
         [manifest],
       ).get('mallard')?.streak;
     expect(streakAfter(true, true, true)).toBe(3);
@@ -96,7 +95,15 @@ describe('species streaks', () => {
   });
 
   it('go on when only another part of the answer was wrong', () => {
-    const partly = makeAttempt({ correct: false, answer: 'mallard' });
+    const partly = makeAttempt();
+    partly.parts.push({
+      subject: 'sex',
+      way: 'both',
+      choices: ['drake', 'hen'],
+      expected: 'hen',
+      given: 'drake',
+      points: 0,
+    });
     expect(recordSpecies([partly, partly], [manifest]).get('mallard')?.streak).toBe(2);
   });
 });
@@ -116,9 +123,8 @@ describe('mastering a species', () => {
     const [second] = others;
     if (!first || !second) throw new Error('The pack has too few photos');
     expect(awardsFor([second, ...others]).mastered).toEqual([]);
-    expect(awardsFor([{ ...first, answer: 'coot', correct: false }, ...others]).mastered).toEqual(
-      [],
-    );
+    const miss = makeAttempt({ card: first.card, given: 'american-coot' });
+    expect(awardsFor([miss, ...others]).mastered).toEqual([]);
   });
 
   it('lasts, even when the answers no longer show it', () => {

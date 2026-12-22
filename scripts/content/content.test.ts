@@ -5,11 +5,10 @@ import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
 import { makeCuratedPhoto } from '../../src/content/fixtures';
-import { easiestRating } from '../../src/content/rating';
+import { listDifficulties } from '../../src/content/manifest-report';
+import { createPlayer } from '../../src/engine/player';
 import { buildDeck } from '../../src/game/deck';
-import { newPlayer } from '../../src/game/elo';
 import { listFilterOptions, resolveFilters } from '../../src/game/filters';
-import { noProgress } from '../../src/game/progress';
 import { createRound } from '../../src/game/round';
 import { contentDir, loadContent } from './load';
 import { validateContent } from './validate';
@@ -111,28 +110,32 @@ describe('development pack', () => {
     expect(new Set(cards.map(({ photo }) => photo))).toEqual(new Set(photos.map(({ id }) => id)));
   });
 
+  const difficulties = listDifficulties(manifest);
+
   it('rates cropped cards of birds that are not close easier than the whole photo', () => {
-    const ratings = new Map(cards.map(({ id, ratings: { species } }) => [id, species]));
-    const cropped = cards.filter(
+    const whole = new Map(
+      difficulties
+        .filter(({ id, photo }) => id === `${photo}-full`)
+        .map(({ photo, difficulty }) => [photo, difficulty]),
+    );
+    const cropped = difficulties.filter(
       ({ crop, photo }) =>
         crop !== null &&
-        ratings.has(`${photo}-full`) &&
+        whole.has(photo) &&
         photos.find(({ id }) => id === photo)?.tags.distance !== 'close',
     );
     expect(cropped.length).toBeGreaterThan(10);
-    for (const {
-      id,
-      photo,
-      ratings: { species },
-    } of cropped) {
-      expect(species, id).toBeLessThan(ratings.get(`${photo}-full`) ?? 0);
+    for (const { id, photo, difficulty } of cropped) {
+      expect(difficulty, id).toBeLessThan(whole.get(photo) ?? 0);
     }
   });
 
-  it('has cards from easy to hard', () => {
-    const ratings = cards.map((card) => card.ratings.species);
-    expect(Math.min(...ratings)).toBe(easiestRating);
-    expect(Math.max(...ratings)).toBeGreaterThan(easiestRating + 400);
+  it('has cards from easy to hard, with the average near zero', () => {
+    const steps = difficulties.map(({ difficulty }) => difficulty);
+    expect(Math.min(...steps)).toBeLessThan(-1.5);
+    expect(Math.max(...steps)).toBeGreaterThan(1.5);
+    const average = steps.reduce((sum, value) => sum + value, 0) / steps.length;
+    expect(Math.abs(average)).toBeLessThan(0.5);
   });
 
   it('includes a look-alike pair', () => {
@@ -141,7 +144,7 @@ describe('development pack', () => {
 
   it.each(flywayIds)('has enough photos and species for a round in the %s', (flyway) => {
     const filters = { flyways: [flyway], packs: ['development'], distantLookAlikes: false };
-    expect(createRound(buildDeck([manifest], filters))).toHaveLength(10);
+    expect(createRound(buildDeck([manifest], filters)).questions).toHaveLength(10);
   });
 });
 
@@ -163,10 +166,8 @@ describe('the core pack with only the Pacific Flyway selected', () => {
     const everything = resolveFilters(listFilterOptions([manifest]), null);
     const filters = { ...everything, flyways: ['pacific-flyway'], distantLookAlikes };
     const deck = buildDeck([manifest], filters);
-    // Beginners mostly get species without look-alikes among the choices.
-    const player = { ...newPlayer, overall: { rating: 1200, answers: 50 } };
-    const progress = { ...noProgress, player };
-    return Array.from({ length: 50 }, () => createRound(deck, { progress })).flat();
+    const player = createPlayer('average');
+    return Array.from({ length: 50 }, () => createRound(deck, { player }).questions).flat();
   }
 
   it('never shows or offers a species that is absent there, in 500 cards', () => {

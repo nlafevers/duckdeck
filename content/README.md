@@ -49,6 +49,7 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 ## Names and Codes
 
 - **IDs** are kebab-case slugs of the common name and never change once published (D-014).
+- **Other names** are what hunters call a bird, such as "Greenhead". A player who types one has named the bird, and the app shows the standard name (D-044). Species can share one: "Bluebill" is both scaup, so the app asks which. Misspellings do not belong here, because the app finds the closest name by itself (`src/game/names.ts`).
 - **Banding codes** follow the [Institute for Bird Populations alpha code list](https://www.birdpop.org/pages/birdSpeciesCodes.php).
 - **iNaturalist taxon IDs** come from the active species in the [iNaturalist open data](https://github.com/inaturalist/inaturalist-open-data) taxa file.
 - **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.
@@ -106,13 +107,13 @@ Tags describe the bird the photo is about, as it appears in the full photo. When
 
 Each crop becomes one card, so one photo can give an easy card and a hard one. `"crop": null` uses the whole photo. Otherwise `x`, `y`, `width`, and `height` are fractions of the photo's size, measured from its top left corner. Crop out other species where possible.
 
-### Difficulty Ratings
+### Difficulty
 
-Nobody rates cards by hand (D-006). Building a pack calculates each card's starting ratings from the photo's tags, the crop, and the taxon's confusion baseline: one each for telling the species, sex, age, and eclipse plumage. The points are in `src/content/rating.ts` (D-030, D-034). The easiest cards get 800, and higher is harder.
+Nobody rates cards by hand (D-006). The app works out a first guess from the photo's tags, the crop, and the taxon's confusion baseline: one each for telling the species, sex, age, and eclipse plumage. It is measured in steps: one step harder halves the odds of knowing the answer, and the average card is zero. The guesses are in `src/engine/first-guesses.ts` (D-045, D-050).
 
 The tags for sex, age, and plumage are also the right answers when a question asks about them (`src/content/traits.ts`), so tag only what can be seen, and use `unknown` when in doubt. A photo gets no question about something that is unknown. The tags also decide which category it counts toward when a player masters the species (`src/game/journal.ts`, D-035).
 
-To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the points to fix a single card.
+To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the guesses to fix a single card.
 
 When the content of a pack on the site changes, raise `sitePackVersion` in `src/packs/site-packs.ts`.
 

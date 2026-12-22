@@ -1,9 +1,17 @@
 import { describe, expect, it } from 'vitest';
 import { makeDeck, makeTaxon } from '../content/fixtures';
 import type { PhotoTags, Taxon } from '../content/schema';
-import type { Deck } from './deck';
-import { answerRules, type AnswerType, type QuestionType } from './difficulty';
-import { createQuestion, isCorrect, knowsSpecies, type Question } from './question';
+import type { Asked, SpeciesWay } from '../engine/difficulty';
+import { toEngineCard, type Deck } from './deck';
+import {
+  createQuestion,
+  gradeResponse,
+  isCorrect,
+  isPartlyRight,
+  sumPoints,
+  type Question,
+  type Response,
+} from './question';
 import { seededRandom } from './random';
 
 /** Ten species: a Mallard, four other dabblers, two look-alike divers, and three sea ducks. */
@@ -14,27 +22,47 @@ const species = [
   ...[1, 2, 3].map((number) => makeTaxon(`sea-duck-${String(number)}`, { group: 'sea-duck' })),
 ];
 const [mallard] = species as [Taxon];
+const [, teal] = species as [Taxon, Taxon];
 const deck: Deck = { ...makeDeck(), taxa: species.map((taxon) => ({ taxon, weight: 1 })) };
 
-interface Asked {
-  type?: QuestionType;
+interface AskOptions {
+  way?: SpeciesWay;
+  choiceCount?: number;
+  others?: ('sex' | 'age' | 'eclipse')[];
   from?: Deck;
   taxon?: Taxon;
   tags?: Partial<PhotoTags>;
+  seed?: number;
 }
 
-function ask(
-  answerType: AnswerType,
-  seed: number,
-  { type = 'species', from = deck, taxon = mallard, tags = {} }: Asked = {},
-): Question {
+function ask({
+  way = 'unlike',
+  choiceCount = 4,
+  others = [],
+  from = deck,
+  taxon = mallard,
+  tags = {},
+  seed = 1,
+}: AskOptions = {}): Question {
   const [first] = from.photos;
   const card = first?.cards[0];
-  const rules = answerRules.find((entry) => entry.type === answerType);
-  if (!first || !card || !rules) throw new Error('The deck is empty');
+  if (!first || !card) throw new Error('The deck is empty');
   const photo = { ...first.photo, tags: { ...first.photo.tags, ...tags } };
-  const about = { source: { ...first, photo }, taxon };
-  return createQuestion(card, about, type, rules, 1000, from, seededRandom(seed));
+  const plan = (asked: Asked, count: number) => ({
+    asked,
+    choiceCount: count,
+    difficulty: 0,
+    chance: 0.8,
+  });
+  const planned = {
+    card: toEngineCard(card, photo, taxon),
+    parts: [
+      plan({ subject: 'species', way, timed: false }, choiceCount),
+      ...others.map((subject) => plan({ subject, way: 'both', timed: false }, 2)),
+    ],
+    reason: 'practice' as const,
+  };
+  return createQuestion(planned, { source: { ...first, photo }, taxon }, from, seededRandom(seed));
 }
 
 const seeds = Array.from({ length: 40 }, (_, seed) => seed);
@@ -44,77 +72,99 @@ function wrongIds({ choices, taxon }: Question): string[] {
 }
 
 describe('createQuestion', () => {
-  it('offers four unlike species, or four from the same group', () => {
+  it('offers three or four unlike species, or four from the same group', () => {
     for (const seed of seeds) {
-      const first = ask('unlike', seed);
-      expect(first.choices).toHaveLength(4);
-      for (const { group } of first.choices.filter((choice) => choice !== mallard)) {
+      const easiest = ask({ choiceCount: 3, seed });
+      expect(easiest.choices).toHaveLength(3);
+      expect(easiest.choices).toContain(mallard);
+      expect(easiest.parts[0]?.choices).toEqual(easiest.choices.map(({ id }) => id));
+      const unlike = ask({ seed });
+      expect(unlike.choices).toHaveLength(4);
+      for (const { group } of unlike.choices.filter((choice) => choice !== mallard)) {
         expect(group).toBe('sea-duck');
       }
-      const second = ask('same-group', seed);
-      expect(second.choices).toHaveLength(4);
-      for (const { group } of second.choices) expect(group).toBe('dabbler');
+      const alike = ask({ way: 'same-group', seed });
+      expect(alike.choices).toHaveLength(4);
+      for (const { group } of alike.choices) expect(group).toBe('dabbler');
     }
+  });
+
+  it('puts the right answer in every position', () => {
+    const positions = seeds.map((seed) => ask({ seed }).choices.indexOf(mallard));
+    expect(new Set(positions)).toEqual(new Set([0, 1, 2, 3]));
   });
 
   it('offers six choices with every look-alike', () => {
     for (const seed of seeds) {
-      const question = ask('look-alikes', seed);
+      const question = ask({ way: 'look-alikes', choiceCount: 6, seed });
       expect(question.choices).toHaveLength(6);
       expect(wrongIds(question)).toEqual(expect.arrayContaining(['diver-1', 'diver-2']));
     }
   });
 
-  it('asks for the name, with or without a clock', () => {
-    expect(ask('typed', 1)).toMatchObject({ format: 'typed', choices: [], timeLimitMs: null });
-    expect(ask('timed', 1)).toMatchObject({ format: 'typed', choices: [], timeLimitMs: 30_000 });
-    expect(ask('timed', 1).names).toEqual(species);
+  it('offers nothing to choose from when the player types', () => {
+    expect(ask({ way: 'typed', choiceCount: 0 })).toMatchObject({
+      choices: [],
+      parts: [{ choices: [], expected: 'mallard' }],
+    });
   });
 
-  it('adds one look-alike from another flyway to every kind of choices when the player wants them', () => {
+  it('adds one look-alike from another flyway to the choices when the player wants them', () => {
     const visitor = makeTaxon('visitor');
-    const taxa = deck.taxa.map((entry) =>
-      entry.taxon === mallard
-        ? { ...entry, taxon: { ...mallard, lookAlikes: ['visitor'] } }
-        : entry,
-    );
-    const wider = { ...deck, taxa, distantLookAlikes: [visitor] };
-    const [entry] = taxa;
-    for (const type of ['unlike', 'same-group', 'look-alikes'] as const) {
-      const question = ask(type, 1, { from: wider, taxon: entry?.taxon });
+    const lonely = { ...mallard, lookAlikes: ['visitor'] };
+    const wider = { ...deck, distantLookAlikes: [visitor] };
+    for (const choiceCount of [3, 4, 6]) {
+      const question = ask({ way: 'same-group', choiceCount, from: wider, taxon: lonely });
       expect(question.choices).toContain(visitor);
+      expect(question.choices).toHaveLength(choiceCount);
     }
   });
 
-  it('asks about the traits that go with the kind of question', () => {
-    expect(ask('typed', 1).traits).toEqual({});
-    expect(ask('typed', 1, { type: 'species-sex' }).traits).toEqual({ sex: 'drake' });
-    expect(ask('typed', 1, { type: 'species-age' }).traits).toEqual({ age: 'adult' });
-    const eclipse = ask('typed', 1, { type: 'full', tags: { plumage: 'eclipse' } });
-    expect(eclipse.traits).toEqual({ sex: 'drake', age: 'adult', eclipse: 'yes' });
-  });
-
-  it('gives more time when there is more to answer', () => {
-    expect(ask('timed', 1, { type: 'full' }).timeLimitMs).toBe(40_000);
+  it('knows the right answers about the sex, age, and plumage', () => {
+    const { parts } = ask({ others: ['sex', 'age', 'eclipse'], tags: { plumage: 'eclipse' } });
+    expect(parts.slice(1)).toMatchObject([
+      { expected: 'drake', choices: ['drake', 'hen'] },
+      { expected: 'adult', choices: ['adult', 'young'] },
+      { expected: 'yes', choices: ['yes', 'no'] },
+    ]);
   });
 });
 
-describe('isCorrect', () => {
-  it('compares the answer with the species on the card', () => {
-    const question = ask('unlike', 1);
-    for (const answer of question.choices) {
-      expect(isCorrect({ question, answer, traits: {} })).toBe(answer === mallard);
-    }
-    expect(isCorrect({ question, answer: null, traits: {} })).toBe(false);
+describe('gradeResponse', () => {
+  const respond = (question: Question, response: Partial<Response>) =>
+    gradeResponse(question, { species: null, traits: {}, typed: null, hints: [], ...response });
+  const question = ask({ others: ['sex'] });
+
+  it('gives points for each part that is right', () => {
+    const both = respond(question, { species: mallard, traits: { sex: 'drake' } });
+    expect(isCorrect(both)).toBe(true);
+    const [name, sex] = both.parts;
+    expect(name?.points).toBeGreaterThanOrEqual(1);
+    expect(sex?.points).toBeGreaterThanOrEqual(1);
+
+    const partly = respond(question, { species: teal, traits: { sex: 'drake' } });
+    expect(isCorrect(partly)).toBe(false);
+    expect(isPartlyRight(partly)).toBe(true);
+    expect(partly.parts.map(({ outcome, points }) => [outcome, points])).toEqual([
+      ['wrong', 0],
+      ['right', sex?.points],
+    ]);
   });
 
-  it('needs every part of the answer to be right', () => {
-    const question = ask('unlike', 1, { type: 'full' });
-    const right = { sex: 'drake', age: 'adult', eclipse: 'no' } as const;
-    expect(isCorrect({ question, answer: mallard, traits: right })).toBe(true);
-    for (const traits of [{ ...right, sex: 'hen' as const }, { sex: 'drake' as const }, {}]) {
-      expect(isCorrect({ question, answer: mallard, traits })).toBe(false);
-      expect(knowsSpecies({ question, answer: mallard })).toBe(true);
-    }
+  it('gives as much for "I don\'t know" as a blind guess earns on average', () => {
+    const [right] = respond(question, { species: mallard }).parts;
+    const [unknown, sex] = respond(question, {}).parts;
+    expect(unknown).toMatchObject({ outcome: 'unknown', given: null });
+    expect(unknown?.points).toBeCloseTo((right?.points ?? 0) / 4, 0);
+    expect(unknown?.points).toBeGreaterThan(0);
+    expect(sex?.outcome).toBe('unknown');
+    const typed = ask({ way: 'typed', choiceCount: 0 });
+    expect(respond(typed, {}).parts[0]?.points).toBe(0);
+  });
+
+  it('gives points in tenths, which add up without rounding errors', () => {
+    expect(sumPoints([{ points: 0.1 }, { points: 0.2 }])).toBe(0.3);
+    const { parts } = respond(question, { species: mallard, traits: { sex: 'drake' } });
+    for (const { points } of parts) expect(points).toBe(Number(points.toFixed(1)));
   });
 });

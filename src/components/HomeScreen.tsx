@@ -1,4 +1,5 @@
-import type { Stats } from '../game/stats';
+import type { KnownBird } from '../engine/learning-round';
+import { describePoints } from './describe-points';
 
 interface HomeScreenProps {
   status: 'loading' | 'ready' | 'failed';
@@ -7,7 +8,9 @@ interface HomeScreenProps {
   /** Whether the selection has enough birds for a round. */
   playable: boolean;
   hasUnverified: boolean;
-  stats: Stats;
+  /** Points earned in learning mode, in total. */
+  points: number;
+  knownBirds: readonly KnownBird[];
   /** Days of practice in a row. */
   streak: number;
   onStart: () => void;
@@ -16,30 +19,42 @@ interface HomeScreenProps {
   onRetry: () => void;
 }
 
+/** The field journal shows them all. */
+const mostNames = 8;
+
+function BirdList({ title, hint, names }: { title: string; hint: string; names: string[] }) {
+  if (names.length === 0) return null;
+  const shown = [...names].sort().slice(0, mostNames);
+  const others = names.length - shown.length;
+  return (
+    <p className="home__birds">
+      <strong>{title}</strong> ({hint}): {shown.join(', ')}
+      {others > 0 && `, and ${String(others)} more`}
+    </p>
+  );
+}
+
 export function HomeScreen({
   status,
   selection,
   playable,
   hasUnverified,
-  stats,
+  points,
+  knownBirds,
   streak,
   onStart,
   onJournal,
   onSettings,
   onRetry,
 }: HomeScreenProps) {
-  const { progress, xp } = stats;
+  const birdsThatAre = (state: KnownBird['state']) =>
+    knownBirds.filter((bird) => bird.state === state).map(({ taxon }) => taxon.commonName);
   return (
     <main className="screen home">
       <h1 className="home__title">DuckDeck</h1>
       <p className="home__tagline">
         Practice waterfowl identification with real photos, from close-up drakes to distant flocks.
       </p>
-      {status === 'ready' && (
-        <p className="home__rating">
-          Your rating <strong>{Math.round(progress.player.overall.rating)}</strong>
-        </p>
-      )}
       {status === 'failed' ? (
         <div role="alert">
           <p>The photo pack could not be loaded. Check your connection.</p>
@@ -64,12 +79,14 @@ export function HomeScreen({
               ? selection
               : 'Your settings leave too few birds for a round. Turn on another flyway or pack, or play shorter rounds.'}
           </p>
-          {xp > 0 && (
+          {(points > 0 || streak > 0) && (
             <p className="home__rewards">
-              {xp.toLocaleString('en-US')} XP
+              {describePoints(points)}
               {streak > 0 && ` · ${String(streak)}-day streak`}
             </p>
           )}
+          <BirdList title="Rusty" hint="due for review" names={birdsThatAre('rusty')} />
+          <BirdList title="Sharp" hint="you know them now" names={birdsThatAre('sharp')} />
           <div className="actions">
             <button type="button" className="button button--quiet" onClick={onJournal}>
               Field journal

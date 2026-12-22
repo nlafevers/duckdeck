@@ -40,33 +40,50 @@ export type LearningDeck = readonly LearningBird[];
 interface Source {
   taxa: readonly { taxon: Taxon; weight: number }[];
   cards: readonly EngineCard[];
+  /** Birds from other flyways that may be a wrong answer for the birds they resemble (D-027). */
+  distantLookAlikes?: readonly Taxon[];
 }
 
-/** Ways to name a species in learning mode, with their number of choices. */
-const ways: readonly { way: SpeciesWay; choiceCount: number }[] = [
-  { way: 'unlike', choiceCount: 3 },
-  { way: 'unlike', choiceCount: 4 },
-  { way: 'same-group', choiceCount: 4 },
-  { way: 'look-alikes', choiceCount: 6 },
-  { way: 'typed', choiceCount: 0 },
-];
+interface DeckOptions {
+  corrections?: Corrections | undefined;
+  /** Whether typing suggests a name once the letters fit a single bird. */
+  suggestNames?: boolean;
+}
 
-/** Whether the deck has the wrong answers that a way of asking needs. */
-function hasChoices(
-  taxon: Taxon,
-  { way, choiceCount }: (typeof ways)[number],
-  taxa: readonly Taxon[],
-): boolean {
-  if (choiceCount === 0) return true;
-  const others = taxa.filter(({ id }) => id !== taxon.id);
-  const lookAlikes = others.filter(({ id }) => taxon.lookAlikes.includes(id));
-  const sameGroup = others.filter(({ group }) => group === taxon.group);
-  const alike = new Set([...lookAlikes, ...sameGroup]);
-  const wrong = choiceCount - 1;
-  if (way === 'unlike') return others.length - alike.size >= wrong;
-  if (way === 'same-group') return sameGroup.length >= wrong;
-  // Birds of the same group join in when there are few look-alikes.
-  return lookAlikes.length > 0 && alike.size >= wrong;
+interface Way {
+  way: SpeciesWay;
+  choiceCount: number;
+}
+
+/**
+ * The ways to name a species that the deck has wrong answers for, with their number of choices.
+ * Without enough unlike birds, or when a look-alike from another flyway always joins in, the easiest
+ * choices are whatever birds there are, and count as birds of the same group.
+ */
+function listWays(taxon: Taxon, { taxa, distantLookAlikes = [] }: Source): Way[] {
+  const others = taxa.map((entry) => entry.taxon).filter(({ id }) => id !== taxon.id);
+  const isLookAlike = ({ id }: Taxon) => taxon.lookAlikes.includes(id);
+  const sameGroup = others.filter(({ group }) => group === taxon.group).length;
+  const alike = others.filter((bird) => isLookAlike(bird) || bird.group === taxon.group).length;
+  /** At most one look-alike from another flyway takes the place of a wrong answer. */
+  const distant = distantLookAlikes.some(isLookAlike) ? 1 : 0;
+  const unlike = distant ? 0 : others.length - alike;
+  const hasUnlike = unlike >= 2;
+  const mixed = hasUnlike ? 0 : others.length + distant;
+
+  const ways: (Way & { possible: boolean })[] = [
+    { way: 'unlike', choiceCount: 3, possible: hasUnlike },
+    { way: 'unlike', choiceCount: 4, possible: unlike >= 3 },
+    { way: 'same-group', choiceCount: 3, possible: mixed >= 2 },
+    { way: 'same-group', choiceCount: 4, possible: Math.max(sameGroup, mixed) >= 3 },
+    {
+      way: 'look-alikes',
+      choiceCount: 6,
+      // Birds of the same group join in when there are few look-alikes.
+      possible: (distant > 0 || others.some(isLookAlike)) && alike + distant >= 5,
+    },
+  ];
+  return ways.filter(({ possible }) => possible);
 }
 
 function mean(values: readonly number[]): number {
@@ -77,14 +94,15 @@ const averageQuestion: Asked = { subject: 'species', way: 'same-group', timed: f
 
 /** Works out the difficulty of everything once, because it does not change while playing. */
 export function buildLearningDeck(
-  { taxa, cards }: Source,
-  corrections?: Corrections,
+  source: Source,
+  { corrections, suggestNames = false }: DeckOptions = {},
 ): LearningDeck {
-  const all = taxa.map(({ taxon }) => taxon);
+  const { taxa, cards } = source;
+  const typed: Way = { way: suggestNames ? 'typed-with-suggestions' : 'typed', choiceCount: 0 };
   return taxa.flatMap(({ taxon, weight }) => {
     const own = cards.filter((card) => card.taxon.id === taxon.id);
     if (own.length === 0) return [];
-    const possible = ways.filter((way) => hasChoices(taxon, way, all));
+    const possible = [...listWays(taxon, source), typed];
     const rate = (card: EngineCard, asked: Asked, choiceCount: number): PossiblePart => ({
       asked,
       choiceCount,

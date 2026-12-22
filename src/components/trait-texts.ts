@@ -33,10 +33,14 @@ export const traitTexts: Record<Trait, TraitText> = {
   },
 };
 
-/** Names a bird with its traits, such as "Mallard (hen, adult)". */
-export function describeBird(name: string, known: Traits): string {
+/**
+ * Names a bird with its traits, such as "Mallard (hen, adult)". Without a name, only the traits are
+ * left, and without those too, the result is empty.
+ */
+export function describeBird(name: string | null, known: Traits): string {
   const phrases = traits.flatMap(
     (trait) => traitTexts[trait].options.find(({ value }) => value === known[trait])?.phrase ?? [],
   );
+  if (name === null) return phrases.join(', ');
   return phrases.length > 0 ? `${name} (${phrases.join(', ')})` : name;
 }

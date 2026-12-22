@@ -19,6 +19,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Status:** accepted
 - **Context:** Hunters and birders need different emphasis: hunters need flight and distance identification, hen-versus-drake, and legal-versus-protected look-alikes, organized by flyway.
 - **Decision:** Design for waterfowl hunters. A birding-oriented version would be a separate fork.
+- **Changed on 2026-12-22:** DuckDeck is built for hunters, birders, and surveyors, not for hunters alone.
 - **Alternatives considered:** A general birding audience.
 - **Consequences:** Content is organized by flyway and state; regulation-related modes are first-class features.
 
@@ -213,6 +214,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Context:** `DESIGN.md` §5.1 records every answer on the device in the format that the Phase 3 server will accept, but does not define that format.
 - **Decision:** Each record has a format version, a random ID, a random round ID, the mode and level, the pack and its version, the card, the right answer, the choices in the order shown, the player's answer, whether it was correct, the time, and the response time measured from when the photo appears. The schema is in `src/game/attempt.ts`. It holds nothing that identifies the player. Records are stored in IndexedDB through the `idb` library (ISC license). Skipped photos are not logged.
 - **Alternatives considered:** `localStorage` (small and slow for a growing log); IndexedDB without a library (more code, and easy to get wrong).
+- **Changed by D-037:** format version 3 (DD-1.15) saves more about each answer, in `src/game/attempt.ts`.
 - **Consequences:** Ratings and reviews (DD-1.7) can be worked out from the log. Changing the fields needs a new format version.
 
 ## D-027: Make look-alikes from other flyways a player option (2026-12-22)
@@ -306,7 +308,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - **Mastery** needs the right species on 3 different photos in each of six categories: drakes on the water, drakes in flight, hens on the water, hens in flight, drakes in eclipse plumage, and young birds. Whistling-ducks, geese, swans, cranes, rails, coots, and shorebirds have three: adults on the water, adults in flight, and young birds, because their sexes look alike. Birds on land, mixed pairs, and birds of unknown age or sex count toward none.
   - **Badges** are given per species group and flyway, for mastering every species of the group that regularly occurs there.
   - Mastered species and badges are saved on the device once earned, so that new content or rules never take them away. Everything else is worked out from the answer log, like ratings (D-031).
-- **Changed by D-040:** points for learning mode replace the XP rule. Streaks, mastery, and badges stay the same.
+- **Changed by D-040:** points for learning mode replace the XP rule, and start again at zero (D-048). Streaks, mastery, and badges stay the same.
 - **Alternatives considered:** Mastery from the last few answers (too easy, and possible from easy photos alone); badges that follow the player's flyway settings (they could be lost by adding a flyway); ranks earned with XP.
 - **Consequences:** Mastering a duck takes at least 18 suitable photos, so no species can be mastered until packs have them. Rare species may never have enough openly licensed photos of eclipse drakes or young birds. XP may later help weight players' contributions (DD-4.2).
 
@@ -354,6 +356,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - The app asks new players once, "How well do you know ducks?", to set the first estimate.
   - "I don't know" is always possible. It shows the bird and its name, and counts as a miss without a lucky guess. There are no separate cards that introduce new birds.
   - Beginners get unlike choices. A player whose hardest cards are all predicted above 80% is pointed to the challenges, and learning mode only brings back birds due for review.
+- **Changed by D-049:** players can practice birds that they have outgrown.
 - **Alternatives considered:** Skewing by the last 30 answers, as in D-034 (within a point or two of the same result in simulation); showing each new bird with its name first (added a point or two for beginners, and work for everyone).
 - **Consequences:** The target is a choice between two findings: a similar learning system aimed for 75%, and a theoretical study found about 85%. Being off target does not bias the photos, because each answer is compared with the chance predicted for that player.
 
@@ -436,3 +439,52 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** After each fit, the average photo and the easiest way of asking keep their first guesses, separately for each subject. What the player remembers of the bird is taken into account. A photo is flagged for label review when more than half of the stronger half of its players pick the same other bird, out of at least five who could.
 - **Alternatives considered:** Keeping the average player fixed (players come and go, photos stay).
 - **Consequences:** In simulation, five years of yearly reviews moved the average photo by 0.00 steps. Before this rule, and the uncertain memory of D-046, it moved by 1.2 steps.
+
+## D-048: Show total points and known birds instead of a skill number (2026-12-22)
+
+- **Status:** accepted
+- **Context:** The home screen showed the rating, which D-036 to D-038 replaced. The XP earned so far followed the rules of D-035.
+- **Decision:** The home screen shows the total points from learning mode, the streak, and which birds are sharp or rusty. There is no number for skill. **Rusty** birds are due for review (D-046). **Sharp** birds were named right the last time, and the player would most likely name them right again (at least 85%, from four choices of the same group). The field journal shows the same for each species. Points start at zero: answers from before DD-1.15 have none, but still count toward skill, memory, streaks, and mastery.
+- **Alternatives considered:** Showing skill as a number (in steps it means little, and it falls after a bad day); turning earlier XP into points (nothing has been released, and XP followed other rules).
+- **Consequences:** Points only grow. Whether a bird is sharp or rusty follows from the engine, so it can change with a new version of it.
+
+## D-049: Let players practice birds that they have outgrown (2026-12-22)
+
+- **Status:** accepted
+- **Context:** D-039 limits players who have outgrown learning mode to birds due for review, and points them to the challenges. There is no challenge before DD-1.9. In simulation with the ten species of the development pack, experts ran out of questions after one round, and average players after two.
+- **Decision:** When nothing is due for review, the app says that the player has outgrown these birds, and offers more flyways or packs, or to **practice anyway**. That makes a full round from the hardest questions there are.
+- **Alternatives considered:** Only birds due for review (nothing to play for days or weeks).
+- **Consequences:** These answers count like any others. They earn points, but change the estimate of skill little, because the engine expects them to be right. DD-1.9 adds the challenges to the same screen.
+
+## D-050: Round the first guesses about difficulty to a tenth of a step (2026-12-22)
+
+- **Status:** accepted
+- **Context:** D-045 asks for first guesses written in steps instead of points.
+- **Decision:** The tables in `src/engine/first-guesses.ts` hold the earlier points divided by 120, rounded to a tenth. For example, a bird in flight is 1 step harder, a far one 1.9, and typing the name 1.7 instead of picking from unlike choices.
+- **Alternatives considered:** Exact values such as 1.04 (they suggest a precision that rough guesses do not have).
+- **Consequences:** Rounding moves a card by a third of a step at most. The average card of the development pack is within half a step of zero. The core pack needs the check again (D-045).
+
+## D-051: Find the bird that a typed name means (2026-12-22)
+
+- **Status:** accepted
+- **Context:** D-044 says what to accept, but not how close a misspelling has to be, or which name wins when several fit.
+- **Decision:**
+  - **Order:** a whole name first, then whole words of a name, such as "pintail", and then the closest misspelling. At each point, the standard name wins over hunters' names, so "mallard" is never the "black mallard".
+  - **Misspellings:** one wrong, missing, extra, or swapped letter in names of 4 to 7 letters, and two in longer ones. When two birds are equally close, the app asks which one.
+  - **Too vague:** when a name fits more than six birds, such as "duck", the app asks for more of it.
+  - **All birds count**, also those that no installed pack has photos of. Otherwise the answer to "teal" would give away which teal a round can show.
+  - **Hunters' names** are in the taxon files. Two species can share one: "bluebill" is both scaup.
+- **Alternatives considered:** A list of expected misspellings for each species, as D-044 expected (the closest name already covers the ones we tried, and a list would never be complete).
+- **Consequences:** A test checks that no standard name with one wrong or missing letter is taken for another bird. A knowledgeable person has to review the hunters' names (DD-1.12).
+
+## D-052: Judge every part of a question separately (2026-12-22)
+
+- **Status:** accepted
+- **Context:** D-039 and D-040 give partly right answers points and allow "I don't know", but do not say how the two meet in a question with several parts.
+- **Decision:**
+  - A player who does not know the species is still asked about the sex, age, or plumage, and can answer some of them and leave the rest.
+  - Points are rounded to a tenth for each part, saved with the answer, and shown that way.
+  - A look-alike from another flyway (D-027) makes any set of choices count as birds of the same group, because the choices are no longer unlike.
+  - The time limit of DD-1.8 is gone from learning mode. The answer format has room for one, because any mode can be timed later (D-041).
+- **Alternatives considered:** Ending the question at "I don't know" (the player may well see that it is a hen); whole points (an easy card is worth 1.1, and "I don't know" 0.3).
+- **Consequences:** Earlier formats did not save how choices were drawn, so the app works it out from the choices themselves.

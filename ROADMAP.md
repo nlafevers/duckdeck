@@ -396,7 +396,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Tests show that repeat answers, answers from challenges, and answers from players whose skill is unknown do not move a photo's difficulty
     - The app plays as before, because it does not use the engine yet
   - **Plan:**
-    - [ ] **DD-1.14.1** The rule, card difficulty with first guesses from tags, and points
+    - [x] **DD-1.14.1** The rule, card difficulty with first guesses from tags, and points (Commit: 0160a73)
     - [ ] **DD-1.14.2** Skill and memory, worked out by replaying answers
     - [ ] **DD-1.14.3** Learning rounds: reviews, new birds, practice, and outgrowing the mode
     - [ ] **DD-1.14.4** Difficulty fitted from many players' answers, and the check for wrong labels

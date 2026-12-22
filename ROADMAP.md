@@ -370,7 +370,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Suggest species by hunters' nicknames too, such as "bluebill" for scaup.
     - Consider a longer or optional timer for players who type slowly or use assistive technology.
 
-- [-] **DD-1.14** Game engine
+- [x] **DD-1.14** Game engine (Branch: milestone/dd-1.14-game-engine, PR: #12)
   - **Detail:** ready
   - **Goal:** One tested engine predicts the chance of a right answer, and learns from the answers it sees.
   - **Repos:** duckdeck
@@ -400,7 +400,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.14.3** Learning rounds: reviews, new birds, practice, and outgrowing the mode (Commit: 49abb64)
     - [x] **DD-1.14.4** Difficulty fitted from many players' answers, and the check for wrong labels (Commit: c3599b4)
     - [x] **DD-1.14.5** Simulated players for every situation, and a report of their results (Commit: ce1ae79)
-    - [ ] **DD-1.14.6** Decisions and documentation
+    - [x] **DD-1.14.6** Decisions and documentation (Commit: 55e357f)
   - **Notes:**
     - Beginners and experts fall outside the target with too few easy or hard cards. In simulation, beginners reached about 77% and experts stayed above 90%.
     - Random simulations need fixed seeds, so that the tests do not fail by chance.

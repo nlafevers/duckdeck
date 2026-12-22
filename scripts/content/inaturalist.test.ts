@@ -1,0 +1,118 @@
+// @vitest-environment node
+import { describe, expect, it } from 'vitest';
+import { buildObservationsUrl, selectCandidates } from './inaturalist';
+
+const query = { taxon: 'mallard', inaturalistTaxonId: 6930 };
+
+function photo(id: number, license_code: string | null) {
+  return {
+    id,
+    license_code,
+    attribution: '(c) Pat Smith, some rights reserved (CC BY)',
+    url: `https://inaturalist-open-data.s3.amazonaws.com/photos/${String(id)}/square.jpg`,
+  };
+}
+
+function observation(photos: object[], overrides: object = {}) {
+  return {
+    id: 100,
+    quality_grade: 'research',
+    observed_on: '2025-01-15',
+    taxon: { id: 6930, ancestor_ids: [1, 3, 6930] },
+    user: { login: 'pats', name: 'Pat Smith' },
+    annotations: [{ controlled_attribute_id: 9, controlled_value_id: 10 }],
+    photos,
+    ...overrides,
+  };
+}
+
+const select = (...results: object[]) => selectCandidates({ total_results: 1, results }, query);
+
+describe('buildObservationsUrl', () => {
+  it('asks only for research-grade observations with CC0 or CC BY photos', () => {
+    const url = new URL(buildObservationsUrl({ ...query, limit: 30, order: 'votes' }));
+    expect(url.origin).toBe('https://api.inaturalist.org');
+    expect(Object.fromEntries(url.searchParams)).toEqual({
+      taxon_id: '6930',
+      quality_grade: 'research',
+      photo_license: 'cc0,cc-by',
+      per_page: '30',
+      order_by: 'votes',
+    });
+  });
+
+  it('can narrow the search by sex and place', () => {
+    const url = new URL(
+      buildObservationsUrl({ ...query, limit: 30, order: 'votes', sex: 'female', place: 97394 }),
+    );
+    expect(url.searchParams.get('term_id')).toBe('9');
+    expect(url.searchParams.get('term_value_id')).toBe('10');
+    expect(url.searchParams.get('place_id')).toBe('97394');
+  });
+});
+
+describe('selectCandidates', () => {
+  it('records the source, image, author, license, and attribution', () => {
+    expect(select(observation([photo(7, 'cc-by')])).candidates).toEqual([
+      {
+        taxon: 'mallard',
+        photoId: 7,
+        sourceUrl: 'https://www.inaturalist.org/observations/100',
+        imageUrl: 'https://inaturalist-open-data.s3.amazonaws.com/photos/7/large.jpg',
+        author: 'Pat Smith',
+        license: 'CC-BY-4.0',
+        attribution: '(c) Pat Smith, some rights reserved (CC BY)',
+        observedOn: '2025-01-15',
+        sex: 'female',
+        lifeStage: null,
+      },
+    ]);
+  });
+
+  it('credits the author of a CC0 photo, by login when there is no name', () => {
+    const [candidate] = select(
+      observation([photo(7, 'cc0')], { user: { login: 'pats', name: null } }),
+    ).candidates;
+    expect(candidate).toMatchObject({
+      license: 'CC0-1.0',
+      author: 'pats',
+      attribution: 'pats, no rights reserved (CC0)',
+    });
+  });
+
+  it.each([
+    ['cc-by-sa', 'license: cc-by-sa'],
+    ['cc-by-nc', 'license: cc-by-nc'],
+    ['cc-by-nd', 'license: cc-by-nd'],
+    ['cc-by-nc-sa', 'license: cc-by-nc-sa'],
+    ['cc-by-nc-nd', 'license: cc-by-nc-nd'],
+    [null, 'license: all rights reserved'],
+  ])('rejects the license %s', (license, reason) => {
+    expect(select(observation([photo(7, license)]))).toMatchObject({
+      candidates: [],
+      rejected: { [reason]: 1 },
+    });
+  });
+
+  it('checks each photo of an observation separately', () => {
+    const result = select(observation([photo(7, 'cc-by'), photo(8, 'cc-by-nc')]));
+    expect(result.candidates.map(({ photoId }) => photoId)).toEqual([7]);
+    expect(result.rejected).toEqual({ 'license: cc-by-nc': 1 });
+  });
+
+  it('rejects observations that are not research grade or show another taxon', () => {
+    const result = select(
+      observation([photo(7, 'cc-by')], { quality_grade: 'needs_id' }),
+      observation([photo(8, 'cc-by')], { taxon: { id: 6924, ancestor_ids: [1, 3, 6924] } }),
+    );
+    expect(result.candidates).toEqual([]);
+    expect(result.rejected).toEqual({ 'not research grade': 1, 'different taxon': 1 });
+  });
+
+  it('rejects images outside the open data bucket', () => {
+    const url = 'https://static.inaturalist.org/photos/7/square.jpg';
+    expect(select(observation([{ ...photo(7, 'cc-by'), url }])).rejected).toEqual({
+      'not in the open data images': 1,
+    });
+  });
+});

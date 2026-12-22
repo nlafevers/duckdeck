@@ -130,7 +130,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Refine abundance values that rest on a single state's records, and add Canadian harvest data.
     - Packs do not yet mark which taxa are game and which are protected look-alikes. DD-1.12 relies on that split, and it needs official sources.
 
-- [ ] **DD-1.3** Photo candidate pipeline and development pack
+- [x] **DD-1.3** Photo candidate pipeline and development pack (Branch: milestone/dd-1.3-photo-pipeline, PR: #5)
   - **Detail:** ready
   - **Goal:** A script gathers license-checked photo candidates, and a small development pack of real photos is built from them.
   - **Repos:** duckdeck
@@ -153,7 +153,23 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The development pack manifest validates, with at least 40 photos across at least 10 taxa
     - Every photo in the pack has source URL, author, license, and attribution text
     - `git ls-files` lists no image files
-  - **Notes:** The fetch command needs network access to `api.inaturalist.org`. iNaturalist's CC0 and CC BY images are also mirrored in its open-data bucket on AWS.
+  - **Plan:**
+    - [x] **DD-1.3.1** Candidate command: fetch, license filter, and tests against sample API responses (Commit: dd8ba95, b9377e2)
+    - [x] **DD-1.3.2** Curation file format, with validation of licenses, sources, and references (Commit: 6c42896)
+    - [x] **DD-1.3.3** Pack build command that produces a validated manifest and a photo report (Commit: 96c2b56)
+    - [x] **DD-1.3.4** Development pack: photos chosen, viewed, tagged, and cropped for about 10 taxa (Commit: 6c42896)
+    - [x] **DD-1.3.5** Documentation of the pipeline and tag meanings (Commit: f697c37)
+  - **Notes:**
+    - The development pack has 54 photos and 78 cards for ten taxa. Every photo was viewed before it was accepted, and every label is `unverified`.
+    - The fetch command needs network access to `api.inaturalist.org`. Behind an HTTP proxy, set `NODE_USE_ENV_PROXY=1`.
+    - iNaturalist's CC0 and CC BY images are also mirrored in its open-data bucket on AWS, and the pack's image URLs point there.
+    - Tasks 2 and 4 share a commit because validation expects curation files to exist.
+    - The curation file format is recorded in D-023 (proposed).
+  - **Follow-ups:**
+    - Have a knowledgeable person review the species, sex, age, and plumage labels, starting with the scaup and the distant flocks (could join the label review in DD-1.12).
+    - Built manifests are not committed or published, so DD-1.4 needs to decide how the app loads the development pack. Merging to `main` deploys the site, so shipping the pack in the app makes it public.
+    - DD-1.12 adds source rules for Wikimedia Commons and the U.S. Fish and Wildlife Service. Until then, validation refuses photos from them.
+    - The Black-bellied Whistling-Duck and American Coot photos have no sex tag because the sexes look alike; DD-1.6 ratings should not treat `unknown` as harder for them.
 
 - [ ] **DD-1.4** Play a basic round
   - **Detail:** sketch

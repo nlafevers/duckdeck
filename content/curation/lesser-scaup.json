@@ -1,0 +1,148 @@
+{
+  "taxon": "lesser-scaup",
+  "photos": [
+    {
+      "id": "lesser-scaup-inat-21603209",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14510525",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21603209/large.jpg",
+      "author": "Paul Lewis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Lewis, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["peak at the back of the crown", "small black bill tip", "gray back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-776009212",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420928624",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776009212/large.jpg",
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peak at the back of the crown",
+          "purple shine on the head",
+          "gray sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-107683096",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66753853",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107683096/large.jpg",
+      "author": "Shiva Shenoy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shiva Shenoy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white patch around the bill", "narrow bill", "peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-246427175",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143666971",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246427175/large.jpeg",
+      "author": "Julio Cesar Ruiz García",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Julio Cesar Ruiz García, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white patch around the bill", "brown body", "peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "group",
+          "crop": {
+            "x": 0.06,
+            "y": 0.345,
+            "width": 0.896,
+            "height": 0.238
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-547267480",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/303628232",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/547267480/large.jpg",
+      "author": "Foo Chuan Wei",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Foo Chuan Wei, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["peaked crown", "gray back", "white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

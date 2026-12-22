@@ -1,0 +1,105 @@
+import { describe, expect, it } from 'vitest';
+import { makeCuratedPhoto, makeLibrary, makeTaxon } from './fixtures';
+import { buildPackManifest, findManifestProblems } from './manifest';
+import type { PackManifest, Photo } from './schema';
+
+function build(change: (library: ReturnType<typeof makeLibrary>) => void = () => undefined) {
+  const library = makeLibrary();
+  change(library);
+  return buildPackManifest(library, 'ducks', '0.1.0');
+}
+
+function withPhoto(manifest: PackManifest, change: Partial<Photo>): PackManifest {
+  return {
+    ...manifest,
+    photos: manifest.photos.map((photo, index) => (index === 0 ? { ...photo, ...change } : photo)),
+  };
+}
+
+describe('buildPackManifest', () => {
+  it('turns curated photos into photos and cards', () => {
+    const manifest = build((library) => {
+      library.curations = [
+        {
+          taxon: 'mallard',
+          photos: [
+            makeCuratedPhoto(1, {
+              crops: [
+                { id: 'full', crop: null },
+                { id: 'head', crop: { x: 0.2, y: 0.1, width: 0.3, height: 0.3 } },
+              ],
+            }),
+          ],
+        },
+        { taxon: 'mottled-duck', photos: [makeCuratedPhoto(2)] },
+      ];
+    });
+    expect(manifest.photos.map(({ id, taxon }) => [id, taxon])).toEqual([
+      ['inat-1', 'mallard'],
+      ['inat-2', 'mottled-duck'],
+    ]);
+    expect(manifest.cards.map(({ id }) => id)).toEqual([
+      'inat-1-full',
+      'inat-1-head',
+      'inat-2-full',
+    ]);
+    expect(findManifestProblems(manifest)).toEqual([]);
+  });
+
+  it('leaves out taxa, photos, and look-alikes from outside the pack', () => {
+    const manifest = build((library) => {
+      library.taxa.push(makeTaxon('gadwall', { lookAlikes: ['mallard'] }));
+      library.taxa[0]?.lookAlikes.push('gadwall');
+      library.curations.push({ taxon: 'gadwall', photos: [makeCuratedPhoto(3)] });
+    });
+    expect(manifest.taxa.map(({ id }) => id)).toEqual(['mallard', 'mottled-duck']);
+    expect(manifest.taxa[0]?.lookAlikes).toEqual(['mottled-duck']);
+    expect(manifest.photos).toHaveLength(2);
+  });
+
+  it('refuses a pack with a taxon that has no photos', () => {
+    expect(() =>
+      build((library) => {
+        library.curations.pop();
+      }),
+    ).toThrow('taxon mottled-duck has no photos');
+  });
+
+  it('refuses an unknown pack', () => {
+    expect(() => buildPackManifest(makeLibrary(), 'geese', '0.1.0')).toThrow(
+      'Pack geese does not exist',
+    );
+  });
+
+  it.each(['CC-BY-SA-4.0', 'CC-BY-NC-4.0', 'all-rights-reserved'])(
+    'refuses a photo licensed %s',
+    (license) => {
+      expect(() =>
+        build((library) => {
+          Object.assign(library.curations[0]?.photos[0] ?? {}, { license });
+        }),
+      ).toThrow('photos.0.license');
+    },
+  );
+});
+
+describe('findManifestProblems', () => {
+  it('reports an image outside the openly licensed iNaturalist images', () => {
+    const imageUrl = 'https://static.inaturalist.org/photos/1/large.jpg';
+    expect(findManifestProblems(withPhoto(build(), { imageUrl }))).toEqual([
+      'Photo inat-1: image URL is not an openly licensed image on inaturalist',
+    ]);
+  });
+
+  it('reports a license that iNaturalist does not offer', () => {
+    expect(findManifestProblems(withPhoto(build(), { license: 'CC-BY-2.0' }))).toEqual([
+      'Photo inat-1: inaturalist does not offer the license CC-BY-2.0',
+    ]);
+  });
+
+  it('reports a card whose photo is missing', () => {
+    const manifest = build();
+    manifest.cards.push({ id: 'lost', photo: 'inat-99', crop: null, rating: null });
+    expect(findManifestProblems(manifest)).toEqual(['Card lost: photo inat-99 does not exist']);
+  });
+});

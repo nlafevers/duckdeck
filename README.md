@@ -36,7 +36,7 @@ npm run e2e
 - [`DESIGN.md`](DESIGN.md): what DuckDeck is and why: game design, content model, difficulty model, and architecture
 - [`DECISIONS.md`](DECISIONS.md): numbered records of settled decisions
 - [`ROADMAP.md`](ROADMAP.md): phases and milestones, with progress
-- [`content/README.md`](content/README.md): species, region, and abundance data, and the rules behind it
+- [`content/README.md`](content/README.md): species, region, abundance, and photo data, and the rules behind it
 - [`AGENTS.md`](AGENTS.md): conventions for contributors, including content licensing rules
 
 ## Photos

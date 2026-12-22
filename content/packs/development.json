@@ -1,0 +1,17 @@
+{
+  "id": "development",
+  "name": "Development",
+  "description": "A small set of real photos for building and testing the game. Not for release.",
+  "taxa": [
+    "black-bellied-whistling-duck",
+    "wood-duck",
+    "mallard",
+    "northern-pintail",
+    "greater-scaup",
+    "lesser-scaup",
+    "bufflehead",
+    "hooded-merganser",
+    "ruddy-duck",
+    "american-coot"
+  ]
+}

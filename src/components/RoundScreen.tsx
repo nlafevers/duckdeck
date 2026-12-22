@@ -1,0 +1,54 @@
+import { useEffect, useState } from 'react';
+import { isCorrect, type AnsweredQuestion, type Question } from '../game/round';
+import { QuestionView } from './QuestionView';
+
+interface RoundScreenProps {
+  questions: readonly Question[];
+  /** Called for every answer, as soon as it is given. */
+  onAnswer: (answered: AnsweredQuestion, responseMs: number) => void;
+  onFinish: (answers: AnsweredQuestion[]) => void;
+  onQuit: () => void;
+}
+
+export function RoundScreen({ questions, onAnswer, onFinish, onQuit }: RoundScreenProps) {
+  const [index, setIndex] = useState(0);
+  const [answers, setAnswers] = useState<AnsweredQuestion[]>([]);
+  const question = questions[index];
+  const nextImageUrl = questions[index + 1]?.photo.imageUrl;
+
+  // Fetch the next photo while the player looks at this one.
+  useEffect(() => {
+    if (nextImageUrl) new Image().src = nextImageUrl;
+  }, [nextImageUrl]);
+
+  if (!question) return null;
+  const isLast = index === questions.length - 1;
+
+  return (
+    <main className="screen round">
+      <div className="round__bar">
+        <p>
+          Card {index + 1} of {questions.length}
+        </p>
+        <p>Score: {answers.filter(isCorrect).length}</p>
+        <button type="button" className="button button--quiet" onClick={onQuit}>
+          End round
+        </button>
+      </div>
+      <QuestionView
+        key={question.card.id}
+        question={question}
+        isLast={isLast}
+        onAnswer={(answer, responseMs) => {
+          const answered = { question, answer };
+          setAnswers([...answers, answered]);
+          onAnswer(answered, responseMs);
+        }}
+        onNext={() => {
+          if (isLast) onFinish(answers);
+          else setIndex(index + 1);
+        }}
+      />
+    </main>
+  );
+}

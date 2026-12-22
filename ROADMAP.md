@@ -412,7 +412,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - With few photos, players who remember all of them still look too skilled, by about 2 steps after five years with 120 photos. Rounds prefer photos the player has not seen, so more photos (DD-1.12) are the remedy.
     - Check the zero of the scale when the core pack is complete (DD-1.12).
 
-- [-] **DD-1.15** Learning mode on the new engine
+- [x] **DD-1.15** Learning mode on the new engine (Branch: milestone/dd-1.15-learning-mode, PR: #13)
   - **Detail:** ready
   - **Goal:** Learning mode finds the right difficulty for beginners and experienced players alike, brings back birds before they are forgotten, and pays points by fair odds.
   - **Repos:** duckdeck
@@ -444,8 +444,15 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.15.2** Rounds, questions, points, and the new answer format on the engine, with older answers still counting (Commit: 5d6ff5e)
     - [x] **DD-1.15.3** The screens: starting question, "I don't know", partly right answers, typed names, home, and summary (Commit: 5d6ff5e)
     - [x] **DD-1.15.4** First guesses written in steps, and the old ratings removed (Commit: 93d52f9)
-    - [ ] **DD-1.15.5** Browser tests, decisions, and documentation
-  - **Notes:** Have a knowledgeable person review the lists of hunters' names and misspellings, together with the labels (DD-1.12).
+    - [x] **DD-1.15.5** Browser tests, decisions, and documentation (Commit: 7c4889b)
+  - **Notes:**
+    - Tasks 2 and 3 share a commit, because the screens cannot show the old questions with the new game logic.
+    - The new decisions are D-048 and D-049 (accepted), and D-050 to D-052 (proposed).
+    - The ten species of the development pack are few for this engine. In simulation, experts outgrew them after one round and average players after two, so players can practice anyway (D-049).
+    - DD-1.8's time limit is gone from learning mode. DD-1.9 needs a timer again, and the old one is in the history before 5d6ff5e.
+  - **Follow-ups:**
+    - Have a knowledgeable person review the hunters' names in `content/taxa/`, together with the labels (DD-1.12).
+    - Point players who have outgrown learning mode to the challenges (DD-1.9).
 
 - [ ] **DD-1.9** Teaching feedback and the fine details challenge
   - **Detail:** sketch

@@ -85,7 +85,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Add automated dependency update pull requests (e.g. Dependabot) for npm packages and GitHub Actions.
     - Move to TypeScript 7 when typescript-eslint supports it (D-019).
 
-- [ ] **DD-1.2** Content schema and core taxa data
+- [-] **DD-1.2** Content schema and core taxa data
   - **Detail:** ready
   - **Goal:** The Ducks & Coots pack's taxa, look-alikes, and flyway data exist as validated data files.
   - **Repos:** duckdeck
@@ -111,6 +111,13 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A test confirms that a split state (e.g. Montana) belongs to both the Central and Pacific Flyways
     - Every Canadian province and territory belongs to at least one flyway
     - Eurasian Wigeon is present with abundance `rare`
+  - **Plan:**
+    - [ ] **DD-1.2.1** Schemas and types for every content entity, with runtime validation
+    - [ ] **DD-1.2.2** Integrity checks across content files, with tests on deliberately broken fixtures
+    - [ ] **DD-1.2.3** North American flyway region set: flyways, states, provinces, and territories
+    - [ ] **DD-1.2.4** Core pack taxa with look-alikes and field-mark notes, and the documented rule for "regular"
+    - [ ] **DD-1.2.5** Abundance per flyway for every core taxon, each with a source note
+    - [ ] **DD-1.2.6** `content:validate` and `content:report` commands, run in CI and documented
   - **Notes:** Administrative flyway membership is published by the U.S. Fish and Wildlife Service; cite it in the region data's source note.
 
 - [ ] **DD-1.3** Photo candidate pipeline and development pack

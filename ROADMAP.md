@@ -482,8 +482,16 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.9.2** Look-alike groups as content, and rounds for the challenge (Commit: d83a463)
     - [x] **DD-1.9.3** The new answer format, and points, streaks, and records per mode (Commit: 72ab439)
     - [x] **DD-1.9.4** The comparison after a miss (Commit: c1e089e)
-    - [ ] **DD-1.9.5** The screens: choosing a mode, setting up a challenge, timer and flush, and the summary
+    - [x] **DD-1.9.5** The screens: choosing a mode, setting up a challenge, timer and flush, and the summary (Commit: 71c4280)
     - [ ] **DD-1.9.6** Browser tests, decisions, and documentation
+  - **Notes:**
+    - The names, the points, and the review of missed birds are the maintainer's choices (D-053). The new decisions are D-054 to D-057 (proposed).
+    - Two older tests failed at random, and no longer do: one took close to its time limit, and one expected three choices where a round may offer four.
+    - In a round that uses up all photos of a small set, the comparison sometimes has no photo to show, because the only ones left are still to come.
+  - **Follow-ups:**
+    - Have a knowledgeable person review the look-alike groups in `content/look-alike-groups.json`, together with the labels (DD-1.12).
+    - Prefer photos whose difficulty is settled in challenges, and decide whether challenge answers may correct the difficulty of timers and flushes (DD-1.16).
+    - Badges of its own for ID Challenge Mode (D-057).
 
 - [ ] **DD-1.10** Install and offline play
   - **Detail:** sketch
@@ -570,7 +578,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Decisions needed:** who checks the limits each season; an official source for the Central and Pacific Flyway limits
   - **Done when:** validation rejects any stored limit or status without a source link; a browser test changes a limit and confirms the table; a state without stored limits can be used; the disclaimer appears with the table.
 
-- [ ] **DD-2.4** Hunting challenge
+- [ ] **DD-2.4** Hunt Challenge Mode
   - **Detail:** sketch
   - **Goal:** Players fill a legal bag in the fewest cards.
   - **Depends on:** DD-2.3
@@ -578,7 +586,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Decisions needed:** what a bird earns when the shot is legal but the name is wrong (recommended: part of its points); whether lifetime points can fall, and how far (recommended: yes, but never below zero); how many birds are not legal (recommended: about 3 in 10, to be tested); whether a larger limit makes a perfect hunt worth more (recommended: no)
   - **Done when:** a browser test plays a hunt to a full bag; tests show the scores in D-042, and that firing at every bird scores clearly below zero.
 
-- [ ] **DD-2.5** Survey challenge
+- [ ] **DD-2.5** Survey Challenge Mode
   - **Detail:** sketch
   - **Goal:** Players watch several photos and report what was there.
   - **Depends on:** DD-1.15

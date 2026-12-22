@@ -499,3 +499,42 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - A bird that the player misses in any challenge comes up for review in Learning Mode, without asking. The miss itself does not change the player's skill (D-041). Only the answer in Learning Mode does.
 - **Alternatives considered:** Offering the review at the end of a challenge instead of adding it.
 - **Consequences:** Players who have outgrown Learning Mode get birds to review there after a hard challenge.
+
+## D-054: Build ID challenges from what the player chooses (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-041 lets the player set the difficulty of a challenge, but does not say what there is to choose or how birds and photos are drawn.
+- **Decision:**
+  - **Birds:** all birds, rare birds, or one of ten look-alike groups, such as scaup or teal, from the player's flyways and packs. Rare birds and groups come with their look-alikes. A choice appears once the photos can fill a round: at least five, of two birds or more.
+  - **What to name:** the species, the species and sex, or everything that the photo shows (sex, age, and eclipse plumage too).
+  - **How to answer:** choosing among up to six look-alikes and birds of the same group, or typing the name. When a set has six birds or fewer, all of them are the choices, because the player knows which birds can come up, and typing would be paid as if they did not.
+  - **Drawing:** every bird is as likely as the others. Harder photos come up more often, twice as often for every step. Photos seen lately are avoided, and a photo appears once. With too few photos, the round is shorter.
+- **Alternatives considered:** Picking single birds from a list of all species (more to set up; can be added); drawing common birds more often, as in Learning Mode (rare birds are often the hard ones).
+- **Consequences:** The groups are in `content/look-alike-groups.json`. The development pack has enough photos only for all birds, scaup, and mergansers. The others appear as photos are added (DD-1.12). Photos with a settled difficulty do not come first yet, because none is settled before DD-1.16.
+
+## D-055: Offer one timer and one flush (2026-12-22)
+
+- **Status:** proposed
+- **Context:** Any mode can have a timer or a flush (D-041), and a harder question has to pay more (D-040).
+- **Decision:** ID Challenge Mode offers 15 seconds for each card, or a flush that shows the photo for 2 seconds. When time is up, the answers given so far count, and the rest counts as "I don't know". As first guesses, a timer makes a card 0.4 steps harder, as before, and a flush 1 step, as much as a bird in flight.
+- **Alternatives considered:** Several lengths to choose from (each needs a difficulty of its own to be paid fairly, and those would be guesses).
+- **Consequences:** Answers in challenges do not correct any difficulty, so these two guesses stay as they are until Learning Mode has timers or the fit in DD-1.16 learns from challenges too.
+
+## D-056: Compare birds after a miss, and count compared photos as seen (2026-12-22)
+
+- **Status:** proposed
+- **Context:** The comparison shows the player a photo with its name. That changes what a later answer to the same photo says about it (D-037).
+- **Decision:**
+  - After a wrong species, both birds are side by side, each with a photo and its field marks. After "I don't know", or a mistake about the sex, age, or plumage, only the field marks of the right bird are added. This happens in both modes.
+  - The photo of the other bird matches the sex and plumage first, then the pose. Among equals, one that the player has seen comes first. A photo that the round still asks about is never shown.
+  - The photo is saved with the answer, and counts as seen. It does not count as remembered: when we counted it as practice, 35 of 100 simulated beginners seemed to have outgrown a small pack after one round, against none without it.
+- **Alternatives considered:** Showing only photos that the player has seen (early misses, which need it most, would have none); comparing without photos.
+- **Consequences:** Answers have a new format, version 4, which also holds the mode, the birds that a challenge drew from, and the time limits. Each comparison with a new photo uses up one first answer to that photo.
+
+## D-057: Keep the field journal for Learning Mode, and share the day streak (2026-12-22)
+
+- **Status:** proposed
+- **Context:** D-041 gives every mode points, badges, and streaks of its own.
+- **Decision:** Points and species streaks are counted separately for each mode. Mastered species, badges, and the sharp birds follow Learning Mode alone. The day streak is shared: playing any mode keeps it going.
+- **Alternatives considered:** Counting right answers in challenges toward mastering a species; a day streak for each mode (players who switch between modes would lose both).
+- **Consequences:** ID Challenge Mode has no badges of its own yet.

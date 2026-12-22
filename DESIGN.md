@@ -26,13 +26,13 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 
 ### 2.1 Core loop
 
-A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species with the field marks that separate them. A round ends with a summary: score, points earned, streak, and species to review.
+A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species, each with a photo and its field marks (D-056). A round ends with a summary: score, points earned, streak, and species to review.
 
 ### 2.2 Modes
 
-There is one mode for learning and there are three challenges (D-041). All of them use the same game engine (§4).
+There is one mode for learning and there are three challenges (D-041, D-053). All of them use the same game engine (§4).
 
-|                                    | Learning mode                              | Hunting                                         | Survey (scouting)                                   | Fine details                                                |
+|                                    | Learning Mode                              | Hunt Challenge Mode                             | Survey Challenge Mode                               | ID Challenge Mode                                           |
 | :--------------------------------- | :----------------------------------------- | :---------------------------------------------- | :-------------------------------------------------- | :---------------------------------------------------------- |
 | What the player does               | Answers questions about one bird at a time | Fires or holds on each bird, within a bag limit | Watches several photos, then reports what was there | Identifies the hardest birds, down to sex, age, and plumage |
 | What it tests                      | Knowing the bird                           | Judgment that adds up over a hunt               | Quick recognition and counting                      | Small differences between look-alikes                       |
@@ -42,7 +42,8 @@ There is one mode for learning and there are three challenges (D-041). All of th
 | Phase                              | 1                                          | 2                                               | 2                                                   | 1                                                           |
 
 - Any mode can add a timer, for the answer or for how long the photo shows. A photo that shows for a second or two is called a **flush**.
-- Every mode has points, badges, and streaks, and keeps its own total.
+- Every mode has points, badges, and streaks, and keeps its own total. The day streak is shared (D-057).
+- A bird that the player misses in a challenge comes up for review in Learning Mode. The miss itself does not change the player's skill (D-053).
 - **Photo review** is separate (Phase 4): reviewers answer the full question about photos without a confirmed label, and their answers are counted like a poll.
 - The **daily challenge** is the same short round for everyone (Phase 3).
 
@@ -54,7 +55,7 @@ A species is answered by picking from three to six choices, by picking the right
 
 **Typed names** are judged by the bird the player meant (D-044). Capitals and hyphens do not matter, hunters' names such as "greenhead" count, and common misspellings are right, with a note that shows the correct spelling. The app asks which bird was meant when a name fits several (D-051). Suggested names are an option: a name appears only once the letters fit a single bird in the whole collection.
 
-### 2.4 Hunting challenge
+### 2.4 Hunt Challenge Mode
 
 The goal is to fill a legal bag in the fewest cards (D-042). The player builds the hunt from a menu: whether the bag count is shown, whether to name each bird after the shot, how long the photo shows, how long there is to decide, and how many cards there are (no end, or a lull of 5, a trickle of 10, or a peak migration of 20). A bad shot does not end the hunt unless the player turns on **strict hunt**. The app shows a score for the hunt, the session, and a lifetime.
 
@@ -72,12 +73,25 @@ On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 
 
 ### 2.5 Motivation
 
-- **Points and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035). Points for learning mode are described in §4.7.
+- **Points and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035). Points for Learning Mode are described in §4.7.
 - **Sharp and rusty birds**: the home screen shows which birds the player knows now, and which are due for review. There is no number for skill (D-048).
 - **Species streaks** for five or more right answers in a row for one species.
 - **Field journal**: a collection of species the player has mastered, by knowing drakes, hens, eclipse drakes, and young birds, on the water and in flight. Mastering a species group (dabblers, divers, sea ducks, and so on) in a flyway earns a badge. The player keeps what they earn (D-035).
 - **Teaching feedback** on every miss, so mistakes turn into learning.
-- **A path onward**: players who outgrow learning mode are pointed to the challenges (§4.6).
+- **A path onward**: players who outgrow Learning Mode are pointed to the challenges (§4.6).
+
+### 2.6 ID Challenge Mode
+
+A round of difficult identifications that the player puts together (D-054):
+
+| Choice        | Options                                                                                           |
+| :------------ | :------------------------------------------------------------------------------------------------ |
+| Birds         | All, rare birds, or one look-alike group such as scaup, each with the birds they are mistaken for |
+| What to name  | The species; the species and sex; or everything, down to age and eclipse plumage                  |
+| How to answer | Choosing among look-alikes, or typing. Small sets always show all of their birds                  |
+| Time (D-055)  | No limit, a timer of 15 seconds, or a flush of 2 seconds                                          |
+
+Every bird is as likely as the others, and hard photos come up more often. Points follow the same odds as in Learning Mode (§4.7), so harder choices pay more.
 
 ---
 
@@ -174,7 +188,7 @@ A player brings the sum of three things (D-038):
 
 - **Skill**: one overall value, with adjustments per species group and per subject. It changes slowly.
 - **Memory of this bird**: practice adds it, and it fades. It halves after a certain time, and that time grows with each successful review.
-- **Memory of this photo**: kept apart, so that recognizing a picture is not mistaken for knowing a bird.
+- **Memory of this photo**: kept apart, so that recognizing a picture is not mistaken for knowing a bird. A photo that was only shown for comparison counts as seen, not as remembered (D-056).
 
 Memory of a bird is kept per species, and helps to name it. Telling its sex, age, or plumage depends on skill alone (D-046).
 
@@ -190,7 +204,7 @@ Every estimate carries its own uncertainty, and a surprising answer moves the le
 
 An answer counts toward a photo's difficulty only if all of these are true:
 
-- It comes from learning mode.
+- It comes from Learning Mode.
 - The player has never seen the photo before, in any mode.
 - The player's skill is known well enough, after about 30 answers. Their earlier first answers then count too.
 
@@ -198,7 +212,7 @@ Photos never change on a player's own device, because one person cannot tell a h
 
 ### 4.6 Learning rounds
 
-The app aims for 80% right answers (D-039). It fills a round from three sources, in this order: birds due for **review**, one or two **new** birds if enough earlier ones are holding, and **practice** that matches the player's skill. It picks the bird first, then a photo, and then the way of asking that brings the chance closest to the target. Difficulties in a round follow a normal distribution, centered on the target and one step wide. Common species are drawn more often (D-028), and photos seen lately are avoided.
+The app aims for 80% right answers (D-039). It fills a round from three sources, in this order: birds due for **review**, including those missed in a challenge (D-053), one or two **new** birds if enough earlier ones are holding, and **practice** that matches the player's skill. It picks the bird first, then a photo, and then the way of asking that brings the chance closest to the target. Difficulties in a round follow a normal distribution, centered on the target and one step wide. Common species are drawn more often (D-028), and photos seen lately are avoided.
 
 | Teaching technique | How the engine does it                                                                                     |
 | :----------------- | :--------------------------------------------------------------------------------------------------------- |
@@ -209,13 +223,13 @@ The app aims for 80% right answers (D-039). It fills a round from three sources,
 
 - **Starting out:** the app asks once, "How well do you know ducks?", to set the first estimate. Answers soon outweigh it.
 - **"I don't know"** shows the bird and its name. It counts as a miss without a lucky guess.
-- **Outgrowing learning mode:** a bird needs no practice while even its hardest card is predicted above the target. When too few other birds are left to fill a round, learning mode only brings back birds due for review, and points the player to the challenges. Players can also choose to practice anyway (D-049).
+- **Outgrowing Learning Mode:** a bird needs no practice while even its hardest card is predicted above the target. When too few other birds are left to fill a round, Learning Mode only brings back birds due for review, and points the player to the challenges. Players can also choose to practice anyway (D-049).
 
 Wrong choices come from hand-made look-alike lists at first. They stay within the player's flyways and packs, unless the player turns on look-alikes from other flyways (D-027). Every miss is logged as "answered X when the answer was Y"; later this confusion data drives the choices instead.
 
-### 4.7 Points in learning mode
+### 4.7 Points
 
-A right answer earns 1 divided by the chance that a **typical player** gets it right (D-040). The typical player is a fixed yardstick, not a measurement: someone who gets the average photo right 80% of the time, with four choices from the same species group.
+In Learning Mode and ID Challenge Mode, a right answer earns 1 divided by the chance that a **typical player** gets it right (D-040, D-053). The typical player is a fixed yardstick, not a measurement: someone who gets the average photo right 80% of the time, with four choices from the same species group.
 
 | The typical player gets it right | Points |
 | :------------------------------- | -----: |
@@ -235,7 +249,7 @@ These are automatic tests with simulated players. A change to the engine must ke
 | The same photo is asked in easy and hard ways                     | Photo and question are told apart                                 |
 | Some views hurt some birds more than others                       | Photos still settle                                               |
 | A new player starts                                               | Photos are not disturbed, and skill settles within a few rounds   |
-| A player first sees a photo in a challenge, then in learning mode | The later answer does not count toward the photo                  |
+| A player first sees a photo in a challenge, then in Learning Mode | The later answer does not count toward the photo                  |
 | A player returns after ten months                                 | Average players are near the target again within two rounds       |
 | A player learns a bird, then stops reviewing it                   | It comes back before it is forgotten                              |
 | Someone guesses every answer                                      | Skill stays low, and points are no better than for "I don't know" |
@@ -313,9 +327,9 @@ Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, 
 
 ## 7. Phases
 
-| Phase | Outcome                                                                                                                                                 |
-| :---: | :------------------------------------------------------------------------------------------------------------------------------------------------------ |
-|   1   | Playable, installable, offline single-player game with the core Ducks & Coots pack, learning mode, and the fine details challenge; first public release |
-|   2   | Geese & Brant, Swans & Cranes, and Marsh Birds packs; hunting and survey challenges; bag limits and state regulation data                               |
-|   3   | Accounts, shared results, difficulty fitted across all players, daily challenge, leaderboards                                                           |
-|   4   | Community-submitted cards with license grants and review                                                                                                |
+| Phase | Outcome                                                                                                                                        |
+| :---: | :--------------------------------------------------------------------------------------------------------------------------------------------- |
+|   1   | Playable, installable, offline single-player game with the core Ducks & Coots pack, Learning Mode, and ID Challenge Mode; first public release |
+|   2   | Geese & Brant, Swans & Cranes, and Marsh Birds packs; Hunt and Survey Challenge Modes; bag limits and state regulation data                    |
+|   3   | Accounts, shared results, difficulty fitted across all players, daily challenge, leaderboards                                                  |
+|   4   | Community-submitted cards with license grants and review                                                                                       |

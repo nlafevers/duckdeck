@@ -21,6 +21,11 @@ export function pickWeighted<T extends { weight: number }>(
   return items.find(({ weight }) => (position -= weight) < 0) ?? items.at(-1);
 }
 
+/** One value from the standard normal distribution (Box–Muller). */
+export function drawNormal(random: Random): number {
+  return Math.sqrt(-2 * Math.log(1 - random())) * Math.cos(2 * Math.PI * random());
+}
+
 /** A small repeatable random number generator (mulberry32), so failures can be reproduced. */
 export function seededRandom(seed: number): Random {
   let state = seed;

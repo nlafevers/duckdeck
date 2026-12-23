@@ -26,7 +26,7 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 
 ### 2.1 Core loop
 
-A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and, when wrong, a side-by-side comparison of the two species, each with a photo and its field marks (D-056). A round ends with a summary: score, points earned, streak, and species to review.
+A **round** is 5, 10, or 20 cards, as the player chooses, with 10 as the default (D-032). Each card shows a photo and asks a question, usually "What species is this?". After each answer the player sees whether they were right and what the bird was. After a miss in Learning Mode, they also see a side-by-side comparison of the two species, each with a photo and its field marks (D-056). A round ends with a summary: score, points earned, streak, and species to review.
 
 ### 2.2 Modes
 
@@ -77,7 +77,8 @@ On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 
 - **Sharp and rusty birds**: the home screen shows which birds the player knows now, and which are due for review. There is no number for skill (D-048).
 - **Species streaks** for five or more right answers in a row for one species.
 - **Field journal**: a collection of species the player has mastered, by knowing drakes, hens, eclipse drakes, and young birds, on the water and in flight. Mastering a species group (dabblers, divers, sea ducks, and so on) in a flyway earns a badge. The player keeps what they earn (D-035).
-- **Teaching feedback** on every miss, so mistakes turn into learning.
+- **Teaching feedback** on every miss in Learning Mode, so mistakes turn into learning.
+- **Optional rewards**: a setting hides all badges and streaks for players who do not like them. They still count (D-059).
 - **A path onward**: players who outgrow Learning Mode are pointed to the challenges (§4.6).
 
 ### 2.6 ID Challenge Mode
@@ -89,9 +90,14 @@ A round of difficult identifications that the player puts together (D-054):
 | Birds         | All, rare birds, or one look-alike group such as scaup, each with the birds they are mistaken for |
 | What to name  | The species; the species and sex; or everything, down to age and eclipse plumage                  |
 | How to answer | Choosing among look-alikes, or typing. Small sets always show all of their birds                  |
-| Time (D-055)  | No limit, a timer of 15 seconds, or a flush of 2 seconds                                          |
+| Time (D-055)  | 10, 20, or 30 seconds to answer; a photo that shows for 2, 3, 5, or 10 seconds; or no limits      |
 
-Every bird is as likely as the others, and hard photos come up more often. Points follow the same odds as in Learning Mode (§4.7), so harder choices pay more.
+Every bird is as likely as the others, and hard photos come up more often. Points follow the same odds as in Learning Mode (§4.7), so harder choices pay more. A time limit is harder the shorter it is (D-058).
+
+The mode has rewards of its own (D-057):
+
+- **Look-alike badges**: one for each group whose birds the player can tell apart, with 9 of the last 10 cards right for every bird in it.
+- **Special streaks** for hens, drakes in eclipse, and young birds. A streak lasts while 9 of the last 10 such cards are right and the day streak goes on.
 
 ---
 

@@ -502,7 +502,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-054: Build ID challenges from what the player chooses (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-041 lets the player set the difficulty of a challenge, but does not say what there is to choose or how birds and photos are drawn.
 - **Decision:**
   - **Birds:** all birds, rare birds, or one of ten look-alike groups, such as scaup or teal, from the player's flyways and packs. Rare birds and groups come with their look-alikes. A choice appears once the photos can fill a round: at least five, of two birds or more.
@@ -512,29 +512,49 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Alternatives considered:** Picking single birds from a list of all species (more to set up; can be added); drawing common birds more often, as in Learning Mode (rare birds are often the hard ones).
 - **Consequences:** The groups are in `content/look-alike-groups.json`. The development pack has enough photos only for all birds, scaup, and mergansers. The others appear as photos are added (DD-1.12). Photos with a settled difficulty do not come first yet, because none is settled before DD-1.16.
 
-## D-055: Offer one timer and one flush (2026-12-22)
+## D-055: Let the player set both time limits of a challenge (2026-12-22)
 
-- **Status:** proposed
-- **Context:** Any mode can have a timer or a flush (D-041), and a harder question has to pay more (D-040).
-- **Decision:** ID Challenge Mode offers 15 seconds for each card, or a flush that shows the photo for 2 seconds. When time is up, the answers given so far count, and the rest counts as "I don't know". As first guesses, a timer makes a card 0.4 steps harder, as before, and a flush 1 step, as much as a bird in flight.
-- **Alternatives considered:** Several lengths to choose from (each needs a difficulty of its own to be paid fairly, and those would be guesses).
-- **Consequences:** Answers in challenges do not correct any difficulty, so these two guesses stay as they are until Learning Mode has timers or the fit in DD-1.16 learns from challenges too.
+- **Status:** accepted
+- **Context:** Any mode can have a timer or a flush (D-041).
+- **Decision:** ID Challenge Mode has two menus. The time to answer is 10, 20, or 30 seconds, or unlimited. The photo shows for 2, 3, 5, or 10 seconds, or without a limit. Both can be set at once, and both start as unlimited. When the time to answer is up, the answers given so far count, and the rest counts as "I don't know".
+- **Alternatives considered:** One timer of 15 seconds and one flush of 2 seconds; text boxes for any number of seconds.
+- **Consequences:** Every combination needs a difficulty, so that it is paid fairly (D-058).
 
-## D-056: Compare birds after a miss, and count compared photos as seen (2026-12-22)
+## D-056: Compare birds after a miss in Learning Mode, and count compared photos as seen (2026-12-22)
 
 - **Status:** proposed
 - **Context:** The comparison shows the player a photo with its name. That changes what a later answer to the same photo says about it (D-037).
 - **Decision:**
-  - After a wrong species, both birds are side by side, each with a photo and its field marks. After "I don't know", or a mistake about the sex, age, or plumage, only the field marks of the right bird are added. This happens in both modes.
+  - After a wrong species, both birds are side by side, each with a photo and its field marks. After "I don't know", or a mistake about the sex, age, or plumage, only the field marks of the right bird are added. This happens only in Learning Mode, as the maintainer decided. In a challenge, the player sees the photo again with the right name.
   - The photo of the other bird matches the sex and plumage first, then the pose. Among equals, one that the player has seen comes first. A photo that the round still asks about is never shown.
   - The photo is saved with the answer, and counts as seen. It does not count as remembered: when we counted it as practice, 35 of 100 simulated beginners seemed to have outgrown a small pack after one round, against none without it.
-- **Alternatives considered:** Showing only photos that the player has seen (early misses, which need it most, would have none); comparing without photos.
+- **Alternatives considered:** Showing only photos that the player has seen (early misses, which need it most, would have none); comparing without photos; comparing after a miss in the challenges too.
 - **Consequences:** Answers have a new format, version 4, which also holds the mode, the birds that a challenge drew from, and the time limits. Each comparison with a new photo uses up one first answer to that photo.
 
-## D-057: Keep the field journal for Learning Mode, and share the day streak (2026-12-22)
+## D-057: Give ID Challenge Mode badges and special streaks (2026-12-22)
 
 - **Status:** proposed
-- **Context:** D-041 gives every mode points, badges, and streaks of its own.
-- **Decision:** Points and species streaks are counted separately for each mode. Mastered species, badges, and the sharp birds follow Learning Mode alone. The day streak is shared: playing any mode keeps it going.
-- **Alternatives considered:** Counting right answers in challenges toward mastering a species; a day streak for each mode (players who switch between modes would lose both).
-- **Consequences:** ID Challenge Mode has no badges of its own yet.
+- **Context:** D-041 gives every mode points, badges, and streaks of its own. The maintainer asked for a badge for each look-alike group whose birds the player can tell apart, and for special streaks for hens, drakes in eclipse, and young birds. A special streak needs 9 of the last 10 right, and ends when the day streak does. More rewards may follow. The other rules here are proposals.
+- **Decision:**
+  - **Look-alike badges:** a player earns the badge of a group once they named the species right on at least 9 of their last 10 cards of every bird in the group. This has to be true of all its birds at the same time. The birds that they are mistaken for do not count. The player keeps the badge. The field journal shows how far along each group is.
+  - **Special streaks:** one each for hens, drakes in eclipse, and young birds, whatever the species. A streak starts after 10 such cards with at most one miss, and grows with every card, also with a miss that it survives. When it ends, the next one starts from nothing. A card counts as right when the species is right.
+  - Only answers in ID Challenge Mode count toward both.
+  - Points and species streaks are counted separately for each mode. Mastered species, the badges for species groups, and the sharp birds follow Learning Mode alone. The day streak is shared: playing any mode keeps it going.
+- **Alternatives considered:** Counting all birds of a group together (a player could earn the badge while always missing the rarest one); asking for the sex or age to be named as well (most challenges do not ask for them); counting right answers in challenges toward mastering a species; a day streak for each mode (players who switch between modes would lose both).
+- **Consequences:** A badge for a group of three birds takes at least 30 cards. A group can be earned only when all its birds have photos and are in the player's flyways and packs. With two eclipse photos and one of a young bird in the development pack, players see the same photos again and again in those streaks until more are added (DD-1.12).
+
+## D-058: Work out the difficulty of a time limit from its length (2026-12-22)
+
+- **Status:** proposed
+- **Context:** A harder question has to pay more (D-040), and D-055 allows 19 combinations of limits. There are no answers yet to measure their difficulty.
+- **Decision:** Half the time makes a limit twice as hard. A limit of _t_ seconds to answer adds 8 / _t_ steps: 0.8 for 10 seconds, 0.4 for 20, and 0.27 for 30. A photo that shows for _t_ seconds adds 2 / _t_ steps: 1 for 2 seconds, as much as a bird in flight, 0.67 for 3, 0.4 for 5, and 0.2 for 10. With both limits, the two are added, except when the photo shows for as long as the player has to answer.
+- **Alternatives considered:** A separate guess for each length (seven guesses instead of two, with no more data behind them).
+- **Consequences:** These are first guesses. Answers in challenges do not correct any difficulty, so they stay as they are until Learning Mode has time limits, or the fit in DD-1.16 learns from challenges too. Older answers with a time limit are judged by the same formula, which changes a player's skill slightly.
+
+## D-059: Let players hide badges and streaks (2026-12-22)
+
+- **Status:** proposed
+- **Context:** The maintainer expects that badges and streaks annoy some players, and asked for a setting that turns them off, or at least hides them.
+- **Decision:** A setting, "Show badges and streaks", is on at first. When it is off, no screen shows a badge or a streak of any kind. DuckDeck still counts them, so they are all there when the player turns the setting on again. Points and mastered species stay, because they show what the player has learned.
+- **Alternatives considered:** Not counting while the setting is off (players who change their mind would lose what they had earned); hiding points and mastered species too.
+- **Consequences:** Rewards that are added later, in any mode, follow this setting.

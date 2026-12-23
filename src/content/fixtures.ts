@@ -23,11 +23,13 @@ export function makeTaxon(id: string, overrides: Partial<Taxon> = {}): Taxon {
     rank: 'species',
     parent: null,
     group: 'dabbler',
+    hasEclipse: true,
     bandingCode: null,
     inaturalistTaxonId: null,
     lookAlikes: [],
     confusion: { breedingMale: 'low', other: 'medium' },
     fieldMarks: ['A field mark.'],
+    sources: ['survey'],
     ...overrides,
   };
 }

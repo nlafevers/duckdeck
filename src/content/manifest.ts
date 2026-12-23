@@ -64,7 +64,13 @@ export function buildPackManifest(
   const curations = listReleased(library.curations).filter(({ taxon }) => inPack.has(taxon));
   const photos = curations.flatMap(toPhotos);
   const taxonRegions = library.taxonRegions.filter(({ taxon }) => inPack.has(taxon));
-  const cited = new Set([...library.regionSets, ...taxonRegions].flatMap(({ sources }) => sources));
+  const cited = new Set(
+    [
+      ...library.taxa.filter(({ id }) => inPack.has(id)),
+      ...library.regionSets,
+      ...taxonRegions,
+    ].flatMap(({ sources }) => sources),
+  );
 
   const result = packManifestSchema.safeParse({
     schemaVersion: 5,

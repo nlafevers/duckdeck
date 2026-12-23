@@ -37,7 +37,7 @@ describe('matchName', () => {
     ['Sprig', 'Northern Pintail'],
     ['spoonie', 'Northern Shoveler'],
     ['mud hen', 'American Coot'],
-    ['black mallard', 'American Black Duck'],
+    ['redleg', 'American Black Duck'],
   ])('knows the names that hunters use: %s', (text, name) => {
     expect(match(text)).toBe(`${name} (other-name)`);
   });
@@ -58,6 +58,7 @@ describe('matchName', () => {
 
   it.each([
     ['teal', 'Blue-winged Teal, Cinnamon Teal, Green-winged Teal'],
+    ['black mallard', 'American Black Duck, Mottled Duck'],
     ['scaup', 'Greater Scaup, Lesser Scaup'],
     ['bluebill', 'Greater Scaup, Lesser Scaup'],
     ['scotter', 'Black Scoter, Surf Scoter, White-winged Scoter'],

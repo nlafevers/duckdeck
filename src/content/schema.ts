@@ -60,6 +60,11 @@ export const taxonSchema = z.strictObject({
   /** The species a subspecies or population belongs to; null for a species. */
   parent: idSchema.nullable(),
   group: speciesGroupSchema,
+  /**
+   * Whether drakes change to a dull plumage much like a hen's after breeding. In some ducks they
+   * look about the same all year.
+   */
+  hasEclipse: z.boolean(),
   /** 4-letter banding code, or null where none exists. */
   bandingCode: z
     .string()
@@ -76,6 +81,8 @@ export const taxonSchema = z.strictObject({
   }),
   /** Short notes shown by teaching feedback, written in the project's own words. */
   fieldMarks: z.array(textSchema).min(1),
+  /** Publications that the names, look-alikes, and eclipse plumage come from. */
+  sources: z.array(idSchema).min(1),
 });
 export type Taxon = z.infer<typeof taxonSchema>;
 

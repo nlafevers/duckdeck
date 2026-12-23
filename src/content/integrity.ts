@@ -197,9 +197,10 @@ function findPackProblems(library: ContentLibrary): string[] {
   return problems;
 }
 
-function findSourceProblems({ sources, regionSets, taxonRegions }: ContentLibrary): string[] {
+function findSourceProblems({ sources, taxa, regionSets, taxonRegions }: ContentLibrary): string[] {
   const sourceIds = new Set(sources.map((source) => source.id));
   const citations: [string, string[]][] = [
+    ...taxa.map((taxon): [string, string[]] => [`Taxon ${taxon.id}`, taxon.sources]),
     ...regionSets.map((set): [string, string[]] => [`Region set ${set.id}`, set.sources]),
     ...taxonRegions.map((record): [string, string[]] => [
       `Abundance of ${record.taxon} in ${record.region}`,

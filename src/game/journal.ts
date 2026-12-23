@@ -1,5 +1,5 @@
 import type { PackManifest, PhotoTags, Region, SpeciesGroup, Taxon } from '../content/schema';
-import { readTraits, sexesLookAlike } from '../content/traits';
+import { readTraits, sexesLookAlike, type TraitTaxon } from '../content/traits';
 import { namedSpecies, type Attempt } from './attempt';
 
 /* The field journal: what the player has mastered (DESIGN.md §2.4, D-035). */
@@ -32,14 +32,21 @@ export const categoryNames: Record<Category, string> = {
 };
 
 /** The kinds of photos that the player has to know to master a species. */
-export function categoriesOf(taxon: Pick<Taxon, 'group'>): Category[] {
-  return sexesLookAlike(taxon)
-    ? ['adult-water', 'adult-flight', 'young']
-    : ['drake-water', 'drake-flight', 'hen-water', 'hen-flight', 'eclipse', 'young'];
+export function categoriesOf(taxon: TraitTaxon): Category[] {
+  if (sexesLookAlike(taxon)) return ['adult-water', 'adult-flight', 'young'];
+  const all: Category[] = [
+    'drake-water',
+    'drake-flight',
+    'hen-water',
+    'hen-flight',
+    'eclipse',
+    'young',
+  ];
+  return taxon.hasEclipse ? all : all.filter((category) => category !== 'eclipse');
 }
 
 /** The category that a photo counts toward, or null when its tags do not settle it. */
-export function categorize(tags: PhotoTags, taxon: Pick<Taxon, 'group'>): Category | null {
+export function categorize(tags: PhotoTags, taxon: TraitTaxon): Category | null {
   const { sex, age, eclipse } = readTraits(tags, taxon);
   if (age === 'young') return 'young';
   if (age !== 'adult') return null;
@@ -48,7 +55,7 @@ export function categorize(tags: PhotoTags, taxon: Pick<Taxon, 'group'>): Catego
   if (sexesLookAlike(taxon)) return place && `adult-${place}`;
   if (sex === 'drake' && eclipse === 'yes') return 'eclipse';
   // A drake in neither plumage, such as one still molting, counts toward no category.
-  if (sex === 'drake' && eclipse === undefined) return null;
+  if (sex === 'drake' && taxon.hasEclipse && eclipse === undefined) return null;
   return sex === undefined ? null : place && `${sex}-${place}`;
 }
 

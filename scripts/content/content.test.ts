@@ -175,7 +175,7 @@ describe('ID challenges with the core pack', () => {
   });
 
   it('draws and offers only scaup and their look-alikes in a Scaup challenge', () => {
-    const scaup = ['greater-scaup', 'lesser-scaup', 'ring-necked-duck', 'tufted-duck'];
+    const scaup = ['greater-scaup', 'lesser-scaup', 'redhead', 'ring-necked-duck', 'tufted-duck'];
     const settings = { ...defaultChallenge, birds: 'scaup' };
     const options = { length: 10, player: createPlayer() };
     const questions = Array.from({ length: 20 }, () =>
@@ -257,7 +257,7 @@ describe('validateContent on a broken copy', () => {
   it('fails on a look-alike that does not exist', async () => {
     await edit('taxa/ducks-and-coots.json', '"barrows-goldeneye"', '"phantom-duck"');
     expect(await validateContent(dir)).toContain(
-      'Taxon common-goldeneye: look-alike phantom-duck does not exist',
+      'Taxon bufflehead: look-alike phantom-duck does not exist',
     );
   });
 

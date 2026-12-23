@@ -15,7 +15,7 @@ export interface Traits {
   eclipse?: 'yes' | 'no';
 }
 
-/** Groups whose drakes and hens look alike, and that have no eclipse plumage. */
+/** Groups whose drakes and hens look alike. */
 const alikeGroups: readonly SpeciesGroup[] = [
   'whistling-duck',
   'goose',
@@ -25,12 +25,15 @@ const alikeGroups: readonly SpeciesGroup[] = [
   'shorebird',
 ];
 
+/** What has to be known about a taxon to tell which traits its photos settle. */
+export type TraitTaxon = Pick<Taxon, 'group' | 'hasEclipse'>;
+
 export function sexesLookAlike({ group }: Pick<Taxon, 'group'>): boolean {
   return alikeGroups.includes(group);
 }
 
 /** The traits that a photo's tags settle. A question can ask only about these. */
-export function readTraits({ sex, age, plumage }: PhotoTags, taxon: Pick<Taxon, 'group'>): Traits {
+export function readTraits({ sex, age, plumage }: PhotoTags, taxon: TraitTaxon): Traits {
   const result: Traits = {};
   if (age === 'juvenile' || plumage === 'juvenile') result.age = 'young';
   else if (age === 'adult') result.age = 'adult';
@@ -38,6 +41,7 @@ export function readTraits({ sex, age, plumage }: PhotoTags, taxon: Pick<Taxon, 
 
   if (sex === 'male') result.sex = 'drake';
   else if (sex === 'female') result.sex = 'hen';
+  if (!taxon.hasEclipse) return result;
   if (plumage === 'eclipse') result.eclipse = 'yes';
   else if (sex === 'female' || result.age === 'young' || plumage === 'breeding') {
     result.eclipse = 'no';

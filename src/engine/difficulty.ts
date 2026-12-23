@@ -13,7 +13,7 @@ import { guessBird, guessQuestion, guessView, lookOf } from './first-guesses';
 export interface EngineCard {
   id: string;
   photo: string;
-  taxon: Pick<Taxon, 'id' | 'group' | 'confusion' | 'lookAlikes'>;
+  taxon: Pick<Taxon, 'id' | 'group' | 'hasEclipse' | 'confusion' | 'lookAlikes'>;
   tags: PhotoTags;
   /** Null shows the whole photo. */
   crop: Crop | null;

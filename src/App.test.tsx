@@ -3,7 +3,9 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
 import { makeAttempt, makeAttemptV2, makePlayableManifest } from './content/fixtures';
+import { readAnswerFile } from './game/answer-file';
 import { namedSpecies, type Attempt } from './game/attempt';
+import { createTesterCode } from './game/tester-code';
 import { FakeCache } from './offline/fake-cache';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 
@@ -745,5 +747,76 @@ describe('the about and credits screens', () => {
     expect(screen.queryByRole('button', { name: 'Photo credits' })).not.toBeInTheDocument();
     await userEvent.click(screen.getByRole('button', { name: 'About DuckDeck' }));
     expect(screen.queryByRole('button', { name: /photo credits/ })).not.toBeInTheDocument();
+  });
+});
+
+describe('sharing answers as a beta tester', () => {
+  const code = createTesterCode();
+
+  async function openShareScreen(saved: Attempt[]) {
+    vi.mocked(listAttempts).mockResolvedValue(saved);
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
+    await userEvent.click(screen.getByRole('button', { name: 'I’m a beta tester' }));
+  }
+
+  async function enterCode(text: string) {
+    await userEvent.clear(screen.getByRole('textbox', { name: 'Tester code' }));
+    await userEvent.type(screen.getByRole('textbox', { name: 'Tester code' }), text);
+    await userEvent.click(screen.getByRole('button', { name: 'Use this code' }));
+  }
+
+  /** A phone's share menu. Returns the files that were shared. */
+  function stubShareMenu(share: () => Promise<void> = () => Promise.resolve()): File[] {
+    const shared: File[] = [];
+    Object.assign(navigator, {
+      canShare: () => true,
+      share: ({ files }: { files: File[] }) => {
+        shared.push(...files);
+        return share();
+      },
+    });
+    return shared;
+  }
+
+  afterEach(() => {
+    Reflect.deleteProperty(navigator, 'share');
+    Reflect.deleteProperty(navigator, 'canShare');
+  });
+
+  it('needs a code, and says what is in the file before anything is shared', async () => {
+    const shared = stubShareMenu();
+    await openShareScreen([makeAttempt(), makeAttempt()]);
+    expect(screen.queryByRole('button', { name: /^Share/ })).not.toBeInTheDocument();
+    await enterCode('K7QF-2222');
+    expect(screen.getByRole('alert')).toHaveTextContent('not a tester code');
+
+    await enterCode(code.toLowerCase());
+    expect(screen.getByRole('region', { name: 'Your answer file' })).toHaveTextContent(
+      'It does not hold your name',
+    );
+    expect(shared).toEqual([]);
+    await userEvent.click(screen.getByRole('button', { name: 'Share 2 answers' }));
+    expect(await screen.findByText(/^Thank you!/)).toBeInTheDocument();
+    expect(shared.map(({ name }) => name)).toEqual([`duckdeck-answers-${code}.txt`]);
+    const [file] = shared;
+    expect(readAnswerFile((await file?.text()) ?? '')).toMatchObject({ tester: code });
+  });
+
+  it('remembers the code', async () => {
+    await openShareScreen([]);
+    await enterCode(code);
+    cleanup();
+    await openShareScreen([]);
+    expect(screen.getByText(code)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Share 0 answers' })).toBeDisabled();
+  });
+
+  it('says so when the tester closes the share menu', async () => {
+    stubShareMenu(() => Promise.reject(new DOMException('Closed', 'AbortError')));
+    await openShareScreen([makeAttempt()]);
+    await enterCode(code);
+    await userEvent.click(screen.getByRole('button', { name: 'Share 1 answer' }));
+    expect(await screen.findByText('Nothing was sent.')).toBeInTheDocument();
   });
 });

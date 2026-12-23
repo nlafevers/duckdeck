@@ -190,9 +190,28 @@ a:focus-visible {
 }
 
 .about h1,
-.credits h1 {
+.credits h1,
+.share h1 {
   color: var(--color-marsh);
   font-size: 1.75rem;
+}
+
+.share__form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  width: 100%;
+}
+
+.share__form label {
+  width: 100%;
+  font-weight: 700;
+}
+
+.share__contents {
+  margin: 0;
+  padding-left: 1.125rem;
 }
 
 .credits__note {

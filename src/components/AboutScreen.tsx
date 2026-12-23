@@ -67,6 +67,12 @@ export function AboutScreen({ hasUnverified, onCredits, onDone }: AboutScreenPro
           can restore them for you either.
         </p>
         <p>
+          Beta testers can choose to save their answers to a file and send it to the person who
+          invited them. It holds a random tester code and their answers, not their name. It is used
+          to work out how hard photos are, and to find wrong names. DuckDeck never sends it by
+          itself.
+        </p>
+        <p>
           The app comes from GitHub, and the photos come from iNaturalist’s photo storage at Amazon.
           Like every website, they can see your internet address when your device loads something
           from them.

@@ -13,6 +13,7 @@ import type {
   TaxonRegion,
 } from './schema';
 import { findDuplicates } from './duplicates';
+import { findLabelProblems } from './labels';
 
 /** All authored content, from which packs are built. */
 export interface ContentLibrary {
@@ -219,6 +220,7 @@ function findCurationProblems({ taxa, curations }: ContentLibrary): string[] {
       (taxon) => `Curation: taxon ${String(taxon)} has more than one file`,
     ),
     ...findPhotoProblems(photos, taxa),
+    ...findLabelProblems(curations, taxa),
     ...findCardProblems(toCards(curations), photos),
   ];
 }

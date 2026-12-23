@@ -1,3 +1,4 @@
+import { setTimeout as wait } from 'node:timers/promises';
 import { z } from 'zod';
 import type { PhotoLicense } from '../../src/content/schema';
 
@@ -34,6 +35,16 @@ const responseSchema = z.object({
       observed_on: z.string().nullish(),
       taxon: z.object({ id: z.int(), ancestor_ids: z.array(z.int()).default([]) }).nullish(),
       user: z.object({ login: z.string(), name: z.string().nullish() }),
+      identifications: z
+        .array(
+          z.object({
+            current: z.boolean(),
+            user: z.object({ login: z.string() }),
+            taxon: z.object({ id: z.int(), ancestor_ids: z.array(z.int()).default([]) }),
+            disagreement: z.boolean().nullish(),
+          }),
+        )
+        .default([]),
       annotations: z
         .array(z.object({ controlled_attribute_id: z.int(), controlled_value_id: z.int() }))
         .default([]),
@@ -49,6 +60,33 @@ const responseSchema = z.object({
   ),
 });
 
+type Observation = z.infer<typeof responseSchema>['results'][number];
+
+/**
+ * How many people besides the observer name the species, and how many name something else. Someone
+ * who only names the genus or family does neither, unless they say that the species is wrong.
+ */
+export function countIdentifications(
+  { user, identifications }: Pick<Observation, 'user' | 'identifications'>,
+  inaturalistTaxonId: number,
+): { agreeing: number; disagreeing: number } {
+  const others = identifications.filter((id) => id.current && id.user.login !== user.login);
+  const names = ({ taxon }: (typeof others)[number]) =>
+    taxon.id === inaturalistTaxonId || taxon.ancestor_ids.includes(inaturalistTaxonId);
+  return {
+    agreeing: others.filter(names).length,
+    disagreeing: others.filter((id) => !names(id) && !isBroader(id, others.find(names))).length,
+  };
+}
+
+/** Whether someone only named a larger group that the species belongs to. */
+function isBroader(
+  { taxon, disagreement }: Observation['identifications'][number],
+  species: Observation['identifications'][number] | undefined,
+): boolean {
+  return !disagreement && (species?.taxon.ancestor_ids.includes(taxon.id) ?? false);
+}
+
 /** A photo that may be curated: its license is accepted, but no one has looked at it yet. */
 export interface Candidate {
   taxon: string;
@@ -59,6 +97,8 @@ export interface Candidate {
   license: PhotoLicense;
   attribution: string;
   observedOn: string | null;
+  /** People besides the observer who name the species, and who name something else. */
+  identifications: { agreeing: number; disagreeing: number };
   /** What the observer or community marked, if anything. */
   sex: string | null;
   lifeStage: string | null;
@@ -150,6 +190,7 @@ export function selectCandidates(
           // iNaturalist's text for CC0 photos leaves out the author, whom we credit anyway.
           attribution:
             license === 'CC0-1.0' ? `${author}, no rights reserved (CC0)` : photo.attribution,
+          identifications: countIdentifications(observation, query.inaturalistTaxonId),
           observedOn: observation.observed_on ?? null,
           sex: annotation(sexAnnotation, sexNames),
           lifeStage: annotation(lifeStageAnnotation, lifeStageNames),
@@ -160,12 +201,32 @@ export function selectCandidates(
   return { totalObservations: total_results, candidates, rejected };
 }
 
-export async function fetchCandidates(query: CandidateQuery): Promise<CandidateResult> {
-  const response = await fetch(buildObservationsUrl(query), {
-    headers: { Accept: 'application/json' },
-  });
+/** The most observations that iNaturalist sends at once. */
+const pageSize = 200;
+
+/** Reads observations by ID, as far as they still exist. */
+export async function fetchObservations(ids: readonly number[]): Promise<Map<number, Observation>> {
+  const observations = new Map<number, Observation>();
+  for (let start = 0; start < ids.length; start += pageSize) {
+    // iNaturalist asks for no more than about one request per second.
+    if (start > 0) await wait(1000);
+    const page = ids.slice(start, start + pageSize);
+    const { results } = responseSchema.parse(
+      await fetchJson(`${apiUrl}?id=${page.join(',')}&per_page=${String(pageSize)}`),
+    );
+    for (const observation of results) observations.set(observation.id, observation);
+  }
+  return observations;
+}
+
+async function fetchJson(url: string): Promise<unknown> {
+  const response = await fetch(url, { headers: { Accept: 'application/json' } });
   if (!response.ok) {
     throw new Error(`iNaturalist answered ${String(response.status)} ${response.statusText}`);
   }
-  return selectCandidates(await response.json(), query);
+  return response.json();
+}
+
+export async function fetchCandidates(query: CandidateQuery): Promise<CandidateResult> {
+  return selectCandidates(await fetchJson(buildObservationsUrl(query)), query);
 }

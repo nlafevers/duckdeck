@@ -10,7 +10,7 @@
       "author": "Laura Liedtke",
       "license": "CC-BY-4.0",
       "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "male",
         "age": "adult",
@@ -20,6 +20,11 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["white wedge on the head", "glossy dark face", "white body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -37,7 +42,7 @@
       "author": "Kevin Krebs",
       "license": "CC-BY-4.0",
       "attribution": "(c) Kevin Krebs, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "female",
         "age": "adult",
@@ -47,6 +52,11 @@
         "light": "backlit",
         "distance": "close",
         "visibleFieldMarks": ["oval white patch behind the eye", "small bill", "gray body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -74,6 +84,12 @@
         "light": "flat",
         "distance": "medium",
         "visibleFieldMarks": ["oval white patch behind the eye", "small size", "dark head"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -115,6 +131,12 @@
           "pattering takeoff"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -151,6 +173,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white back of the head", "black back", "white sides"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -166,6 +194,601 @@
           }
         }
       ]
+    },
+    {
+      "id": "bufflehead-inat-516825512",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/287434422",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/516825512/large.jpg",
+      "bytes": 290151,
+      "author": "Adrianh M. Orozco",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adrianh M. Orozco, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "bufflehead-inat-412432509",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/232165753",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/412432509/large.jpeg",
+      "bytes": 221473,
+      "author": "John Kenny",
+      "license": "CC0-1.0",
+      "attribution": "John Kenny, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long white patch behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.38,
+            "width": 0.18,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-257680465",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149529480",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257680465/large.jpg",
+      "bytes": 199440,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long white patch behind the eye",
+          "small, plump body",
+          "small gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-110986343",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68529205",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110986343/large.jpeg",
+      "bytes": 160155,
+      "author": "Steven Smethurst",
+      "license": "CC0-1.0",
+      "attribution": "Steven Smethurst, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["long white patch behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.46,
+            "width": 0.48,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-178252500",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106142745",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178252500/large.jpg",
+      "bytes": 652140,
+      "author": "Herb Hwang",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Herb Hwang, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long white patch behind the eye", "small gray bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-604970944",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333248085",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604970944/large.jpg",
+      "bytes": 335868,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-337961805",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192509819",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337961805/large.jpg",
+      "bytes": 134664,
+      "author": "Bjoern Rost",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bjoern Rost, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long white patch behind the eye", "small gray bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-12431597",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9186135",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12431597/large.jpg",
+      "bytes": 159761,
+      "author": "Riccardo Marchingiglio",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Riccardo Marchingiglio, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "white sides and black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.42,
+            "width": 0.22,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "bufflehead-inat-459828601",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256461221",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459828601/large.png",
+      "bytes": 731808,
+      "author": "Andrew Lai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Lai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "green and purple sheen on the head",
+          "white sides and black back",
+          "small gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "bufflehead-inat-465289250",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259225593",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465289250/large.jpeg",
+      "bytes": 98426,
+      "author": "cello caruso-turiello",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "green and purple sheen on the head",
+          "white sides and black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-776688736",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421253975",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776688736/large.jpg",
+      "bytes": 535132,
+      "author": "Sunny Zhang 张迎新",
+      "license": "CC0-1.0",
+      "attribution": "Sunny Zhang 张迎新, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "green and purple sheen on the head",
+          "white sides and black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.24,
+            "width": 0.46,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-773916009",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419894159",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773916009/large.jpg",
+      "bytes": 383084,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "green and purple sheen on the head",
+          "white sides and black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-58885641",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37173128",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58885641/large.jpeg",
+      "bytes": 275612,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "white sides and black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-594224845",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327971660",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/594224845/large.jpg",
+      "bytes": 725643,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "green and purple sheen on the head",
+          "white sides and black back",
+          "small gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-763811153",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414864508",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763811153/large.jpg",
+      "bytes": 582261,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "white sides and black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.32,
+            "width": 0.28,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-408638032",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/230163317",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408638032/large.jpeg",
+      "bytes": 104108,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

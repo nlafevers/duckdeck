@@ -10,7 +10,7 @@
       "author": "Paul Lewis",
       "license": "CC-BY-4.0",
       "attribution": "(c) Paul Lewis, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "male",
         "age": "adult",
@@ -20,6 +20,11 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["peak at the back of the crown", "small black bill tip", "gray back"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -52,6 +57,12 @@
           "gray sides"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -78,6 +89,12 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["white patch around the bill", "narrow bill", "peaked crown"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -106,6 +123,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["white patch around the bill", "brown body", "peaked crown"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -131,7 +154,7 @@
       "author": "Foo Chuan Wei",
       "license": "CC-BY-4.0",
       "attribution": "(c) Foo Chuan Wei, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "male",
         "age": "adult",
@@ -142,12 +165,718 @@
         "distance": "close",
         "visibleFieldMarks": ["peaked crown", "gray back", "white sides"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
       ]
+    },
+    {
+      "id": "lesser-scaup-inat-255664961",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148460529",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255664961/large.jpg",
+      "bytes": 200878,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow eye", "white patch at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-178060158",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106044657",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178060158/large.jpeg",
+      "bytes": 246236,
+      "author": "pachips",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) pachips, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white patch at the base of the bill", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.3,
+            "width": 0.58,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "lesser-scaup-inat-643865889",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/352832767",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/643865889/large.jpg",
+      "bytes": 82754,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white patch at the base of the bill",
+          "brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-636197519",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/348806627",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/636197519/large.jpg",
+      "bytes": 171566,
+      "author": "Randolph Valentine",
+      "license": "CC0-1.0",
+      "attribution": "Randolph Valentine, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white patch at the base of the bill",
+          "brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.34,
+            "width": 0.36,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-102691448",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63931620",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102691448/large.jpg",
+      "bytes": 646039,
+      "author": "Craig Martin",
+      "license": "CC0-1.0",
+      "attribution": "Craig Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.46,
+            "width": 0.26,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-357577812",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202464235",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357577812/large.jpg",
+      "bytes": 91174,
+      "author": "davis0117",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) davis0117, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["peaked back of the head", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-180138176",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107140583",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180138176/large.jpeg",
+      "bytes": 618796,
+      "author": "Brooke Smith",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke Smith, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white patch at the base of the bill",
+          "brown body",
+          "blue-gray bill with a small black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-343807262",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195429614",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343807262/large.jpeg",
+      "bytes": 658985,
+      "author": "Quinn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.48,
+            "width": 0.22,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-293126865",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/169101340",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/293126865/large.jpeg",
+      "bytes": 501611,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white sides",
+          "yellow eye",
+          "blue-gray bill with a small black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.36,
+            "width": 0.36,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "lesser-scaup-inat-256892396",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149111141",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256892396/large.jpeg",
+      "bytes": 541869,
+      "author": "Eric Habisch",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Habisch, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white sides",
+          "gray back with coarse dark waves"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.32,
+            "width": 0.28,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "lesser-scaup-inat-357567374",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202458679",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357567374/large.jpg",
+      "bytes": 215602,
+      "author": "davis0117",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) davis0117, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white sides",
+          "gray back with coarse dark waves",
+          "yellow eye",
+          "blue-gray bill with a small black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-472809185",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263209004",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472809185/large.jpeg",
+      "bytes": 220423,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["peaked back of the head", "white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-763830620",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414874478",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763830620/large.jpg",
+      "bytes": 137007,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["peaked back of the head", "white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.02,
+            "y": 0.28,
+            "width": 0.38,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-56556517",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35834805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56556517/large.jpg",
+      "bytes": 124735,
+      "author": "Eamon Corbett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eamon Corbett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white patch at the base of the bill", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.36,
+            "width": 0.44,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-177822795",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105915091",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177822795/large.jpeg",
+      "bytes": 322556,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white sides",
+          "gray back with coarse dark waves",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-6535289",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5284868",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6535289/large.jpeg",
+      "bytes": 422055,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white sides",
+          "gray back with coarse dark waves"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.34,
+            "width": 0.72,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-460690635",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256887641",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460690635/large.jpeg",
+      "bytes": 157599,
+      "author": "Tom Kennedy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white sides",
+          "gray back with coarse dark waves",
+          "yellow eye",
+          "blue-gray bill with a small black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-182106636",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108188496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182106636/large.jpg",
+      "bytes": 228709,
+      "author": "Aiva Noringseth",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aiva Noringseth, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

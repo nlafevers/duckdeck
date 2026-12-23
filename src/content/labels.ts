@@ -1,0 +1,56 @@
+import { rateDifficulty } from '../engine/difficulty';
+import type { CuratedPhoto, Curation, Taxon } from './schema';
+
+/*
+ * When a photo's label can be trusted (D-067): when a person who knows waterfowl confirmed it, when
+ * a wildlife agency published it, or when enough people agree on the species and nobody disagrees.
+ */
+
+/** How many people besides the photographer have to agree. */
+const peopleNeeded = 2;
+const peopleNeededForHardPhotos = 3;
+/** Photos this many steps harder than the average one are hard. */
+const hard = 1;
+
+/** Whether the engine expects the whole photo to be hard to name. */
+export function isHardToName({ id, tags }: Pick<CuratedPhoto, 'id' | 'tags'>, taxon: Taxon) {
+  const card = { id, photo: id, taxon, tags, crop: null };
+  return rateDifficulty(card, { subject: 'species', way: 'unlike' }).value >= hard;
+}
+
+/** How many people have to agree on a photo, or null when an agency named the bird. */
+export function countPeopleNeeded(photo: CuratedPhoto, taxon: Taxon): number | null {
+  if (photo.source === 'usfws' || photo.source === 'us-government') return null;
+  return isHardToName(photo, taxon) ? peopleNeededForHardPhotos : peopleNeeded;
+}
+
+/** The label status that the recorded identifications support. `verified` always stays. */
+export function judgeLabel(photo: CuratedPhoto, taxon: Taxon): CuratedPhoto['labelStatus'] {
+  if (photo.labelStatus === 'verified') return 'verified';
+  const needed = countPeopleNeeded(photo, taxon);
+  if (needed === null) return 'agreed';
+  const { agreeing, disagreeing } = photo.identifications ?? { agreeing: 0, disagreeing: 0 };
+  return disagreeing === 0 && agreeing >= needed ? 'agreed' : 'unverified';
+}
+
+/** Photos whose label status does not fit the rule, and unverified ones that are not held back. */
+export function findLabelProblems(
+  curations: readonly Curation[],
+  taxa: readonly Taxon[],
+): string[] {
+  const byId = new Map(taxa.map((taxon) => [taxon.id, taxon]));
+  return curations.flatMap(({ taxon: taxonId, photos }) => {
+    const taxon = byId.get(taxonId);
+    if (!taxon) return [];
+    return photos.flatMap((photo) => {
+      const label = `Photo ${photo.id}`;
+      if (photo.labelStatus === 'agreed' && judgeLabel(photo, taxon) !== 'agreed') {
+        return [`${label}: too few people agree on the species`];
+      }
+      if (photo.labelStatus === 'unverified' && !photo.heldBack) {
+        return [`${label}: is unverified, so it has to be held back`];
+      }
+      return [];
+    });
+  });
+}

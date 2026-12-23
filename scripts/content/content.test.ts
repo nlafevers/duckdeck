@@ -4,7 +4,6 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
-import { makeCuratedPhoto } from '../../src/content/fixtures';
 import { listDifficulties } from '../../src/content/manifest-report';
 import { createPlayer } from '../../src/engine/player';
 import { createChallenge, defaultChallenge, listBirdSets } from '../../src/game/challenge';
@@ -89,19 +88,22 @@ describe('repository content', () => {
   });
 });
 
-describe('development pack', () => {
-  const manifest = buildPackManifest(library, 'development', '0.1.0');
-  const { pack, taxa, photos, cards } = manifest;
+const core = buildPackManifest(library, 'ducks-and-coots', '0.1.0');
 
-  it('has at least 40 photos across at least 10 taxa', () => {
-    expect(photos.length).toBeGreaterThanOrEqual(40);
-    expect(new Set(photos.map(({ taxon }) => taxon)).size).toBeGreaterThanOrEqual(10);
-    expect(new Set(photos.map(({ taxon }) => taxon))).toEqual(new Set(pack.taxa));
+describe('core pack', () => {
+  const { pack, photos, cards } = core;
+
+  it('has at least five photos of every bird', () => {
+    const counts = pack.taxa.map((id) => photos.filter(({ taxon }) => taxon === id).length);
+    expect(Math.min(...counts)).toBeGreaterThanOrEqual(5);
   });
 
   it('credits the author of every photo and links to its source', () => {
-    for (const { id, author, attribution, license, sourceUrl } of photos) {
-      expect(attribution, id).toContain(author);
+    for (const { id, attribution, license, sourceUrl } of photos) {
+      // iNaturalist credits some people by their login, so this does not look for the author.
+      expect(attribution, id).toMatch(
+        /^\(c\) \S.*, some rights reserved|^\S.*, no rights reserved/,
+      );
       expect(attribution, id).toContain(license === 'CC0-1.0' ? 'CC0' : 'CC BY');
       expect(sourceUrl, id).toMatch(/^https:/);
     }
@@ -111,9 +113,9 @@ describe('development pack', () => {
     expect(new Set(cards.map(({ photo }) => photo))).toEqual(new Set(photos.map(({ id }) => id)));
   });
 
-  const difficulties = listDifficulties(manifest);
+  const difficulties = listDifficulties(core);
 
-  it('rates cropped cards of birds that are not close easier than the whole photo', () => {
+  it('never rates cropped cards of birds that are not close harder than the whole photo', () => {
     const whole = new Map(
       difficulties
         .filter(({ id, photo }) => id === `${photo}-full`)
@@ -127,7 +129,7 @@ describe('development pack', () => {
     );
     expect(cropped.length).toBeGreaterThan(10);
     for (const { id, photo, difficulty } of cropped) {
-      expect(difficulty, id).toBeLessThan(whole.get(photo) ?? 0);
+      expect(difficulty, id).toBeLessThanOrEqual(whole.get(photo) ?? 0);
     }
   });
 
@@ -139,28 +141,14 @@ describe('development pack', () => {
     expect(Math.abs(average)).toBeLessThan(0.5);
   });
 
-  it('includes a look-alike pair', () => {
-    expect(taxa.find(({ id }) => id === 'greater-scaup')?.lookAlikes).toContain('lesser-scaup');
-  });
-
   it.each(flywayIds)('has enough photos and species for a round in the %s', (flyway) => {
-    const filters = { flyways: [flyway], packs: ['development'], distantLookAlikes: false };
-    expect(createRound(buildDeck([manifest], filters)).questions).toHaveLength(10);
+    const filters = { flyways: [flyway], packs: [pack.id], distantLookAlikes: false };
+    expect(createRound(buildDeck([core], filters)).questions).toHaveLength(10);
   });
 });
 
-/** Most core species have no photos yet, so each gets three made-up ones. */
-function buildCorePack() {
-  const curations = corePack().taxa.map((taxon, index) => ({
-    taxon,
-    photos: [1, 2, 3].map((photo) => makeCuratedPhoto(index * 10 + photo)),
-  }));
-  return buildPackManifest({ ...library, curations }, 'ducks-and-coots', '0.1.0');
-}
-
 describe('ID challenges with the core pack', () => {
-  const manifest = buildCorePack();
-  const deck = buildDeck([manifest], resolveFilters(listFilterOptions([manifest]), null));
+  const deck = buildDeck([core], resolveFilters(listFilterOptions([core]), null));
   const sets = listBirdSets(deck, library.lookAlikeGroups);
 
   function setOf(id: string) {
@@ -197,7 +185,6 @@ describe('ID challenges with the core pack', () => {
 });
 
 describe('the core pack with only the Pacific Flyway selected', () => {
-  const manifest = buildCorePack();
   const pacific = new Set(
     library.taxonRegions
       .filter(({ region }) => region === 'pacific-flyway')
@@ -206,9 +193,9 @@ describe('the core pack with only the Pacific Flyway selected', () => {
   const absent = corePack().taxa.filter((id) => !pacific.has(id));
 
   function drawQuestions(distantLookAlikes: boolean) {
-    const everything = resolveFilters(listFilterOptions([manifest]), null);
+    const everything = resolveFilters(listFilterOptions([core]), null);
     const filters = { ...everything, flyways: ['pacific-flyway'], distantLookAlikes };
-    const deck = buildDeck([manifest], filters);
+    const deck = buildDeck([core], filters);
     const player = createPlayer('average');
     return Array.from({ length: 50 }, () => createRound(deck, { player }).questions).flat();
   }

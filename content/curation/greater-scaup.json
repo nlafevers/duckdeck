@@ -21,6 +21,12 @@
         "distance": "close",
         "visibleFieldMarks": ["smoothly rounded head", "gray back", "white sides", "blue-gray bill"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -47,6 +53,12 @@
         "light": "flat",
         "distance": "close",
         "visibleFieldMarks": ["rounded head", "white patch around the bill", "wide bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -79,6 +91,12 @@
           "patchy gray and brown body"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -105,6 +123,12 @@
         "light": "flat",
         "distance": "far",
         "visibleFieldMarks": ["dark front", "white belly", "white on the wing"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -142,6 +166,12 @@
         "distance": "far",
         "visibleFieldMarks": ["dark head and rear", "white sides", "rounded head"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -157,6 +187,503 @@
           }
         }
       ]
+    },
+    {
+      "id": "greater-scaup-inat-615906186",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338654045",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/615906186/large.jpg",
+      "bytes": 112795,
+      "author": "bmsov",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) bmsov, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "smooth, rounded head",
+          "wide blue-gray bill",
+          "large white patch at the base of the bill",
+          "brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.34,
+            "width": 0.3,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-103639896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/64462143",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/103639896/large.jpg",
+      "bytes": 768776,
+      "author": "Brian White",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brian White, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["wide blue-gray bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-254260019",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147731853",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/254260019/large.jpeg",
+      "bytes": 319354,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark green sheen on the head", "wide blue-gray bill", "yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-28655249",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18713968",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28655249/large.jpeg",
+      "bytes": 105007,
+      "author": "Jason Hill",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Hill, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["smooth, rounded head", "clean white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.34,
+            "width": 0.66,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-628549262",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/344939022",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628549262/large.jpg",
+      "bytes": 614292,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["smooth, rounded head", "clean white sides", "yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.36,
+            "width": 0.32,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-59991365",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37796762",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59991365/large.jpeg",
+      "bytes": 199067,
+      "author": "Paul Roots",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Roots, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "smooth, rounded head",
+          "dark green sheen on the head",
+          "clean white sides",
+          "wide blue-gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.08,
+            "y": 0.28,
+            "width": 0.78,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-253613732",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147391232",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253613732/large.jpeg",
+      "bytes": 216635,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["smooth, rounded head", "yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-178514491",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106281344",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178514491/large.jpeg",
+      "bytes": 256097,
+      "author": "Lisa Wiencek Gerbec",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Wiencek Gerbec, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "smooth, rounded head",
+          "clean white sides",
+          "wide blue-gray bill",
+          "pale gray back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.32,
+            "width": 0.36,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-26639728",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17508583",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26639728/large.jpeg",
+      "bytes": 661288,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["smooth, rounded head", "wide blue-gray bill", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-30680298",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19894346",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30680298/large.jpeg",
+      "bytes": 306570,
+      "author": "Reuven Martin",
+      "license": "CC0-1.0",
+      "attribution": "Reuven Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["smooth, rounded head", "dark green sheen on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-48745776",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31161999",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48745776/large.jpeg",
+      "bytes": 406896,
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["smooth, rounded head", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.42,
+            "width": 0.34,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-30925102",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20032511",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30925102/large.jpeg",
+      "bytes": 214331,
+      "author": "Jody Shugart",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jody Shugart, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "smooth, rounded head",
+          "dark green sheen on the head",
+          "wide blue-gray bill",
+          "large white patch at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-109333628",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67640370",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109333628/large.jpg",
+      "bytes": 217730,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "smooth, rounded head",
+          "dark green sheen on the head",
+          "clean white sides",
+          "wide blue-gray bill",
+          "yellow eye",
+          "pale gray back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

@@ -203,6 +203,16 @@ export const photoTagsSchema = z.strictObject({
 });
 export type PhotoTags = z.infer<typeof photoTagsSchema>;
 
+/** Who stands behind the name of the bird (D-067). */
+export const labelStatusSchema = z.enum([
+  /** A person who knows waterfowl checked it. */
+  'verified',
+  /** Several people agree, and nobody disagrees, or a wildlife agency published it. */
+  'agreed',
+  /** Nobody stands behind it yet. */
+  'unverified',
+]);
+
 export const photoSchema = z.strictObject({
   id: idSchema,
   taxon: idSchema,
@@ -216,7 +226,7 @@ export const photoSchema = z.strictObject({
   author: textSchema,
   license: photoLicenseSchema,
   attribution: textSchema,
-  labelStatus: z.enum(['verified', 'unverified']),
+  labelStatus: labelStatusSchema,
   tags: photoTagsSchema,
 });
 export type Photo = z.infer<typeof photoSchema>;
@@ -249,6 +259,14 @@ export type Card = z.infer<typeof cardSchema>;
 export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
   /** Left out of the packs, so that it is new to every beta tester later on (D-066). */
   heldBack: z.literal(true).optional(),
+  /** What people besides the photographer say on iNaturalist. A command keeps it up to date. */
+  identifications: z
+    .strictObject({
+      agreeing: z.int().nonnegative(),
+      disagreeing: z.int().nonnegative(),
+      checked: dateSchema,
+    })
+    .optional(),
   crops: z.array(z.strictObject({ id: idSchema, crop: cropSchema.nullable() })).min(1),
 });
 export type CuratedPhoto = z.infer<typeof curatedPhotoSchema>;

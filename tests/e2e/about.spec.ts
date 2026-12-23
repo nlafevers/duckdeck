@@ -4,7 +4,7 @@ import { packManifestSchema } from '../../src/content/schema';
 
 test('every photo of the installed pack is credited with its license', async ({ page }) => {
   await page.goto('./');
-  const response = await page.request.get('packs/development.json');
+  const response = await page.request.get('packs/ducks-and-coots.json');
   const { photos, taxa } = packManifestSchema.parse(await response.json());
   await page.getByRole('button', { name: 'Photo credits' }).click();
   await expect(page.getByText(`${String(photos.length)} photos by`)).toBeVisible();

@@ -1,0 +1,709 @@
+{
+  "taxon": "common-eider",
+  "photos": [
+    {
+      "id": "common-eider-inat-216138876",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/127318767",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/216138876/large.jpeg",
+      "bytes": 120303,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping, wedge-shaped head",
+          "patchy dark brown and white body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-46424905",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29737496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46424905/large.jpeg",
+      "bytes": 106379,
+      "author": "Vsevolod Rudyi",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping, wedge-shaped head",
+          "patchy dark brown and white body",
+          "yellow-olive bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-735966214",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/401005546",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/735966214/large.jpg",
+      "bytes": 405098,
+      "author": "Leo Cantiran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Leo Cantiran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping, wedge-shaped head",
+          "patchy dark brown and white body",
+          "yellow-olive bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-297448639",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/171418294",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/297448639/large.jpeg",
+      "bytes": 522973,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["patchy dark brown and white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-417295713",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/234707091",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417295713/large.jpeg",
+      "bytes": 152019,
+      "author": "Matt Pelikan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Pelikan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "patchy brown and white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.34,
+            "width": 0.34,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-203037964",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120069251",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203037964/large.jpg",
+      "bytes": 384544,
+      "author": "Alexis Godin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alexis Godin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "black cap", "yellow-olive bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "common-eider-inat-43911896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28180459",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43911896/large.jpg",
+      "bytes": 202290,
+      "author": "Andrew Garn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Garn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "patchy brown and white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.08,
+            "y": 0.46,
+            "width": 0.84,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-32911004",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21284846",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32911004/large.jpeg",
+      "bytes": 33953,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "brown body with fine dark bars"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-234075829",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/137093989",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234075829/large.jpeg",
+      "bytes": 159843,
+      "author": "stephen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) stephen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "brown body with fine dark bars"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-14210108",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10267645",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14210108/large.jpg",
+      "bytes": 435754,
+      "author": "Mike Mulqueen",
+      "license": "CC0-1.0",
+      "attribution": "Mike Mulqueen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "brown body with fine dark bars"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-248776656",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144887270",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248776656/large.jpeg",
+      "bytes": 108201,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "brown body with fine dark bars"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-35086445",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/22643890",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/35086445/large.jpeg",
+      "bytes": 298909,
+      "author": "J Straka",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) J Straka, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, sloping, wedge-shaped head", "brown body with fine dark bars"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-608944488",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335226470",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608944488/large.jpg",
+      "bytes": 93396,
+      "author": "Jake McCumber",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jake McCumber, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping, wedge-shaped head",
+          "black cap",
+          "white breast and back over black sides",
+          "pale green patch at the back of the head",
+          "yellow-olive bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-686493134",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/375515567",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686493134/large.jpg",
+      "bytes": 113377,
+      "author": "Bud Lensing",
+      "license": "CC0-1.0",
+      "attribution": "Bud Lensing, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap", "white breast and back over black sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.22,
+            "width": 0.4,
+            "height": 0.48
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-2989617",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2659452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2989617/large.jpg",
+      "bytes": 615079,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping, wedge-shaped head",
+          "black cap",
+          "white breast and back over black sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.36,
+            "width": 0.34,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-599611859",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330639595",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599611859/large.jpg",
+      "bytes": 100388,
+      "author": "Court Harding",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Court Harding, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["black cap", "white breast and back over black sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.48,
+            "width": 0.28,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-eider-inat-13790207",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10026766",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13790207/large.jpg",
+      "bytes": 762621,
+      "author": "Mike Mulqueen",
+      "license": "CC0-1.0",
+      "attribution": "Mike Mulqueen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap", "white breast and back over black sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.24,
+            "width": 0.7,
+            "height": 0.58
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "common-eider-inat-17015715",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/11887382",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17015715/large.jpeg",
+      "bytes": 317483,
+      "author": "Even Dankowicz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Even Dankowicz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["black cap", "white breast and back over black sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.6,
+            "width": 0.52,
+            "height": 0.1
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "common-eider-inat-122659007",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75005807",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/122659007/large.jpeg",
+      "bytes": 561397,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black cap", "white breast and back over black sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.5,
+            "width": 0.24,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

@@ -28,6 +28,9 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       difficulty,
     }),
     ...findPhotoProblems(photos, taxa),
+    ...photos
+      .filter(({ labelStatus }) => labelStatus === 'unverified')
+      .map(({ id }) => `Photo ${id}: is unverified, so it cannot be in a pack`),
     ...findCardProblems(cards, photos),
     ...pack.taxa
       .filter((id) => !photographed.has(id))

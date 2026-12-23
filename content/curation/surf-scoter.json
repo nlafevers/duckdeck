@@ -1,0 +1,522 @@
+{
+  "taxon": "surf-scoter",
+  "photos": [
+    {
+      "id": "surf-scoter-inat-354126580",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200689673",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354126580/large.jpeg",
+      "bytes": 169765,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "black body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-344689461",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195866254",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344689461/large.jpeg",
+      "bytes": 264332,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange, white, and black swollen bill", "black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.38,
+            "width": 0.32,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-390144038",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/220364385",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390144038/large.jpg",
+      "bytes": 234579,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "heavy, wedge-shaped bill",
+          "two pale patches on the side of the face",
+          "dark brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-363952642",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205810105",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363952642/large.jpg",
+      "bytes": 281348,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "heavy, wedge-shaped bill",
+          "two pale patches on the side of the face"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-477966280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/266043584",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/477966280/large.jpeg",
+      "bytes": 234897,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy, wedge-shaped bill",
+          "two pale patches on the side of the face",
+          "dark brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-346461827",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196805567",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346461827/large.jpg",
+      "bytes": 57692,
+      "author": "Peter Abrahamsen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Abrahamsen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "heavy, wedge-shaped bill",
+          "two pale patches on the side of the face"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-776314777",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420811967",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776314777/large.jpg",
+      "bytes": 154119,
+      "author": "Laura Mae",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Mae, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["heavy, wedge-shaped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-26329083",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17342375",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26329083/large.jpg",
+      "bytes": 129897,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "black body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "surf-scoter-inat-437491683",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245191331",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/437491683/large.jpg",
+      "bytes": 492066,
+      "author": "Charles Van Arsdall",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charles Van Arsdall, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange, white, and black swollen bill", "black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.34,
+            "width": 0.4,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "surf-scoter-inat-245941939",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143412655",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245941939/large.jpeg",
+      "bytes": 217671,
+      "author": "Elliott Gordon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elliott Gordon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "black body",
+          "white eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-482932929",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268653561",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482932929/large.jpg",
+      "bytes": 113047,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "black body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.3,
+            "width": 0.32,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-465043196",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259106301",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465043196/large.jpg",
+      "bytes": 252207,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "black body",
+          "white eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-384657828",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/217432583",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/384657828/large.jpeg",
+      "bytes": 238751,
+      "author": "Barbara Banfield",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Barbara Banfield, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["two pale patches on the side of the face", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "surf-scoter-inat-2759492",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2466686",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2759492/large.jpg",
+      "bytes": 537359,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

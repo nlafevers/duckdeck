@@ -1,0 +1,616 @@
+{
+  "taxon": "black-scoter",
+  "photos": [
+    {
+      "id": "black-scoter-inat-259177575",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150321037",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259177575/large.jpg",
+      "bytes": 313017,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow-orange knob on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.4,
+            "width": 0.4,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-585020187",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/323327209",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/585020187/large.jpg",
+      "bytes": 212108,
+      "author": "Bjoern Rost",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bjoern Rost, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright yellow-orange knob on the bill",
+          "all-black body",
+          "pale cheeks below a dark cap"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-296159879",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/170728813",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/296159879/large.jpeg",
+      "bytes": 687740,
+      "author": "Cheryl Stinchcomb",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cheryl Stinchcomb, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-347687204",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197410427",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347687204/large.jpg",
+      "bytes": 289335,
+      "author": "Charlie O'Brien",
+      "license": "CC0-1.0",
+      "attribution": "Charlie O'Brien, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["pale cheeks below a dark cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.38,
+            "width": 0.2,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-2991683",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2660496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2991683/large.jpg",
+      "bytes": 514209,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.26,
+            "width": 0.34,
+            "height": 0.36
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-461739662",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257402507",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461739662/large.jpg",
+      "bytes": 224187,
+      "author": "Kevin Krebs",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kevin Krebs, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.38,
+            "width": 0.2,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "black-scoter-inat-1555489",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1235702",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1555489/large.jpg",
+      "bytes": 39584,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-465383634",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259263476",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465383634/large.jpg",
+      "bytes": 82723,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright yellow-orange knob on the bill",
+          "all-black body",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-65540185",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/41321619",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/65540185/large.jpg",
+      "bytes": 343267,
+      "author": "Thomas J Nolan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thomas J Nolan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["all-black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-115774936",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71140267",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/115774936/large.jpeg",
+      "bytes": 146312,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.36,
+            "width": 0.36,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-110700881",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68376440",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110700881/large.jpg",
+      "bytes": 517507,
+      "author": "Andrew Hrycyna",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Hrycyna, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright yellow-orange knob on the bill",
+          "all-black body",
+          "pale cheeks below a dark cap"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "black-scoter-inat-601920127",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331762206",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601920127/large.jpg",
+      "bytes": 175269,
+      "author": "Rachel Lee Harper",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rachel Lee Harper, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright yellow-orange knob on the bill",
+          "all-black body",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-464151635",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258668765",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464151635/large.jpeg",
+      "bytes": 149257,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-107286231",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66538685",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107286231/large.jpg",
+      "bytes": 494722,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright yellow-orange knob on the bill",
+          "all-black body",
+          "pale cheeks below a dark cap"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.38,
+            "width": 1,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-107424450",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66614166",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107424450/large.jpg",
+      "bytes": 372877,
+      "author": "Sevin Dee",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sevin Dee, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright yellow-orange knob on the bill",
+          "all-black body",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.52,
+            "width": 0.64,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-295542940",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/170399456",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/295542940/large.jpeg",
+      "bytes": 561532,
+      "author": "Nicole",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nicole, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.54,
+            "y": 0.46,
+            "width": 0.28,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    }
+  ]
+}

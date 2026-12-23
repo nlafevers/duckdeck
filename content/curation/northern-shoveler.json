@@ -1,0 +1,714 @@
+{
+  "taxon": "northern-shoveler",
+  "photos": [
+    {
+      "id": "northern-shoveler-inat-723169069",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/394467442",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/723169069/large.jpg",
+      "bytes": 821888,
+      "author": "joy4birds",
+      "license": "CC0-1.0",
+      "attribution": "joy4birds, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-44856057",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28762137",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44856057/large.jpg",
+      "bytes": 451401,
+      "author": "Pedro Henrique Maloso Ramos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pedro Henrique Maloso Ramos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark green head", "rusty sides", "white breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "northern-shoveler-inat-25182461",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16694314",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25182461/large.jpg",
+      "bytes": 259482,
+      "author": "Paul Lewis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Lewis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-25529930",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16899576",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25529930/large.jpg",
+      "bytes": 281845,
+      "author": "Paul Lewis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Lewis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "rusty sides",
+          "pale blue shoulder and green wing patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-607833497",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334683212",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607833497/large.jpg",
+      "bytes": 177403,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "orange along the edges of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.5,
+            "width": 0.46,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-257499328",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149434724",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257499328/large.jpg",
+      "bytes": 301599,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["huge spoon-shaped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "northern-shoveler-inat-60222304",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37939539",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60222304/large.jpeg",
+      "bytes": 165252,
+      "author": "Michelle W. （鍾偉瑋）",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michelle W. （鍾偉瑋）, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "orange along the edges of the bill",
+          "mottled brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-11204614",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8417139",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11204614/large.jpg",
+      "bytes": 393781,
+      "author": "W. Terry Hunefeld",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) W. Terry Hunefeld, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "orange along the edges of the bill",
+          "mottled brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-361651328",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/204594670",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/361651328/large.jpg",
+      "bytes": 670688,
+      "author": "Andrew Murray",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Murray, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.32,
+            "width": 0.52,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-11935987",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8876156",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11935987/large.jpg",
+      "bytes": 453682,
+      "author": "W. Terry Hunefeld",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) W. Terry Hunefeld, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "orange along the edges of the bill",
+          "mottled brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-11918329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8864925",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11918329/large.jpg",
+      "bytes": 345510,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.44,
+            "width": 0.26,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-590593693",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326124032",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590593693/large.jpg",
+      "bytes": 201102,
+      "author": "Drew Baxter",
+      "license": "CC0-1.0",
+      "attribution": "Drew Baxter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "orange along the edges of the bill",
+          "mottled brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-513735586",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/285804136",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513735586/large.jpg",
+      "bytes": 246601,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "rusty sides", "white breast", "yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-256876773",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149105111",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256876773/large.jpg",
+      "bytes": 289971,
+      "author": "ant, like the bug",
+      "license": "CC0-1.0",
+      "attribution": "ant, like the bug, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "dark green head",
+          "rusty sides",
+          "white breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.3,
+            "width": 0.44,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-753886355",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/409961615",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/753886355/large.jpg",
+      "bytes": 109807,
+      "author": "Randolph Valentine",
+      "license": "CC0-1.0",
+      "attribution": "Randolph Valentine, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "dark green head",
+          "rusty sides",
+          "white breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-6421171",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5201895",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6421171/large.jpg",
+      "bytes": 1069997,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "dark green head",
+          "rusty sides",
+          "white breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.14,
+            "width": 0.36,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-345701797",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196368477",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345701797/large.jpeg",
+      "bytes": 342286,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "dark green head", "white breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.28,
+            "width": 0.46,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-456138856",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254634453",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/456138856/large.jpg",
+      "bytes": 366065,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "pale blue shoulder and green wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-shoveler-inat-455691533",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254414072",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455691533/large.jpeg",
+      "bytes": 111782,
+      "author": "Joseph D Kurtz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge spoon-shaped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.28,
+            "width": 0.4,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    }
+  ]
+}

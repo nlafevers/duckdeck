@@ -1,0 +1,843 @@
+{
+  "taxon": "tufted-duck",
+  "photos": [
+    {
+      "id": "tufted-duck-inat-47470437",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30385762",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47470437/large.jpeg",
+      "bytes": 185103,
+      "author": "Guillaume Hoffmann",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guillaume Hoffmann, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["blue-gray bill with a black tip", "dull brownish-gray sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.42,
+            "width": 0.38,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "tufted-duck-inat-49125196",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31240905",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49125196/large.jpg",
+      "bytes": 186977,
+      "author": "Cassian",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cassian, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow eye", "dull brownish-gray sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.34,
+            "width": 0.32,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-566141527",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/313496438",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/566141527/large.jpg",
+      "bytes": 297525,
+      "author": "joy4birds",
+      "license": "CC0-1.0",
+      "attribution": "joy4birds, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "yellow eye",
+          "short tuft at the back of the head",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-556329838",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/308365990",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556329838/large.jpg",
+      "bytes": 823101,
+      "author": "euqirneto",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) euqirneto, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow eye", "dull brownish-gray sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.34,
+            "width": 0.54,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-152162167",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/91943226",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152162167/large.jpeg",
+      "bytes": 240902,
+      "author": "rowan_m",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) rowan_m, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow eye", "dull brownish-gray sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-723170521",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/394468064",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/723170521/large.jpg",
+      "bytes": 1001585,
+      "author": "joy4birds",
+      "license": "CC0-1.0",
+      "attribution": "joy4birds, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["short tuft at the back of the head", "dull brownish-gray sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.4,
+            "width": 0.38,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-731886601",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/398939598",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/731886601/large.jpg",
+      "bytes": 161042,
+      "author": "SkippingShoe",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) SkippingShoe, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-119284019",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73090470",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119284019/large.jpg",
+      "bytes": 518160,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["clean white sides", "yellow eye", "white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.08,
+            "width": 0.46,
+            "height": 0.46
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-356881497",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202108424",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/356881497/large.jpeg",
+      "bytes": 405372,
+      "author": "Diego González Dopico",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow eye", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.38,
+            "width": 0.32,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-613622797",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337537628",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613622797/large.jpg",
+      "bytes": 315789,
+      "author": "Dietmar K. L. Moser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dietmar K. L. Moser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow eye", "dark brown body", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "tufted-duck-inat-621969371",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341631918",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/621969371/large.jpg",
+      "bytes": 462324,
+      "author": "Corey Farwell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Corey Farwell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "yellow eye",
+          "short tuft at the back of the head",
+          "dark brown body",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-756294089",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/411141341",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/756294089/large.jpg",
+      "bytes": 537403,
+      "author": "Radu Teodoreanu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow eye", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-595496409",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328606974",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595496409/large.jpg",
+      "bytes": 997320,
+      "author": "Istvan Sipos",
+      "license": "CC0-1.0",
+      "attribution": "Istvan Sipos, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["short tuft at the back of the head", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.38,
+            "width": 0.34,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-286992307",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/165777876",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286992307/large.jpg",
+      "bytes": 576276,
+      "author": "Dr. Sven Gippner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dr. Sven Gippner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "yellow eye",
+          "short tuft at the back of the head",
+          "dark brown body",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-404154947",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227798633",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/404154947/large.jpeg",
+      "bytes": 465089,
+      "author": "Jo Roberts",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jo Roberts, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown body", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-6104379",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4995159",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6104379/large.jpeg",
+      "bytes": 217522,
+      "author": "alicia penney",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) alicia penney, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["clean white sides", "black back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.46,
+            "width": 0.22,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 16,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-5537306",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4583753",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5537306/large.jpg",
+      "bytes": 176527,
+      "author": "Justin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Johnsen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "drooping tuft at the back of the head",
+          "clean white sides",
+          "black back",
+          "yellow eye",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "tufted-duck-inat-188055616",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/111401028",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/188055616/large.jpg",
+      "bytes": 113343,
+      "author": "Donald Davesne",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "drooping tuft at the back of the head",
+          "clean white sides",
+          "black back",
+          "yellow eye",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-259001604",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150231435",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259001604/large.jpg",
+      "bytes": 325201,
+      "author": "Tim Worwood",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tim Worwood, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "drooping tuft at the back of the head",
+          "clean white sides",
+          "black back",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-113803721",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70050197",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113803721/large.jpg",
+      "bytes": 216492,
+      "author": "Donald Davesne",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "drooping tuft at the back of the head",
+          "clean white sides",
+          "black back",
+          "yellow eye",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-115815424",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71162578",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/115815424/large.jpeg",
+      "bytes": 512909,
+      "author": "Tomas Broucek",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tomas Broucek, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "drooping tuft at the back of the head",
+          "clean white sides",
+          "black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.52,
+            "y": 0.38,
+            "width": 0.28,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-19751579",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/13455765",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/19751579/large.jpg",
+      "bytes": 902786,
+      "author": "Paolo Zucca",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paolo Zucca, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["clean white sides", "black back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.34,
+            "width": 0.6,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

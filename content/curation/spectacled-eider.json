@@ -1,0 +1,223 @@
+{
+  "taxon": "spectacled-eider",
+  "photos": [
+    {
+      "id": "spectacled-eider-inat-2946643",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2629861",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2946643/large.jpg",
+      "bytes": 720176,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white circle around the eye",
+          "green patch at the back of the head",
+          "orange bill",
+          "feathering that reaches far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 50,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "spectacled-eider-inat-594360292",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328042600",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/594360292/large.jpg",
+      "bytes": 180114,
+      "author": "Andrew Gibson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Gibson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["black breast and belly", "white back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.28,
+            "width": 0.3,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "spectacled-eider-inat-230366475",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135090514",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230366475/large.jpeg",
+      "bytes": 457271,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale goggles around the eye",
+          "feathering that reaches far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "spectacled-eider-inat-458961778",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256038747",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458961778/large.jpg",
+      "bytes": 403517,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["large white circle around the eye", "black breast and belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "spectacled-eider-inat-580603372",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/321070016",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580603372/large.jpg",
+      "bytes": 417409,
+      "author": "Daniel Onneweer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Onneweer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale goggles around the eye",
+          "feathering that reaches far down the bill",
+          "white back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "spectacled-eider-inat-465932377",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259546966",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465932377/large.jpeg",
+      "bytes": 392477,
+      "author": "Fred Derks",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Fred Derks, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "large white circle around the eye",
+          "orange bill",
+          "black breast and belly",
+          "white back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

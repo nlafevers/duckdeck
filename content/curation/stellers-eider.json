@@ -1,0 +1,694 @@
+{
+  "taxon": "stellers-eider",
+  "photos": [
+    {
+      "id": "stellers-eider-inat-2963206",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2641198",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2963206/large.jpg",
+      "bytes": 666271,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "black collar"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 11,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "stellers-eider-inat-179316077",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106708956",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179316077/large.jpg",
+      "bytes": 209483,
+      "author": "Vsevolod Rudyi",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "black collar"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-98254463",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61403292",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/98254463/large.jpeg",
+      "bytes": 468964,
+      "author": "Mikael Nyman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mikael Nyman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white head with a black eye patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.5,
+            "width": 0.16,
+            "height": 0.14
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "stellers-eider-inat-40076327",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25846314",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40076327/large.jpg",
+      "bytes": 216053,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a black eye patch", "black collar"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.18,
+            "width": 0.3,
+            "height": 0.46
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-92934744",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58222372",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/92934744/large.jpeg",
+      "bytes": 471222,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-194657505",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115317217",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194657505/large.jpeg",
+      "bytes": 437402,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-499934707",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/278432291",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/499934707/large.jpg",
+      "bytes": 546147,
+      "author": "Diego González Dopico",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "black collar",
+          "small green tuft at the back of the head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-5616363",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4639894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5616363/large.jpg",
+      "bytes": 859798,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "black collar"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.04,
+            "y": 0.26,
+            "width": 0.76,
+            "height": 0.4
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 11,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "stellers-eider-inat-179109383",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106601143",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179109383/large.jpg",
+      "bytes": 163098,
+      "author": "Vsevolod Rudyi",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Vsevolod Rudyi, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.54,
+            "width": 0.8,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-619001416",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340179348",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/619001416/large.jpg",
+      "bytes": 397842,
+      "author": "Борис Георги",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Борис Георги, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.38,
+            "width": 0.64,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-106490925",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66106088",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106490925/large.jpeg",
+      "bytes": 584923,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-453305254",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253191383",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453305254/large.jpg",
+      "bytes": 164666,
+      "author": "gwynmwilliams",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) gwynmwilliams, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "black collar",
+          "blue wing patch edged with white",
+          "plain dark brown body",
+          "thick gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-47866205",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30634567",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47866205/large.jpg",
+      "bytes": 186317,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["blue wing patch edged with white", "plain dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-106490847",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66106076",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106490847/large.jpeg",
+      "bytes": 701545,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "black collar"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-458961806",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256038745",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458961806/large.jpg",
+      "bytes": 960256,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "black collar",
+          "small green tuft at the back of the head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-750326244",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/408210799",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/750326244/large.jpg",
+      "bytes": 440714,
+      "author": "Giorgio Zavattoni",
+      "license": "CC0-1.0",
+      "attribution": "Giorgio Zavattoni, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "blue wing patch edged with white",
+          "plain dark brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-750329393",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/408212606",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/750329393/large.jpg",
+      "bytes": 484931,
+      "author": "Giorgio Zavattoni",
+      "license": "CC0-1.0",
+      "attribution": "Giorgio Zavattoni, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "plain dark brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.34,
+            "width": 0.78,
+            "height": 0.38
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "stellers-eider-inat-403536727",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227467107",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403536727/large.jpg",
+      "bytes": 142791,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "black collar",
+          "small green tuft at the back of the head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

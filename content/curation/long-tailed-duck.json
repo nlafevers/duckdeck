@@ -1,0 +1,545 @@
+{
+  "taxon": "long-tailed-duck",
+  "photos": [
+    {
+      "id": "long-tailed-duck-inat-6209765",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5062377",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6209765/large.jpg",
+      "bytes": 488258,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white head with a dark cheek patch", "all-dark wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-256522516",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148912614",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256522516/large.jpeg",
+      "bytes": 79471,
+      "author": "adam1420",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) adam1420, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a dark cheek patch",
+          "short dark bill",
+          "white sides and dark back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-255811896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148538307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255811896/large.jpeg",
+      "bytes": 184314,
+      "author": "adam1420",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) adam1420, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a dark cheek patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.28,
+            "width": 0.38,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-177088109",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105532065",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177088109/large.jpeg",
+      "bytes": 121137,
+      "author": "Randal",
+      "license": "CC0-1.0",
+      "attribution": "Randal, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a dark cheek patch", "short dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "long-tailed-duck-inat-57130520",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36162427",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57130520/large.jpeg",
+      "bytes": 99047,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a dark cheek patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-173723910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103752901",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173723910/large.jpg",
+      "bytes": 221210,
+      "author": "Elizabeth Axley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Axley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white head with a dark cheek patch", "white sides and dark back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.28,
+            "width": 0.24,
+            "height": 0.14
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-3070760",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2721864",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3070760/large.jpg",
+      "bytes": 587409,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head with a dark cheek patch", "all-dark wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "long-tailed-duck-inat-27310695",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17885325",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27310695/large.jpeg",
+      "bytes": 603222,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "very long, thin tail feathers",
+          "white head with a dark cheek patch",
+          "pink band on a dark bill",
+          "black breast band"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "long-tailed-duck-inat-28226328",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18460787",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28226328/large.jpeg",
+      "bytes": 148363,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "very long, thin tail feathers",
+          "white head with a dark cheek patch",
+          "white sides and dark back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-348361109",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197749026",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348361109/large.jpeg",
+      "bytes": 110552,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "very long, thin tail feathers",
+          "white head with a dark cheek patch",
+          "pink band on a dark bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-178700969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106384539",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178700969/large.jpg",
+      "bytes": 115361,
+      "author": "wewantashrubbery",
+      "license": "CC0-1.0",
+      "attribution": "wewantashrubbery, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long, thin tail feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-472787365",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263198765",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472787365/large.jpg",
+      "bytes": 224263,
+      "author": "Michael Newlon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael Newlon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long, thin tail feathers",
+          "white head with a dark cheek patch",
+          "all-dark wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-472787380",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263198780",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472787380/large.jpg",
+      "bytes": 228278,
+      "author": "Michael Newlon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael Newlon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white head with a dark cheek patch",
+          "pink band on a dark bill",
+          "white sides and dark back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-344402700",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195722980",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344402700/large.jpeg",
+      "bytes": 308522,
+      "author": "Joey Devine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joey Devine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long, thin tail feathers",
+          "white head with a dark cheek patch",
+          "pink band on a dark bill",
+          "black breast band"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-270560388",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/156465239",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270560388/large.jpeg",
+      "bytes": 496998,
+      "author": "Benoit Renaud",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Benoit Renaud, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["very long, thin tail feathers", "white head with a dark cheek patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.44,
+            "width": 0.28,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

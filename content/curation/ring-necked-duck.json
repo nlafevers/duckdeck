@@ -1,0 +1,688 @@
+{
+  "taxon": "ring-necked-duck",
+  "photos": [
+    {
+      "id": "ring-necked-duck-inat-557600598",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/309029511",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557600598/large.jpg",
+      "bytes": 212848,
+      "author": "gwynmwilliams",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) gwynmwilliams, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["peaked back of the head", "dull brown sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-232031426",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135991811",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/232031426/large.jpeg",
+      "bytes": 396361,
+      "author": "Brad Banner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brad Banner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale area at the base of the bill", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.28,
+            "width": 0.4,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "ring-necked-duck-inat-170149890",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101854153",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170149890/large.jpeg",
+      "bytes": 171490,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "pale area at the base of the bill",
+          "white ring around the eye",
+          "brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.32,
+            "width": 0.36,
+            "height": 0.36
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-186477738",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110535067",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/186477738/large.jpg",
+      "bytes": 49326,
+      "author": "Andrew Murray",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Murray, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "pale area at the base of the bill",
+          "brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-348040145",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197583729",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348040145/large.jpeg",
+      "bytes": 318591,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "white ring around the eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-183715284",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109046303",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183715284/large.jpg",
+      "bytes": 46057,
+      "author": "Michele Jones",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michele Jones, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["peaked back of the head", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.32,
+            "width": 0.36,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-6201213",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5057134",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6201213/large.jpeg",
+      "bytes": 148651,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "white ring around the eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.34,
+            "width": 0.3,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-764329750",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415119228",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/764329750/large.jpg",
+      "bytes": 491420,
+      "author": "robinlanark",
+      "license": "CC0-1.0",
+      "attribution": "robinlanark, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["peaked back of the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.4,
+            "width": 0.36,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-110623258",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68335474",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110623258/large.jpeg",
+      "bytes": 440615,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white ring near the tip of the bill",
+          "gray sides with a white spur at the shoulder",
+          "black back",
+          "yellow eye",
+          "white edge at the base of the bill",
+          "chestnut ring around the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "ring-necked-duck-inat-632346810",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/346866407",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632346810/large.jpg",
+      "bytes": 475839,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "gray sides with a white spur at the shoulder",
+          "black back",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-349936604",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198529755",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349936604/large.jpeg",
+      "bytes": 496284,
+      "author": "Eric Habisch",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Habisch, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "gray sides with a white spur at the shoulder",
+          "black back",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-613167143",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337315817",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613167143/large.jpg",
+      "bytes": 477321,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-527309884",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/292991593",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/527309884/large.jpg",
+      "bytes": 532254,
+      "author": "graham_coop",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) graham_coop, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "gray sides with a white spur at the shoulder",
+          "black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.32,
+            "width": 0.34,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "ring-necked-duck-inat-466982826",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260074827",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466982826/large.jpeg",
+      "bytes": 320953,
+      "author": "Jeff Davis",
+      "license": "CC0-1.0",
+      "attribution": "Jeff Davis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "gray sides with a white spur at the shoulder",
+          "black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-258493134",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149960966",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258493134/large.jpg",
+      "bytes": 221745,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "gray sides with a white spur at the shoulder",
+          "black back",
+          "yellow eye",
+          "white edge at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-767608957",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416775842",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767608957/large.jpg",
+      "bytes": 1185810,
+      "author": "Emma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Emma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["gray sides with a white spur at the shoulder"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.48,
+            "width": 0.62,
+            "height": 0.14
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-676941491",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/370547344",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/676941491/large.jpg",
+      "bytes": 159565,
+      "author": "zorthesosen",
+      "license": "CC0-1.0",
+      "attribution": "zorthesosen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "white ring near the tip of the bill",
+          "gray sides with a white spur at the shoulder",
+          "black back",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.28,
+            "width": 0.44,
+            "height": 0.36
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

@@ -23,6 +23,7 @@
     "content:report": "tsx scripts/content/report-cli.ts",
     "content:candidates": "tsx scripts/content/candidates-cli.ts",
     "content:sizes": "tsx scripts/content/sizes-cli.ts",
+    "content:labels": "tsx scripts/content/labels-cli.ts",
     "content:build": "tsx scripts/content/build-cli.ts",
     "answers:codes": "tsx scripts/answers/codes-cli.ts",
     "answers:fit": "tsx scripts/answers/fit-cli.ts",

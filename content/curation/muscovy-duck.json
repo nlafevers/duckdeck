@@ -1,0 +1,360 @@
+{
+  "taxon": "muscovy-duck",
+  "photos": [
+    {
+      "id": "muscovy-duck-inat-57745990",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36523586",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57745990/large.jpg",
+      "bytes": 803044,
+      "author": "danygl",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) danygl, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy black body", "large white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-31388298",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20327254",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31388298/large.jpeg",
+      "bytes": 637310,
+      "author": "Todd Boland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Todd Boland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy black body", "green gloss on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-12614485",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9302594",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12614485/large.jpg",
+      "bytes": 208622,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy black body", "large white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.24,
+            "width": 0.34,
+            "height": 0.36
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-58472991",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36939046",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58472991/large.jpg",
+      "bytes": 57738,
+      "author": "Rafael Bernhard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rafael Bernhard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "glossy black body",
+          "large white wing patch",
+          "green gloss on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-381059280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/215526827",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/381059280/large.jpeg",
+      "bytes": 820409,
+      "author": "R Vasconcellos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) R Vasconcellos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy black body", "large white wing patch", "crest on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-211568883",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/124802590",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/211568883/large.jpeg",
+      "bytes": 206028,
+      "author": "Vincent A. Vos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Vincent A. Vos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy black body", "large white wing patch", "crest on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.54,
+            "width": 0.56,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-252672785",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146902121",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252672785/large.jpeg",
+      "bytes": 823509,
+      "author": "wang cai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) wang cai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "glossy black body",
+          "large white wing patch",
+          "green gloss on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-12252966",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9072959",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12252966/large.jpg",
+      "bytes": 324458,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["crest on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.12,
+            "width": 0.34,
+            "height": 0.78
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-607989455",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334759259",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607989455/large.jpg",
+      "bytes": 885230,
+      "author": "Chris Kirby-Lambert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris Kirby-Lambert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy black body", "crest on the head", "green gloss on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-62838554",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39598422",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62838554/large.jpg",
+      "bytes": 254884,
+      "author": "Andrew Campbell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Campbell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy black body", "green gloss on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

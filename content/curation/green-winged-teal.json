@@ -1,0 +1,622 @@
+{
+  "taxon": "green-winged-teal",
+  "photos": [
+    {
+      "id": "green-winged-teal-inat-352917269",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200069779",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352917269/large.jpg",
+      "bytes": 487283,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder",
+          "buff patch beside the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-450806991",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/251894198",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/450806991/large.jpeg",
+      "bytes": 632112,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["small mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "green-winged-teal-inat-72229669",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45551162",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72229669/large.jpeg",
+      "bytes": 510310,
+      "author": "Mara Christensen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mara Christensen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["green wing patch", "small mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.34,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-599587764",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330627221",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599587764/large.jpg",
+      "bytes": 826685,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small dark bill",
+          "small mottled brown body",
+          "dark line through the eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-611169365",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/336334216",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/611169365/large.jpg",
+      "bytes": 1127225,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["green wing patch", "small mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-775372220",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420616933",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775372220/large.jpg",
+      "bytes": 521598,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["small dark bill", "small mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-590622348",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326137725",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590622348/large.jpg",
+      "bytes": 161396,
+      "author": "Drew Baxter",
+      "license": "CC0-1.0",
+      "attribution": "Drew Baxter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["green wing patch", "small mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-618550827",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339961868",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/618550827/large.jpg",
+      "bytes": 190475,
+      "author": "Nash Turley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nash Turley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-468486719",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260834831",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/468486719/large.jpeg",
+      "bytes": 615610,
+      "author": "Jo Roberts",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jo Roberts, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder",
+          "spotted buff breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "green-winged-teal-inat-524589694",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291561935",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524589694/large.jpg",
+      "bytes": 293755,
+      "author": "Aimee Lusty",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aimee Lusty, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty head", "green band through the eye", "spotted buff breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-774063782",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419965424",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774063782/large.jpg",
+      "bytes": 268534,
+      "author": "Connor Haindfield",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Connor Haindfield, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty head", "green band through the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.48,
+            "width": 0.28,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-258259259",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149837468",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258259259/large.jpg",
+      "bytes": 526131,
+      "author": "David Gorsline",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Gorsline, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder",
+          "buff patch beside the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-178966976",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106526502",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178966976/large.jpeg",
+      "bytes": 283185,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder",
+          "buff patch beside the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-345845028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196437601",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345845028/large.jpg",
+      "bytes": 242114,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder",
+          "spotted buff breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-488504553",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/271579724",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/488504553/large.jpeg",
+      "bytes": 195473,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder",
+          "spotted buff breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-461081879",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257074028",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461081879/large.jpeg",
+      "bytes": 508608,
+      "author": "Aniket Murarka",
+      "license": "CC0-1.0",
+      "attribution": "Aniket Murarka, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "above",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty head", "upright white stripe at the shoulder"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.48,
+            "width": 0.62,
+            "height": 0.46
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "green-winged-teal-inat-341971714",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194533292",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341971714/large.jpeg",
+      "bytes": 249669,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "upright white stripe at the shoulder",
+          "buff patch beside the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

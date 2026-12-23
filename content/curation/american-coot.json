@@ -21,6 +21,12 @@
         "distance": "close",
         "visibleFieldMarks": ["short white bill", "red eye", "gray-black body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -37,7 +43,7 @@
       "author": "Benoit Renaud",
       "license": "CC-BY-4.0",
       "attribution": "(c) Benoit Renaud, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "unknown",
         "age": "adult",
@@ -47,6 +53,11 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["lobed toes", "white bill", "gray-black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -74,6 +85,12 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["short white bill", "gray-black body"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -106,6 +123,12 @@
           "gray-black body"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -132,6 +155,12 @@
         "light": "low",
         "distance": "medium",
         "visibleFieldMarks": ["white bills", "dark, tightly packed flock"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -160,6 +189,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white bill", "gray-black body", "small head"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 1,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -175,6 +210,543 @@
           }
         }
       ]
+    },
+    {
+      "id": "american-coot-inat-338498027",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192779290",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/338498027/large.jpeg",
+      "bytes": 74525,
+      "author": "Suhei Castro",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Suhei Castro, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray face and throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-547447306",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/303720813",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/547447306/large.jpg",
+      "bytes": 112629,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["chicken-like shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.4,
+            "width": 0.24,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-656954538",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360042703",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656954538/large.jpg",
+      "bytes": 198942,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thick white bill",
+          "black head on a slate-gray body",
+          "small dark red shield on the forehead",
+          "short tail with white edges underneath"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "american-coot-inat-11406490",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8538912",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11406490/large.jpeg",
+      "bytes": 421872,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thick white bill", "black head on a slate-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "american-coot-inat-198507245",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/117533710",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/198507245/large.jpeg",
+      "bytes": 592444,
+      "author": "srsvivos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) srsvivos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "above",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black head on a slate-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.38,
+            "width": 0.24,
+            "height": 0.12
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-475469952",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264770026",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475469952/large.jpg",
+      "bytes": 276445,
+      "author": "jayjt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) jayjt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head on a slate-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.46,
+            "width": 0.34,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "american-coot-inat-113097970",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69670517",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113097970/large.jpeg",
+      "bytes": 198288,
+      "author": "redrovertracy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) redrovertracy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thick white bill",
+          "black head on a slate-gray body",
+          "greenish legs with lobed toes",
+          "chicken-like shape"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-61100776",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38445033",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61100776/large.jpg",
+      "bytes": 1050985,
+      "author": "Craig Martin",
+      "license": "CC0-1.0",
+      "attribution": "Craig Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black head on a slate-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.4,
+            "width": 0.56,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-61410657",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38623591",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61410657/large.jpeg",
+      "bytes": 258439,
+      "author": "sudomir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sudomir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thick white bill", "black head on a slate-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-220758893",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/129866760",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220758893/large.jpg",
+      "bytes": 47630,
+      "author": "sophia_herrmeyer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sophia_herrmeyer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray face and throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-107702562",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66764224",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107702562/large.jpeg",
+      "bytes": 434003,
+      "author": "Michele Jones",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michele Jones, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head on a slate-gray body", "chicken-like shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-8612683",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6775321",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8612683/large.jpg",
+      "bytes": 244792,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thick white bill",
+          "black head on a slate-gray body",
+          "short tail with white edges underneath"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-461767141",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257415543",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461767141/large.jpeg",
+      "bytes": 77390,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["thick white bill", "black head on a slate-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-255736280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148497731",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255736280/large.jpg",
+      "bytes": 185757,
+      "author": "davis0117",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) davis0117, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thick white bill",
+          "black head on a slate-gray body",
+          "chicken-like shape"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-coot-inat-604377301",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332958196",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604377301/large.jpg",
+      "bytes": 76856,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale gray face and throat", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

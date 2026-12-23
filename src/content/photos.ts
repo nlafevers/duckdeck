@@ -10,7 +10,7 @@ interface SourceRule {
 /**
  * What a photo record from each source must look like. iNaturalist keeps openly licensed images in
  * its open-data bucket, so an image URL from anywhere else means the photo is not openly licensed.
- * The other sources get their rules when they are first used (DD-1.12); until then they are refused.
+ * The other sources get their rules when they are first used; until then they are refused.
  */
 const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
   inaturalist: {

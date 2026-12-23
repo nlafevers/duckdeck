@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
-import { buildObservationsUrl, selectCandidates } from './inaturalist';
+import { buildObservationsUrl, countIdentifications, selectCandidates } from './inaturalist';
 
 const query = { taxon: 'mallard', inaturalistTaxonId: 6930 };
 
@@ -63,6 +63,7 @@ describe('selectCandidates', () => {
         license: 'CC-BY-4.0',
         attribution: '(c) Pat Smith, some rights reserved (CC BY)',
         observedOn: '2025-01-15',
+        identifications: { agreeing: 0, disagreeing: 0 },
         sex: 'female',
         lifeStage: null,
       },
@@ -113,6 +114,55 @@ describe('selectCandidates', () => {
     const url = 'https://static.inaturalist.org/photos/7/square.jpg';
     expect(select(observation([{ ...photo(7, 'cc-by'), url }])).rejected).toEqual({
       'not in the open data images': 1,
+    });
+  });
+});
+
+describe('countIdentifications', () => {
+  const user = { login: 'pats' };
+  const mallard = { id: 6930, ancestor_ids: [1, 3, 6930] };
+  const northAmericanMallard = { id: 236935, ancestor_ids: [1, 3, 6930, 236935] };
+  const duck = { id: 3, ancestor_ids: [1, 3] };
+  const gadwall = { id: 7, ancestor_ids: [1, 3, 7] };
+
+  function identify(login: string, taxon: typeof mallard, overrides: object = {}) {
+    return { current: true, user: { login }, taxon, disagreement: false, ...overrides };
+  }
+  const count = (...identifications: ReturnType<typeof identify>[]) =>
+    countIdentifications({ user, identifications }, 6930);
+
+  it('counts other people who name the species or a subspecies', () => {
+    expect(count(identify('ann', mallard), identify('bo', northAmericanMallard))).toEqual({
+      agreeing: 2,
+      disagreeing: 0,
+    });
+  });
+
+  it('leaves out the observer, and names that were withdrawn', () => {
+    expect(
+      count(
+        identify('pats', mallard),
+        identify('ann', mallard),
+        identify('bo', gadwall, { current: false }),
+      ),
+    ).toEqual({ agreeing: 1, disagreeing: 0 });
+  });
+
+  it('counts someone who names another species as disagreeing', () => {
+    expect(count(identify('ann', mallard), identify('bo', gadwall))).toEqual({
+      agreeing: 1,
+      disagreeing: 1,
+    });
+  });
+
+  it('counts a broader name only when the person says that the species is wrong', () => {
+    expect(count(identify('ann', mallard), identify('bo', duck))).toEqual({
+      agreeing: 1,
+      disagreeing: 0,
+    });
+    expect(count(identify('ann', mallard), identify('bo', duck, { disagreement: true }))).toEqual({
+      agreeing: 1,
+      disagreeing: 1,
     });
   });
 });

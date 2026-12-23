@@ -1,0 +1,622 @@
+{
+  "taxon": "eurasian-wigeon",
+  "photos": [
+    {
+      "id": "eurasian-wigeon-inat-159937348",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/96285692",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159937348/large.jpeg",
+      "bytes": 111742,
+      "author": "Charlie Farrell",
+      "license": "CC0-1.0",
+      "attribution": "Charlie Farrell, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["cream forehead", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "eurasian-wigeon-inat-573192787",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/317218832",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/573192787/large.jpg",
+      "bytes": 297599,
+      "author": "Marco Mussita",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marco Mussita, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty-red head",
+          "blue-gray bill with a black tip",
+          "white shoulder patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "eurasian-wigeon-inat-610152687",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335824068",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/610152687/large.jpg",
+      "bytes": 579636,
+      "author": "Tejas M",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["blue-gray bill with a black tip", "patchy rusty head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-31697452",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20533769",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31697452/large.jpg",
+      "bytes": 541734,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-red head", "cream forehead", "white shoulder patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.36,
+            "width": 0.42,
+            "height": 0.4
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-259387027",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150429830",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259387027/large.jpg",
+      "bytes": 274724,
+      "author": "Jamie O'Neill",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jamie O'Neill, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.24,
+            "width": 0.46,
+            "height": 0.38
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-60127760",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37885963",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60127760/large.jpg",
+      "bytes": 135938,
+      "author": "Георгий Виноградов (Georgy Vinogradov)",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-603617239",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332585920",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/603617239/large.jpg",
+      "bytes": 441388,
+      "author": "tuirnee",
+      "license": "CC0-1.0",
+      "attribution": "tuirnee, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-247606181",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144284021",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247606181/large.jpeg",
+      "bytes": 642320,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-611894152",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/336690467",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/611894152/large.jpg",
+      "bytes": 479008,
+      "author": "James Cunningham",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James Cunningham, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-31956297",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20726881",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31956297/large.jpeg",
+      "bytes": 175130,
+      "author": "Se Lena",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Se Lena, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.56,
+            "width": 0.26,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-611204029",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/336352575",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/611204029/large.jpg",
+      "bytes": 1133919,
+      "author": "Mathew Robinson",
+      "license": "CC0-1.0",
+      "attribution": "Mathew Robinson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty-red head",
+          "cream forehead",
+          "clean gray body",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-6205708",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5059896",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6205708/large.jpg",
+      "bytes": 580583,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-red head", "clean gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-254590038",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147902425",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/254590038/large.jpg",
+      "bytes": 221432,
+      "author": "Jamie O'Neill",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jamie O'Neill, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty-red head",
+          "cream forehead",
+          "clean gray body",
+          "white shoulder patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.34,
+            "width": 0.5,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-455701155",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254414873",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455701155/large.jpeg",
+      "bytes": 502029,
+      "author": "Leo Cantiran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Leo Cantiran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["rusty-red head", "clean gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.36,
+            "width": 0.24,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-28651574",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18711862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28651574/large.jpg",
+      "bytes": 599775,
+      "author": "carnifex",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) carnifex, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white shoulder patch", "rich rusty-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-111780006",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68954462",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111780006/large.jpeg",
+      "bytes": 444657,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty-red head",
+          "cream forehead",
+          "clean gray body",
+          "white shoulder patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "eurasian-wigeon-inat-470117495",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261656140",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470117495/large.jpeg",
+      "bytes": 491321,
+      "author": "Susan Marley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Susan Marley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty-red head",
+          "cream forehead",
+          "clean gray body",
+          "blue-gray bill with a black tip",
+          "white shoulder patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

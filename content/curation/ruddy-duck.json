@@ -10,7 +10,7 @@
       "author": "Pam Hardy",
       "license": "CC-BY-4.0",
       "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "male",
         "age": "adult",
@@ -20,6 +20,11 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["sky-blue bill", "white cheek", "rusty body", "raised stiff tail"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -37,7 +42,7 @@
       "author": "Anne Parsons",
       "license": "CC0-1.0",
       "attribution": "Anne Parsons, no rights reserved (CC0)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "male",
         "age": "adult",
@@ -47,6 +52,11 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["sky-blue bill", "white cheek", "rusty body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -64,16 +74,21 @@
       "author": "Tser",
       "license": "CC-BY-4.0",
       "attribution": "(c) Tser, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
         "sex": "male",
-        "age": "adult",
+        "age": "unknown",
         "plumage": "eclipse",
         "pose": "swimming",
         "view": "side",
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["white cheek", "dark cap", "raised stiff tail", "gray bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -91,9 +106,9 @@
       "author": "Millie Basden",
       "license": "CC-BY-4.0",
       "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
-      "labelStatus": "unverified",
+      "labelStatus": "agreed",
       "tags": {
-        "sex": "female",
+        "sex": "unknown",
         "age": "unknown",
         "plumage": "unknown",
         "pose": "swimming",
@@ -101,6 +116,11 @@
         "light": "good",
         "distance": "close",
         "visibleFieldMarks": ["dark line across a pale cheek", "chunky body", "wide bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
       },
       "crops": [
         {
@@ -134,6 +154,12 @@
         "distance": "far",
         "visibleFieldMarks": ["dark line across a pale cheek", "chunky body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -149,6 +175,941 @@
           }
         }
       ]
+    },
+    {
+      "id": "ruddy-duck-inat-694391882",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/379604640",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/694391882/large.jpg",
+      "bytes": 194456,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "rich chestnut body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "ruddy-duck-inat-47428453",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30359933",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47428453/large.jpeg",
+      "bytes": 164437,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "rich chestnut body",
+          "stiff tail, often held up"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-536351890",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/297803773",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536351890/large.jpg",
+      "bytes": 141034,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "rich chestnut body",
+          "stiff tail, often held up"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-534128028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/296625594",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/534128028/large.jpg",
+      "bytes": 529281,
+      "author": "Andrew Murray",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Murray, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "rich chestnut body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.4,
+            "width": 0.66,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-181433761",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107831086",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181433761/large.jpeg",
+      "bytes": 201445,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright white cheek under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-338082383",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192569103",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/338082383/large.jpeg",
+      "bytes": 447839,
+      "author": "colorful-corvid",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) colorful-corvid, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "above",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark line across a pale cheek", "short, thick neck and round body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.42,
+            "width": 0.34,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-2665367",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2392528",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2665367/large.jpg",
+      "bytes": 24439,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "stiff tail, often held up",
+          "dark line across a pale cheek",
+          "short, thick neck and round body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-68479984",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/43139410",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/68479984/large.jpeg",
+      "bytes": 200054,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short, thick neck and round body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-55903511",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35453537",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55903511/large.jpeg",
+      "bytes": 243412,
+      "author": "Jon Hoekstra",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jon Hoekstra, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["short, thick neck and round body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.24,
+            "width": 0.42,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-58740466",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37089237",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58740466/large.jpg",
+      "bytes": 517042,
+      "author": "Shawn O'Donnell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shawn O'Donnell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "stiff tail, often held up",
+          "dark line across a pale cheek",
+          "short, thick neck and round body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-620366105",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340855472",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/620366105/large.jpg",
+      "bytes": 551641,
+      "author": "James Weaver",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James Weaver, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["stiff tail, often held up", "dark line across a pale cheek"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.42,
+            "width": 0.44,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-760622475",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/413286088",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760622475/large.jpg",
+      "bytes": 403897,
+      "author": "Charles Ai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charles Ai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["stiff tail, often held up", "short, thick neck and round body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.38,
+            "width": 0.24,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-5406159",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4478400",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5406159/large.jpeg",
+      "bytes": 274755,
+      "author": "Nick Block",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nick Block, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["stiff tail, often held up", "dark line across a pale cheek"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-59524247",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37536678",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59524247/large.jpeg",
+      "bytes": 311371,
+      "author": "Amber M. King",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Amber M. King, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["stiff tail, often held up", "dark line across a pale cheek"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-328252175",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/187669582",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328252175/large.jpeg",
+      "bytes": 504538,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["stiff tail, often held up", "dark line across a pale cheek"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-242555287",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141565569",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242555287/large.jpeg",
+      "bytes": 154214,
+      "author": "Allan Harris",
+      "license": "CC0-1.0",
+      "attribution": "Allan Harris, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["stiff tail, often held up", "dark line across a pale cheek"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-56311450",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35692205",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56311450/large.jpg",
+      "bytes": 378971,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "dull gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-593855074",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327772358",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/593855074/large.jpg",
+      "bytes": 459405,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright white cheek under a black cap", "dull gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-131603569",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80301463",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131603569/large.jpg",
+      "bytes": 245212,
+      "author": "becca333",
+      "license": "CC0-1.0",
+      "attribution": "becca333, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "rich chestnut body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.36,
+            "width": 0.34,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-124787184",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/76289926",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/124787184/large.jpeg",
+      "bytes": 258842,
+      "author": "Anne",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anne, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "rich chestnut body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.28,
+            "width": 0.5,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-2682056",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2404302",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2682056/large.jpg",
+      "bytes": 198779,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["bright white cheek under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.4,
+            "width": 0.42,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "ruddy-duck-inat-135598294",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/82609830",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/135598294/large.jpeg",
+      "bytes": 158292,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "bright white cheek under a black cap",
+          "sky-blue bill",
+          "rich chestnut body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.34,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-353499593",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200367714",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353499593/large.jpg",
+      "bytes": 246399,
+      "author": "Irina Mitine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Irina Mitine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright white cheek under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.5,
+            "width": 0.24,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-257907474",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149652297",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257907474/large.jpeg",
+      "bytes": 199572,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["stiff tail, often held up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "ruddy-duck-inat-117406889",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72051290",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117406889/large.jpeg",
+      "bytes": 295370,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright white cheek under a black cap", "stiff tail, often held up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

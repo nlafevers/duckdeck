@@ -495,14 +495,34 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Have a knowledgeable person review the look-alike groups in `content/look-alike-groups.json`, together with the labels (DD-1.12).
     - Prefer photos whose difficulty is settled in challenges, and decide whether challenge answers may correct the difficulty of time limits (DD-1.16).
 
-- [ ] **DD-1.10** Install and offline play
-  - **Detail:** sketch
+- [-] **DD-1.10** Install and offline play (Branch: milestone/dd-1.10-offline)
+  - **Detail:** ready
   - **Goal:** DuckDeck installs to the home screen and plays fully offline with downloaded packs.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.5
-  - **Scope:** Web app manifest and icons; service worker caching the app; install prompt and guidance for iPhone; per-flyway pack downloads with sizes shown; a persistent-storage request.
+  - **Scope:**
+    - A web app manifest and icons, so that phones can install DuckDeck
+    - A service worker that keeps the app and the pack manifests on the device, and tells the player when a new version is ready
+    - A button to install the app where the browser has one, and guidance for iPhone and iPad
+    - A screen to download the photos of each pack by flyway, with sizes, progress, and a way to remove them
+    - A request to the browser to keep the data (persistent storage)
+    - Without a connection, rounds and challenges use only downloaded photos
+  - **Constraints:** D-003, D-004, D-013, D-016, D-025. No image files in the repository, so the build draws the icons.
   - **Out of scope:** R2 hosting (DD-1.13)
-  - **Decisions needed:** none yet
-  - **Done when:** a browser test downloads a pack, switches the browser offline, reloads, and plays a full round.
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the install notice, the downloads, and the home screen without a connection
+  - **Done when:**
+    - A browser test downloads a pack, switches the browser offline, reloads, and plays a full round
+    - A browser test shows that the browser accepts DuckDeck as an app that can be installed
+    - Tests show that removing one flyway keeps the photos that another downloaded flyway needs
+  - **Plan:**
+    - [ ] **DD-1.10.1** The size of every photo in its record, and what each flyway needs to download
+    - [ ] **DD-1.10.2** Icons, the web app manifest, and the service worker
+    - [ ] **DD-1.10.3** Downloading and removing photos, and playing with them offline
+    - [ ] **DD-1.10.4** Installing the app, and moving to a new version
+    - [ ] **DD-1.10.5** Browser tests, decisions, and documentation
 
 - [ ] **DD-1.11** Credits, about, and disclaimers
   - **Detail:** sketch

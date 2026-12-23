@@ -81,8 +81,9 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 3. Add the accepted photos to `content/curation/<taxon ID>.json`. Copy the credit fields from the candidate file without changing them, and add tags and crops.
 4. Run `npm run content:sizes`. It looks up the size of each new image, so that players see how much a download takes.
 5. Run `npm run content:labels`. It counts how many people agree on the species, and sets the label status.
-6. Run `npm run content:validate`.
-7. Build a pack that contains the taxon and read the report. It lists what the pack has of each species, and what is missing:
+6. Run `npm run content:photos`. It makes a smaller WebP copy of each new photo in `content/.cache/photos/`, and records the copies in `content/photo-files.json`. Commit the record, never the copies.
+7. Run `npm run content:validate`.
+8. Build a pack that contains the taxon and read the report. It lists what the pack has of each species, and what is missing:
 
    ```bash
    npm run content:build -- ducks-and-coots

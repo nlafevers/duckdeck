@@ -604,7 +604,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Choose the photos to hold back (DD-1.12).
     - Players still cannot move their progress to another device. The answer file leaves out too much to be read back into the app.
 
-- [-] **DD-1.12** Full Ducks & Coots pack content (Branch: milestone/dd-1.12-core-pack)
+- [x] **DD-1.12** Full Ducks & Coots pack content (Branch: milestone/dd-1.12-core-pack, PR: #20)
   - **Detail:** ready
   - **Goal:** The core pack has enough well-labeled, tagged photos to build rounds for beginners and experts alike.
   - **Depends on:** DD-1.3, DD-1.6, DD-1.16
@@ -622,13 +622,25 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: the coverage report, and screenshots of a round and the home screen with the full pack
   - **Plan:**
-    - [ ] **DD-1.12.1** The label status `agreed`: the command that counts identifications, and the check on release packs
-    - [ ] **DD-1.12.2** Photos for the dabbling ducks and whistling-ducks
-    - [ ] **DD-1.12.3** Photos for the diving ducks, sea ducks, mergansers, Ruddy Duck, and American Coot
-    - [ ] **DD-1.12.4** Names, look-alikes, field marks, and eclipse plumage checked against publications that the content files cite
-    - [ ] **DD-1.12.5** The coverage report, and photos to hold back
-    - [ ] **DD-1.12.6** The full pack on the site in place of the preview, with a note on where labels come from
-    - [ ] **DD-1.12.7** Decisions and documentation
+    - [x] **DD-1.12.1** The label status `agreed`: the command that counts identifications, and the check on release packs (Commit: 31cfb69)
+    - [x] **DD-1.12.2** Photos for the dabbling ducks and whistling-ducks (Commit: 31cfb69)
+    - [x] **DD-1.12.3** Photos for the diving ducks, sea ducks, mergansers, Ruddy Duck, and American Coot (Commit: 31cfb69)
+    - [x] **DD-1.12.4** Names, look-alikes, field marks, and eclipse plumage checked against publications that the content files cite (Commit: 7a6198a)
+    - [x] **DD-1.12.5** The coverage report, and photos to hold back (Commit: 31cfb69, 99f6b51)
+    - [x] **DD-1.12.6** The full pack on the site in place of the preview, with a note on where labels come from (Commit: 31cfb69, 9bcafa7)
+    - [x] **DD-1.12.7** Decisions and documentation (Commit: 86001d8)
+  - **Notes:**
+    - The pack has 549 photos and 736 cards of all 39 species, and 104 more photos are held back for later checks. Another 25 photos of the preview are held back because too few people agree on them.
+    - Every photo comes from iNaturalist. Wikimedia Commons and the USFWS library were not searched, because the build environment could not reach them.
+    - The new decisions are D-068 to D-070 (proposed).
+    - Tasks 1 to 3 share a commit, because validation refuses photos without enough agreement.
+    - The least covered birds are Spectacled Eider (6 photos) and Muscovy Duck (10). `npm run content:build -- ducks-and-coots` lists every gap.
+    - Look-alike pairs from publications made some look-alike groups larger. The Scaup challenge now includes Redhead.
+  - **Follow-ups:**
+    - Search Wikimedia Commons and the USFWS library for the gaps: birds in flight, hens of Steller's and Spectacled Eider and White-winged Scoter, drakes in eclipse, and young birds. Both sources need rules in `src/content/photos.ts` first.
+    - No species can be mastered yet, because none has three photos in each of its categories (D-035). Drakes on the water are covered for 31 species, but no species has enough drakes and hens in flight. Decide whether mastering should need only the categories that the pack has enough photos of.
+    - No publication was found that settles the list of left-out rarities anew. It still rests on the sources for D-021.
+    - A download takes 170 to 180 MB per flyway. DD-1.13 should make the photos smaller.
 
 - [ ] **DD-1.13** Photo hosting and first public release
   - **Detail:** sketch

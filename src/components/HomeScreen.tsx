@@ -32,6 +32,8 @@ interface HomeScreenProps {
   onJournal: () => void;
   onSettings: () => void;
   onDownloads: () => void;
+  onAbout: () => void;
+  onCredits: () => void;
   onRetry: () => void;
 }
 
@@ -95,6 +97,8 @@ export function HomeScreen({
   onJournal,
   onSettings,
   onDownloads,
+  onAbout,
+  onCredits,
   onRetry,
 }: HomeScreenProps) {
   const birdsThatAre = (state: KnownBird['state']) =>
@@ -170,6 +174,17 @@ export function HomeScreen({
           an expert yet, so some answers may be wrong.
         </p>
       )}
+      <footer className="home__status">
+        <p>For training only. Check your current hunting regulations before you hunt.</p>
+        <button type="button" className="link-button" onClick={onAbout}>
+          About DuckDeck
+        </button>
+        {status === 'ready' && (
+          <button type="button" className="link-button" onClick={onCredits}>
+            Photo credits
+          </button>
+        )}
+      </footer>
     </main>
   );
 }

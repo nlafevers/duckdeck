@@ -587,3 +587,17 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** The icon is the head of a drake Mallard, written as simple shapes in `scripts/icons/icon.ts`. The build draws the image files from it, without another dependency.
 - **Alternatives considered:** Committing image files; a library that converts images (large, and partly under licenses that need a review).
 - **Consequences:** A new icon from a designer would have to be redrawn as shapes, or needs an exception to the rule.
+
+## D-063: Say what DuckDeck is not, and what it keeps, in the app itself (2026-12-22)
+
+- **Status:** accepted
+- **Context:** Hunters could take a training game for advice about what they may shoot (D-009). Photo licenses ask for credit (D-005), and the licenses of the software in the app ask to come with it. Players should know what happens to their answers.
+- **Decision:**
+  - The home screen always says that DuckDeck is for training only and to check the current hunting regulations. The about screen explains it: DuckDeck does not say which birds may be hunted, the rules come from the state's or province's wildlife agency, and a hunter who is not sure of a bird does not shoot. It links to the federal rules for migratory birds, but not to states, whose links come with their data (DD-2.3).
+  - The credits list every photo of the installed packs by species, also from flyways and packs that are turned off, and the publications behind the flyway ranges.
+  - The privacy note says that answers, settings, and downloaded photos stay on the device, and also that GitHub and the photos' server see the player's internet address, like every website.
+  - The app never uploads answers, including those already saved, until the player has read the new privacy note and agreed. Players who do not agree can go on playing as before. The maintainer asked for this rule, because players who start now are told that their answers stay on the device.
+  - Players report mistakes through the repository's public issues on GitHub.
+  - The build collects the licenses of the software in the app into one file, which works without a connection too.
+- **Alternatives considered:** A notice that players must accept before the first round (one more step, and few people read them); an email address for reports (a personal address in public, and spam).
+- **Consequences:** The privacy note must change with the app: when photos move to DuckDeck's own storage (DD-1.13), when testers share answers (DD-1.16), and with accounts (Phase 3). Players without a GitHub account cannot report mistakes yet.

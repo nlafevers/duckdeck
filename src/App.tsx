@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
+import { AboutScreen } from './components/AboutScreen';
 import { ChallengeScreen } from './components/ChallengeScreen';
+import { CreditsScreen } from './components/CreditsScreen';
 import { HomeScreen } from './components/HomeScreen';
 import { JournalScreen } from './components/JournalScreen';
 import { OutgrownScreen } from './components/OutgrownScreen';
@@ -45,6 +47,8 @@ type Screen =
   | { name: 'settings' }
   | { name: 'journal' }
   | { name: 'downloads' }
+  | { name: 'about' }
+  | { name: 'credits' }
   | { name: 'starting-question' }
   | { name: 'outgrown' }
   | { name: 'challenge' }
@@ -193,6 +197,10 @@ export function App() {
     setScreen({ name: 'downloads' });
   }
 
+  function openCredits() {
+    setScreen({ name: 'credits' });
+  }
+
   function openChallenge() {
     setScreen(birdSet ? { name: 'challenge' } : { name: 'home' });
   }
@@ -278,6 +286,10 @@ export function App() {
           }}
           onSettings={openSettings}
           onDownloads={openDownloads}
+          onAbout={() => {
+            setScreen({ name: 'about' });
+          }}
+          onCredits={openCredits}
           onRetry={retry}
         />
       );
@@ -326,6 +338,20 @@ export function App() {
           onDone={goHome}
         />
       );
+
+    case 'about':
+      return (
+        <AboutScreen
+          hasUnverified={manifests.some(({ photos }) =>
+            photos.some(({ labelStatus }) => labelStatus === 'unverified'),
+          )}
+          onCredits={packs.status === 'ready' ? openCredits : null}
+          onDone={goHome}
+        />
+      );
+
+    case 'credits':
+      return <CreditsScreen manifests={manifests} onDone={goHome} />;
 
     case 'starting-question':
       return <StartingScreen onChoose={chooseLevel} onBack={goHome} />;

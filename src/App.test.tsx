@@ -706,3 +706,44 @@ describe('playing offline', () => {
     expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
   });
 });
+
+describe('the about and credits screens', () => {
+  it('say on the home screen and in full that DuckDeck is for training only', async () => {
+    render(<App />);
+    expect(screen.getByText(/^For training only\. Check your current/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'About DuckDeck' }));
+    const training = screen.getByRole('region', { name: 'For training only' });
+    expect(training).toHaveTextContent('current regulations of your state or province');
+    expect(training).toHaveTextContent('Some answers may be wrong');
+    expect(screen.getByRole('region', { name: 'Your privacy' })).toHaveTextContent(
+      'stay on this device',
+    );
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeInTheDocument();
+  });
+
+  it('credit every photo of the installed packs, also from flyways that are turned off', async () => {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
+    await userEvent.click(screen.getByRole('checkbox', { name: 'West' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    await userEvent.click(screen.getByRole('button', { name: 'About DuckDeck' }));
+    await userEvent.click(screen.getByRole('button', { name: 'See the photo credits' }));
+    const count = String(manifest.photos.length);
+    expect(screen.getByText(new RegExp(`${count} photos by 1 photographer`))).toBeInTheDocument();
+    const links = screen
+      .getAllByRole('link', { name: 'Original photo', hidden: true })
+      .map((link) => link.getAttribute('href'));
+    expect(links.toSorted()).toEqual(manifest.photos.map((p) => p.sourceUrl).toSorted());
+  });
+
+  it('can be opened without the packs, except for the credits', async () => {
+    vi.mocked(fetch).mockRejectedValue(new TypeError('Failed to fetch'));
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    render(<App />);
+    await screen.findByRole('button', { name: 'Try again' });
+    expect(screen.queryByRole('button', { name: 'Photo credits' })).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'About DuckDeck' }));
+    expect(screen.queryByRole('button', { name: /photo credits/ })).not.toBeInTheDocument();
+  });
+});

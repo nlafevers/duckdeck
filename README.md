@@ -41,7 +41,7 @@ npm run e2e
 
 ## Photos
 
-DuckDeck uses only public domain, CC0, and CC BY photographs, each credited in the app. Photos are not stored in this repository.
+DuckDeck uses only public domain, CC0, and CC BY photographs, each credited on the app's credits screen. Photos are not stored in this repository.
 
 ## License
 

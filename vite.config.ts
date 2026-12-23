@@ -16,6 +16,10 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify([packageJson.version, commit].filter(Boolean).join('+')),
   },
+  build: {
+    // The licenses of the software in the app ask to come with it. The about screen links here.
+    license: { fileName: 'licenses.txt' },
+  },
   plugins: [
     react(),
     contentPacks(sitePackIds),
@@ -27,7 +31,7 @@ export default defineConfig({
       // The player decides when to move to a new version (D-061).
       registerType: 'prompt',
       injectRegister: false,
-      injectManifest: { globPatterns: ['**/*.{html,js,css,json,svg,png}'] },
+      injectManifest: { globPatterns: ['**/*.{html,js,css,json,svg,png,txt}'] },
       manifest: {
         id: '/duckdeck/',
         name: 'DuckDeck',

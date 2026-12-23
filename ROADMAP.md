@@ -530,25 +530,48 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Moving to a new version was tried by hand with two builds. The browser tests cover downloading, reloading without a connection, and a full round.
   - **Follow-ups:**
     - Installing works on a real Android phone. Downloading failed there for photos that a round had already shown, which PR #16 fixes. The browser tests missed it, because they stand in for the photos' site and that turns off the browser's cache.
-    - Try downloading and playing offline again on the Android phone, and everything on an iPhone.
+    - Downloading and playing in airplane mode work on the Android phone since PR #16. Nobody has tried an iPhone yet.
     - The build tool behind the service worker (`workbox-build` 7.4.1) uses a version of `glob` with a moderate security notice. It runs only during the build, on the project's own files. Update it when there is a fixed version.
     - Players on iPhones cannot move progress from the browser to the installed app. The answer file of DD-1.16 could become a way to do that.
 
-- [ ] **DD-1.11** Credits, about, and disclaimers
-  - **Detail:** sketch
+- [x] **DD-1.11** Credits, about, and disclaimers (Branch: milestone/dd-1.11-credits-about, PR: #17)
+  - **Detail:** ready
   - **Goal:** Every photo is credited and the app explains what it is and is not.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.4
-  - **Scope:** Credits screen generated from photo records; about screen; regulation disclaimer; privacy note (Phase 1 data never leaves the device).
-  - **Out of scope:** none
-  - **Decisions needed:** none yet
-  - **Done when:** a test confirms every photo in the installed packs appears on the credits screen with its license.
+  - **Scope:**
+    - A credits screen, made from the photo records of the installed packs: author, license, and original of every photo, by species, and the sources behind the flyway ranges
+    - An about screen: what DuckDeck is and for whom, what it is not, its version, its code and license, and how to report a mistake
+    - A notice that DuckDeck is for training only and that hunters must check their current regulations, also on the home screen
+    - A privacy note: what stays on the device, what other servers see, and how to delete it
+    - The licenses of the open-source software in the app, collected by the build
+  - **Constraints:** D-005, D-009, D-010. The privacy note has to match what the app does.
+  - **Out of scope:** regulation data (DD-2.3); a privacy policy for accounts (Phase 3)
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the home, about, and credits screens
+  - **Done when:**
+    - A test confirms that every photo in the installed packs appears on the credits screen with its license
+    - A browser test opens the about and credits screens from the home screen, also without a connection
+  - **Plan:**
+    - [x] **DD-1.11.1** The credits screen (Commit: 13ea63f)
+    - [x] **DD-1.11.2** The about screen, with the training notice, privacy, and software licenses (Commit: 33b2eb0, 13ea63f)
+    - [x] **DD-1.11.3** Browser tests, decisions, and documentation (Commit: 106daba)
+  - **Notes:**
+    - The new decision is D-063 (accepted).
+    - Tasks 1 and 2 share a commit, because both screens open from the home screen.
+    - The built app did not include the licenses of its open-source software before.
+  - **Follow-ups:**
+    - Change the privacy note when photos move to DuckDeck's own storage (DD-1.13) and when testers share answers (DD-1.16).
+    - Give players without a GitHub account a way to report mistakes before the public release (DD-1.13).
 
 - [ ] **DD-1.16** Shared answers from beta testers
   - **Detail:** sketch
   - **Goal:** Beta testers' answers correct the difficulty of photos and questions before there is a server.
   - **Depends on:** DD-1.15
   - **Scope:** A button that saves the player's answers to a file they can send; a tester code, so that a tester counts as the same player after clearing the browser's data; a script that fits the difficulties from answer files and writes them for the next pack build; a report of photos with suspected wrong labels; some photos held back from the beta.
-  - **Constraints:** D-037. Answer files hold nothing that identifies a person, and are never committed to the repository.
+  - **Constraints:** D-037, D-063. The app sends nothing by itself; the privacy note says what is in the file, who gets it, and what for. Answer files hold nothing that identifies a person, and are never committed to the repository.
   - **Out of scope:** accounts and automatic upload (Phase 3)
   - **Decisions needed:** how testers send their files, and who gets a tester code
   - **Done when:** a test fits simulated answer files and brings photo difficulties closer to the true ones; a repeat answer under the same tester code does not count twice.
@@ -638,8 +661,9 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
 - [ ] **DD-3.1** Results service and accounts
   - **Detail:** sketch
   - **Goal:** A hosted service accepts attempt logs from signed-in players.
+  - **Constraints:** D-063. Nothing is uploaded, including answers already saved, until the player has read the new privacy note and agreed. Players who do not agree can go on playing as before.
   - **Decisions needed:** hosting provider and cost limits; sign-in method; privacy policy
-  - **Done when:** a player can sign in and upload their existing on-device attempt log.
+  - **Done when:** a player can sign in and upload their existing on-device attempt log; a test shows that nothing is uploaded before the player agrees.
 
 - [ ] **DD-3.2** Shared calibration and confusion-driven answer choices
   - **Detail:** sketch

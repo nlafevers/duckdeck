@@ -1,0 +1,112 @@
+import { useEffect, useRef } from 'react';
+import { appVersion } from '../app-version';
+
+const repository = 'https://github.com/nlafevers/duckdeck';
+
+function OutsideLink({ href, children }: { href: string; children: string }) {
+  return (
+    <a href={href} target="_blank" rel="noreferrer">
+      {children}
+    </a>
+  );
+}
+
+interface AboutScreenProps {
+  /** Whether any photo's label still waits for an expert. */
+  hasUnverified: boolean;
+  /** Null until the packs are there. */
+  onCredits: (() => void) | null;
+  onDone: () => void;
+}
+
+/** What DuckDeck is and is not, and what happens to the player's data. */
+export function AboutScreen({ hasUnverified, onCredits, onDone }: AboutScreenProps) {
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    headingRef.current?.focus();
+  }, []);
+
+  return (
+    <main className="screen about">
+      <h1 ref={headingRef} tabIndex={-1}>
+        About DuckDeck
+      </h1>
+      <p>
+        DuckDeck helps hunters, birders, and surveyors practice waterfowl identification with real
+        photos.
+      </p>
+
+      <section className="panel" aria-labelledby="about-training">
+        <h2 id="about-training">For training only</h2>
+        <p>
+          DuckDeck does not tell you which birds you may hunt. Seasons, bag limits, and protected
+          birds depend on where you are, and can change every year. Before you hunt, check the
+          current regulations of your state or province with its wildlife agency.
+        </p>
+        <p>
+          In the United States, the{' '}
+          <OutsideLink href="https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-20">
+            federal rules for hunting migratory birds
+          </OutsideLink>{' '}
+          apply as well.
+        </p>
+        <p>
+          A bird in the field is harder to tell than one in a photo. If you are not sure what it is,
+          do not shoot.
+        </p>
+        {hasUnverified && (
+          <p>Some answers may be wrong, because an expert has not checked all of the photos yet.</p>
+        )}
+      </section>
+
+      <section className="panel" aria-labelledby="about-privacy">
+        <h2 id="about-privacy">Your privacy</h2>
+        <p>
+          DuckDeck has no accounts, no ads, and no tracking. Your answers, your settings, and the
+          photos you download stay on this device. DuckDeck does not send them to anyone, so nobody
+          can restore them for you either.
+        </p>
+        <p>
+          The app comes from GitHub, and the photos come from iNaturalist’s photo storage at Amazon.
+          Like every website, they can see your internet address when your device loads something
+          from them.
+        </p>
+        <p>
+          To delete everything, clear the data of this site in your browser’s settings. Removing the
+          app from your home screen may not delete it.
+        </p>
+      </section>
+
+      <section className="panel" aria-labelledby="about-software">
+        <h2 id="about-software">Credits and software</h2>
+        {onCredits && (
+          <button type="button" className="button button--quiet" onClick={onCredits}>
+            See the photo credits
+          </button>
+        )}
+        <p>
+          DuckDeck is free software under the{' '}
+          <OutsideLink href={`${repository}/blob/main/LICENSE`}>
+            GNU General Public License v3.0
+          </OutsideLink>
+          , without any warranty. You can read and change its{' '}
+          <OutsideLink href={repository}>source code</OutsideLink>. It uses{' '}
+          <OutsideLink href={`${import.meta.env.BASE_URL}licenses.txt`}>
+            other open-source software
+          </OutsideLink>
+          .
+        </p>
+        <p>
+          Did you find a wrong answer or another mistake?{' '}
+          <OutsideLink href={`${repository}/issues`}>Report it on GitHub</OutsideLink>. You need a
+          GitHub account for that, and everyone can read what you write.
+        </p>
+        <p className="credits__note">Version {appVersion}</p>
+      </section>
+
+      <button type="button" className="button" onClick={onDone}>
+        Done
+      </button>
+    </main>
+  );
+}

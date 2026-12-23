@@ -530,11 +530,11 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Moving to a new version was tried by hand with two builds. The browser tests cover downloading, reloading without a connection, and a full round.
   - **Follow-ups:**
     - Installing works on a real Android phone. Downloading failed there for photos that a round had already shown, which PR #16 fixes. The browser tests missed it, because they stand in for the photos' site and that turns off the browser's cache.
-    - Try downloading and playing offline again on the Android phone, and everything on an iPhone.
+    - Downloading and playing in airplane mode work on the Android phone since PR #16. Nobody has tried an iPhone yet.
     - The build tool behind the service worker (`workbox-build` 7.4.1) uses a version of `glob` with a moderate security notice. It runs only during the build, on the project's own files. Update it when there is a fixed version.
     - Players on iPhones cannot move progress from the browser to the installed app. The answer file of DD-1.16 could become a way to do that.
 
-- [-] **DD-1.11** Credits, about, and disclaimers (Branch: milestone/dd-1.11-credits-about)
+- [x] **DD-1.11** Credits, about, and disclaimers (Branch: milestone/dd-1.11-credits-about, PR: #17)
   - **Detail:** ready
   - **Goal:** Every photo is credited and the app explains what it is and is not.
   - **Repos:** duckdeck
@@ -545,7 +545,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A notice that DuckDeck is for training only and that hunters must check their current regulations, also on the home screen
     - A privacy note: what stays on the device, what other servers see, and how to delete it
     - The licenses of the open-source software in the app, collected by the build
-  - **Constraints:** D-005, D-009, D-011. The privacy note has to match what the app does.
+  - **Constraints:** D-005, D-009, D-010. The privacy note has to match what the app does.
   - **Out of scope:** regulation data (DD-2.3); a privacy policy for accounts (Phase 3)
   - **Decisions needed:** none
   - **Verify:**
@@ -555,9 +555,16 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A test confirms that every photo in the installed packs appears on the credits screen with its license
     - A browser test opens the about and credits screens from the home screen, also without a connection
   - **Plan:**
-    - [ ] **DD-1.11.1** The credits screen
-    - [ ] **DD-1.11.2** The about screen, with the training notice, privacy, and software licenses
-    - [ ] **DD-1.11.3** Browser tests, decisions, and documentation
+    - [x] **DD-1.11.1** The credits screen (Commit: 13ea63f)
+    - [x] **DD-1.11.2** The about screen, with the training notice, privacy, and software licenses (Commit: 33b2eb0, 13ea63f)
+    - [x] **DD-1.11.3** Browser tests, decisions, and documentation (Commit: 106daba)
+  - **Notes:**
+    - The new decision is D-063 (proposed).
+    - Tasks 1 and 2 share a commit, because both screens open from the home screen.
+    - The built app did not include the licenses of its open-source software before.
+  - **Follow-ups:**
+    - Change the privacy note when photos move to DuckDeck's own storage (DD-1.13) and when testers share answers (DD-1.16).
+    - Give players without a GitHub account a way to report mistakes before the public release (DD-1.13).
 
 - [ ] **DD-1.16** Shared answers from beta testers
   - **Detail:** sketch

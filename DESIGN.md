@@ -17,7 +17,7 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 ### Non-goals (for now)
 
 - A field guide or general birding app. A birding-oriented version would be a fork (D-002).
-- Legal advice. Regulation content is training material only and always points players to their state's current regulations (D-009).
+- Legal advice. Regulation content is training material only and always points players to their state's current regulations (D-009). The home screen and the about screen say so (D-063).
 - Regions outside North America. The data model allows them (D-008), but no content is planned yet.
 
 ---
@@ -141,7 +141,7 @@ A **photo** record holds: source and source URL, author, license, attribution te
 
 A **card** is a photo plus a crop. One photo can yield several cards: a tight crop is easier than the full frame. Each photo has a difficulty for every subject that a question can ask about (§4.2).
 
-Photos come only from approved sources under approved licenses (D-005; see `AGENTS.md`). The app's credits screen is generated from photo records.
+Photos come only from approved sources under approved licenses (D-005; see `AGENTS.md`). The app's credits screen is generated from photo records, and lists every photo of the installed packs (D-063).
 
 ### 3.6 Content packs as files
 
@@ -296,6 +296,7 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2 (D-004). No server code in Phase 1.
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
+- **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does.
 - **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037).
 - **Shared answers before Phase 3**: beta testers can send in their answer file, and a script fits the difficulties for the next photo pack (DD-1.16).
 

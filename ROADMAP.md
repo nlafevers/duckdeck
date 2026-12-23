@@ -566,7 +566,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Change the privacy note when photos move to DuckDeck's own storage (DD-1.13) and when testers share answers (DD-1.16).
     - Give players without a GitHub account a way to report mistakes before the public release (DD-1.13).
 
-- [-] **DD-1.16** Shared answers from beta testers (Branch: milestone/dd-1.16-shared-answers)
+- [x] **DD-1.16** Shared answers from beta testers (Branch: milestone/dd-1.16-shared-answers, PR: #18)
   - **Detail:** ready
   - **Goal:** Beta testers' answers correct the difficulty of photos and questions before there is a server.
   - **Repos:** duckdeck
@@ -590,11 +590,19 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - A browser test plays a round, enters a code, and saves an answer file that the command can read
     - A test shows that a pack with worked-out difficulties changes how the app rates a card
   - **Plan:**
-    - [ ] **DD-1.16.1** Tester codes and the answer file
-    - [ ] **DD-1.16.2** Difficulties in packs, used throughout the app
-    - [ ] **DD-1.16.3** The commands that make codes and work out difficulties from answer files
-    - [ ] **DD-1.16.4** The tester's screen and the privacy note
-    - [ ] **DD-1.16.5** Held-back photos, browser test, decisions, and documentation
+    - [x] **DD-1.16.1** Tester codes and the answer file (Commit: 7fd4a67)
+    - [x] **DD-1.16.2** Difficulties in packs, used throughout the app (Commit: a513a51)
+    - [x] **DD-1.16.3** The commands that make codes and work out difficulties from answer files (Commit: 4ad54c8)
+    - [x] **DD-1.16.4** The tester's screen and the privacy note (Commit: 712e8cb)
+    - [x] **DD-1.16.5** Held-back photos, browser test, decisions, and documentation (Commit: a513a51, 8c36945)
+  - **Notes:**
+    - The new decisions are D-064 to D-066 (proposed).
+    - `content/difficulty.json` is empty until testers send their first files, so difficulties are still the first guesses.
+    - No photo is held back yet (D-066).
+  - **Follow-ups:**
+    - Choose the photos to hold back (DD-1.12).
+    - Try the share menu on a real phone. The browser tests can only save the file.
+    - Players still cannot move their progress to another device. The answer file leaves out too much to be read back into the app.
 
 - [ ] **DD-1.12** Full Ducks & Coots pack content
   - **Detail:** sketch

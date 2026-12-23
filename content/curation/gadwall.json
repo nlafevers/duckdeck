@@ -1,0 +1,601 @@
+{
+  "taxon": "gadwall",
+  "photos": [
+    {
+      "id": "gadwall-inat-90386569",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/41467",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/90386569/large.jpeg",
+      "bytes": 711974,
+      "author": "Pierre Tellier",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["steep forehead"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.34,
+            "width": 0.42,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-727377669",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396634109",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727377669/large.jpg",
+      "bytes": 390669,
+      "author": "Jason Thompson",
+      "license": "CC0-1.0",
+      "attribution": "Jason Thompson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "steep forehead", "plain gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-55594513",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35267754",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55594513/large.jpg",
+      "bytes": 465819,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["steep forehead"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-28270883",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18486624",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28270883/large.jpeg",
+      "bytes": 240805,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.15,
+            "width": 0.64,
+            "height": 0.6
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-359122017",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203274154",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359122017/large.jpg",
+      "bytes": 333717,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["finely patterned gray body", "black rear end", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-590731598",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326192515",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590731598/large.jpg",
+      "bytes": 643624,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "steep forehead"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "gadwall-inat-248887626",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144945833",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248887626/large.jpeg",
+      "bytes": 183845,
+      "author": "Xochitl Zambrano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Xochitl Zambrano, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "thin bill with orange sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.27,
+            "width": 0.46,
+            "height": 0.36
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-616716889",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339065552",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/616716889/large.jpg",
+      "bytes": 1089904,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "thin bill with orange sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-172542272",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103131271",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172542272/large.jpeg",
+      "bytes": 466107,
+      "author": "shzimmer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) shzimmer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "thin bill with orange sides", "white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "gadwall-inat-57572907",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36422498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57572907/large.jpg",
+      "bytes": 146447,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["steep forehead", "thin bill with orange sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-514881536",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286417114",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/514881536/large.jpg",
+      "bytes": 505220,
+      "author": "jubileej",
+      "license": "CC0-1.0",
+      "attribution": "jubileej, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["steep forehead", "thin bill with orange sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "gadwall-inat-249991796",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145530307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249991796/large.jpeg",
+      "bytes": 151373,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "steep forehead", "thin bill with orange sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-686709755",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/375631576",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686709755/large.jpg",
+      "bytes": 248038,
+      "author": "jonsense",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) jonsense, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["finely patterned gray body", "black rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-12984491",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9523288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12984491/large.jpeg",
+      "bytes": 294573,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["finely patterned gray body", "black rear end", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-74043935",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/46684982",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74043935/large.jpeg",
+      "bytes": 436701,
+      "author": "Robert Blackmore",
+      "license": "CC0-1.0",
+      "attribution": "Robert Blackmore, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "finely patterned gray body", "black rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-60376929",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38027274",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60376929/large.jpg",
+      "bytes": 251760,
+      "author": "Rob Wadsworth",
+      "license": "CC0-1.0",
+      "attribution": "Rob Wadsworth, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "finely patterned gray body",
+          "black rear end",
+          "thin bill with orange sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.34,
+            "width": 0.62,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-6627374",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5394265",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6627374/large.jpg",
+      "bytes": 840444,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["finely patterned gray body", "black rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.3,
+            "width": 0.44,
+            "height": 0.4
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

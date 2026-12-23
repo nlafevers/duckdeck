@@ -1,0 +1,463 @@
+{
+  "taxon": "blue-winged-teal",
+  "photos": [
+    {
+      "id": "blue-winged-teal-inat-197481997",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/116963995",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/197481997/large.jpeg",
+      "bytes": 257474,
+      "author": "Mary Krieger",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary Krieger, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark line through the eye",
+          "pale spot at the base of the bill",
+          "scaly gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-58324609",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36853288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58324609/large.jpg",
+      "bytes": 140091,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark line through the eye",
+          "pale spot at the base of the bill",
+          "scaly gray-brown body",
+          "long dark bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-505471129",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/281390390",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/505471129/large.jpg",
+      "bytes": 248807,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark line through the eye",
+          "pale spot at the base of the bill",
+          "scaly gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-107654866",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66738215",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107654866/large.jpeg",
+      "bytes": 568748,
+      "author": "adel-fridus",
+      "license": "CC0-1.0",
+      "attribution": "adel-fridus, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "spotted tan body",
+          "dark line through the eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.06,
+            "y": 0.28,
+            "width": 0.9,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-357533710",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202441272",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357533710/large.jpg",
+      "bytes": 728802,
+      "author": "Robert Roach",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Roach, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "spotted tan body",
+          "white patch in front of a black rear end"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.36,
+            "width": 0.44,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-264655935",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153248391",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264655935/large.jpeg",
+      "bytes": 440572,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "blue-gray head",
+          "spotted tan body",
+          "yellow-orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-638302581",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/349883299",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/638302581/large.jpg",
+      "bytes": 305061,
+      "author": "Paul",
+      "license": "CC0-1.0",
+      "attribution": "Paul, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "spotted tan body",
+          "white patch in front of a black rear end"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-417792473",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/234964146",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417792473/large.jpg",
+      "bytes": 219094,
+      "author": "Nicole",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nicole, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "spotted tan body",
+          "long dark bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-59112327",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37303418",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59112327/large.jpeg",
+      "bytes": 558185,
+      "author": "Subir B. Shakya",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "white patch in front of a black rear end",
+          "long dark bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-13425771",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9810812",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13425771/large.jpg",
+      "bytes": 343166,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "blue-gray head",
+          "spotted tan body",
+          "white patch in front of a black rear end"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-194169216",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115023725",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194169216/large.jpg",
+      "bytes": 148267,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "spotted tan body",
+          "white patch in front of a black rear end"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-619690628",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340520572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/619690628/large.jpg",
+      "bytes": 563949,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white crescent in front of the eye", "spotted tan body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.3,
+            "width": 0.26,
+            "height": 0.38
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

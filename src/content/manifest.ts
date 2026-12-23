@@ -28,6 +28,9 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       difficulty,
     }),
     ...findPhotoProblems(photos, taxa),
+    ...photos
+      .filter(({ labelStatus }) => labelStatus === 'unverified')
+      .map(({ id }) => `Photo ${id}: is unverified, so it cannot be in a pack`),
     ...findCardProblems(cards, photos),
     ...pack.taxa
       .filter((id) => !photographed.has(id))
@@ -64,7 +67,13 @@ export function buildPackManifest(
   const curations = listReleased(library.curations).filter(({ taxon }) => inPack.has(taxon));
   const photos = curations.flatMap(toPhotos);
   const taxonRegions = library.taxonRegions.filter(({ taxon }) => inPack.has(taxon));
-  const cited = new Set([...library.regionSets, ...taxonRegions].flatMap(({ sources }) => sources));
+  const cited = new Set(
+    [
+      ...library.taxa.filter(({ id }) => inPack.has(id)),
+      ...library.regionSets,
+      ...taxonRegions,
+    ].flatMap(({ sources }) => sources),
+  );
 
   const result = packManifestSchema.safeParse({
     schemaVersion: 5,

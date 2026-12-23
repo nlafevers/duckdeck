@@ -20,10 +20,17 @@ describe('readTraits', () => {
     ['a drake in unknown plumage', { plumage: 'unknown' }, { sex: 'drake', age: 'adult' }],
     ['an unknown bird', { sex: 'unknown', age: 'unknown', plumage: 'unknown' }, {}],
   ])('reads %s', (_, changes, expected) => {
-    expect(readTraits({ ...tags, ...changes }, { group: 'dabbler' })).toEqual(expected);
+    expect(readTraits({ ...tags, ...changes }, { group: 'dabbler', hasEclipse: true })).toEqual(
+      expected,
+    );
   });
 
   it('tells only the age of birds whose sexes look alike', () => {
-    expect(readTraits(tags, { group: 'goose' })).toEqual({ age: 'adult' });
+    expect(readTraits(tags, { group: 'goose', hasEclipse: false })).toEqual({ age: 'adult' });
+  });
+
+  it('tells nothing about eclipse plumage where drakes look the same all year', () => {
+    const scoter = { group: 'sea-duck', hasEclipse: false } as const;
+    expect(readTraits(tags, scoter)).toEqual({ sex: 'drake', age: 'adult' });
   });
 });

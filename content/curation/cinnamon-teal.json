@@ -1,0 +1,642 @@
+{
+  "taxon": "cinnamon-teal",
+  "photos": [
+    {
+      "id": "cinnamon-teal-inat-423090702",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/237777349",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/423090702/large.jpeg",
+      "bytes": 137927,
+      "author": "Andrew Campbell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Campbell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-305448283",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/175744388",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/305448283/large.jpg",
+      "bytes": 262172,
+      "author": "David F. Belmonte",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.46,
+            "width": 0.42,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "cinnamon-teal-inat-355210",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286982",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/355210/large.jpg",
+      "bytes": 162733,
+      "author": "Dan Rademacher",
+      "license": "CC0-1.0",
+      "attribution": "Dan Rademacher, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "warm brown body with a plain face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.24,
+            "width": 0.46,
+            "height": 0.4
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-245490543",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143158452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245490543/large.jpeg",
+      "bytes": 225081,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-686859520",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/375702922",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686859520/large.jpg",
+      "bytes": 493063,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-248287435",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144637816",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248287435/large.jpeg",
+      "bytes": 152522,
+      "author": "Tia Offner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tia Offner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-472796227",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263202172",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472796227/large.jpeg",
+      "bytes": 525341,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["cinnamon-red head and body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.42,
+            "width": 0.26,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-248287429",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144637815",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248287429/large.jpeg",
+      "bytes": 151258,
+      "author": "Tia Offner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tia Offner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-21792",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10450",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21792/large.jpg",
+      "bytes": 279026,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-73895636",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/46590602",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73895636/large.jpg",
+      "bytes": 244725,
+      "author": "Micah Carrick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Micah Carrick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["cinnamon-red head and body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.46,
+            "width": 0.48,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-359652380",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203548815",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359652380/large.jpg",
+      "bytes": 192750,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "cinnamon-teal-inat-30870385",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20000380",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30870385/large.jpeg",
+      "bytes": 128135,
+      "author": "stevemerkley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) stevemerkley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.38,
+            "width": 0.54,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "cinnamon-teal-inat-6221157",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5069719",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6221157/large.jpg",
+      "bytes": 600825,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.38,
+            "width": 0.54,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-258247760",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149832115",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258247760/large.jpeg",
+      "bytes": 875456,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "pale blue shoulder patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-588998",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/467112",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588998/large.jpg",
+      "bytes": 199908,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "cinnamon-red head and body",
+          "long, wide-tipped bill",
+          "yellow-orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-673970970",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/368987091",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/673970970/large.jpg",
+      "bytes": 351438,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-331116715",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/189078061",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/331116715/large.jpg",
+      "bytes": 192832,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-248791405",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144894853",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248791405/large.jpeg",
+      "bytes": 270783,
+      "author": "Mauricio Calderón Cadena",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mauricio Calderón Cadena, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["cinnamon-red head and body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

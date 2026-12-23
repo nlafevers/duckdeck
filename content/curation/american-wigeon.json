@@ -1,0 +1,587 @@
+{
+  "taxon": "american-wigeon",
+  "photos": [
+    {
+      "id": "american-wigeon-inat-766569576",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416254323",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766569576/large.jpg",
+      "bytes": 122701,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown",
+          "green stripe behind the eye",
+          "small blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "american-wigeon-inat-589801284",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325728546",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/589801284/large.jpg",
+      "bytes": 468296,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small blue-gray bill with a black tip",
+          "gray head against rusty sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-592082275",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326872352",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/592082275/large.jpg",
+      "bytes": 456784,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small blue-gray bill with a black tip",
+          "gray head against rusty sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-760233331",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/413094011",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760233331/large.jpg",
+      "bytes": 290041,
+      "author": "Eric Austin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Austin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small blue-gray bill with a black tip",
+          "gray head against rusty sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-681294813",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/372819741",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/681294813/large.jpg",
+      "bytes": 164035,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small blue-gray bill with a black tip",
+          "gray head against rusty sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-170488364",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102034799",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170488364/large.jpg",
+      "bytes": 240578,
+      "author": "Tanya Riseman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tanya Riseman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "small blue-gray bill with a black tip",
+          "gray head against rusty sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.36,
+            "width": 0.52,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-5686673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4684125",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5686673/large.jpg",
+      "bytes": 986977,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small blue-gray bill with a black tip",
+          "gray head against rusty sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-57741679",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36521282",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57741679/large.jpeg",
+      "bytes": 145249,
+      "author": "66dodge",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 66dodge, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white crown", "pinkish-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.38,
+            "width": 0.26,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "american-wigeon-inat-170149737",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101854150",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170149737/large.jpeg",
+      "bytes": 133334,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white crown", "white patch in front of a black rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.28,
+            "width": 0.24,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "american-wigeon-inat-260408385",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150968095",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260408385/large.jpeg",
+      "bytes": 190569,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown",
+          "green stripe behind the eye",
+          "small blue-gray bill with a black tip",
+          "pinkish-brown body",
+          "white patch in front of a black rear end"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-595214869",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2435734",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595214869/large.jpg",
+      "bytes": 791596,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white crown", "green stripe behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.36,
+            "width": 0.52,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-589802505",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325728557",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/589802505/large.jpg",
+      "bytes": 531477,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown",
+          "small blue-gray bill with a black tip",
+          "pinkish-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-454040791",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253563734",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454040791/large.jpeg",
+      "bytes": 637932,
+      "author": "William C. McKnight",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William C. McKnight, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.44,
+            "width": 0.2,
+            "height": 0.14
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-600870256",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331249331",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/600870256/large.jpg",
+      "bytes": 449890,
+      "author": "Michael Bomford",
+      "license": "CC0-1.0",
+      "attribution": "Michael Bomford, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white crown", "white patch in front of a black rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.26,
+            "width": 0.24,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-242747569",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141664864",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242747569/large.jpg",
+      "bytes": 193994,
+      "author": "Jane Weeden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jane Weeden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crown",
+          "pinkish-brown body",
+          "white patch in front of a black rear end"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.28,
+            "width": 0.26,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

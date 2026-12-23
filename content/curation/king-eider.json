@@ -1,0 +1,587 @@
+{
+  "taxon": "king-eider",
+  "photos": [
+    {
+      "id": "king-eider-inat-582921963",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/322251346",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/582921963/large.jpg",
+      "bytes": 261271,
+      "author": "Andrew Lai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Lai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-yellow bill", "dark brown head against a white chest"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "king-eider-inat-174812607",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104339632",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174812607/large.jpeg",
+      "bytes": 390661,
+      "author": "София Хохлачёва",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) София Хохлачёва, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rounder head than a Common Eider", "short dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "king-eider-inat-104333502",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/64855270",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/104333502/large.jpg",
+      "bytes": 220975,
+      "author": "Георгий Виноградов (Georgy Vinogradov)",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "above",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["short dark bill", "brown body with dark V-shaped marks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-57252939",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36234350",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57252939/large.jpg",
+      "bytes": 238510,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rounder head than a Common Eider", "short dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-770034276",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/417986777",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770034276/large.jpg",
+      "bytes": 156816,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["short dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.44,
+            "width": 0.3,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-175706684",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104810821",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175706684/large.jpg",
+      "bytes": 516222,
+      "author": "Сергей Неклюдов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Сергей Неклюдов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rounder head than a Common Eider",
+          "short dark bill",
+          "brown body with dark V-shaped marks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-12033197",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8933211",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12033197/large.jpeg",
+      "bytes": 136695,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rounder head than a Common Eider",
+          "brown body with dark V-shaped marks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-58148685",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36754226",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58148685/large.jpeg",
+      "bytes": 265767,
+      "author": "Jake McCumber",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jake McCumber, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-339730403",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193395080",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339730403/large.jpeg",
+      "bytes": 312673,
+      "author": "ikelman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ikelman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.4,
+            "width": 0.32,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 9,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-63122023",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39765103",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63122023/large.jpg",
+      "bytes": 138971,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "king-eider-inat-58194250",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36779805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58194250/large.jpeg",
+      "bytes": 120569,
+      "author": "Braden J. Judson",
+      "license": "CC0-1.0",
+      "attribution": "Braden J. Judson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["short dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.34,
+            "width": 0.38,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-95826899",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/59949003",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/95826899/large.jpeg",
+      "bytes": 138225,
+      "author": "Laura Mae",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Mae, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["short dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.66,
+            "y": 0.4,
+            "width": 0.22,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-288757506",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/166732492",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/288757506/large.jpg",
+      "bytes": 397031,
+      "author": "Rajan Rao",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rounder head than a Common Eider",
+          "short dark bill",
+          "brown body with dark V-shaped marks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-171047428",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102339278",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171047428/large.jpeg",
+      "bytes": 276323,
+      "author": "J Straka",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) J Straka, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-194255282",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115075816",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194255282/large.jpeg",
+      "bytes": 528708,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-599940882",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330798110",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599940882/large.jpg",
+      "bytes": 687158,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale blue-gray crown", "black back behind a white chest"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

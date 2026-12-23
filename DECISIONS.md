@@ -194,7 +194,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-024: Show the development pack on the live site while its labels are unverified (2026-12-22)
 
-- **Status:** accepted
+- **Status:** superseded by D-070
 - **Context:** Merging to `main` deploys the site, and the first playable round uses the development pack, whose species labels no expert has checked. A wrong label teaches the wrong answer (`DESIGN.md` §4.4).
 - **Decision:** Show the development pack on the live site for now. The home screen tells players that the labels have not been checked, as long as the pack contains unverified photos.
 - **Alternatives considered:** Showing the photos only in local builds until the label review.
@@ -649,3 +649,32 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** The label status of D-023, and the label review that D-024 expected before the first release.
 - **Alternatives considered:** iNaturalist's research grade alone (two people in total are enough for it); three people besides the photographer for every photo (few photos of some birds are left, such as about 45 of the Mexican Duck); only photos from wildlife agencies (too few, and mostly easy ones); finding or paying an expert.
 - **Consequences:** Samples of up to 100 photos per species suggest that nearly every core species has hundreds of openly licensed photos with enough agreement. Spectacled Eider (10) and Steller's Eider (about 70) have the fewest. People who agree can still be wrong together, most likely about look-alikes such as the scaups, and the hardest photos are the ones that people agree on least. So the packs hold fewer very hard photos, and some wrong labels may remain until answers reveal them. Of the 54 development photos, 34 already have two others who agree, and none has a disagreement.
+
+## D-068: Take names, look-alikes, and eclipse plumage from cited publications (2026-12-23)
+
+- **Status:** accepted
+- **Context:** The names, look-alike pairs, and questions about eclipse plumage were written from general knowledge, and were waiting for an expert. D-067 replaces the expert with publications. The game also asked about eclipse plumage for every duck, although some drakes look about the same all year.
+- **Decision:**
+  - Every taxon lists the publications that it was checked against (`sources`).
+  - A taxon says whether its drakes have an eclipse plumage (`hasEclipse`). Ten birds of the core pack do not: the two whistling-ducks, American Coot, Muscovy Duck, American Black Duck, Mottled Duck, Mexican Duck, Surf Scoter, White-winged Scoter, and Black Scoter have none, or one that looks much the same. For them, the game never asks about it, and mastering the species does not need it.
+  - Names and look-alike pairs that no publication supports are left out. Pairs that a publication names are added.
+- **Changes:** The mastery rule in D-035, for these birds only.
+- **Alternatives considered:** Keeping the unsupported names and pairs until an expert looks at them (nobody is expected to); asking about eclipse plumage for every duck (the answer would be a guess for these birds).
+- **Consequences:** A few hunters' names rest on a forum of duck hunters and a glossary for dog trainers, because field guides rarely list them. The field-mark notes were compared with the same publications, and nothing contradicts them, but not every single mark was found in one. More names and pairs can be added at any time with a source.
+
+## D-069: Hold back up to three photos of each well-covered species (2026-12-23)
+
+- **Status:** accepted
+- **Context:** D-066 leaves it to the full pack to decide which photos to hold back for later checks of the difficulties.
+- **Decision:** Hold back up to three photos of each species with at least 14 agreed photos, across the levels of difficulty. Photos from the preview are never chosen, because testers have seen them. A photo stays in the pack when it is one of the last three of its kind: a hen, a drake in eclipse, a young bird, a bird in flight, or a level of difficulty. This holds back 104 photos, and leaves 549 in the pack.
+- **Alternatives considered:** Holding back a fixed share of every species (scarce birds would lose photos that players need); holding back none (nothing new would be left to test with).
+- **Consequences:** The held-back photos have few hens, young birds, and birds in flight, so they say less about those. They come out with the first release or a later version of the pack.
+
+## D-070: Put the full Ducks & Coots pack on the site in place of the preview (2026-12-23)
+
+- **Status:** accepted
+- **Context:** D-024 shows a preview of ten species with unchecked labels on the site. The core pack now has photos of all 39 species, each agreed on by several people (D-067).
+- **Decision:** The site offers the full pack, and the preview pack is removed. The home and about screens say that several people agreed on the species in each photo, and that no expert has checked them. The photos still come from iNaturalist's open-data storage until DD-1.13 (D-016).
+- **Changes:** Replaces D-024.
+- **Alternatives considered:** Waiting for DD-1.13 (beta testers would go on with ten species, and their answers would say nothing about the other 29); offering both packs (the preview's photos are in the full pack).
+- **Consequences:** Answers, skill, and the journal carry over, because they belong to species and photos. Downloads do not: players who saved the preview have to download the full pack, which takes about 170 to 180 MB per flyway, or 200 MB for all of them. DD-1.13 can make the photos smaller.

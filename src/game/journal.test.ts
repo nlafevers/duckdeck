@@ -61,16 +61,28 @@ function awardsFor(attempts: Attempt[], earlier = noAwards) {
 
 describe('categorize', () => {
   it('sorts photos by plumage, and by water or flight', () => {
-    const duck = { group: 'dabbler' } as const;
+    const duck = { group: 'dabbler', hasEclipse: true } as const;
     for (const category of categoriesOf(duck)) {
       expect(categorize({ ...adultDrake, ...tagsOf[category] }, duck)).toBe(category);
     }
   });
 
   it('does not ask for drakes and hens when they look alike', () => {
-    const coot = { group: 'rail' } as const;
+    const coot = { group: 'rail', hasEclipse: false } as const;
     expect(categoriesOf(coot)).toEqual(['adult-water', 'adult-flight', 'young']);
     expect(categorize({ ...adultDrake, sex: 'unknown' }, coot)).toBe('adult-water');
+  });
+
+  it('does not ask for eclipse plumage where drakes look the same all year', () => {
+    const scoter = { group: 'sea-duck', hasEclipse: false } as const;
+    expect(categoriesOf(scoter)).toEqual([
+      'drake-water',
+      'drake-flight',
+      'hen-water',
+      'hen-flight',
+      'young',
+    ]);
+    expect(categorize(adultDrake, scoter)).toBe('drake-water');
   });
 
   it.each<[string, Partial<PhotoTags>]>([
@@ -78,7 +90,9 @@ describe('categorize', () => {
     ['a pair', { sex: 'mixed' }],
     ['a bird of unknown age', { sex: 'female', age: 'unknown' }],
   ])('leaves out %s', (_, tags) => {
-    expect(categorize({ ...adultDrake, ...tags }, { group: 'dabbler' })).toBeNull();
+    expect(
+      categorize({ ...adultDrake, ...tags }, { group: 'dabbler', hasEclipse: true }),
+    ).toBeNull();
   });
 });
 

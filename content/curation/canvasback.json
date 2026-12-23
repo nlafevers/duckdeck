@@ -1,0 +1,635 @@
+{
+  "taxon": "canvasback",
+  "photos": [
+    {
+      "id": "canvasback-inat-250021391",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145544369",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250021391/large.jpeg",
+      "bytes": 167993,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "rusty-red head",
+          "black chest",
+          "white body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.26,
+            "width": 0.5,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "canvasback-inat-26329082",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17342374",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26329082/large.jpg",
+      "bytes": 181805,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "black bill",
+          "light brown head and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "canvasback-inat-110364385",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68197115",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110364385/large.jpeg",
+      "bytes": 173904,
+      "author": "ecovore",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ecovore, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black chest", "red eye", "black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "canvasback-inat-348393573",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197763537",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348393573/large.jpeg",
+      "bytes": 397188,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "black bill",
+          "light brown head and neck",
+          "pale gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.28,
+            "width": 0.56,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-614777033",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338100122",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614777033/large.jpg",
+      "bytes": 328993,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "black bill",
+          "light brown head and neck",
+          "pale gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-763924998",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414922706",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763924998/large.jpg",
+      "bytes": 333043,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "black bill",
+          "pale gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-31256804",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20250507",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31256804/large.jpg",
+      "bytes": 343073,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "light brown head and neck",
+          "pale gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.32,
+            "width": 0.42,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-183846056",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109116085",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183846056/large.jpeg",
+      "bytes": 434404,
+      "author": "Caitlin Domon",
+      "license": "CC0-1.0",
+      "attribution": "Caitlin Domon, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "black bill",
+          "light brown head and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-484333528",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269375833",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484333528/large.jpg",
+      "bytes": 337732,
+      "author": "Robert Roach",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Roach, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "black bill",
+          "pale gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-629957199",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1348536",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629957199/large.jpg",
+      "bytes": 224331,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "rusty-red head",
+          "black chest",
+          "white body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-348089896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197608574",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348089896/large.jpg",
+      "bytes": 8104,
+      "author": "Jessica",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jessica, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["long, sloping forehead and bill", "white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-177383693",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105687947",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177383693/large.jpeg",
+      "bytes": 177805,
+      "author": "Andrew Campbell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Campbell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "rusty-red head",
+          "black chest",
+          "white body",
+          "red eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-347361354",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197251145",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347361354/large.jpg",
+      "bytes": 828607,
+      "author": "Adrienne van den Beemt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "black bill",
+          "light brown head and neck",
+          "pale gray-brown body",
+          "thin pale line behind the eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-457570254",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255339513",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/457570254/large.jpeg",
+      "bytes": 197651,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "rusty-red head",
+          "black chest",
+          "white body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.38,
+            "width": 0.26,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-177768988",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105887527",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177768988/large.jpg",
+      "bytes": 844606,
+      "author": "Shiva Shenoy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shiva Shenoy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "rusty-red head",
+          "light brown head and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.3,
+            "width": 0.58,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-341395195",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194248366",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341395195/large.jpeg",
+      "bytes": 103059,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, sloping forehead and bill", "black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.38,
+            "width": 0.4,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

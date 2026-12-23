@@ -91,6 +91,14 @@ describe('buildPackManifest', () => {
     ).toThrow('taxon mottled-duck has no photos');
   });
 
+  it('refuses a photo whose species nobody stands behind', () => {
+    expect(() =>
+      build((library) => {
+        Object.assign(library.curations[0]?.photos[0] ?? {}, { labelStatus: 'unverified' });
+      }),
+    ).toThrow('Photo inat-1: is unverified, so it cannot be in a pack');
+  });
+
   it('refuses an unknown pack', () => {
     expect(() => buildPackManifest(makeLibrary(), 'geese', '0.1.0')).toThrow(
       'Pack geese does not exist',

@@ -1,5 +1,5 @@
-import type { LookAlikeGroup, PackManifest, PhotoTags, Taxon } from '../content/schema';
-import { readTraits } from '../content/traits';
+import type { LookAlikeGroup, PackManifest, PhotoTags } from '../content/schema';
+import { readTraits, type TraitTaxon } from '../content/traits';
 import { modeOf, namedSpecies, type Attempt } from './attempt';
 import { listStreakAnswers } from './rewards';
 
@@ -51,7 +51,7 @@ export function measureGroups(
 export const specialKinds = ['hen', 'eclipse', 'young'] as const;
 export type SpecialKind = (typeof specialKinds)[number];
 
-function kindOf(tags: PhotoTags, taxon: Pick<Taxon, 'group'>): SpecialKind | null {
+function kindOf(tags: PhotoTags, taxon: TraitTaxon): SpecialKind | null {
   const { sex, age, eclipse } = readTraits(tags, taxon);
   if (age === 'young') return 'young';
   if (eclipse === 'yes') return 'eclipse';

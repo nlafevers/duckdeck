@@ -76,6 +76,7 @@ npm run content:validate   # check content files: schemas and references
 npm run content:report     # taxa per pack, group, and flyway
 npm run content:candidates -- <taxon ID>...   # find openly licensed photos on iNaturalist
 npm run content:sizes  # look up the file size of newly accepted photos
+npm run content:labels # count again how many people agree on each photo's species
 npm run content:build -- <pack ID>            # build and validate a pack manifest
 npm run answers:codes -- <folder> [how many]  # make codes for beta testers
 npm run answers:fit -- <folder>               # work out difficulties from testers' answer files

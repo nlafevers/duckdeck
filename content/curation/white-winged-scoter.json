@@ -1,0 +1,549 @@
+{
+  "taxon": "white-winged-scoter",
+  "photos": [
+    {
+      "id": "white-winged-scoter-inat-108046536",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66948959",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108046536/large.jpeg",
+      "bytes": 144495,
+      "author": "Braden J. Judson",
+      "license": "CC0-1.0",
+      "attribution": "Braden J. Judson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.52,
+            "y": 0.36,
+            "width": 0.32,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-28181900",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18434773",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28181900/large.jpeg",
+      "bytes": 83575,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-592061107",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326861255",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/592061107/large.jpg",
+      "bytes": 232103,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale patches on the face",
+          "dark brown body",
+          "feathers that reach far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-12266832",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9083486",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12266832/large.jpeg",
+      "bytes": 153972,
+      "author": "Reuven Martin",
+      "license": "CC0-1.0",
+      "attribution": "Reuven Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white wing patch",
+          "white comma-shaped mark around the eye",
+          "black body",
+          "orange-red bill tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.54,
+            "width": 0.42,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "white-winged-scoter-inat-180180623",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107162163",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180180623/large.jpg",
+      "bytes": 298581,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.42,
+            "width": 0.74,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-773915399",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419893855",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773915399/large.jpg",
+      "bytes": 610807,
+      "author": "Patrick Comins",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrick Comins, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white wing patch",
+          "white comma-shaped mark around the eye",
+          "black body",
+          "orange-red bill tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-358617842",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203008932",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/358617842/large.jpeg",
+      "bytes": 212838,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white comma-shaped mark around the eye",
+          "black body",
+          "orange-red bill tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-58950864",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37209822",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58950864/large.jpeg",
+      "bytes": 595987,
+      "author": "Matt Schenck",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Schenck, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white comma-shaped mark around the eye",
+          "black body",
+          "orange-red bill tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.54,
+            "width": 0.34,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-114452270",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70406806",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114452270/large.jpeg",
+      "bytes": 428057,
+      "author": "Nathan Cole",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan Cole, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white wing patch",
+          "orange-red bill tip",
+          "feathers that reach far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "white-winged-scoter-inat-758259938",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/412124837",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758259938/large.jpg",
+      "bytes": 403412,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.34,
+            "width": 0.32,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-763565758",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414746453",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763565758/large.jpg",
+      "bytes": 152501,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale patches on the face", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-31288482",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20269705",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31288482/large.jpg",
+      "bytes": 159532,
+      "author": "Zihao Wang",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zihao Wang, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white wing patch", "pale patches on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.42,
+            "width": 0.24,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "white-winged-scoter-inat-298671860",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/172077798",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298671860/large.jpg",
+      "bytes": 108431,
+      "author": "Laura Maskell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Maskell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white wing patch", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.44,
+            "width": 0.28,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-346523704",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196836091",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346523704/large.jpg",
+      "bytes": 193160,
+      "author": "Kevin Lynch",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kevin Lynch, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white wing patch",
+          "dark brown body",
+          "feathers that reach far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

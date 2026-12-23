@@ -15,7 +15,7 @@ export interface Answer {
 
 /** The answer to each photo in the pack that the site serves, by image URL. */
 export async function loadAnswers(page: Page): Promise<Map<string, Answer>> {
-  const response = await page.request.get('packs/development.json');
+  const response = await page.request.get('packs/ducks-and-coots.json');
   const { photos, taxa } = packManifestSchema.parse(await response.json());
   const byId = new Map(taxa.map((taxon) => [taxon.id, taxon]));
   return new Map(
@@ -73,7 +73,11 @@ export async function playPerfectRound(page: Page, answers: Map<string, Answer>)
   for (let card = 1; card <= 10; card++) {
     await expect(page.getByText(`Card ${String(card)} of 10`)).toBeVisible();
     const right = await rightAnswer(page, answers);
-    if (await page.getByRole('textbox', { name: 'Species name' }).isVisible()) typed += 1;
+    const box = page.getByRole('textbox', { name: 'Species name' });
+    if (await box.isVisible()) {
+      await expect(box).toBeInViewport({ ratio: 1 });
+      typed += 1;
+    }
     await answerCorrectly(page, right);
     await expect(page.getByRole('status')).toContainText(`Correct! The answer is ${right.name}`);
     const next = page.getByRole('button', { name: /Next card|See results/ });

@@ -13,6 +13,7 @@ import type {
   TaxonRegion,
 } from './schema';
 import { findDuplicates } from './duplicates';
+import { findLabelProblems } from './labels';
 
 /** All authored content, from which packs are built. */
 export interface ContentLibrary {
@@ -197,9 +198,10 @@ function findPackProblems(library: ContentLibrary): string[] {
   return problems;
 }
 
-function findSourceProblems({ sources, regionSets, taxonRegions }: ContentLibrary): string[] {
+function findSourceProblems({ sources, taxa, regionSets, taxonRegions }: ContentLibrary): string[] {
   const sourceIds = new Set(sources.map((source) => source.id));
   const citations: [string, string[]][] = [
+    ...taxa.map((taxon): [string, string[]] => [`Taxon ${taxon.id}`, taxon.sources]),
     ...regionSets.map((set): [string, string[]] => [`Region set ${set.id}`, set.sources]),
     ...taxonRegions.map((record): [string, string[]] => [
       `Abundance of ${record.taxon} in ${record.region}`,
@@ -218,6 +220,7 @@ function findCurationProblems({ taxa, curations }: ContentLibrary): string[] {
       (taxon) => `Curation: taxon ${String(taxon)} has more than one file`,
     ),
     ...findPhotoProblems(photos, taxa),
+    ...findLabelProblems(curations, taxa),
     ...findCardProblems(toCards(curations), photos),
   ];
 }

@@ -1,0 +1,618 @@
+{
+  "taxon": "barrows-goldeneye",
+  "photos": [
+    {
+      "id": "barrows-goldeneye-inat-516071969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/287036524",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/516071969/large.jpg",
+      "bytes": 115758,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown head", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.36,
+            "width": 0.26,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-8765",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4607",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8765/large.jpg",
+      "bytes": 34036,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kenichi.ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "mostly yellow-orange bill",
+          "steep forehead and full nape",
+          "dark brown head",
+          "gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-250857633",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145975420",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250857633/large.jpeg",
+      "bytes": 53500,
+      "author": "Daryl Nolan",
+      "license": "CC0-1.0",
+      "attribution": "Daryl Nolan, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "mostly yellow-orange bill",
+          "steep forehead and full nape",
+          "dark brown head",
+          "gray body",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-246708935",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143813379",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246708935/large.png",
+      "bytes": 918750,
+      "author": "Joshua",
+      "license": "CC0-1.0",
+      "attribution": "Joshua, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back",
+          "steep forehead and full nape",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "barrows-goldeneye-inat-762559322",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414247161",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/762559322/large.jpg",
+      "bytes": 983647,
+      "author": "Sunny Zhang 张迎新",
+      "license": "CC0-1.0",
+      "attribution": "Sunny Zhang 张迎新, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-764361937",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415144143",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/764361937/large.jpg",
+      "bytes": 243417,
+      "author": "addiewillow",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) addiewillow, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back",
+          "dark brown head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.36,
+            "width": 0.58,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "barrows-goldeneye-inat-179362482",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106732601",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179362482/large.jpg",
+      "bytes": 133645,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-260675258",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151106330",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260675258/large.jpg",
+      "bytes": 275019,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-476786866",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265441323",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476786866/large.jpg",
+      "bytes": 281353,
+      "author": "Bjoern Rost",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bjoern Rost, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 0.72,
+            "height": 0.78
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-472594714",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263102211",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472594714/large.jpg",
+      "bytes": 1245873,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back",
+          "purple-blue sheen on the head",
+          "mostly yellow-orange bill",
+          "dark brown head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-774921903",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420382932",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774921903/large.jpg",
+      "bytes": 763259,
+      "author": "Sunny Zhang 张迎新",
+      "license": "CC0-1.0",
+      "attribution": "Sunny Zhang 张迎新, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "mostly yellow-orange bill",
+          "dark brown head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-453567752",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253327650",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453567752/large.jpeg",
+      "bytes": 103424,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "mostly yellow-orange bill",
+          "steep forehead and full nape",
+          "dark brown head",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-170312004",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101940070",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170312004/large.jpeg",
+      "bytes": 200576,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.4,
+            "width": 0.5,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-12462469",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9213471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12462469/large.jpeg",
+      "bytes": 117984,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-763876536",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414896060",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763876536/large.jpg",
+      "bytes": 307292,
+      "author": "Timothy McNitt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy McNitt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back",
+          "steep forehead and full nape",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-463978533",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258583721",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463978533/large.jpeg",
+      "bytes": 93124,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

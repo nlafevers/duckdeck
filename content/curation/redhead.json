@@ -1,0 +1,596 @@
+{
+  "taxon": "redhead",
+  "photos": [
+    {
+      "id": "redhead-inat-239612920",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/140022203",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/239612920/large.jpg",
+      "bytes": 732357,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "yellow eye",
+          "blue-gray bill with a black tip",
+          "black chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-105104767",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/65315927",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105104767/large.jpg",
+      "bytes": 338412,
+      "author": "Alan Covington",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alan Covington, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["round rusty-red head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-351527912",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199339059",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351527912/large.jpeg",
+      "bytes": 443080,
+      "author": "Eric Habisch",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Habisch, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "blue-gray bill with a black tip",
+          "plain brown body and head",
+          "pale area at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.38,
+            "width": 0.24,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-14950051",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10703835",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14950051/large.jpg",
+      "bytes": 290839,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "blue-gray bill with a black tip",
+          "plain brown body and head",
+          "pale area at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.34,
+            "width": 0.48,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-60027825",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37816790",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60027825/large.jpeg",
+      "bytes": 215652,
+      "author": "Paul Roots",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Roots, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["blue-gray bill with a black tip", "plain brown body and head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.3,
+            "width": 0.24,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-108808700",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67357627",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108808700/large.jpg",
+      "bytes": 138778,
+      "author": "Peter Waycik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Waycik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["plain brown body and head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-180530029",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107349779",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180530029/large.jpeg",
+      "bytes": 106616,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "blue-gray bill with a black tip",
+          "plain brown body and head",
+          "dark eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-30175259",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19600386",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30175259/large.jpg",
+      "bytes": 203211,
+      "author": "Alina Fisher",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alina Fisher, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "above",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "blue-gray bill with a black tip",
+          "gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "redhead-inat-8461811",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6676401",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8461811/large.jpeg",
+      "bytes": 354476,
+      "author": "66dodge",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 66dodge, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["round rusty-red head", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.42,
+            "width": 0.26,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "redhead-inat-13261920",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9697165",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13261920/large.jpeg",
+      "bytes": 212841,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "blue-gray bill with a black tip",
+          "black chest",
+          "gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.3,
+            "width": 0.36,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-75271898",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/47460059",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75271898/large.jpg",
+      "bytes": 371707,
+      "author": "Mary Krieger",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary Krieger, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["round rusty-red head", "black chest", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "redhead-inat-4474001",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3825815",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4474001/large.jpeg",
+      "bytes": 440089,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "blue-gray bill with a black tip",
+          "black chest",
+          "gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-12428914",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9183331",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12428914/large.jpg",
+      "bytes": 588102,
+      "author": "mayfly1963",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) mayfly1963, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["round rusty-red head", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.54,
+            "width": 0.2,
+            "height": 0.22
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-6170735",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5037869",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6170735/large.jpg",
+      "bytes": 695452,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "blue-gray bill with a black tip",
+          "black chest",
+          "gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.36,
+            "width": 0.46,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "redhead-inat-13297553",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9721317",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13297553/large.jpeg",
+      "bytes": 240686,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["round rusty-red head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.42,
+            "width": 1,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

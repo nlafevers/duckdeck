@@ -1,0 +1,584 @@
+{
+  "taxon": "fulvous-whistling-duck",
+  "photos": [
+    {
+      "id": "fulvous-whistling-duck-inat-701240078",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/383149786",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/701240078/large.jpg",
+      "bytes": 173915,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks",
+          "dark gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-722321572",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/394035086",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/722321572/large.jpg",
+      "bytes": 587650,
+      "author": "Brooke Smith",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke Smith, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["tawny-buff head and underparts", "long-necked shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.38,
+            "width": 0.34,
+            "height": 0.38
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-214804929",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/126590020",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/214804929/large.jpeg",
+      "bytes": 181628,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks",
+          "gray legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-161568985",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/97181701",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161568985/large.jpeg",
+      "bytes": 395326,
+      "author": "Don Wellmann",
+      "license": "CC0-1.0",
+      "attribution": "Don Wellmann, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["long-necked shape", "dark gray bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-4871833",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4101285",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4871833/large.jpeg",
+      "bytes": 524579,
+      "author": "johnyochum",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) johnyochum, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks",
+          "dark gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-488087968",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/271348089",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/488087968/large.jpg",
+      "bytes": 464963,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.38,
+            "width": 0.42,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-44686599",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28656405",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44686599/large.jpg",
+      "bytes": 116232,
+      "author": "Suanne Pyle",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Suanne Pyle, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["long-necked shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.54,
+            "width": 0.6,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-89471921",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/56158712",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89471921/large.jpg",
+      "bytes": 134878,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["tawny-buff head and underparts", "long-necked shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-252611435",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146870739",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252611435/large.jpg",
+      "bytes": 386704,
+      "author": "Daniel Patterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Patterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark gray bill",
+          "long-necked shape",
+          "creamy streaks along the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-467437219",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260301916",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467437219/large.jpg",
+      "bytes": 1053991,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks",
+          "dark gray bill",
+          "gray legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-143241079",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/86911342",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/143241079/large.jpg",
+      "bytes": 324722,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["tawny-buff head and underparts", "long-necked shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.38,
+            "width": 0.82,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-24392806",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16248954",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24392806/large.jpg",
+      "bytes": 504629,
+      "author": "Adrianh M. Orozco",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adrianh M. Orozco, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.42,
+            "width": 0.26,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-624397390",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/342842151",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/624397390/large.jpg",
+      "bytes": 1047763,
+      "author": "ian bullock",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ian bullock, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-176147563",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105040676",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/176147563/large.jpg",
+      "bytes": 168338,
+      "author": "kerykeion",
+      "license": "CC0-1.0",
+      "attribution": "kerykeion, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["long-necked shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.46,
+            "width": 0.3,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-7765882",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6188701",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7765882/large.jpg",
+      "bytes": 462510,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "creamy streaks along the flanks",
+          "dark gray bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

@@ -23,11 +23,13 @@ export function makeTaxon(id: string, overrides: Partial<Taxon> = {}): Taxon {
     rank: 'species',
     parent: null,
     group: 'dabbler',
+    hasEclipse: true,
     bandingCode: null,
     inaturalistTaxonId: null,
     lookAlikes: [],
     confusion: { breedingMale: 'low', other: 'medium' },
     fieldMarks: ['A field mark.'],
+    sources: ['survey'],
     ...overrides,
   };
 }
@@ -46,7 +48,8 @@ export function makeCuratedPhoto(
     author: 'A. Photographer',
     license: 'CC-BY-4.0',
     attribution: '(c) A. Photographer, some rights reserved (CC BY)',
-    labelStatus: 'unverified',
+    labelStatus: 'agreed',
+    identifications: { agreeing: 3, disagreeing: 0, checked: '2026-01-01' },
     tags: {
       sex: 'male',
       age: 'adult',

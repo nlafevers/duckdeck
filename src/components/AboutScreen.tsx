@@ -13,14 +13,14 @@ function OutsideLink({ href, children }: { href: string; children: string }) {
 
 interface AboutScreenProps {
   /** Whether any photo's label still waits for an expert. */
-  hasUnverified: boolean;
+  hasUnchecked: boolean;
   /** Null until the packs are there. */
   onCredits: (() => void) | null;
   onDone: () => void;
 }
 
 /** What DuckDeck is and is not, and what happens to the player's data. */
-export function AboutScreen({ hasUnverified, onCredits, onDone }: AboutScreenProps) {
+export function AboutScreen({ hasUnchecked, onCredits, onDone }: AboutScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
@@ -54,8 +54,12 @@ export function AboutScreen({ hasUnverified, onCredits, onDone }: AboutScreenPro
           A bird in the field is harder to tell than one in a photo. If you are not sure what it is,
           do not shoot.
         </p>
-        {hasUnverified && (
-          <p>Some answers may be wrong, because an expert has not checked all of the photos yet.</p>
+        {hasUnchecked && (
+          <p>
+            The species in each photo is what several people on iNaturalist agreed on. Sex, age, and
+            plumage come from the photographer’s notes or from what the photo shows. No expert has
+            checked all of the photos, so a few answers may be wrong.
+          </p>
         )}
       </section>
 

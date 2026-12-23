@@ -194,5 +194,299 @@
     "publisher": "Birding Newfoundland",
     "url": "https://birdingnewfoundland.blogspot.com/2018/06/the-history-of-tufted-duck-in-stjohns.html",
     "accessed": "2026-12-22"
+  },
+  {
+    "id": "fws-ducks-at-a-distance",
+    "title": "Ducks at a Distance: A Waterfowl Identification Guide (Bob Hines)",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://gutenberg.org/cache/epub/18884/pg18884-images.html",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "waterfowl-in-iowa",
+    "title": "Waterfowl in Iowa, fifth edition, 1977 (Jack W. and Mary R. Musgrove)",
+    "publisher": "Iowa State Conservation Commission",
+    "url": "https://publications.iowa.gov/35046/1/waterfowl_in_iowa_1977_OCR_.pdf",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "tpwd-waterfowl-of-texas",
+    "title": "On the Waterfowl of Texas: Ducks, Geese and Swans, 2001",
+    "publisher": "Texas Parks and Wildlife Department",
+    "url": "https://tpwd.texas.gov/publications/pwdpubs/media/pwd_bk_w7000_0695.pdf",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "montana-ducks-geese-swans",
+    "title": "Ducks, Geese, and Swans booklet",
+    "publisher": "Montana State University Extension",
+    "url": "https://www.montana.edu/extension/sanders/Ducks%20Geese%20Swans%20Booklet.pdf",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "central-flyway-guide",
+    "title": "Waterfowl Identification Guide",
+    "publisher": "Central Flyway Council",
+    "url": "https://gutenberg.org/cache/epub/54487/pg54487-images.html",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "alabama-american-coot",
+    "title": "American Coot",
+    "publisher": "Alabama Department of Conservation and Natural Resources",
+    "url": "https://outdooralabama.com/cranes-rails-and-allies/american-coot",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "usgs-harlequin-duck",
+    "title": "Harlequin Duck: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h1550id.html",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "birding-world-folk-names",
+    "title": "Folk Names of Birds",
+    "publisher": "Birding World",
+    "url": "https://birding-world.com/folk-names-birds/",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "duckboats-names",
+    "title": "Regional names for birds (hunters' forum)",
+    "publisher": "DuckBoats.net",
+    "url": "https://duckboats.net/community/threads/regional-names-for-birds.235578/",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "gundog-glossary",
+    "title": "Waterfowler's Glossary",
+    "publisher": "Gun Dog Central",
+    "url": "https://gundogcentral.com/articles/waterfowlers-glossary",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "du-american-black-duck",
+    "title": "American Black Duck",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/american-black-duck",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "du-common-eider",
+    "title": "Common Eider",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/common-eider",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "du-spectacled-eider",
+    "title": "Spectacled Eider",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/spectacled-eider",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "du-surf-scoter",
+    "title": "Surf Scoter",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/surf-scoter",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "du-white-winged-scoter",
+    "title": "White-winged Scoter",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/white-winged-scoter",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "du-black-scoter",
+    "title": "Black Scoter",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/black-scoter",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "du-american-coot",
+    "title": "American Coot",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/american-coot",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-black-bellied-whistling-duck",
+    "title": "Black-bellied Whistling-Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://blog.allaboutbirds.org/guide/Black-bellied_Whistling-Duck/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-muscovy-duck",
+    "title": "Muscovy Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://blog.allaboutbirds.org/guide/Muscovy_Duck/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-wood-duck",
+    "title": "Wood Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Wood_Duck/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-american-wigeon",
+    "title": "American Wigeon: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/American_Wigeon/species-compare/65533451",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-northern-pintail",
+    "title": "Northern Pintail: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Northern_Pintail/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-northern-shoveler",
+    "title": "Northern Shoveler: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Northern_Shoveler/species-compare/",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-blue-winged-teal",
+    "title": "Blue-winged Teal: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Blue-winged_Teal/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-cinnamon-teal",
+    "title": "Cinnamon Teal: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Cinnamon_Teal/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-green-winged-teal",
+    "title": "Green-winged Teal: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Green-winged_Teal/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-redhead",
+    "title": "Redhead: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Redhead/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-ring-necked-duck",
+    "title": "Ring-necked Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Ring-necked_Duck/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-tufted-duck",
+    "title": "Tufted Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Tufted_Duck/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-king-eider",
+    "title": "King Eider: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/King_Eider/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-spectacled-eider",
+    "title": "Spectacled Eider: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Spectacled_Eider/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-stellers-eider",
+    "title": "Steller's Eider: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Stellers_Eider/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-harlequin-duck",
+    "title": "Harlequin Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://blog.allaboutbirds.org/guide/Harlequin_Duck/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-surf-scoter",
+    "title": "Surf Scoter: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Surf_Scoter/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-black-scoter",
+    "title": "Black Scoter: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Black_Scoter/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-long-tailed-duck",
+    "title": "Long-tailed Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Long-tailed_Duck/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-bufflehead",
+    "title": "Bufflehead: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Bufflehead/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-barrows-goldeneye",
+    "title": "Barrow's Goldeneye: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Barrows_Goldeneye/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-hooded-merganser",
+    "title": "Hooded Merganser: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Hooded_Merganser/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-common-merganser",
+    "title": "Common Merganser: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Common_Merganser/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-red-breasted-merganser",
+    "title": "Red-breasted Merganser: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Red-breasted_Merganser/species-compare",
+    "accessed": "2026-12-23"
+  },
+  {
+    "id": "aab-ruddy-duck",
+    "title": "Ruddy Duck: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Ruddy_Duck/species-compare",
+    "accessed": "2026-12-23"
   }
 ]

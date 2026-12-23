@@ -1,0 +1,575 @@
+{
+  "taxon": "common-goldeneye",
+  "photos": [
+    {
+      "id": "common-goldeneye-inat-366649977",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/207294556",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366649977/large.jpeg",
+      "bytes": 137502,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown head with a pale collar", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.38,
+            "width": 0.28,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-455224442",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254179346",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455224442/large.jpeg",
+      "bytes": 255874,
+      "author": "Rose Zappa",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rose Zappa, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden eye", "brown head with a pale collar"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.38,
+            "width": 0.3,
+            "height": 0.18
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-497241257",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/276912439",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/497241257/large.jpg",
+      "bytes": 142072,
+      "author": "Sarah Vermaak",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sarah Vermaak, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "round white spot in front of the eye",
+          "mostly white sides",
+          "brown head with a pale collar",
+          "gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.08,
+            "y": 0.24,
+            "width": 0.52,
+            "height": 0.38
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-475857647",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264968718",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475857647/large.jpg",
+      "bytes": 786027,
+      "author": "Bob Walker",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Walker, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "golden eye",
+          "brown head with a pale collar",
+          "dark bill with a yellow tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-116413350",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71496275",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/116413350/large.jpeg",
+      "bytes": 257478,
+      "author": "Steve Woodward",
+      "license": "CC0-1.0",
+      "attribution": "Steve Woodward, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden eye", "brown head with a pale collar", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-373576929",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/211285640",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/373576929/large.jpeg",
+      "bytes": 232006,
+      "author": "Jenny Schuur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jenny Schuur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark bill with a yellow tip", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-868",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/867",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/868/large.jpg",
+      "bytes": 349826,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "golden eye",
+          "brown head with a pale collar",
+          "dark bill with a yellow tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-349193412",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198158805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349193412/large.jpg",
+      "bytes": 227641,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "common-goldeneye-inat-2029307",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1658033",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2029307/large.jpg",
+      "bytes": 693280,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.44,
+            "width": 0.18,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "common-goldeneye-inat-116410577",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71494221",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/116410577/large.jpg",
+      "bytes": 477227,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.44,
+            "width": 0.28,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-434514738",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/243661552",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434514738/large.jpeg",
+      "bytes": 450182,
+      "author": "Derek Spencer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Derek Spencer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round white spot in front of the eye",
+          "dark green sheen on the head",
+          "mostly white sides",
+          "golden eye",
+          "peaked crown"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "common-goldeneye-inat-629724706",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/345537554",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629724706/large.jpg",
+      "bytes": 197550,
+      "author": "William Harmon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Harmon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.4,
+            "width": 0.32,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-111375477",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68736001",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111375477/large.jpg",
+      "bytes": 624732,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.36,
+            "width": 0.2,
+            "height": 0.12
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-454536137",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253813952",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454536137/large.jpeg",
+      "bytes": 81712,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round white spot in front of the eye",
+          "dark green sheen on the head",
+          "mostly white sides",
+          "golden eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-456963424",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255040355",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/456963424/large.jpeg",
+      "bytes": 90960,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    }
+  ]
+}

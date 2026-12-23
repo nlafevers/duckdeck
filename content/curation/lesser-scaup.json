@@ -197,17 +197,17 @@
         "distance": "close",
         "visibleFieldMarks": ["yellow eye", "white patch at the base of the bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-178060158",
@@ -229,6 +229,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["white patch at the base of the bill", "brown body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -243,13 +249,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "lesser-scaup-inat-643865889",
@@ -275,17 +275,17 @@
           "brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-636197519",
@@ -311,6 +311,11 @@
           "brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -325,12 +330,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-102691448",
@@ -352,6 +352,11 @@
         "distance": "far",
         "visibleFieldMarks": ["brown body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -366,12 +371,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-357577812",
@@ -393,17 +393,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["peaked back of the head", "brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-180138176",
@@ -430,17 +430,17 @@
           "blue-gray bill with a small black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-343807262",
@@ -462,6 +462,11 @@
         "distance": "far",
         "visibleFieldMarks": ["brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -476,12 +481,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-293126865",
@@ -508,6 +508,12 @@
           "blue-gray bill with a small black tip"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -522,13 +528,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "lesser-scaup-inat-256892396",
@@ -554,6 +554,12 @@
           "gray back with coarse dark waves"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -568,13 +574,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "lesser-scaup-inat-357567374",
@@ -601,17 +601,17 @@
           "blue-gray bill with a small black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-472809185",
@@ -633,17 +633,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["peaked back of the head", "white sides"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-763830620",
@@ -665,6 +665,11 @@
         "distance": "far",
         "visibleFieldMarks": ["peaked back of the head", "white sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -679,12 +684,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-56556517",
@@ -706,6 +706,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white patch at the base of the bill", "brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -720,12 +725,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-177822795",
@@ -752,17 +752,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-6535289",
@@ -788,6 +788,11 @@
           "gray back with coarse dark waves"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -802,12 +807,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-460690635",
@@ -834,17 +834,17 @@
           "blue-gray bill with a small black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "lesser-scaup-inat-182106636",
@@ -866,10 +866,270 @@
         "distance": "medium",
         "visibleFieldMarks": ["yellow eye"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-448286718",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/250631997",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/448286718/large.jpg",
+      "bytes": 763359,
+      "author": "Martin Tremblay",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Martin Tremblay, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white stripe on the inner half of the wing",
+          "blue-gray bill with a small black tip"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-231291773",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135597693",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/231291773/large.jpeg",
+      "bytes": 215119,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["small dark brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.45,
+            "width": 0.64,
+            "height": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-324312610",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/185674652",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/324312610/large.jpg",
+      "bytes": 166274,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["small dark brown duckling"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.07,
+            "y": 0.44,
+            "width": 0.28,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-304322941",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/175134746",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/304322941/large.jpeg",
+      "bytes": 163614,
+      "author": "Sue Elwell",
+      "license": "CC0-1.0",
+      "attribution": "Sue Elwell, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small dark brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.39,
+            "y": 0.4,
+            "width": 0.56,
+            "height": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-761352691",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/413648407",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/761352691/large.jpg",
+      "bytes": 91481,
+      "author": "James Heal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James Heal, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white patch at the base of the bill",
+          "brown body",
+          "white stripe on the inner half of the wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.2,
+            "width": 0.7,
+            "height": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-508152881",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/282821863",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/508152881/large.jpg",
+      "bytes": 366795,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white sides", "yellow eye", "blue-gray bill with a small black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "lesser-scaup-inat-230733147",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135293535",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230733147/large.jpeg",
+      "bytes": 58007,
+      "author": "msieges",
+      "license": "CC0-1.0",
+      "attribution": "msieges, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["brown body", "white patch at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.57,
+            "width": 0.25,
+            "height": 0.25
+          }
         }
       ],
       "identifications": {

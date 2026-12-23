@@ -5,7 +5,10 @@ import { askSpecies, makeEngineCard } from './fixtures';
 import { scoreAnswer, worthOf, type Outcome, type ScoredPart } from './points';
 
 const taxon = makeTaxon('gadwall', { confusion: { breedingMale: 'medium', other: 'high' } });
-const average = makeEngineCard('average', { taxon, tags: { distance: 'medium' } });
+const average = makeEngineCard('average', {
+  taxon,
+  tags: { distance: 'medium', light: 'flat', view: 'front' },
+});
 const hard = makeEngineCard('hard', {
   taxon,
   tags: { sex: 'female', distance: 'far', pose: 'flying', light: 'backlit' },

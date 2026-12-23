@@ -21,17 +21,17 @@
         "distance": "close",
         "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-305448283",
@@ -53,6 +53,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-red head and body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -67,13 +73,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "cinnamon-teal-inat-355210",
@@ -95,6 +95,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-red head and body", "warm brown body with a plain face"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -109,12 +114,7 @@
             "height": 0.4
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-245490543",
@@ -136,17 +136,17 @@
         "distance": "close",
         "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-686859520",
@@ -168,17 +168,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-248287435",
@@ -200,17 +200,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-472796227",
@@ -232,6 +232,11 @@
         "distance": "far",
         "visibleFieldMarks": ["cinnamon-red head and body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -246,12 +251,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-248287429",
@@ -273,17 +273,17 @@
         "distance": "close",
         "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-21792",
@@ -305,17 +305,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-red head and body", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-73895636",
@@ -337,6 +337,11 @@
         "distance": "far",
         "visibleFieldMarks": ["cinnamon-red head and body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -351,12 +356,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-359652380",
@@ -378,18 +378,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-red head and body"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-30870385",
@@ -411,6 +411,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -425,13 +431,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "cinnamon-teal-inat-6221157",
@@ -453,6 +453,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-red head and body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -467,12 +472,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-258247760",
@@ -494,17 +494,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-red head and body", "pale blue shoulder patch"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-588998",
@@ -530,17 +530,17 @@
           "yellow-orange legs"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-673970970",
@@ -562,17 +562,17 @@
         "distance": "close",
         "visibleFieldMarks": ["cinnamon-red head and body", "red eye", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-331116715",
@@ -594,17 +594,17 @@
         "distance": "close",
         "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "cinnamon-teal-inat-248791405",
@@ -625,6 +625,494 @@
         "light": "flat",
         "distance": "far",
         "visibleFieldMarks": ["cinnamon-red head and body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-763925990",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414922782",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763925990/large.jpg",
+      "bytes": 273761,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "mixed",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["red eye", "long, wide-tipped bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-489119927",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/271894879",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/489119927/large.jpg",
+      "bytes": 318968,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["cinnamon-red head and body", "pale blue shoulder patch"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-652542308",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/357751231",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/652542308/large.jpg",
+      "bytes": 925686,
+      "author": "Whitney Brook Matson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Whitney Brook Matson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "long, wide-tipped bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.37,
+            "width": 0.31,
+            "height": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-652542307",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/357751231",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/652542307/large.jpg",
+      "bytes": 905510,
+      "author": "Whitney Brook Matson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Whitney Brook Matson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "cinnamon-red head and body",
+          "long, wide-tipped bill",
+          "pale blue shoulder patch"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.48,
+            "width": 0.32,
+            "height": 0.26
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-686858834",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/375702922",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686858834/large.jpg",
+      "bytes": 469482,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.18,
+            "width": 0.53,
+            "height": 0.51
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-686860551",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/375702922",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686860551/large.jpg",
+      "bytes": 519175,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.29,
+            "width": 0.71,
+            "height": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-163489447",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/98220582",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163489447/large.jpeg",
+      "bytes": 545219,
+      "author": "Alfonso Benítez-Mora",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alfonso Benítez-Mora, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown body with a plain face", "long, wide-tipped bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.29,
+            "y": 0.32,
+            "width": 0.43,
+            "height": 0.31
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-454434801",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253762029",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454434801/large.jpg",
+      "bytes": 338801,
+      "author": "Valentín Alfano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Valentín Alfano, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "above",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small dark and yellow ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.59,
+            "y": 0.45,
+            "width": 0.41,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-525811071",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/292202496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525811071/large.jpg",
+      "bytes": 724657,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.31,
+            "y": 0.52,
+            "width": 0.43,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinnamon-teal-inat-533723088",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/296412372",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/533723088/large.jpg",
+      "bytes": 136974,
+      "author": "Rodrigo Castillo Tapia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rodrigo Castillo Tapia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "pale blue shoulder patch"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.17,
+            "width": 0.48,
+            "height": 0.44
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-393919681",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/222381027",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393919681/large.jpg",
+      "bytes": 499481,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-393919705",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/222381027",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393919705/large.jpg",
+      "bytes": 521873,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-red head and body", "long, wide-tipped bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.09,
+            "width": 0.42,
+            "height": 0.67
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-393919703",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/222381027",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393919703/large.jpg",
+      "bytes": 573185,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["cinnamon-red head and body", "pale blue shoulder patch"]
       },
       "crops": [
         {

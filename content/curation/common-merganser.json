@@ -25,17 +25,17 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-468929190",
@@ -61,17 +61,17 @@
           "white chin"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-481652945",
@@ -98,17 +98,17 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-378374526",
@@ -134,17 +134,17 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-359265614",
@@ -166,6 +166,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty head with a clean border at the white breast", "gray body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -180,12 +185,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-733962760",
@@ -210,6 +210,11 @@
           "long, low body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -224,12 +229,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-617804964",
@@ -254,17 +254,17 @@
           "rusty head with a clean border at the white breast"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-352829656",
@@ -290,18 +290,18 @@
           "slender red bill"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "common-merganser-inat-175751812",
@@ -327,17 +327,17 @@
           "slender red bill"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-254515978",
@@ -364,17 +364,17 @@
           "long, low body"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-349936576",
@@ -400,6 +400,12 @@
           "slender red bill"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -414,13 +420,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "common-merganser-inat-247692745",
@@ -442,6 +442,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark green head without a crest", "white breast and sides"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -456,12 +461,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-185218877",
@@ -487,17 +487,17 @@
           "slender red bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-345271274",
@@ -519,6 +519,12 @@
         "distance": "far",
         "visibleFieldMarks": ["dark green head without a crest", "white breast and sides"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -533,13 +539,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "common-merganser-inat-57199068",
@@ -561,6 +561,11 @@
         "distance": "far",
         "visibleFieldMarks": ["white breast and sides"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -575,12 +580,7 @@
             "height": 0.14
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-merganser-inat-345748996",
@@ -602,6 +602,11 @@
         "distance": "far",
         "visibleFieldMarks": ["white breast and sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -615,6 +620,606 @@
             "width": 0.2,
             "height": 0.18
           }
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-72207",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/44760",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72207/large.jpg",
+      "bytes": 9695,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head with a clean border at the white breast",
+          "gray body",
+          "white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-203808286",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120496361",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203808286/large.jpeg",
+      "bytes": 91870,
+      "author": "webohms",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) webohms, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "slender red bill",
+          "rusty head with a clean border at the white breast",
+          "long, low body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-61037926",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38408897",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61037926/large.jpeg",
+      "bytes": 98041,
+      "author": "Jacob Crawford",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jacob Crawford, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty head with a clean border at the white breast", "white chin"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.25,
+            "width": 0.6,
+            "height": 0.57
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-174771396",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104319011",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174771396/large.jpeg",
+      "bytes": 138719,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["slender red bill", "white patch on the inner wing", "gray body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-265841971",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153886416",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/265841971/large.jpeg",
+      "bytes": 419274,
+      "author": "Steven Lamonde",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Steven Lamonde, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark green head without a crest",
+          "white breast and sides",
+          "slender red bill"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.23,
+            "y": 0.33,
+            "width": 0.61,
+            "height": 0.26
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-614499189",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337963978",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614499189/large.jpg",
+      "bytes": 448320,
+      "author": "ayden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ayden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark green head without a crest",
+          "white breast and sides",
+          "slender red bill",
+          "white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.38,
+            "width": 0.35,
+            "height": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-614499173",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337963978",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614499173/large.jpg",
+      "bytes": 473294,
+      "author": "ayden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ayden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark green head without a crest",
+          "white breast and sides",
+          "slender red bill"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-695008596",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/379921990",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/695008596/large.jpg",
+      "bytes": 195234,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-brown head with a white chin"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-257960026",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149681073",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257960026/large.jpeg",
+      "bytes": 156286,
+      "author": "Steven Joyner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Steven Joyner, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["rusty-brown head with a white chin"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.51,
+            "width": 0.36,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-113551922",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69910688",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113551922/large.jpeg",
+      "bytes": 439598,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-brown head with a white chin"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-765190976",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415544895",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765190976/large.jpg",
+      "bytes": 637491,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "slender red bill",
+          "rusty head with a clean border at the white breast",
+          "gray body",
+          "white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.31,
+            "y": 0.4,
+            "width": 0.37,
+            "height": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-merganser-inat-465550528",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259355268",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465550528/large.jpeg",
+      "bytes": 180505,
+      "author": "Thorsten Hackbarth",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head with a clean border at the white breast",
+          "slender red bill",
+          "white patch on the inner wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-merganser-inat-469535134",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261362035",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469535134/large.jpeg",
+      "bytes": 609043,
+      "author": "Wolfgang Ahlmer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty head with a clean border at the white breast",
+          "slender red bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.24,
+            "width": 0.33,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-merganser-inat-664192387",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/363845676",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/664192387/large.jpg",
+      "bytes": 196235,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-brown head with a white chin"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-merganser-inat-113551935",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69910688",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113551935/large.jpeg",
+      "bytes": 368145,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-brown head", "brown body with pale spots"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.35,
+            "width": 0.8,
+            "height": 0.44
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-merganser-inat-140719022",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/85534695",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/140719022/large.jpeg",
+      "bytes": 296611,
+      "author": "pachips",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) pachips, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["slender red bill", "rusty-brown head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
         }
       ],
       "identifications": {

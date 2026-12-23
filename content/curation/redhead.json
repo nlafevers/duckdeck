@@ -26,17 +26,17 @@
           "black chest"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-105104767",
@@ -58,17 +58,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["round rusty-red head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-351527912",
@@ -94,6 +94,11 @@
           "pale area at the base of the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -108,12 +113,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-14950051",
@@ -139,6 +139,11 @@
           "pale area at the base of the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -153,12 +158,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-60027825",
@@ -180,6 +180,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["blue-gray bill with a black tip", "plain brown body and head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -194,12 +199,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-108808700",
@@ -221,17 +221,17 @@
         "distance": "close",
         "visibleFieldMarks": ["plain brown body and head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-180530029",
@@ -257,17 +257,17 @@
           "dark eye"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-30175259",
@@ -293,18 +293,18 @@
           "gray body"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "redhead-inat-8461811",
@@ -326,6 +326,12 @@
         "distance": "far",
         "visibleFieldMarks": ["round rusty-red head", "gray body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -340,13 +346,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "redhead-inat-13261920",
@@ -373,6 +373,11 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -387,12 +392,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-75271898",
@@ -414,18 +414,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["round rusty-red head", "black chest", "gray body"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "redhead-inat-4474001",
@@ -452,17 +452,17 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-12428914",
@@ -484,6 +484,11 @@
         "distance": "far",
         "visibleFieldMarks": ["round rusty-red head", "gray body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -498,12 +503,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-6170735",
@@ -530,6 +530,11 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -544,12 +549,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "redhead-inat-13297553",
@@ -571,6 +571,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["round rusty-red head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -585,9 +590,350 @@
             "height": 0.28
           }
         }
-      ],
+      ]
+    },
+    {
+      "id": "redhead-inat-446170513",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249578080",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446170513/large.jpeg",
+      "bytes": 567955,
+      "author": "JD Flores",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) JD Flores, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["round rusty-red head", "gray body"]
+      },
       "identifications": {
         "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.28,
+            "width": 0.31,
+            "height": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-604385280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332958220",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604385280/large.jpg",
+      "bytes": 78755,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.29,
+            "width": 0.35,
+            "height": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-604384901",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332958210",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604384901/large.jpg",
+      "bytes": 138718,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.36,
+            "width": 0.58,
+            "height": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-658315243",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360759392",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/658315243/large.jpg",
+      "bytes": 76048,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["plain brown body and head", "gray stripe along the wing"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.37,
+            "width": 0.28,
+            "height": 0.42
+          }
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-660356829",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361826344",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/660356829/large.jpg",
+      "bytes": 86492,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain brown body and head", "gray stripe along the wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.44,
+            "width": 0.33,
+            "height": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-660356753",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361826331",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/660356753/large.jpg",
+      "bytes": 75454,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["plain brown body and head"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-660356762",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361826331",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/660356762/large.jpg",
+      "bytes": 53105,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["round rusty-red head", "gray body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.52,
+            "y": 0.4,
+            "width": 0.24,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-660356786",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361826335",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/660356786/large.jpg",
+      "bytes": 78685,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "blue-gray bill with a black tip",
+          "gray body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.2,
+            "width": 0.75,
+            "height": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "id": "redhead-inat-26272920",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17310013",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26272920/large.jpg",
+      "bytes": 118339,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "blue-gray bill with a black tip",
+          "gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

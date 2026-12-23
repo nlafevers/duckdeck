@@ -3,7 +3,14 @@ import { makeTaxon } from '../content/fixtures';
 import type { Answer } from './answer';
 import type { EngineCard } from './difficulty';
 import { askSpecies, day, makeAnswer, makeEngineCard } from './fixtures';
-import { createPlayer, isSkillKnown, predict, replayAnswers, skillFor } from './player';
+import {
+  createPlayer,
+  isSkillKnown,
+  lowestSkill,
+  predict,
+  replayAnswers,
+  skillFor,
+} from './player';
 
 const mallard = makeTaxon('mallard');
 const canvasback = makeTaxon('canvasback', { group: 'diver' });
@@ -108,7 +115,7 @@ describe('replayAnswers', () => {
     const misses = Array.from({ length: 300 }, (_, index) =>
       makeAnswer(diver, { given: null, answeredAt: index * 100 * day }),
     );
-    expect(replay(misses).skill.overall.value).toBeGreaterThanOrEqual(-4);
+    expect(replay(misses).skill.overall.value).toBeGreaterThanOrEqual(lowestSkill);
   });
 
   it('learns about every part of a question', () => {

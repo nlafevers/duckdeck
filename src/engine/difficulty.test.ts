@@ -18,9 +18,13 @@ const flying = makeEngineCard('flying', { tags: { pose: 'flying', distance: 'far
 
 describe('rateDifficulty', () => {
   it('is zero for the average card with unlike choices', () => {
-    // A medium distance, one field mark, and a species that is sometimes confused with others.
+    // Seen from the front at a medium distance in flat light, with one field mark, and a species
+    // that is sometimes confused with others.
     const taxon = makeTaxon('gadwall', { confusion: { breedingMale: 'medium', other: 'high' } });
-    const average = makeEngineCard('average', { taxon, tags: { distance: 'medium' } });
+    const average = makeEngineCard('average', {
+      taxon,
+      tags: { distance: 'medium', light: 'flat', view: 'front' },
+    });
     expect(Math.abs(rateDifficulty(average, askSpecies('unlike')).value)).toBeLessThan(0.15);
   });
 

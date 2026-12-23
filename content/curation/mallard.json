@@ -221,6 +221,11 @@
           "blue wing patch"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -235,12 +240,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-694299722",
@@ -267,17 +267,17 @@
           "warm brown breast"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-543835998",
@@ -299,17 +299,17 @@
         "distance": "close",
         "visibleFieldMarks": ["plain yellow-green bill", "dark crown on a grayish head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-78462137",
@@ -331,17 +331,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["mottled brown body", "dark eye line"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-154212637",
@@ -363,6 +363,11 @@
         "distance": "far",
         "visibleFieldMarks": ["mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -377,12 +382,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-249571067",
@@ -404,18 +404,18 @@
         "distance": "close",
         "visibleFieldMarks": ["black rear end with curled tail feathers", "orange legs"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "mallard-inat-612197055",
@@ -437,6 +437,11 @@
         "distance": "far",
         "visibleFieldMarks": ["blue wing patch with white bars", "mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -451,12 +456,7 @@
             "height": 0.5
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-612197051",
@@ -478,17 +478,17 @@
         "distance": "close",
         "visibleFieldMarks": ["mottled brown body", "orange legs"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-254756381",
@@ -510,17 +510,17 @@
         "distance": "close",
         "visibleFieldMarks": ["mottled brown body", "orange and black bill", "orange legs"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-168896689",
@@ -546,17 +546,17 @@
           "blue wing patch with white bars"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-462632882",
@@ -578,17 +578,17 @@
         "distance": "close",
         "visibleFieldMarks": ["mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-131683727",
@@ -616,17 +616,17 @@
           "white outer tail"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-771744107",
@@ -648,6 +648,12 @@
         "distance": "far",
         "visibleFieldMarks": ["green head", "white neck ring"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -662,13 +668,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "mallard-inat-264672256",
@@ -690,6 +690,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["black rear end with curled tail feathers", "orange legs"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -704,12 +709,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-609069092",
@@ -736,18 +736,18 @@
           "orange legs"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "mallard-inat-13054469",
@@ -769,17 +769,17 @@
         "distance": "close",
         "visibleFieldMarks": ["green head", "white neck ring", "yellow bill"]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mallard-inat-251908094",
@@ -801,6 +801,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["green head", "white neck ring", "yellow bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -815,9 +820,572 @@
             "height": 0.4
           }
         }
+      ]
+    },
+    {
+      "id": "mallard-inat-774591893",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420223736",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774591893/large.jpg",
+      "bytes": 194618,
+      "author": "Gordon Best",
+      "license": "CC0-1.0",
+      "attribution": "Gordon Best, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "green head",
+          "white neck ring",
+          "chestnut breast",
+          "blue wing patch with white bars",
+          "white outer tail"
+        ]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-774592120",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420223736",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774592120/large.jpg",
+      "bytes": 194505,
+      "author": "Gordon Best",
+      "license": "CC0-1.0",
+      "attribution": "Gordon Best, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "green head",
+          "white neck ring",
+          "chestnut breast",
+          "yellow bill",
+          "blue wing patch with white bars"
+        ]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-612197081",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/336841503",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/612197081/large.jpg",
+      "bytes": 1041061,
+      "author": "criminy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) criminy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "front",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["mottled brown body", "orange and black bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-541813642",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/300710311",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/541813642/large.jpg",
+      "bytes": 87910,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body", "dark eye line"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.51,
+            "y": 0.25,
+            "width": 0.32,
+            "height": 0.45
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-290373164",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167610980",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290373164/large.jpg",
+      "bytes": 701027,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body", "dark eye line"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-773494366",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419688571",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773494366/large.jpg",
+      "bytes": 65836,
+      "author": "Donsky",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donsky, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["mottled brown body", "blue wing patch with white bars"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.23,
+            "y": 0.18,
+            "width": 0.26,
+            "height": 0.44
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-763129884",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414529978",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763129884/large.jpg",
+      "bytes": 337997,
+      "author": "Timon T. K.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timon T. K., some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["mottled brown body", "orange and black bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.46,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-776325538",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421084513",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776325538/large.jpg",
+      "bytes": 47342,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["mottled brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.33,
+            "width": 0.24,
+            "height": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-774831342",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420340366",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774831342/large.jpg",
+      "bytes": 286534,
+      "author": "Joe Franckiewicz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joe Franckiewicz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["mottled brown body", "orange and black bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.41,
+            "width": 0.4,
+            "height": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-765918237",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415924663",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765918237/large.jpg",
+      "bytes": 173808,
+      "author": "Charles Rule",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charles Rule, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["mottled brown body", "orange and black bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.33,
+            "width": 0.57,
+            "height": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-772987831",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419438635",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772987831/large.jpg",
+      "bytes": 829948,
+      "author": "Coralie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Coralie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "mottled brown body",
+          "orange and black bill",
+          "blue wing patch with white bars"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.35,
+            "width": 0.29,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mallard-inat-726523691",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396183069",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/726523691/large.jpg",
+      "bytes": 35097,
+      "author": "andygpos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) andygpos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "mottled brown body",
+          "orange and black bill",
+          "blue wing patch with white bars"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "mallard-inat-726520483",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396179284",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/726520483/large.jpg",
+      "bytes": 19555,
+      "author": "andygpos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) andygpos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.33,
+            "width": 0.24,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "mallard-inat-370225503",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/209209454",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/370225503/large.jpeg",
+      "bytes": 49329,
+      "author": "William Harland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Harland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["green head", "white neck ring", "chestnut breast", "yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
       ],
       "identifications": {
         "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "mallard-inat-74339980",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/46875626",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/74339980/large.jpg",
+      "bytes": 470977,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["mottled brown body", "blue wing patch with white bars"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

@@ -241,17 +241,17 @@
         "distance": "close",
         "visibleFieldMarks": ["gray-brown body", "pale throat", "long, square-ended tail"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-334970223",
@@ -273,6 +273,11 @@
         "distance": "far",
         "visibleFieldMarks": ["white belly", "long, square-ended tail"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -287,12 +292,7 @@
             "height": 0.25
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-328711079",
@@ -314,6 +314,11 @@
         "distance": "far",
         "visibleFieldMarks": ["white teardrop around the eye", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -328,12 +333,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-608681940",
@@ -355,18 +355,18 @@
         "distance": "close",
         "visibleFieldMarks": ["white face lines", "red eye"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "wood-duck-inat-183968513",
@@ -388,6 +388,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white teardrop around the eye", "gray-brown body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -402,13 +408,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "wood-duck-inat-116150339",
@@ -430,6 +430,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white teardrop around the eye", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -444,12 +449,7 @@
             "height": 0.45
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-423880516",
@@ -475,17 +475,17 @@
           "long, square-ended tail"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-509700465",
@@ -507,6 +507,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white teardrop around the eye", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -521,12 +526,7 @@
             "height": 0.4
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-598142983",
@@ -548,17 +548,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["green crest", "white face lines", "red eye", "tan sides"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-765136905",
@@ -580,18 +580,18 @@
         "distance": "close",
         "visibleFieldMarks": ["green crest", "white face lines", "red eye", "tan sides"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "wood-duck-inat-597535322",
@@ -613,17 +613,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["green crest", "white face lines", "red eye"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-64147108",
@@ -645,17 +645,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["green crest", "white face lines", "red eye"]
       },
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "wood-duck-inat-351634251",
@@ -677,17 +677,746 @@
         "distance": "medium",
         "visibleFieldMarks": ["green crest", "white face lines", "red eye"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
+      ]
+    },
+    {
+      "id": "wood-duck-inat-525652656",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/292130847",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525652656/large.jpg",
+      "bytes": 514358,
+      "author": "William J. Deml",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William J. Deml, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white teardrop around the eye",
+          "blue wing patch",
+          "long, square-ended tail",
+          "blue wing patch with a white back edge"
+        ]
+      },
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
-      }
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.25,
+            "width": 0.54,
+            "height": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-525652797",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/292130847",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525652797/large.jpg",
+      "bytes": 940193,
+      "author": "William J. Deml",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William J. Deml, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white teardrop around the eye",
+          "gray-brown body",
+          "long, square-ended tail"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-750849292",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/408466320",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/750849292/large.jpg",
+      "bytes": 205696,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["green crest", "white face lines", "blue wing patch"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.4,
+            "width": 0.29,
+            "height": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-334970247",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/191007898",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334970247/large.jpg",
+      "bytes": 472877,
+      "author": "William J. Deml",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William J. Deml, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["blue wing patch"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-334970229",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/191007898",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334970229/large.jpg",
+      "bytes": 442812,
+      "author": "William J. Deml",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William J. Deml, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["blue wing patch"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.29,
+            "width": 0.24,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-250910072",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146002862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250910072/large.jpeg",
+      "bytes": 144328,
+      "author": "Joseph D Kurtz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["green crest", "white face lines", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.32,
+            "width": 0.22,
+            "height": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-773330765",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419605178",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773330765/large.jpg",
+      "bytes": 755054,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["green crest", "white face lines", "red eye"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-250910094",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146002862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250910094/large.jpeg",
+      "bytes": 151412,
+      "author": "Joseph D Kurtz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["green crest", "white face lines", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.39,
+            "y": 0.38,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-725455476",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/395639270",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725455476/large.jpg",
+      "bytes": 434675,
+      "author": "Chelsea",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chelsea, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown body", "pale throat"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-557232054",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/308835739",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/557232054/large.jpg",
+      "bytes": 231030,
+      "author": "Jules Reppert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jules Reppert, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "front",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["red eye", "trace of white lines on a grayish face"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.29,
+            "width": 0.42,
+            "height": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-728203330",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/397057438",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/728203330/large.jpg",
+      "bytes": 612843,
+      "author": "Andrew Murray",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Murray, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "red eye",
+          "blue wing patch",
+          "trace of white lines on a grayish face"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-42859612",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/27539701",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42859612/large.jpeg",
+      "bytes": 149776,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body", "thick white line behind the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.16,
+            "width": 0.56,
+            "height": 0.53
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-161392051",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/97088751",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161392051/large.jpg",
+      "bytes": 629166,
+      "author": "Nathan Vaughn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan Vaughn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body", "thick white line behind the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-42851325",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/27539701",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/42851325/large.jpeg",
+      "bytes": 138370,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.36,
+            "width": 0.45,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-643227500",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/352419818",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/643227500/large.jpg",
+      "bytes": 752595,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white teardrop around the eye", "gray-brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.42,
+            "width": 0.4,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-425764864",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/239092399",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/425764864/large.jpeg",
+      "bytes": 410081,
+      "author": "Mason Holum",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mason Holum, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "red eye",
+          "blue wing patch",
+          "trace of white lines on a grayish face"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.31,
+            "y": 0.39,
+            "width": 0.46,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-317897625",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/182340725",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/317897625/large.jpeg",
+      "bytes": 370916,
+      "author": "Philip Schaffer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Philip Schaffer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["red eye", "trace of white lines on a grayish face"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-648720929",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/355729061",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/648720929/large.jpg",
+      "bytes": 786126,
+      "author": "Rev. Lee A. Payne, Jr.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rev. Lee A. Payne, Jr., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white teardrop around the eye", "gray-brown body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.21,
+            "width": 0.36,
+            "height": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "wood-duck-inat-357603280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202477774",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357603280/large.jpeg",
+      "bytes": 314469,
+      "author": "Grace Merkert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Grace Merkert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white teardrop around the eye", "blue wing patch"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.33,
+            "width": 0.28,
+            "height": 0.24
+          }
+        }
+      ]
     }
   ]
 }

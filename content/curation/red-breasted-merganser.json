@@ -21,17 +21,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["thin red bill", "white patches on the inner wing"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-246275337",
@@ -53,17 +53,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["thin red bill", "rusty-brown head that blends into the neck"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-246679346",
@@ -85,17 +85,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["shaggy, spiky crest", "thin red bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-12442144",
@@ -117,6 +117,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white collar above a reddish-brown breast"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -131,13 +137,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-615136397",
@@ -164,17 +164,17 @@
           "gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-59583436",
@@ -196,6 +196,11 @@
         "distance": "far",
         "visibleFieldMarks": ["gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -210,12 +215,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-16065511",
@@ -242,17 +242,17 @@
           "gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-478755490",
@@ -279,18 +279,18 @@
           "gray-brown body"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-618330686",
@@ -312,18 +312,18 @@
         "distance": "close",
         "visibleFieldMarks": ["shaggy, spiky crest", "thin red bill", "gray-brown body"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-55991035",
@@ -345,6 +345,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty-brown head that blends into the neck", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -359,12 +364,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-642051851",
@@ -386,6 +386,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["shaggy, spiky crest", "thin red bill", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -400,12 +405,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-472039119",
@@ -432,17 +432,17 @@
           "dark green head"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-641607044",
@@ -464,6 +464,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["shaggy, spiky crest", "white collar above a reddish-brown breast"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -478,12 +483,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-6209764",
@@ -505,17 +505,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["thin red bill", "white patches on the inner wing"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-30313343",
@@ -541,17 +541,17 @@
           "white collar above a reddish-brown breast"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-613523028",
@@ -577,17 +577,17 @@
           "dark green head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-13963941",
@@ -613,17 +613,17 @@
           "rusty-brown head that blends into the neck"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-188313786",
@@ -650,17 +650,17 @@
           "dark green head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-463598780",
@@ -682,17 +682,17 @@
         "distance": "far",
         "visibleFieldMarks": ["thin red bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "red-breasted-merganser-inat-622246136",
@@ -714,6 +714,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["thin red bill", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -727,6 +732,230 @@
             "width": 0.28,
             "height": 0.18
           }
+        }
+      ]
+    },
+    {
+      "id": "red-breasted-merganser-inat-642053724",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/351809495",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642053724/large.jpg",
+      "bytes": 564823,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin red bill",
+          "rusty-brown head that blends into the neck",
+          "white patches on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-breasted-merganser-inat-348352553",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197749022",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348352553/large.jpeg",
+      "bytes": 81080,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["thin red bill", "white patches on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.4,
+            "width": 0.56,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "red-breasted-merganser-inat-233492862",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/136778741",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/233492862/large.jpg",
+      "bytes": 84619,
+      "author": "Pål A. Olsvik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-brown head that blends into the neck", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.52,
+            "y": 0.33,
+            "width": 0.41,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-292564528",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/168786832",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/292564528/large.jpeg",
+      "bytes": 547666,
+      "author": "Rafael Würtemberger",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white collar above a reddish-brown breast",
+          "dark green head",
+          "thin red bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-609020384",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335276709",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/609020384/large.jpg",
+      "bytes": 56652,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark green head", "thin red bill", "white patches on the inner wing"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.27,
+            "width": 0.58,
+            "height": 0.49
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-204349160",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120796827",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204349160/large.jpeg",
+      "bytes": 54034,
+      "author": "Alexis Godin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alexis Godin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin red bill",
+          "white collar above a reddish-brown breast",
+          "white patches on the inner wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
         }
       ],
       "identifications": {

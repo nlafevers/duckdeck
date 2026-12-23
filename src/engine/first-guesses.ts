@@ -64,10 +64,11 @@ const expectedFieldMarks = 3;
 const missingFieldMark = 0.2;
 
 /**
- * How much harder the average card is than a close, sharp, side view of an unmistakable drake. That
- * makes the average card zero on the scale.
+ * How much harder the average card of the core pack is than a close, sharp, side view of an
+ * unmistakable drake. That makes the average card zero on the scale. DECISIONS.md D-072 says when to
+ * measure it again. Raise the engine version with it.
  */
-const averageCard = 1.7;
+export const averageCard = 2.3;
 
 const ways: Record<Asked['way'], number> = {
   both: 0,

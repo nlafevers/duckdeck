@@ -21,17 +21,17 @@
         "distance": "close",
         "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-44856057",
@@ -53,18 +53,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark green head", "rusty sides", "white breast"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "northern-shoveler-inat-25182461",
@@ -86,17 +86,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 8,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-25529930",
@@ -122,17 +122,17 @@
           "pale blue shoulder and green wing patch"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-607833497",
@@ -154,6 +154,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["huge spoon-shaped bill", "orange along the edges of the bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -168,12 +173,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-257499328",
@@ -195,18 +195,18 @@
         "distance": "close",
         "visibleFieldMarks": ["huge spoon-shaped bill"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "northern-shoveler-inat-60222304",
@@ -232,17 +232,17 @@
           "mottled brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-11204614",
@@ -268,17 +268,17 @@
           "mottled brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 8,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-361651328",
@@ -300,6 +300,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -314,12 +319,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-11935987",
@@ -345,17 +345,17 @@
           "mottled brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-11918329",
@@ -377,6 +377,11 @@
         "distance": "far",
         "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -391,12 +396,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-590593693",
@@ -422,17 +422,17 @@
           "mottled brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-513735586",
@@ -454,17 +454,17 @@
         "distance": "close",
         "visibleFieldMarks": ["huge spoon-shaped bill", "rusty sides", "white breast", "yellow eye"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-256876773",
@@ -491,6 +491,11 @@
           "white breast"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -505,12 +510,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-753886355",
@@ -537,17 +537,17 @@
           "white breast"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-6421171",
@@ -574,6 +574,11 @@
           "white breast"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -588,12 +593,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-345701797",
@@ -615,6 +615,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["huge spoon-shaped bill", "dark green head", "white breast"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -629,12 +634,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-456138856",
@@ -656,17 +656,17 @@
         "distance": "close",
         "visibleFieldMarks": ["huge spoon-shaped bill", "pale blue shoulder and green wing patch"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-shoveler-inat-455691533",
@@ -688,6 +688,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["huge spoon-shaped bill"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -702,13 +708,443 @@
             "height": 0.32
           }
         }
-      ],
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-456138862",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254634453",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/456138862/large.jpg",
+      "bytes": 479565,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "pale blue shoulder and green wing patch"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-590874840",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326266354",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590874840/large.jpg",
+      "bytes": 141255,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-595028833",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328378527",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595028833/large.jpg",
+      "bytes": 617057,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["mottled brown body", "pale blue shoulder and green wing patch"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-771698286",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/418814395",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/771698286/large.jpg",
+      "bytes": 326941,
+      "author": "Vincent Vignon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Vincent Vignon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "dark green head",
+          "rusty sides",
+          "white breast"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.27,
+            "width": 0.27,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-607835333",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334683212",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607835333/large.jpg",
+      "bytes": 203053,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.3,
+            "width": 0.58,
+            "height": 0.46
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-607835274",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334683212",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607835274/large.jpg",
+      "bytes": 180651,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.45,
+            "width": 0.45,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-549096712",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/304583005",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/549096712/large.jpg",
+      "bytes": 759707,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body", "long bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.03,
+            "y": 0.42,
+            "width": 0.32,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-550960207",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/344946024",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/550960207/large.jpg",
+      "bytes": 154519,
+      "author": "Albert Rainbow",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Albert Rainbow, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge spoon-shaped bill", "mottled brown body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.39,
+            "width": 0.28,
+            "height": 0.31
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-765190921",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415544889",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765190921/large.jpg",
+      "bytes": 418423,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "dark green head",
+          "rusty sides",
+          "pale blue shoulder and green wing patch"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.31,
+            "y": 0.34,
+            "width": 0.38,
+            "height": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-765211695",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415554925",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765211695/large.jpg",
+      "bytes": 556798,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "mottled brown body",
+          "pale blue shoulder and green wing patch"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.47,
+            "width": 0.25,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-shoveler-inat-659792944",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361531683",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/659792944/large.jpg",
+      "bytes": 104959,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "huge spoon-shaped bill",
+          "dark green head",
+          "rusty sides",
+          "pale blue shoulder and green wing patch"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.38,
+            "width": 0.3,
+            "height": 0.27
+          }
+        }
+      ]
     }
   ]
 }

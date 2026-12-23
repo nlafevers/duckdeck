@@ -119,6 +119,16 @@ Tags describe the bird the photo is about, as it appears in the full photo. When
 
 Tag sex, age, and plumage only when the source says so, or when a published field mark for them can be seen in the photo (D-067). For the `eclipse` tag, the source has to say that the bird is an adult male, unless the photo shows it. If it is unclear whether a hen is an adult, both her age and plumage are `unknown`.
 
+The date can also show that a bird is an adult (D-071). Last year's young are no longer in their first winter in spring, and this year's cannot fly yet. So in North America, Europe, and northern Asia, count a bird that can fly or is full-grown as an adult:
+
+| Birds                                                                                                                                        | From    | To      |
+| -------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- |
+| Wood Duck, Mallard, American Black Duck, Mexican Duck, and Hooded Merganser, which nest early                                                | April 1 | May 15  |
+| Eiders, scoters, Harlequin Duck, Long-tailed Duck, Bufflehead, Barrow's Goldeneye, and Red-breasted Merganser, which nest late and far north | April 1 | June 30 |
+| Other ducks                                                                                                                                  | April 1 | May 31  |
+
+Do not use the date for whistling-ducks, Muscovy Duck, Mottled Duck, and American Coot, which can nest in winter. A hen with ducklings is an adult at any time.
+
 | Tag                 | Values and meaning                                                                                                                                                                                                                                 |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in coots and whistling-ducks.                                                                                                         |
@@ -136,7 +146,7 @@ Each crop becomes one card, so one photo can give an easy card and a hard one. `
 
 ### Difficulty
 
-Nobody rates cards by hand (D-006). The app works out a first guess from the photo's tags, the crop, and the taxon's confusion baseline: one each for telling the species, sex, age, and eclipse plumage. It is measured in steps: one step harder halves the odds of knowing the answer, and the average card is zero. The guesses are in `src/engine/first-guesses.ts` (D-045, D-050).
+Nobody rates cards by hand (D-006). The app works out a first guess from the photo's tags, the crop, and the taxon's confusion baseline: one each for telling the species, sex, age, and eclipse plumage. It is measured in steps: one step harder halves the odds of knowing the answer, and the average card is zero. The guesses are in `src/engine/first-guesses.ts` (D-045, D-050). A test fails when new photos move the average more than a quarter of a step from zero. Then change `averageCard` there and raise the engine's version (D-072).
 
 The tags for sex, age, and plumage are also the right answers when a question asks about them (`src/content/traits.ts`), so tag only what can be seen, and use `unknown` when in doubt. A photo gets no question about something that is unknown. The tags also decide which category it counts toward when a player masters the species (`src/game/journal.ts`, D-035).
 

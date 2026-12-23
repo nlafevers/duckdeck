@@ -25,17 +25,17 @@
           "scaly gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-58324609",
@@ -62,17 +62,17 @@
           "long dark bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-505471129",
@@ -98,17 +98,17 @@
           "scaly gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-107654866",
@@ -134,6 +134,11 @@
           "dark line through the eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -148,12 +153,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-357533710",
@@ -179,6 +179,11 @@
           "white patch in front of a black rear end"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -193,12 +198,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-264655935",
@@ -225,17 +225,17 @@
           "yellow-orange legs"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-638302581",
@@ -261,17 +261,17 @@
           "white patch in front of a black rear end"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-417792473",
@@ -297,17 +297,17 @@
           "long dark bill"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-59112327",
@@ -333,17 +333,17 @@
           "long dark bill"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-13425771",
@@ -370,17 +370,17 @@
           "white patch in front of a black rear end"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-194169216",
@@ -406,17 +406,17 @@
           "white patch in front of a black rear end"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "blue-winged-teal-inat-619690628",
@@ -438,6 +438,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white crescent in front of the eye", "spotted tan body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -450,6 +455,561 @@
             "y": 0.3,
             "width": 0.26,
             "height": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-761638706",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/413793117",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/761638706/large.jpg",
+      "bytes": 208720,
+      "author": "ivychordata",
+      "license": "CC0-1.0",
+      "attribution": "ivychordata, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["large pale blue shoulder patch"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-744403328",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/405287271",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/744403328/large.jpg",
+      "bytes": 334174,
+      "author": "Jay Brasher",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jay Brasher, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["large pale blue shoulder patch"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-745999465",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406087862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/745999465/large.jpg",
+      "bytes": 392266,
+      "author": "scaup",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) scaup, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["large pale blue shoulder patch", "long dark bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.32,
+            "width": 0.3,
+            "height": 0.46
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-152939848",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/92374140",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152939848/large.jpeg",
+      "bytes": 51761,
+      "author": "Robert Harris",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Harris, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["large pale blue shoulder patch"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-753071669",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/409562507",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/753071669/large.jpg",
+      "bytes": 486878,
+      "author": "Timon T. K.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timon T. K., some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["large pale blue shoulder patch", "scaly gray-brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.43,
+            "y": 0.47,
+            "width": 0.22,
+            "height": 0.23
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-15238724",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10860728",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15238724/large.jpeg",
+      "bytes": 208072,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white crescent in front of the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "width": 0.44,
+            "height": 0.59
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-656210597",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/359659613",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656210597/large.jpg",
+      "bytes": 76009,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["large pale blue shoulder patch", "scaly gray-brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.07,
+            "y": 0.34,
+            "width": 0.5,
+            "height": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-485220009",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269840350",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485220009/large.jpg",
+      "bytes": 491202,
+      "author": "Jay Pruett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "blue-gray head",
+          "spotted tan body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.09,
+            "width": 0.6,
+            "height": 0.71
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-485220157",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269840350",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485220157/large.jpg",
+      "bytes": 114192,
+      "author": "Jay Pruett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "large pale blue shoulder patch"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-537257555",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/298278057",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/537257555/large.jpg",
+      "bytes": 467827,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["scaly gray-brown body", "dark line through the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 0.33,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-534178101",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/296653053",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/534178101/large.jpg",
+      "bytes": 492562,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["small brown and yellow ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.64,
+            "y": 0.38,
+            "width": 0.29,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-699241837",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/382111356",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/699241837/large.jpg",
+      "bytes": 320137,
+      "author": "Kim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kim, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["small dark ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.57,
+            "y": 0.49,
+            "width": 0.36,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "blue-winged-teal-inat-381065263",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/215533413",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/381065263/large.jpg",
+      "bytes": 100497,
+      "author": "John Matthew Erickson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["large pale blue shoulder patch", "scaly gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.31,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-381065246",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/215533413",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/381065246/large.jpg",
+      "bytes": 130502,
+      "author": "John Matthew Erickson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["large pale blue shoulder patch", "scaly gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.29,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "blue-winged-teal-inat-186012738",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110282480",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/186012738/large.jpeg",
+      "bytes": 201789,
+      "author": "Carter Dorscht",
+      "license": "CC0-1.0",
+      "attribution": "Carter Dorscht, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["large pale blue shoulder patch", "scaly gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.39,
+            "width": 0.3,
+            "height": 0.24
           }
         }
       ],

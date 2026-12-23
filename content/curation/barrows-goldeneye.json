@@ -21,6 +21,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark brown head", "gray body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,12 +40,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-8765",
@@ -67,17 +67,17 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-250857633",
@@ -105,17 +105,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-246708935",
@@ -142,18 +142,18 @@
           "yellow eye"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-762559322",
@@ -179,17 +179,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-764361937",
@@ -215,6 +215,12 @@
           "dark brown head"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -229,13 +235,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-179362482",
@@ -260,17 +260,17 @@
           "row of white spots on a black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-260675258",
@@ -296,17 +296,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-476786866",
@@ -331,6 +331,11 @@
           "row of white spots on a black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -345,12 +350,7 @@
             "height": 0.78
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-472594714",
@@ -378,17 +378,17 @@
           "dark brown head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-774921903",
@@ -414,17 +414,17 @@
           "dark brown head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-453567752",
@@ -451,17 +451,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-170312004",
@@ -486,6 +486,11 @@
           "row of white spots on a black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -500,12 +505,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-12462469",
@@ -530,17 +530,17 @@
           "row of white spots on a black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-763876536",
@@ -567,17 +567,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "barrows-goldeneye-inat-463978533",
@@ -602,6 +602,573 @@
           "row of white spots on a black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-757813467",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/411897318",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/757813467/large.jpg",
+      "bytes": 63046,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.34,
+            "width": 0.46,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-205957387",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121692515",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205957387/large.jpeg",
+      "bytes": 152540,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white crescent in front of the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-617414724",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339401704",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/617414724/large.jpg",
+      "bytes": 397759,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.43,
+            "width": 0.31,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-757813468",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/411897318",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/757813468/large.jpg",
+      "bytes": 61040,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.31,
+            "width": 0.47,
+            "height": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-234403945",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/137266528",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234403945/large.jpg",
+      "bytes": 659703,
+      "author": "Attila Oláh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Attila Oláh, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.45,
+            "width": 0.39,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-291554761",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/168245128",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/291554761/large.jpeg",
+      "bytes": 252233,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.69,
+            "y": 0.53,
+            "width": 0.24,
+            "height": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-291554802",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/168245128",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/291554802/large.jpeg",
+      "bytes": 241854,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown head", "gray body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.23,
+            "y": 0.34,
+            "width": 0.36,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-234403972",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/137266528",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234403972/large.jpg",
+      "bytes": 626102,
+      "author": "Attila Oláh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Attila Oláh, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "back",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.42,
+            "width": 0.26,
+            "height": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "barrows-goldeneye-inat-72020991",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45421950",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72020991/large.jpeg",
+      "bytes": 47126,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "row of white spots on a black back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.04,
+            "y": 0.34,
+            "width": 0.35,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-20051059",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/13623912",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20051059/large.jpg",
+      "bytes": 479331,
+      "author": "Paolo Zucca",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paolo Zucca, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark brown head",
+          "gray body",
+          "steep forehead and full nape",
+          "white patch on the inner wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-287688673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/166150279",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/287688673/large.jpeg",
+      "bytes": 741067,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "yellow eye",
+          "white patch on the inner wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.33,
+            "width": 0.52,
+            "height": 0.5
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-234404900",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/137266939",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234404900/large.jpg",
+      "bytes": 315204,
+      "author": "Attila Oláh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Attila Oláh, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown head", "steep forehead and full nape", "yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.34,
+            "width": 0.33,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-234404887",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/137266939",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234404887/large.jpg",
+      "bytes": 314799,
+      "author": "Attila Oláh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Attila Oláh, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown head", "steep forehead and full nape", "yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.34,
+            "width": 0.35,
+            "height": 0.37
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-250857645",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145975420",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250857645/large.jpeg",
+      "bytes": 87210,
+      "author": "Daryl Nolan",
+      "license": "CC0-1.0",
+      "attribution": "Daryl Nolan, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "mostly yellow-orange bill",
+          "steep forehead and full nape",
+          "yellow eye",
+          "dark brown head"
+        ]
+      },
       "crops": [
         {
           "id": "full",
@@ -610,6 +1177,43 @@
       ],
       "identifications": {
         "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "barrows-goldeneye-inat-234403984",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/137266529",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/234403984/large.jpg",
+      "bytes": 496542,
+      "author": "Attila Oláh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Attila Oláh, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.38,
+            "width": 0.14,
+            "height": 0.16
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

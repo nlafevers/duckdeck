@@ -58,7 +58,7 @@ describe('someone who guesses every answer', () => {
   const result = practiceDaily('guesser', 16);
 
   it('keeps a low skill', () => {
-    // Their real skill of 2 does not show in their answers.
+    // Their real skill, that of an average player, does not show in their answers.
     expect(result.skillError).toBeLessThan(-5);
     expect(result.outgrown).toBe(0);
   });

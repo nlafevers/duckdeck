@@ -138,7 +138,8 @@ describe('core pack', () => {
     expect(Math.min(...steps)).toBeLessThan(-1.5);
     expect(Math.max(...steps)).toBeGreaterThan(1.5);
     const average = steps.reduce((sum, value) => sum + value, 0) / steps.length;
-    expect(Math.abs(average)).toBeLessThan(0.5);
+    // D-072 says when to move zero.
+    expect(Math.abs(average)).toBeLessThan(0.25);
   });
 
   it.each(flywayIds)('has enough photos and species for a round in the %s', (flyway) => {

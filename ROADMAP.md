@@ -633,14 +633,15 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The pack has 549 photos and 736 cards of all 39 species, and 104 more photos are held back for later checks. Another 25 photos of the preview are held back because too few people agree on them.
     - Every photo comes from iNaturalist. Wikimedia Commons and the USFWS library were not searched, because the build environment could not reach them.
     - The new decisions are D-068 to D-070 (accepted).
+    - A second search of iNaturalist after the milestone, mostly for birds in flight, raised the pack to 858 photos and 1148 cards. Another 149 photos are held back until more people agree on them, and 104 for later checks. It led to D-071 (adults by the date in spring) and D-072 (zero moves to the average card of the larger pack).
     - Tasks 1 to 3 share a commit, because validation refuses photos without enough agreement.
     - The least covered birds are Spectacled Eider (6 photos) and Muscovy Duck (10). `npm run content:build -- ducks-and-coots` lists every gap.
     - Look-alike pairs from publications made some look-alike groups larger. The Scaup challenge now includes Redhead.
   - **Follow-ups:**
-    - Search Wikimedia Commons and the USFWS library for the gaps: birds in flight, hens of Steller's and Spectacled Eider and White-winged Scoter, drakes in eclipse, and young birds. Both sources need rules in `src/content/photos.ts` first.
-    - No species can be mastered yet, because none has three photos in each of its categories (D-035). Drakes on the water are covered for 31 species, but no species has enough drakes and hens in flight. The maintainer keeps the rule, and wants more photos first.
+    - Add photos from the USFWS library and Wikimedia Commons in DD-1.13, once photos are resized and hosted for the site. The USFWS library has 168 public domain photos of these ducks, and about 20 fill gaps, such as hens of Spectacled Eider and Canvasback, broods, and a Northern Pintail drake in eclipse. Commons has Steller's Eiders in flight. Both need rules in `src/content/photos.ts`, and the app's privacy note names only iNaturalist's photo storage.
+    - Four species can be mastered (D-035): Black-bellied Whistling-Duck, Gadwall, Northern Shoveler, and Common Eider. The number of species that lack three photos of a kind: 24 for drakes in eclipse, 22 for hens in flight, 17 for young birds, 12 for drakes in flight, 7 for hens on the water, and 4 for drakes on the water. The maintainer keeps the rule, and wants more photos first. Drakes in eclipse are the hardest to find, because few openly licensed photos say what they are.
     - No publication was found that settles the list of left-out rarities anew. It still rests on the sources for D-021.
-    - A download takes 170 to 180 MB per flyway. DD-1.13 should make the photos smaller.
+    - A download takes 257 to 277 MB per flyway, up from 170 to 180 MB before the second search. DD-1.13 should make the photos smaller.
 
 - [ ] **DD-1.13** Photo hosting and first public release
   - **Detail:** sketch

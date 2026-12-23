@@ -12,17 +12,32 @@ test('every photo of the installed pack is credited with its license', async ({ 
   // Open every species, so that all credits can be seen.
   const species = page.getByRole('region', { name: 'Photos' }).locator('details');
   for (const entry of await species.all()) await entry.locator('summary').click();
-  for (const { sourceUrl, attribution, license, taxon } of photos) {
-    const name = taxa.find(({ id }) => id === taxon)?.commonName ?? '';
-    const credit = species
-      .filter({ has: page.locator('summary').getByText(name, { exact: true }) })
-      .getByRole('listitem')
-      .filter({ has: page.locator(`a[href="${sourceUrl}"]`) })
-      .filter({ hasText: attribution });
-    await expect(credit.first()).toBeVisible();
-    await expect(
-      credit.first().getByRole('link', { name: licenseLinks[license].name }),
-    ).toHaveAttribute('href', licenseLinks[license].url);
+  // Reads them all at once, because asking for each of the hundreds of credits takes too long.
+  const credits = await species.evaluateAll((entries) =>
+    entries.map((entry) => ({
+      name: entry.querySelector('summary')?.textContent ?? '',
+      items: [...entry.querySelectorAll('li')].map((item) => ({
+        visible: item.checkVisibility(),
+        text: item.textContent,
+        links: [...item.querySelectorAll('a')].map(({ href, textContent }) => ({
+          href,
+          name: textContent,
+        })),
+      })),
+    })),
+  );
+  for (const { id, sourceUrl, attribution, license, taxon } of photos) {
+    const name = taxa.find((entry) => entry.id === taxon)?.commonName ?? '';
+    const credit = credits
+      .filter((entry) => entry.name.includes(name))
+      .flatMap(({ items }) => items)
+      .find(
+        ({ text, links }) =>
+          text.includes(attribution) && links.some(({ href }) => href === sourceUrl),
+      );
+    expect(credit?.visible, id).toBe(true);
+    const { name: licenseName, url } = licenseLinks[license];
+    expect(credit?.links, id).toContainEqual({ href: url, name: licenseName });
   }
 });
 

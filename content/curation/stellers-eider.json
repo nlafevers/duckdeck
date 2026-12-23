@@ -26,18 +26,18 @@
           "black collar"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 11,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "stellers-eider-inat-179316077",
@@ -64,17 +64,17 @@
           "black collar"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-98254463",
@@ -96,6 +96,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white head with a black eye patch"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -110,13 +116,7 @@
             "height": 0.14
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "stellers-eider-inat-40076327",
@@ -138,6 +138,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white head with a black eye patch", "black collar"]
       },
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -152,12 +157,7 @@
             "height": 0.46
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 8,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-92934744",
@@ -179,17 +179,17 @@
         "distance": "close",
         "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-194657505",
@@ -215,17 +215,17 @@
           "black spot on the side of the breast"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-499934707",
@@ -251,17 +251,17 @@
           "small green tuft at the back of the head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-5616363",
@@ -288,6 +288,12 @@
           "black collar"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 11,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -302,13 +308,7 @@
             "height": 0.4
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 11,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "stellers-eider-inat-179109383",
@@ -330,6 +330,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -344,12 +349,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-619001416",
@@ -371,6 +371,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -385,12 +390,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-106490925",
@@ -412,17 +412,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["white head with a black eye patch", "buff-orange breast and sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-453305254",
@@ -452,17 +452,17 @@
           "thick gray bill"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-47866205",
@@ -484,17 +484,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["blue wing patch edged with white", "plain dark brown body"]
       },
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-106490847",
@@ -521,17 +521,17 @@
           "black collar"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-458961806",
@@ -559,17 +559,17 @@
           "small green tuft at the back of the head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-750326244",
@@ -596,17 +596,17 @@
           "plain dark brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-750329393",
@@ -633,6 +633,11 @@
           "plain dark brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -647,12 +652,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "stellers-eider-inat-403536727",
@@ -676,6 +676,235 @@
           "white head with a black eye patch",
           "black collar",
           "small green tuft at the back of the head"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-inat-194656148",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115317213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194656148/large.jpeg",
+      "bytes": 418034,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain dark brown body", "blue wing patch edged with white"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.54,
+            "width": 0.3,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-inat-194657703",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115317219",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194657703/large.jpeg",
+      "bytes": 442636,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain dark brown body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.53,
+            "width": 0.29,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-inat-750326280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/408210799",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/750326280/large.jpg",
+      "bytes": 417372,
+      "author": "Giorgio Zavattoni",
+      "license": "CC0-1.0",
+      "attribution": "Giorgio Zavattoni, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black collar"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-inat-499934940",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/278432291",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/499934940/large.jpg",
+      "bytes": 581438,
+      "author": "Diego González Dopico",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain dark brown body", "blue wing patch edged with white"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.07,
+            "y": 0.35,
+            "width": 0.33,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-inat-92946644",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58229928",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/92946644/large.jpeg",
+      "bytes": 306041,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head with a black eye patch",
+          "buff-orange breast and sides",
+          "black spot on the side of the breast",
+          "black collar"
+        ]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.18,
+            "width": 0.54,
+            "height": 0.57
+          }
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-inat-92934764",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58222373",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/92934764/large.jpeg",
+      "bytes": 265376,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "plain dark brown body",
+          "thick gray bill",
+          "blue wing patch edged with white"
         ]
       },
       "crops": [

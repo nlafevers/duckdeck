@@ -25,18 +25,18 @@
           "small blue-gray bill with a black tip"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "american-wigeon-inat-589801284",
@@ -61,17 +61,17 @@
           "gray head against rusty sides"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-592082275",
@@ -96,17 +96,17 @@
           "gray head against rusty sides"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-760233331",
@@ -131,17 +131,17 @@
           "gray head against rusty sides"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-681294813",
@@ -166,17 +166,17 @@
           "gray head against rusty sides"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-170488364",
@@ -201,6 +201,11 @@
           "gray head against rusty sides"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -215,12 +220,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-5686673",
@@ -245,17 +245,17 @@
           "gray head against rusty sides"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-57741679",
@@ -277,6 +277,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white crown", "pinkish-brown body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -291,13 +297,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "american-wigeon-inat-170149737",
@@ -319,6 +319,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["white crown", "white patch in front of a black rear end"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -333,13 +339,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "american-wigeon-inat-260408385",
@@ -367,17 +367,17 @@
           "white patch in front of a black rear end"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-595214869",
@@ -399,6 +399,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white crown", "green stripe behind the eye"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -413,12 +418,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-589802505",
@@ -444,17 +444,17 @@
           "pinkish-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-454040791",
@@ -476,6 +476,11 @@
         "distance": "far",
         "visibleFieldMarks": ["white crown"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -490,12 +495,7 @@
             "height": 0.14
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-600870256",
@@ -517,6 +517,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white crown", "white patch in front of a black rear end"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -531,12 +536,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-wigeon-inat-242747569",
@@ -562,6 +562,11 @@
           "white patch in front of a black rear end"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -576,9 +581,428 @@
             "height": 0.24
           }
         }
+      ]
+    },
+    {
+      "id": "american-wigeon-inat-772086094",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/418925894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772086094/large.jpg",
+      "bytes": 424498,
+      "author": "Charlie O'Brien",
+      "license": "CC0-1.0",
+      "attribution": "Charlie O'Brien, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["small bill", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-wigeon-inat-765211690",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415554926",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765211690/large.jpg",
+      "bytes": 416702,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "green stripe behind the eye",
+          "small blue-gray bill with a black tip"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.41,
+            "y": 0.18,
+            "width": 0.29,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-wigeon-inat-765059431",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415479636",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765059431/large.jpg",
+      "bytes": 524509,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown",
+          "green stripe behind the eye",
+          "large white shoulder patch"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.32,
+            "width": 0.55,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-wigeon-inat-765045765",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415473058",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765045765/large.jpg",
+      "bytes": 513696,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "green stripe behind the eye",
+          "small blue-gray bill with a black tip",
+          "large white shoulder patch"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.22,
+            "width": 0.48,
+            "height": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-wigeon-inat-536351897",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/297803776",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536351897/large.jpg",
+      "bytes": 199993,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["small brown duckling"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.02,
+            "y": 0.42,
+            "width": 0.33,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-wigeon-inat-72020987",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45421949",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72020987/large.jpeg",
+      "bytes": 37941,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["gray head against rusty sides"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.54,
+            "y": 0.3,
+            "width": 0.24,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-119096521",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72984535",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119096521/large.jpg",
+      "bytes": 449319,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["large white shoulder patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
       ],
       "identifications": {
         "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-590874842",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326266356",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590874842/large.jpg",
+      "bytes": 141908,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["small blue-gray bill with a black tip", "large white shoulder patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-3043933",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2702847",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3043933/large.jpg",
+      "bytes": 380781,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray head against rusty sides"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.56,
+            "y": 0.23,
+            "width": 0.39,
+            "height": 0.51
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-564411283",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/312596673",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/564411283/large.jpg",
+      "bytes": 108641,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray head against rusty sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.3,
+            "width": 0.36,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-48121778",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30790957",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48121778/large.jpg",
+      "bytes": 517656,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray head against rusty sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.34,
+            "width": 0.58,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

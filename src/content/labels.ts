@@ -1,4 +1,5 @@
 import { rateDifficulty } from '../engine/difficulty';
+import { levelOf } from './levels';
 import type { CuratedPhoto, Curation, Taxon } from './schema';
 
 /*
@@ -9,13 +10,11 @@ import type { CuratedPhoto, Curation, Taxon } from './schema';
 /** How many people besides the photographer have to agree. */
 const peopleNeeded = 2;
 const peopleNeededForHardPhotos = 3;
-/** Photos this many steps harder than the average one are hard. */
-const hard = 1;
 
 /** Whether the engine expects the whole photo to be hard to name. */
 export function isHardToName({ id, tags }: Pick<CuratedPhoto, 'id' | 'tags'>, taxon: Taxon) {
   const card = { id, photo: id, taxon, tags, crop: null };
-  return rateDifficulty(card, { subject: 'species', way: 'unlike' }).value >= hard;
+  return levelOf(rateDifficulty(card, { subject: 'species', way: 'unlike' }).value) === 'hard';
 }
 
 /** How many people have to agree on a photo, or null when an agency named the bird. */

@@ -4,6 +4,7 @@ import { guessOf, isAbout, type Answer, type AnsweredPart } from './answer';
 import { chanceOfRight, luckyGuess } from './chance';
 import { rateDifficulty, type Asked, type Corrections, type EngineCard } from './difficulty';
 import { correct, sum, weigh, type Estimate } from './estimate';
+import { averageCard } from './first-guesses';
 import { glimpse, practice, recall, type Memory } from './memory';
 
 /*
@@ -34,12 +35,20 @@ export interface Player {
 /** How a new player answers "How well do you know ducks?". */
 export type StartingLevel = 'beginner' | 'average' | 'expert';
 
-/** Right about four in ten, eight in ten, and nearly all average cards from four choices. */
-const startingSkill: Record<StartingLevel, number> = { beginner: -1, average: 2, expert: 5 };
+/**
+ * Right about four in ten, seven in ten, and nearly all average cards from four choices. What
+ * players know does not change with the pack, so this is measured from the easiest view, and not
+ * from zero, which can move (D-072).
+ */
+const startingSkill: Record<StartingLevel, number> = {
+  beginner: 0.7 - averageCard,
+  average: 3.7 - averageCard,
+  expert: 6.7 - averageCard,
+};
 /** Players do not know themselves exactly. */
 const startingVariance = 1.5;
 /** Without an answer to go by. */
-const unknownSkill: Estimate = { value: 0, variance: 4 };
+const unknownSkill: Estimate = { value: 1.7 - averageCard, variance: 4 };
 
 /** How much one group or subject can differ from a player's overall skill, as a variance. */
 const adjustmentVariance = 0.25;
@@ -48,7 +57,7 @@ const adjustmentVariance = 0.25;
 const drift = 0.01;
 
 /** Below this, a bird on the average card is as good as unknown, so lower values mean nothing. */
-const lowestSkill = -4;
+export const lowestSkill = -2.3 - averageCard;
 
 export function createPlayer(level?: StartingLevel): Player {
   const overall = level

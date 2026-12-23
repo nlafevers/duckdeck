@@ -27,17 +27,17 @@
           "dark mottled body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-574842042",
@@ -59,6 +59,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["plain buff throat and face", "yellow bill", "dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -73,12 +78,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-464785712",
@@ -100,6 +100,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["plain buff throat and face", "yellow bill", "dark mottled body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -114,13 +120,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "mottled-duck-inat-59868179",
@@ -142,6 +142,12 @@
         "distance": "far",
         "visibleFieldMarks": ["dark mottled body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -156,13 +162,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "mottled-duck-inat-11235135",
@@ -184,6 +184,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["plain buff throat and face", "yellow bill", "dark mottled body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -198,13 +204,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "mottled-duck-inat-30508041",
@@ -226,6 +226,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["plain buff throat and face", "yellow bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -240,12 +245,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-204562829",
@@ -267,6 +267,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["plain buff throat and face", "dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -281,12 +286,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-244307874",
@@ -308,6 +308,11 @@
         "distance": "far",
         "visibleFieldMarks": ["plain buff throat and face", "dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -322,12 +327,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-607006811",
@@ -355,17 +355,17 @@
           "orange legs"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-479620432",
@@ -392,17 +392,17 @@
           "dark mottled body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-59633974",
@@ -424,6 +424,11 @@
         "distance": "far",
         "visibleFieldMarks": ["plain buff throat and face", "dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -438,12 +443,7 @@
             "height": 0.14
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-5107331",
@@ -465,6 +465,11 @@
         "distance": "far",
         "visibleFieldMarks": ["plain buff throat and face"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -479,12 +484,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-28173755",
@@ -506,17 +506,17 @@
         "distance": "close",
         "visibleFieldMarks": ["plain buff throat and face", "dark mottled body", "orange legs"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-111392453",
@@ -538,17 +538,17 @@
         "distance": "close",
         "visibleFieldMarks": ["blue-green wing patch", "yellow bill", "dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-224220261",
@@ -570,6 +570,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["plain buff throat and face", "dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -584,12 +589,7 @@
             "height": 0.36
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mottled-duck-inat-20385843",
@@ -615,6 +615,384 @@
           "yellow bill",
           "dark mottled body"
         ]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-28173762",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18430091",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28173762/large.jpeg",
+      "bytes": 38783,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["plain buff throat and face", "dark mottled body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.22,
+            "width": 0.54,
+            "height": 0.63
+          }
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-120700352",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73894429",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/120700352/large.jpg",
+      "bytes": 453917,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body", "dark line through the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-375469120",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/212473222",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/375469120/large.jpeg",
+      "bytes": 110870,
+      "author": "Rich Sommer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rich Sommer, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.11,
+            "y": 0.39,
+            "width": 0.31,
+            "height": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-118449868",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72630430",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118449868/large.jpeg",
+      "bytes": 153328,
+      "author": "John Abrams",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Abrams, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain buff throat and face", "dark mottled body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0.34,
+            "width": 0.34,
+            "height": 0.31
+          }
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-302308385",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/174039449",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/302308385/large.jpg",
+      "bytes": 142676,
+      "author": "John Rosford",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Rosford, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["plain buff throat and face", "dark mottled body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-109296684",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67619456",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109296684/large.jpg",
+      "bytes": 243969,
+      "author": "Court Harding",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Court Harding, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown body like the hen's but smaller"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.36,
+            "width": 0.39,
+            "height": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-606024187",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333794964",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/606024187/large.jpg",
+      "bytes": 417855,
+      "author": "Nicole",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nicole, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body", "dark line through the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.49,
+            "width": 0.55,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-120700332",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73894429",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/120700332/large.jpg",
+      "bytes": 625275,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.57,
+            "width": 0.8,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "mottled-duck-inat-3554683",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3082307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3554683/large.jpg",
+      "bytes": 339295,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "plain buff throat and face",
+          "black spot at the corner of the mouth",
+          "blue-green wing patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.28,
+            "width": 0.61,
+            "height": 0.64
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "mottled-duck-inat-3554682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3082307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3554682/large.jpg",
+      "bytes": 384608,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["plain buff throat and face"]
       },
       "crops": [
         {

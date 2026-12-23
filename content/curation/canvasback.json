@@ -26,6 +26,12 @@
           "white body"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -40,13 +46,7 @@
             "height": 0.42
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "canvasback-inat-26329082",
@@ -72,18 +72,18 @@
           "light brown head and neck"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 6,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "canvasback-inat-110364385",
@@ -105,18 +105,18 @@
         "distance": "close",
         "visibleFieldMarks": ["black chest", "red eye", "black bill"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "canvasback-inat-348393573",
@@ -143,6 +143,11 @@
           "pale gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -157,12 +162,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-614777033",
@@ -189,17 +189,17 @@
           "pale gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-763924998",
@@ -225,17 +225,17 @@
           "pale gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-31256804",
@@ -261,6 +261,11 @@
           "pale gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -275,12 +280,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-183846056",
@@ -306,17 +306,17 @@
           "light brown head and neck"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-484333528",
@@ -342,17 +342,17 @@
           "pale gray-brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-629957199",
@@ -379,17 +379,17 @@
           "white body"
         ]
       },
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-348089896",
@@ -411,17 +411,17 @@
         "distance": "far",
         "visibleFieldMarks": ["long, sloping forehead and bill", "white body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-177383693",
@@ -449,17 +449,17 @@
           "red eye"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-347361354",
@@ -487,17 +487,17 @@
           "thin pale line behind the eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-457570254",
@@ -524,6 +524,11 @@
           "white body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -538,12 +543,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-177768988",
@@ -569,6 +569,11 @@
           "light brown head and neck"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -583,12 +588,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "canvasback-inat-341395195",
@@ -610,6 +610,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["long, sloping forehead and bill", "black bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -624,9 +629,377 @@
             "height": 0.26
           }
         }
+      ]
+    },
+    {
+      "id": "canvasback-inat-632927653",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/347153528",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632927653/large.jpg",
+      "bytes": 662954,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "light brown head and neck",
+          "pale gray-brown body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.17,
+            "width": 0.49,
+            "height": 0.64
+          }
+        }
+      ]
+    },
+    {
+      "id": "canvasback-inat-299960099",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/172769275",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/299960099/large.jpg",
+      "bytes": 754196,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.61,
+            "y": 0.55,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "canvasback-inat-301281834",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/173485568",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/301281834/large.jpg",
+      "bytes": 593885,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.09,
+            "y": 0.63,
+            "width": 0.24,
+            "height": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "id": "canvasback-inat-775021989",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420443950",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775021989/large.jpg",
+      "bytes": 448280,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "rusty-red head",
+          "black chest",
+          "white body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.31,
+            "y": 0.35,
+            "width": 0.37,
+            "height": 0.33
+          }
+        }
+      ]
+    },
+    {
+      "id": "canvasback-inat-524255382",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291380214",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524255382/large.jpg",
+      "bytes": 115205,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.34,
+            "width": 0.32,
+            "height": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "id": "canvasback-inat-524255726",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291380214",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524255726/large.jpg",
+      "bytes": 146960,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.31,
+            "y": 0.38,
+            "width": 0.39,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "canvasback-inat-120690329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73887457",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/120690329/large.jpeg",
+      "bytes": 37748,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["long, sloping forehead and bill", "light brown head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.42,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-270922126",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/156663274",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270922126/large.jpg",
+      "bytes": 263391,
+      "author": "Dustin Snider",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dustin Snider, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, sloping forehead and bill", "rusty-red head", "white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.4,
+            "width": 0.39,
+            "height": 0.26
+          }
+        }
       ],
       "identifications": {
         "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "canvasback-inat-348941042",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198031448",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348941042/large.jpg",
+      "bytes": 339941,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, sloping forehead and bill", "light brown head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.22,
+            "width": 0.41,
+            "height": 0.5
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

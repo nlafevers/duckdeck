@@ -246,17 +246,17 @@
         "distance": "close",
         "visibleFieldMarks": ["thin, dark bill", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-57881205",
@@ -278,17 +278,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["gray-brown body", "thin bill with a yellow-orange edge"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-433913797",
@@ -310,6 +310,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["gray-brown body", "thin bill with a yellow-orange edge"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -324,12 +329,7 @@
             "height": 0.36
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-352827869",
@@ -351,18 +351,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["white fan-shaped crest edged with black", "cinnamon-brown crest"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "hooded-merganser-inat-617048892",
@@ -384,17 +384,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-brown crest", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-200836574",
@@ -420,17 +420,17 @@
           "thin bill with a yellow-orange edge"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-185082548",
@@ -452,6 +452,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-brown crest", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -466,12 +471,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-599278004",
@@ -493,17 +493,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["cinnamon-brown crest", "gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-242832116",
@@ -530,18 +530,18 @@
           "yellow eye"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "hooded-merganser-inat-620728600",
@@ -563,17 +563,17 @@
         "distance": "close",
         "visibleFieldMarks": ["white fan-shaped crest edged with black", "tawny sides"]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-621013702",
@@ -599,17 +599,17 @@
           "two black bars on a white breast"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-335576703",
@@ -635,17 +635,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-459828422",
@@ -672,17 +672,17 @@
           "thin, dark bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-469453907",
@@ -708,17 +708,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-352829505",
@@ -740,17 +740,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["white fan-shaped crest edged with black", "tawny sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-448870922",
@@ -777,17 +777,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "hooded-merganser-inat-109587731",
@@ -809,6 +809,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white fan-shaped crest edged with black"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -823,13 +829,271 @@
             "height": 0.14
           }
         }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-352827867",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200025945",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352827867/large.jpeg",
+      "bytes": 51898,
+      "author": "Ben Armstrong",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ben Armstrong, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white fan-shaped crest edged with black", "thin, dark bill"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.25,
+            "width": 0.24,
+            "height": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-590176661",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325915174",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590176661/large.jpg",
+      "bytes": 717975,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-brown crest", "gray-brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-484564257",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269497898",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484564257/large.jpeg",
+      "bytes": 280676,
+      "author": "David Goldstein",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Goldstein, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["dark body with a white belly", "small white patch on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-484563550",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269497898",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484563550/large.jpeg",
+      "bytes": 645482,
+      "author": "David Goldstein",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Goldstein, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["dark body with a white belly", "small white patch on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.25,
+            "width": 0.54,
+            "height": 0.53
+          }
+        }
+      ]
+    },
+    {
+      "id": "hooded-merganser-inat-363919417",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205795791",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363919417/large.jpeg",
+      "bytes": 57977,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-brown crest", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.08,
+            "y": 0.14,
+            "width": 0.46,
+            "height": 0.33
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "hooded-merganser-inat-136179736",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/82944972",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/136179736/large.jpg",
+      "bytes": 536477,
+      "author": "Jeffrey J. Hill",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jeffrey J. Hill, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["cinnamon-brown crest", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.45,
+            "width": 0.57,
+            "height": 0.23
+          }
+        }
       ],
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "hooded-merganser-inat-363919418",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205795791",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363919418/large.jpeg",
+      "bytes": 77966,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white fan-shaped crest edged with black"]
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.56,
+            "width": 0.55,
+            "height": 0.4
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

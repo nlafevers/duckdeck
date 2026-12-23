@@ -678,3 +678,24 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Replaces D-024.
 - **Alternatives considered:** Waiting for DD-1.13 (beta testers would go on with ten species, and their answers would say nothing about the other 29); offering both packs (the preview's photos are in the full pack).
 - **Consequences:** Answers, skill, and the journal carry over, because they belong to species and photos. Downloads do not: players who saved the preview have to download the full pack, which takes about 170 to 180 MB per flyway, or 200 MB for all of them. DD-1.13 can make the photos smaller.
+
+## D-071: Tell adults by the date in spring (2026-12-23)
+
+- **Status:** accepted
+- **Context:** Mastering a species takes three photos of adult hens in flight (D-035), and only photos tagged as adults count. Hardly anyone notes a flying hen's age on iNaturalist, and hens and young birds look alike from fall to early spring.
+- **Decision:** A full-grown bird photographed in spring in North America, Europe, or northern Asia counts as an adult. Spring starts on April 1. It ends on May 15 for ducks that nest early, on June 30 for sea ducks that nest late and far north, and on May 31 for the others. Birds that can nest in winter are left out: whistling-ducks, Muscovy Duck, Mottled Duck, and American Coot. The lists are in `content/README.md`. A hen with ducklings counts as an adult at any time.
+- **Alternatives considered:** Only photos with a note about the age (31 species would have fewer than three adult hens in flight instead of 22, and 23 species none at all instead of 7); counting birds of unknown age as adults (it would also count birds in their first fall, which the game asks about); asking an expert (D-067).
+- **Consequences:** Ducklings need about 50 to 60 days before they fly, so a flying duck in these weeks hatched in an earlier year. Bird banders use the same reasoning, and count every bird as at least in its second year from January 1. Birds that are nearly one year old count as adults too, and some sea ducks do not look fully adult by then, so a drake's plumage still has to show what he is. 65 photos rely on this rule, and 42 of them are in the pack. If it turns out to be wrong, their age becomes `unknown`.
+
+## D-072: Move zero to the average card of the full pack, and again while the pack grows (2026-12-23)
+
+- **Status:** accepted
+- **Context:** Zero on the difficulty scale stands for the average card (D-036), and D-045 asks to check it when the core pack is complete. It was set with the first 54 photos. With many more birds in flight, the average card was 0.6 steps harder.
+- **Decision:**
+  - Zero moves by 0.6 steps, to the average card of the pack with 858 photos.
+  - After each larger addition to the core pack, zero is measured again, and moves if the average card is more than a quarter of a step away. A test checks this. This should happen once or twice more. Once the pack is so large that additions hardly move the average, zero stays where it is for good.
+  - What does not depend on the pack is measured from the easiest view instead of from zero, so it does not change when zero moves: how much new players are assumed to know, and which photos count as easy, medium, or hard, and so how many people have to agree on them (D-067).
+  - Answers saved so far are kept. The app works out skill from them again, on the new scale.
+- **Changes:** The zero of D-045.
+- **Alternatives considered:** Leaving zero where it was (a small first set of photos would define the scale forever); moving it with every new pack (a player's level and points would keep shifting); discarding the few answers so far (not necessary).
+- **Consequences:** Rounds stay the same: in 400 simulated first rounds per level, every number matched the one before the move. Only points change. The typical player, whose chance sets them (D-040), again gets the average card right 80% of the time, so that card earns 1.25 points instead of 1.36. The harder a card, the more it loses: in the engine report, points per round after a month fall from 26 to 21 for average players and from 36 to 27 for experts, and stay at 14 for beginners. Points already earned do not change. The engine's version rises to 3. Compared with the pack of 549 photos, players who know ducks well see birds in flight on about half of their cards instead of 15%, and type about seven names per round instead of eight.

@@ -34,7 +34,8 @@ import {
 
 export type Kind = StartingLevel | 'guesser';
 
-const realSkill: Record<Kind, number> = { beginner: -1, average: 2, expert: 5, guesser: 2 };
+/** In steps above the easiest view of a bird. */
+const realSkill: Record<Kind, number> = { beginner: 0.7, average: 3.7, expert: 6.7, guesser: 3.7 };
 
 /** Days until a player comes back after ten months. */
 const longBreak = 300;
@@ -129,7 +130,7 @@ export function settleSkill(players = 60): { answers: number; error: number }[] 
     const random = seededRandom(500 + index);
     const world = makeWorld(random);
     // These players did not answer the starting question.
-    const player = makeSimulatedPlayer(2 + drawNormal(random) * 1.5);
+    const player = makeSimulatedPlayer(realSkill.average + drawNormal(random) * 1.5);
     return range(1, 11).map((round) => {
       playRounds(world, player, [round], { random });
       return player.known.skill.overall.value - player.skill;
@@ -171,7 +172,7 @@ export function makeCommunity(options: CommunityOptions): Community {
     if (card && real) world.mislabeled.set(card.photo, real.taxon);
   }
   const players = range(0, count).map((index) => {
-    const player = makeSimulatedPlayer(2 + drawNormal(random) * 1.4, {
+    const player = makeSimulatedPlayer(realSkill.average + drawNormal(random) * 1.4, {
       id: String(index),
       level: 'average',
       photoMemory,

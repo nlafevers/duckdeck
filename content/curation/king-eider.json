@@ -21,18 +21,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["orange-yellow bill", "dark brown head against a white chest"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "king-eider-inat-174812607",
@@ -54,18 +54,18 @@
         "distance": "close",
         "visibleFieldMarks": ["rounder head than a Common Eider", "short dark bill"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "king-eider-inat-104333502",
@@ -87,17 +87,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["short dark bill", "brown body with dark V-shaped marks"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-57252939",
@@ -119,17 +119,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["rounder head than a Common Eider", "short dark bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-770034276",
@@ -151,6 +151,11 @@
         "distance": "far",
         "visibleFieldMarks": ["short dark bill"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -165,12 +170,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-175706684",
@@ -196,17 +196,17 @@
           "brown body with dark V-shaped marks"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-12033197",
@@ -231,17 +231,17 @@
           "brown body with dark V-shaped marks"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-58148685",
@@ -267,17 +267,17 @@
           "black back behind a white chest"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-339730403",
@@ -303,6 +303,11 @@
           "black back behind a white chest"
         ]
       },
+      "identifications": {
+        "agreeing": 9,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -317,12 +322,7 @@
             "height": 0.42
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 9,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-63122023",
@@ -348,18 +348,18 @@
           "black back behind a white chest"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "king-eider-inat-58194250",
@@ -381,6 +381,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["short dark bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -395,12 +400,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-95826899",
@@ -422,6 +422,11 @@
         "distance": "far",
         "visibleFieldMarks": ["short dark bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -436,12 +441,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-288757506",
@@ -467,17 +467,17 @@
           "brown body with dark V-shaped marks"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-171047428",
@@ -503,17 +503,17 @@
           "black back behind a white chest"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-194255282",
@@ -539,17 +539,17 @@
           "black back behind a white chest"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "king-eider-inat-599940882",
@@ -571,6 +571,197 @@
         "distance": "medium",
         "visibleFieldMarks": ["pale blue-gray crown", "black back behind a white chest"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "king-eider-inat-389138499",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219833054",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/389138499/large.jpeg",
+      "bytes": 128896,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rounder head than a Common Eider", "short dark bill"]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.12,
+            "width": 0.26,
+            "height": 0.66
+          }
+        }
+      ]
+    },
+    {
+      "id": "king-eider-inat-389138468",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219833054",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/389138468/large.jpeg",
+      "bytes": 122061,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.22,
+            "width": 0.31,
+            "height": 0.54
+          }
+        }
+      ]
+    },
+    {
+      "id": "king-eider-inat-599940893",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330798110",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599940893/large.jpg",
+      "bytes": 543250,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-yellow bill", "dark brown head against a white chest"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.36,
+            "width": 0.38,
+            "height": 0.43
+          }
+        }
+      ]
+    },
+    {
+      "id": "king-eider-inat-389138492",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219833054",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/389138492/large.jpeg",
+      "bytes": 126613,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown body with dark V-shaped marks", "dark wings"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.06,
+            "width": 0.46,
+            "height": 0.91
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-396860683",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/223950133",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/396860683/large.jpeg",
+      "bytes": 54021,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "white breast above a black belly"
+        ]
+      },
       "crops": [
         {
           "id": "full",
@@ -578,7 +769,43 @@
         }
       ],
       "identifications": {
-        "agreeing": 4,
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "king-eider-inat-446338881",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249663160",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446338881/large.jpg",
+      "bytes": 630597,
+      "author": "egorbirder",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) egorbirder, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

@@ -25,17 +25,17 @@
           "black body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-344689461",
@@ -57,6 +57,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["orange, white, and black swollen bill", "black body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -71,12 +76,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-390144038",
@@ -102,17 +102,17 @@
           "dark brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-363952642",
@@ -137,17 +137,17 @@
           "two pale patches on the side of the face"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-477966280",
@@ -173,17 +173,17 @@
           "dark brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-346461827",
@@ -208,17 +208,17 @@
           "two pale patches on the side of the face"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-776314777",
@@ -240,17 +240,17 @@
         "distance": "close",
         "visibleFieldMarks": ["heavy, wedge-shaped bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-26329083",
@@ -276,18 +276,18 @@
           "black body"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "surf-scoter-inat-437491683",
@@ -309,6 +309,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["orange, white, and black swollen bill", "black body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -323,13 +329,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "surf-scoter-inat-245941939",
@@ -356,17 +356,17 @@
           "white eye"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-482932929",
@@ -392,6 +392,11 @@
           "black body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -406,12 +411,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-465043196",
@@ -438,17 +438,17 @@
           "white eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "surf-scoter-inat-384657828",
@@ -470,18 +470,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["two pale patches on the side of the face", "dark brown body"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "surf-scoter-inat-2759492",
@@ -506,10 +506,530 @@
           "orange, white, and black swollen bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-243416144",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142018407",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243416144/large.jpg",
+      "bytes": 135756,
+      "author": "Willem Span",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Willem Span, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["two pale patches on the side of the face", "all-dark wings"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.43,
+            "width": 0.5,
+            "height": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-164399592",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/98710007",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164399592/large.jpg",
+      "bytes": 420579,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["all-dark wings"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.09,
+            "y": 0.37,
+            "width": 0.57,
+            "height": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-758497182",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/412237161",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758497182/large.jpg",
+      "bytes": 128121,
+      "author": "Sean Haight",
+      "license": "CC0-1.0",
+      "attribution": "Sean Haight, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown body", "all-dark wings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.34,
+            "width": 0.52,
+            "height": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-593462732",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327567116",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/593462732/large.jpg",
+      "bytes": 955080,
+      "author": "Daniel Levitis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Levitis, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["two pale patches on the side of the face", "dark brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.43,
+            "y": 0.5,
+            "width": 0.31,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-390144121",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/220364385",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390144121/large.jpg",
+      "bytes": 304478,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown body", "all-dark wings"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.44,
+            "width": 0.24,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-390144149",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/220364385",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390144149/large.jpg",
+      "bytes": 266992,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown body", "all-dark wings"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-102574779",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63865477",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102574779/large.jpg",
+      "bytes": 500418,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["all-dark wings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-657694896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360440637",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657694896/large.jpg",
+      "bytes": 105602,
+      "author": "Rachael Benjamin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rachael Benjamin, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["dark brown body", "all-dark wings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.59,
+            "y": 0.39,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-523305458",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/290873649",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/523305458/large.jpg",
+      "bytes": 651486,
+      "author": "criminy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) criminy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "black body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.39,
+            "y": 0.41,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-657694885",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360440637",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657694885/large.jpg",
+      "bytes": 112567,
+      "author": "Rachael Benjamin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rachael Benjamin, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "black body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.08,
+            "y": 0.35,
+            "width": 0.24,
+            "height": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "id": "surf-scoter-inat-66849816",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/42115234",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66849816/large.jpeg",
+      "bytes": 141961,
+      "author": "Braden J. Judson",
+      "license": "CC0-1.0",
+      "attribution": "Braden J. Judson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "all-dark wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.26,
+            "width": 0.45,
+            "height": 0.47
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-231796807",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135866151",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/231796807/large.jpg",
+      "bytes": 671922,
+      "author": "Braden J. Judson",
+      "license": "CC0-1.0",
+      "attribution": "Braden J. Judson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "all-dark wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.07,
+            "y": 0.14,
+            "width": 0.55,
+            "height": 0.66
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "surf-scoter-inat-66849829",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/42115234",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66849829/large.jpeg",
+      "bytes": 137869,
+      "author": "Braden J. Judson",
+      "license": "CC0-1.0",
+      "attribution": "Braden J. Judson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white patches on the forehead and the back of the neck",
+          "orange, white, and black swollen bill",
+          "all-dark wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0.45,
+            "width": 0.34,
+            "height": 0.24
+          }
         }
       ],
       "identifications": {

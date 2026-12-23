@@ -133,13 +133,13 @@ describe('core pack', () => {
     }
   });
 
-  it('has cards from easy to hard, with the average within a step of zero', () => {
+  it('has cards from easy to hard, with the average near zero', () => {
     const steps = difficulties.map(({ difficulty }) => difficulty);
     expect(Math.min(...steps)).toBeLessThan(-1.5);
     expect(Math.max(...steps)).toBeGreaterThan(1.5);
     const average = steps.reduce((sum, value) => sum + value, 0) / steps.length;
-    // Every first guess is itself about one step off (D-045, D-072).
-    expect(Math.abs(average)).toBeLessThan(1);
+    // D-072 says when to move zero.
+    expect(Math.abs(average)).toBeLessThan(0.25);
   });
 
   it.each(flywayIds)('has enough photos and species for a round in the %s', (flyway) => {

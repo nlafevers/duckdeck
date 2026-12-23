@@ -68,7 +68,7 @@ describe('answers that say nothing about a photo', () => {
 
   it('from players whose skill is not known yet, do not move it', () => {
     const newcomers = range(0, 20).map((index) => {
-      const player = makeSimulatedPlayer(-1, { id: `new-${String(index)}` });
+      const player = makeSimulatedPlayer(0.7, { id: `new-${String(index)}` });
       playRounds(world, player, [0, 1], { random });
       return player;
     });

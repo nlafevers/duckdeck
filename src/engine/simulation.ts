@@ -14,6 +14,7 @@ import {
   type EngineCard,
 } from './difficulty';
 import { day } from './fixtures';
+import { averageCard } from './first-guesses';
 import { buildLearningDeck, type LearningDeck } from './learning-deck';
 import { planLearningRound, type LearningRound, type PlannedQuestion } from './learning-round';
 import { createPlayer, learnFrom, type Player, type StartingLevel } from './player';
@@ -146,13 +147,17 @@ export interface SimulatedPlayer {
   seen: Set<string>;
 }
 
+/**
+ * The real skill is given in steps above the easiest view of a bird, so that simulations do not
+ * depend on where zero is (D-072).
+ */
 export function makeSimulatedPlayer(
-  skill: number,
+  aboveEasiest: number,
   options: { level?: StartingLevel; guesses?: boolean; photoMemory?: number; id?: string } = {},
 ): SimulatedPlayer {
   return {
     id: options.id ?? crypto.randomUUID(),
-    skill,
+    skill: aboveEasiest - averageCard,
     known: createPlayer(options.level),
     answers: [],
     guesses: options.guesses ?? false,

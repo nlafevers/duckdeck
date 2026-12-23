@@ -173,7 +173,7 @@ P(\text{right}) = g + (1 - g)\,\frac{2^{x}}{1 + 2^{x}}, \qquad x = \text{player}
 | 1 step easier                      |     2 to 1      |           67%           |           75%           |
 | 2 steps easier                     |     4 to 1      |           80%           |           85%           |
 
-Zero on the scale stands for the average card of the core pack, to within a step (D-072).
+Zero on the scale is the average card of the core pack. It is measured again after larger additions, until the pack is large enough that they hardly move it (D-072).
 
 ### 4.2 What a card demands
 
@@ -267,18 +267,18 @@ These are automatic tests with simulated players. A change to the engine must ke
 
 ### 4.9 Every number and where it comes from
 
-| Number                                                                           | Kind                               |
-| :------------------------------------------------------------------------------- | :--------------------------------- |
-| One step = half the odds; zero = about the average card of the core pack (D-072) | Definition                         |
-| The typical player's 80%                                                         | Definition                         |
-| Chance of a lucky guess                                                          | Follows from the question          |
-| Difficulty of birds, views, photos, and questions                                | Learned from all players           |
-| Skill, uncertainty, and strength and half-life of memory                         | Learned from this player           |
-| How fast memory grows and fades at first                                         | Guess, from simulation (D-046)     |
-| Target of 80% right                                                              | Choice, between published findings |
-| Spread of a round: one step                                                      | Choice, to be tested for feel      |
-| About 30 answers before a new player counts                                      | Choice, from simulation            |
-| Cost of a bad shot in hunting: 1, 2, or 3                                        | The player's choice                |
+| Number                                                                     | Kind                               |
+| :------------------------------------------------------------------------- | :--------------------------------- |
+| One step = half the odds; zero = the average card of the core pack (D-072) | Definition                         |
+| The typical player's 80%                                                   | Definition                         |
+| Chance of a lucky guess                                                    | Follows from the question          |
+| Difficulty of birds, views, photos, and questions                          | Learned from all players           |
+| Skill, uncertainty, and strength and half-life of memory                   | Learned from this player           |
+| How fast memory grows and fades at first                                   | Guess, from simulation (D-046)     |
+| Target of 80% right                                                        | Choice, between published findings |
+| Spread of a round: one step                                                | Choice, to be tested for feel      |
+| About 30 answers before a new player counts                                | Choice, from simulation            |
+| Cost of a bad shot in hunting: 1, 2, or 3                                  | The player's choice                |
 
 ---
 

@@ -28,7 +28,7 @@ function guess(
 describe('first guesses', () => {
   it('put the easiest card below average, and a distant, backlit bird in flight far above', () => {
     expect(guess()).toBeLessThan(-1);
-    expect(guess({ distance: 'far', light: 'backlit', pose: 'flying' })).toBeGreaterThan(2);
+    expect(guess({ distance: 'far', light: 'backlit', pose: 'flying' })).toBeGreaterThan(1.5);
   });
 
   it.each<[string, Partial<PhotoTags>]>([

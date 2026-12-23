@@ -633,7 +633,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The pack has 549 photos and 736 cards of all 39 species, and 104 more photos are held back for later checks. Another 25 photos of the preview are held back because too few people agree on them.
     - Every photo comes from iNaturalist. Wikimedia Commons and the USFWS library were not searched, because the build environment could not reach them.
     - The new decisions are D-068 to D-070 (accepted).
-    - A second search of iNaturalist after the milestone, mostly for birds in flight, raised the pack to 858 photos and 1148 cards. Another 149 photos are held back until more people agree on them, and 104 for later checks. It proposes D-071 (adults by the date in spring) and D-072 (how far the average card may be from zero).
+    - A second search of iNaturalist after the milestone, mostly for birds in flight, raised the pack to 858 photos and 1148 cards. Another 149 photos are held back until more people agree on them, and 104 for later checks. It led to D-071 (adults by the date in spring) and D-072 (zero moves to the average card of the larger pack).
     - Tasks 1 to 3 share a commit, because validation refuses photos without enough agreement.
     - The least covered birds are Spectacled Eider (6 photos) and Muscovy Duck (10). `npm run content:build -- ducks-and-coots` lists every gap.
     - Look-alike pairs from publications made some look-alike groups larger. The Scaup challenge now includes Redhead.

@@ -8,6 +8,7 @@ import {
 } from './schema';
 import { toCorrections } from '../engine/corrections';
 import { rateDifficulty } from '../engine/difficulty';
+import { hardFrom, levelOf, levels, mediumFrom, type Level } from './levels';
 import { readTraits, sexesLookAlike } from './traits';
 import { formatTable, type Row } from './table';
 
@@ -33,18 +34,6 @@ function countDifficulties(difficulties: readonly number[]): Row[] {
   return [...bands]
     .sort(([a], [b]) => a - b)
     .map(([band, cards]) => [`${String(band)} to ${String(band + 1)}`, cards]);
-}
-
-/** Below the first number of steps, naming the species is easy. From the second one, it is hard. */
-const mediumFrom = -0.5;
-const hardFrom = 1;
-
-export const levels = ['easy', 'medium', 'hard'] as const;
-type Level = (typeof levels)[number];
-
-function levelOf(steps: number): Level {
-  if (steps < mediumFrom) return 'easy';
-  return steps < hardFrom ? 'medium' : 'hard';
 }
 
 export interface Coverage {

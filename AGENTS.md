@@ -79,6 +79,7 @@ npm run content:sizes  # look up the file size of newly accepted photos
 npm run content:labels # count again how many people agree on each photo's species
 npm run content:build -- <pack ID>            # build and validate a pack manifest
 npm run content:photos # make smaller copies of new pack photos
+npm run content:publish    # upload missing copies and check them all (the deploy workflow runs this)
 npm run answers:codes -- <folder> [how many]  # make codes for beta testers
 npm run answers:fit -- <folder>               # work out difficulties from testers' answer files
 npm run engine:report  # how the game engine handles simulated players

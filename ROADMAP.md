@@ -559,7 +559,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.11.2** The about screen, with the training notice, privacy, and software licenses (Commit: 33b2eb0, 13ea63f)
     - [x] **DD-1.11.3** Browser tests, decisions, and documentation (Commit: 106daba)
   - **Notes:**
-    - The new decision is D-063 (proposed).
+    - The new decision is D-063 (accepted).
     - Tasks 1 and 2 share a commit, because both screens open from the home screen.
     - The built app did not include the licenses of its open-source software before.
   - **Follow-ups:**

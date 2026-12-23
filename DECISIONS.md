@@ -590,7 +590,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-063: Say what DuckDeck is not, and what it keeps, in the app itself (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Hunters could take a training game for advice about what they may shoot (D-009). Photo licenses ask for credit (D-005), and the licenses of the software in the app ask to come with it. Players should know what happens to their answers.
 - **Decision:**
   - The home screen always says that DuckDeck is for training only and to check the current hunting regulations. The about screen explains it: DuckDeck does not say which birds may be hunted, the rules come from the state's or province's wildlife agency, and a hunter who is not sure of a bird does not shoot. It links to the federal rules for migratory birds, but not to states, whose links come with their data (DD-2.3).

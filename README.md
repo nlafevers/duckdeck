@@ -2,13 +2,13 @@
 
 DuckDeck is a game for practicing waterfowl identification, built for hunters, birders, and surveyors. Players identify birds in real photographs, flash-card style, from close-up drakes in breeding plumage to distant, backlit birds in flight. Rounds adapt to each player, and filters focus practice on the North American flyways and species packs that matter to them.
 
-DuckDeck is an installable web app that will work offline in the field.
+DuckDeck is a web app that installs to your home screen and works offline in the field.
 
 **Live site:** https://nlafevers.github.io/duckdeck/
 
 ## Status
 
-Early development. You can play rounds of 5, 10, or 20 cards from a small set of photos, and choose which flyways they draw from. Rounds adapt to your answers, which are saved only on your device. The app asks once how well you know ducks. As you learn, questions ask for more: typing the name, or telling a bird's sex, age, and plumage as well. Birds come back before you forget them, and after a miss the app shows the bird you named beside the right one. In ID Challenge Mode, you set the difficulty yourself: the birds, how much to name, and the time. A field journal keeps track of the species you have mastered. The species labels on these photos have not been checked by an expert yet. See [`ROADMAP.md`](ROADMAP.md) for progress.
+Early development. You can play rounds of 5, 10, or 20 cards from a small set of photos, and choose which flyways they draw from. Rounds adapt to your answers, which are saved only on your device. The app asks once how well you know ducks. As you learn, questions ask for more: typing the name, or telling a bird's sex, age, and plumage as well. Birds come back before you forget them, and after a miss the app shows the bird you named beside the right one. In ID Challenge Mode, you set the difficulty yourself: the birds, how much to name, and the time. A field journal keeps track of the species you have mastered. You can install the app and download photos by flyway to play offline. The species labels on these photos have not been checked by an expert yet. See [`ROADMAP.md`](ROADMAP.md) for progress.
 
 ## Run It Locally
 

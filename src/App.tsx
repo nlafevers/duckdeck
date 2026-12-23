@@ -272,7 +272,7 @@ export function App() {
           status={packs.status === 'ready' && !isReady ? 'loading' : packs.status}
           selection={describeSelection(options, filters)}
           playable={playable}
-          hasUnverified={deck.photos.some(({ photo }) => photo.labelStatus === 'unverified')}
+          hasUnchecked={deck.photos.some(({ photo }) => photo.labelStatus !== 'verified')}
           online={online}
           usesDownloads={usesDownloads}
           notices={<HomeNotices onInstallHelp={openDownloads} />}
@@ -350,8 +350,8 @@ export function App() {
     case 'about':
       return (
         <AboutScreen
-          hasUnverified={manifests.some(({ photos }) =>
-            photos.some(({ labelStatus }) => labelStatus === 'unverified'),
+          hasUnchecked={manifests.some(({ photos }) =>
+            photos.some(({ labelStatus }) => labelStatus !== 'verified'),
           )}
           onCredits={packs.status === 'ready' ? openCredits : null}
           onDone={goHome}

@@ -12,7 +12,7 @@ interface HomeScreenProps {
   selection: string;
   /** Whether the selection has enough birds for a round. */
   playable: boolean;
-  hasUnverified: boolean;
+  hasUnchecked: boolean;
   online: boolean;
   /** Whether rounds use only downloaded photos, as they do without a connection. */
   usesDownloads: boolean;
@@ -83,7 +83,7 @@ export function HomeScreen({
   status,
   selection,
   playable,
-  hasUnverified,
+  hasUnchecked,
   online,
   usesDownloads,
   notices,
@@ -168,10 +168,10 @@ export function HomeScreen({
           </div>
         </>
       )}
-      {hasUnverified && (
+      {hasUnchecked && (
         <p className="home__status">
-          Early preview: the species, sex, age, and plumage of these birds have not been checked by
-          an expert yet, so some answers may be wrong.
+          Several people agreed on the species in each photo, but no expert has checked them, so a
+          few answers may be wrong.
         </p>
       )}
       <footer className="home__status">

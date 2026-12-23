@@ -97,12 +97,12 @@ async function playRound(isRight: (card: number) => boolean, length = 10): Promi
 }
 
 describe('home screen', () => {
-  it('shows the name, and warns that labels are unverified', async () => {
+  it('shows the name, and warns that no expert checked the labels', async () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: 'DuckDeck' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
     expect(await screen.findByRole('button', { name: 'Learning Mode' })).toBeEnabled();
-    expect(screen.getByText(/not been checked by an expert/)).toBeInTheDocument();
+    expect(screen.getByText(/no expert has checked them/)).toBeInTheDocument();
   });
 
   it('lets the player try again when the pack does not load', async () => {
@@ -716,7 +716,7 @@ describe('the about and credits screens', () => {
     await userEvent.click(screen.getByRole('button', { name: 'About DuckDeck' }));
     const training = screen.getByRole('region', { name: 'For training only' });
     expect(training).toHaveTextContent('current regulations of your state or province');
-    expect(training).toHaveTextContent('Some answers may be wrong');
+    expect(training).toHaveTextContent('No expert has checked all of the photos');
     expect(screen.getByRole('region', { name: 'Your privacy' })).toHaveTextContent(
       'stay on this device',
     );

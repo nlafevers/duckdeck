@@ -4,6 +4,7 @@ import { z } from 'zod';
 import type { ContentLibrary } from '../../src/content/integrity';
 import {
   curationSchema,
+  fittedDifficultySchema,
   lookAlikeGroupSchema,
   packSchema,
   regionSetSchema,
@@ -61,7 +62,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     return records.flat();
   }
 
-  const [sources, taxa, lookAlikeGroups, packs, regionSets, taxonRegions, curations] =
+  const [sources, taxa, lookAlikeGroups, packs, regionSets, taxonRegions, curations, fitted] =
     await Promise.all([
       readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
       readFolder('taxa', z.array(taxonSchema)),
@@ -70,6 +71,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
       readFolder('region-sets', regionSetSchema),
       readFolder('taxon-regions', z.array(taxonRegionSchema)),
       readFolder('curation', curationSchema),
+      readRecords(path.join(dir, 'difficulty.json'), fittedDifficultySchema),
     ]);
 
   return {
@@ -81,6 +83,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
       regionSets,
       taxonRegions: taxonRegions.flat(),
       curations,
+      difficulty: fitted[0]?.difficulty ?? { bird: {}, view: {}, photo: {}, question: {} },
     },
     problems,
   };

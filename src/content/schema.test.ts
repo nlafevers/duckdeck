@@ -94,7 +94,7 @@ describe('packManifestSchema', () => {
   it('accepts a manifest with photos and cards', () => {
     const { packs, sources, taxa, regionSets, taxonRegions } = makeLibrary();
     const manifest = {
-      schemaVersion: 4,
+      schemaVersion: 5,
       version: '0.1.0',
       pack: packs[0],
       sources,
@@ -103,6 +103,7 @@ describe('packManifestSchema', () => {
       taxonRegions,
       photos: [photo],
       cards: [card],
+      difficulty: { bird: {}, view: {}, photo: {}, question: {} },
     };
     expect(packManifestSchema.safeParse(manifest).success).toBe(true);
     expect(packManifestSchema.safeParse({ ...manifest, version: 'latest' }).success).toBe(false);

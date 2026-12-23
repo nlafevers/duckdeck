@@ -240,6 +240,8 @@ export type Card = z.infer<typeof cardSchema>;
 
 /** A photo accepted during curation, with the crops that become its cards. */
 export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
+  /** Left out of the packs, so that it is new to every beta tester later on (D-066). */
+  heldBack: z.literal(true).optional(),
   crops: z.array(z.strictObject({ id: idSchema, crop: cropSchema.nullable() })).min(1),
 });
 export type CuratedPhoto = z.infer<typeof curatedPhotoSchema>;
@@ -251,9 +253,35 @@ export const curationSchema = z.strictObject({
 });
 export type Curation = z.infer<typeof curationSchema>;
 
+const estimatesSchema = z.record(
+  z.string(),
+  z.strictObject({ value: z.number(), variance: z.number().positive() }),
+);
+
+/**
+ * What players' answers changed about the first guesses of difficulty, in steps, by part of the
+ * difficulty (D-037, D-065). `src/engine/difficulty.ts` names the keys.
+ */
+export const difficultyRecordsSchema = z.strictObject({
+  bird: estimatesSchema,
+  view: estimatesSchema,
+  photo: estimatesSchema,
+  question: estimatesSchema,
+});
+export type DifficultyRecords = z.infer<typeof difficultyRecordsSchema>;
+
+/** The worked-out difficulties in the repository. `npm run answers:fit` writes them. */
+export const fittedDifficultySchema = z.strictObject({
+  /** How many testers' answers they come from, and how many answers counted. */
+  testers: z.int().nonnegative(),
+  answers: z.int().nonnegative(),
+  difficulty: difficultyRecordsSchema,
+});
+export type FittedDifficulty = z.infer<typeof fittedDifficultySchema>;
+
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({
-  schemaVersion: z.literal(4),
+  schemaVersion: z.literal(5),
   version: z.string().regex(/^\d+\.\d+\.\d+$/, 'must be a version, such as "1.0.0"'),
   pack: packSchema,
   sources: z.array(sourceSchema),
@@ -262,5 +290,6 @@ export const packManifestSchema = z.strictObject({
   taxonRegions: z.array(taxonRegionSchema),
   photos: z.array(photoSchema),
   cards: z.array(cardSchema),
+  difficulty: difficultyRecordsSchema,
 });
 export type PackManifest = z.infer<typeof packManifestSchema>;

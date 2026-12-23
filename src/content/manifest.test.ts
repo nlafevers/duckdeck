@@ -57,6 +57,32 @@ describe('buildPackManifest', () => {
     expect(manifest.photos).toHaveLength(2);
   });
 
+  it('leaves out photos that are held back, with their cards', () => {
+    const manifest = build((library) => {
+      library.curations[0]?.photos.push(makeCuratedPhoto(3, { heldBack: true }));
+    });
+    expect(manifest.photos.map(({ id }) => id)).toEqual(['inat-1', 'inat-2']);
+    expect(manifest.cards.map(({ photo }) => photo)).toEqual(['inat-1', 'inat-2']);
+  });
+
+  it('brings the worked-out difficulties of its own birds and photos, and of all questions', () => {
+    const estimate = { value: 1, variance: 0.1 };
+    const manifest = build((library) => {
+      library.difficulty = {
+        bird: { 'species:mallard/hen': estimate, 'species:gadwall/hen': estimate },
+        view: { 'species:flying/side/good/far': estimate },
+        photo: { 'species:inat-1': estimate, 'sex:inat-1': estimate, 'species:inat-9': estimate },
+        question: { 'species:typed': estimate },
+      };
+    });
+    expect(manifest.difficulty).toEqual({
+      bird: { 'species:mallard/hen': estimate },
+      view: { 'species:flying/side/good/far': estimate },
+      photo: { 'species:inat-1': estimate, 'sex:inat-1': estimate },
+      question: { 'species:typed': estimate },
+    });
+  });
+
   it('refuses a pack with a taxon that has no photos', () => {
     expect(() =>
       build((library) => {

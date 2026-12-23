@@ -200,12 +200,15 @@ export function createChallenge(
       candidates
         .filter((entry) => listTraits(entry).length === mostTraits)
         // Hard photos come up more often: twice as often for every step.
-        .map((entry) => ({ ...entry, weight: 2 ** rateDifficulty(entry.card, species).value })),
+        .map((entry) => ({
+          ...entry,
+          weight: 2 ** rateDifficulty(entry.card, species, deck.corrections).value,
+        })),
       random,
     );
     if (!drawn) break;
     const others = listTraits(drawn).map((subject): Asked => ({ subject, way: 'both', limits }));
-    questions.push(buildQuestion(drawn, [species, ...others], choices));
+    questions.push(buildQuestion(drawn, [species, ...others], choices, deck.corrections));
     left = left.filter(({ card }) => card.photo !== drawn.card.photo);
   }
   return questions;

@@ -3,7 +3,14 @@ import { buildDeck, type Deck } from '../game/deck';
 import { listFilterOptions, resolveFilters } from '../game/filters';
 import { toCards, toPhotos } from './curation';
 import type { ContentLibrary } from './integrity';
-import type { Abundance, CuratedPhoto, PackManifest, SpeciesGroup, Taxon } from './schema';
+import type {
+  Abundance,
+  CuratedPhoto,
+  DifficultyRecords,
+  PackManifest,
+  SpeciesGroup,
+  Taxon,
+} from './schema';
 
 /** Test data: a small, valid content library that tests can break on purpose. */
 
@@ -54,6 +61,8 @@ export function makeCuratedPhoto(
     ...overrides,
   };
 }
+
+export const noDifficulty: DifficultyRecords = { bird: {}, view: {}, photo: {}, question: {} };
 
 export function makeLibrary(): ContentLibrary {
   return {
@@ -109,6 +118,7 @@ export function makeLibrary(): ContentLibrary {
       { taxon: 'mallard', photos: [makeCuratedPhoto(1)] },
       { taxon: 'mottled-duck', photos: [makeCuratedPhoto(2)] },
     ],
+    difficulty: noDifficulty,
   };
 }
 
@@ -170,7 +180,7 @@ export function makePlayableManifest(): PackManifest {
     makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
   );
   return {
-    schemaVersion: 4,
+    schemaVersion: 5,
     version: '0.1.0',
     pack: {
       id: 'test-pack',
@@ -188,6 +198,7 @@ export function makePlayableManifest(): PackManifest {
     ),
     photos: curations.flatMap(toPhotos),
     cards: toCards(curations),
+    difficulty: noDifficulty,
   };
 }
 

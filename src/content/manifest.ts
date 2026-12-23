@@ -1,7 +1,7 @@
-import { toCards, toPhotos } from './curation';
+import { listReleased, toCards, toPhotos } from './curation';
 import { findIntegrityProblems, type ContentLibrary } from './integrity';
 import { findCardProblems, findPhotoProblems } from './photos';
-import { packManifestSchema, type PackManifest } from './schema';
+import { packManifestSchema, type DifficultyRecords, type PackManifest } from './schema';
 
 export class PackBuildError extends Error {
   constructor(readonly problems: string[]) {
@@ -14,7 +14,7 @@ export class PackBuildError extends Error {
 
 /** Checks references inside a manifest that already matches its schema. */
 export function findManifestProblems(manifest: PackManifest): string[] {
-  const { pack, sources, taxa, regionSets, taxonRegions, photos, cards } = manifest;
+  const { pack, sources, taxa, regionSets, taxonRegions, photos, cards, difficulty } = manifest;
   const photographed = new Set(photos.map((photo) => photo.taxon));
   return [
     ...findIntegrityProblems({
@@ -25,6 +25,7 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       regionSets,
       taxonRegions,
       curations: [],
+      difficulty,
     }),
     ...findPhotoProblems(photos, taxa),
     ...findCardProblems(cards, photos),
@@ -32,6 +33,19 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       .filter((id) => !photographed.has(id))
       .map((id) => `Pack ${pack.id}: taxon ${id} has no photos`),
   ];
+}
+
+/** The worked-out difficulties that a pack can use: its own birds and photos, and all questions. */
+function pickDifficulty(
+  { bird, view, photo, question }: DifficultyRecords,
+  taxa: ReadonlySet<string>,
+  photos: ReadonlySet<string>,
+): DifficultyRecords {
+  /** Keys look like "species:mallard/hen" and "species:mallard-inat-1". */
+  const nameIn = (key: string) => key.slice(key.indexOf(':') + 1).split('/')[0] ?? '';
+  const pick = (records: typeof bird, names: ReadonlySet<string>) =>
+    Object.fromEntries(Object.entries(records).filter(([key]) => names.has(nameIn(key))));
+  return { bird: pick(bird, taxa), view, photo: pick(photo, photos), question };
 }
 
 /**
@@ -47,12 +61,13 @@ export function buildPackManifest(
   if (!pack) throw new PackBuildError([`Pack ${packId} does not exist`]);
 
   const inPack = new Set(pack.taxa);
-  const curations = library.curations.filter(({ taxon }) => inPack.has(taxon));
+  const curations = listReleased(library.curations).filter(({ taxon }) => inPack.has(taxon));
+  const photos = curations.flatMap(toPhotos);
   const taxonRegions = library.taxonRegions.filter(({ taxon }) => inPack.has(taxon));
   const cited = new Set([...library.regionSets, ...taxonRegions].flatMap(({ sources }) => sources));
 
   const result = packManifestSchema.safeParse({
-    schemaVersion: 4,
+    schemaVersion: 5,
     version,
     pack,
     sources: library.sources.filter(({ id }) => cited.has(id)),
@@ -64,8 +79,9 @@ export function buildPackManifest(
         lookAlikes: taxon.lookAlikes.filter((id) => inPack.has(id)),
       })),
     taxonRegions,
-    photos: curations.flatMap(toPhotos),
+    photos,
     cards: toCards(curations),
+    difficulty: pickDifficulty(library.difficulty, inPack, new Set(photos.map(({ id }) => id))),
   });
   if (!result.success) {
     throw new PackBuildError(

@@ -194,7 +194,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-024: Show the development pack on the live site while its labels are unverified (2026-12-22)
 
-- **Status:** accepted (D-070 proposes to replace it)
+- **Status:** superseded by D-070
 - **Context:** Merging to `main` deploys the site, and the first playable round uses the development pack, whose species labels no expert has checked. A wrong label teaches the wrong answer (`DESIGN.md` §4.4).
 - **Decision:** Show the development pack on the live site for now. The home screen tells players that the labels have not been checked, as long as the pack contains unverified photos.
 - **Alternatives considered:** Showing the photos only in local builds until the label review.
@@ -652,7 +652,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-068: Take names, look-alikes, and eclipse plumage from cited publications (2026-12-23)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The names, look-alike pairs, and questions about eclipse plumage were written from general knowledge, and were waiting for an expert. D-067 replaces the expert with publications. The game also asked about eclipse plumage for every duck, although some drakes look about the same all year.
 - **Decision:**
   - Every taxon lists the publications that it was checked against (`sources`).
@@ -664,7 +664,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-069: Hold back up to three photos of each well-covered species (2026-12-23)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-066 leaves it to the full pack to decide which photos to hold back for later checks of the difficulties.
 - **Decision:** Hold back up to three photos of each species with at least 14 agreed photos, across the levels of difficulty. Photos from the preview are never chosen, because testers have seen them. A photo stays in the pack when it is one of the last three of its kind: a hen, a drake in eclipse, a young bird, a bird in flight, or a level of difficulty. This holds back 104 photos, and leaves 549 in the pack.
 - **Alternatives considered:** Holding back a fixed share of every species (scarce birds would lose photos that players need); holding back none (nothing new would be left to test with).
@@ -672,7 +672,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-070: Put the full Ducks & Coots pack on the site in place of the preview (2026-12-23)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-024 shows a preview of ten species with unchecked labels on the site. The core pack now has photos of all 39 species, each agreed on by several people (D-067).
 - **Decision:** The site offers the full pack, and the preview pack is removed. The home and about screens say that several people agreed on the species in each photo, and that no expert has checked them. The photos still come from iNaturalist's open-data storage until DD-1.13 (D-016).
 - **Changes:** Replaces D-024.

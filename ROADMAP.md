@@ -632,13 +632,13 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Notes:**
     - The pack has 549 photos and 736 cards of all 39 species, and 104 more photos are held back for later checks. Another 25 photos of the preview are held back because too few people agree on them.
     - Every photo comes from iNaturalist. Wikimedia Commons and the USFWS library were not searched, because the build environment could not reach them.
-    - The new decisions are D-068 to D-070 (proposed).
+    - The new decisions are D-068 to D-070 (accepted).
     - Tasks 1 to 3 share a commit, because validation refuses photos without enough agreement.
     - The least covered birds are Spectacled Eider (6 photos) and Muscovy Duck (10). `npm run content:build -- ducks-and-coots` lists every gap.
     - Look-alike pairs from publications made some look-alike groups larger. The Scaup challenge now includes Redhead.
   - **Follow-ups:**
     - Search Wikimedia Commons and the USFWS library for the gaps: birds in flight, hens of Steller's and Spectacled Eider and White-winged Scoter, drakes in eclipse, and young birds. Both sources need rules in `src/content/photos.ts` first.
-    - No species can be mastered yet, because none has three photos in each of its categories (D-035). Drakes on the water are covered for 31 species, but no species has enough drakes and hens in flight. Decide whether mastering should need only the categories that the pack has enough photos of.
+    - No species can be mastered yet, because none has three photos in each of its categories (D-035). Drakes on the water are covered for 31 species, but no species has enough drakes and hens in flight. The maintainer keeps the rule, and wants more photos first.
     - No publication was found that settles the list of left-out rarities anew. It still rests on the sources for D-021.
     - A download takes 170 to 180 MB per flyway. DD-1.13 should make the photos smaller.
 

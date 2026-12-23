@@ -4,7 +4,7 @@ import { guessOf, isAbout, type Answer, type AnsweredPart } from './answer';
 import { chanceOfRight, luckyGuess } from './chance';
 import { rateDifficulty, type Asked, type Corrections, type EngineCard } from './difficulty';
 import { correct, sum, weigh, type Estimate } from './estimate';
-import { practice, recall, type Memory } from './memory';
+import { glimpse, practice, recall, type Memory } from './memory';
 
 /*
  * What a player brings (DESIGN.md §4.3, D-038): skill, memory of the bird, and memory of the photo.
@@ -22,6 +22,11 @@ export interface Player {
   birds: Map<string, Memory>;
   /** By photo ID: every photo that the player has seen, in any mode. */
   photos: Map<string, Memory>;
+  /**
+   * Taxon IDs of birds that the player could not name in a challenge, until they are asked about
+   * them in learning mode (D-053).
+   */
+  toReview: Set<string>;
   /** How many answers the player gave in learning mode. */
   answers: number;
 }
@@ -53,6 +58,7 @@ export function createPlayer(level?: StartingLevel): Player {
     skill: { overall, groups: new Map(), subjects: new Map() },
     birds: new Map(),
     photos: new Map(),
+    toReview: new Set(),
     answers: 0,
   };
 }
@@ -130,6 +136,7 @@ export function learnFrom(
   const remembered = answer.parts.every(({ right }) => right);
   const photoMemory = player.photos.get(photo);
   let photoLeft = recallPhoto(player, card, now);
+  const naming: AnsweredPart | undefined = answer.parts.find(isAbout('species'));
 
   // Challenges say nothing about skill, but the player has now seen the photo (D-037, D-041).
   if (answer.mode === 'learning') {
@@ -159,13 +166,20 @@ export function learnFrom(
       if (isNaming) birdLeft = correct(birdLeft, evidence, total);
       photoLeft = correct(photoLeft, evidence, total);
     }
-    const naming: AnsweredPart | undefined = answer.parts.find(isAbout('species'));
     if (naming) {
+      player.toReview.delete(taxon.id);
       player.birds.set(taxon.id, practice(player.birds.get(taxon.id), birdLeft, naming.right, now));
     }
+  } else if (naming && !naming.right) {
+    player.toReview.add(taxon.id);
   }
   if (!photoMemory) photoLeft = recall(undefined, now);
   player.photos.set(photo, practice(photoMemory, photoLeft, remembered, now));
+
+  const { comparedWith } = answer;
+  if (comparedWith && !player.photos.has(comparedWith)) {
+    player.photos.set(comparedWith, glimpse(now));
+  }
 }
 
 export interface ReplayOptions {

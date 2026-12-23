@@ -6,7 +6,7 @@ import type { Filters } from './filters';
  * How often a species is drawn. Rare birds stay frequent enough to practice, because several of
  * them are protected look-alikes that hunters must recognize.
  */
-const abundanceWeights: Record<Abundance, number> = { common: 4, uncommon: 2, rare: 1 };
+export const abundanceWeights: Record<Abundance, number> = { common: 4, uncommon: 2, rare: 1 };
 
 export interface DeckTaxon {
   taxon: Taxon;
@@ -76,6 +76,27 @@ export function buildDeck(manifests: readonly PackManifest[], filters: Filters):
 
 export function toEngineCard({ id, crop }: Card, photo: Photo, taxon: Taxon): EngineCard {
   return { id, photo: photo.id, taxon, tags: photo.tags, crop };
+}
+
+/** A card with everything that the game and the engine need to know about it. */
+export interface DeckCard {
+  card: EngineCard;
+  source: DeckPhoto;
+  taxon: Taxon;
+}
+
+/** Every card that a round can draw from the deck. */
+export function listDeckCards({ taxa, photos }: Pick<Deck, 'taxa' | 'photos'>): DeckCard[] {
+  const birds = new Map(taxa.map(({ taxon }) => [taxon.id, taxon]));
+  return photos.flatMap((source) => {
+    const taxon = birds.get(source.photo.taxon);
+    if (!taxon) return [];
+    return source.cards.map((card) => ({
+      card: toEngineCard(card, source.photo, taxon),
+      source,
+      taxon,
+    }));
+  });
 }
 
 /** Every card of the packs, by ID, whatever the player's filters are. */

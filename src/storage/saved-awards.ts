@@ -4,7 +4,12 @@ import { loadValue, saveValue } from './saved-value';
 
 const storageKey = 'duckdeck.awards';
 
-const awardsSchema = z.object({ mastered: z.array(z.string()), badges: z.array(z.string()) });
+/** Awards saved by an earlier version lack the newer ones. */
+const awardsSchema = z.object({
+  mastered: z.array(z.string()),
+  badges: z.array(z.string()),
+  lookAlikeGroups: z.array(z.string()).default([]),
+});
 
 /** The awards saved on this device. */
 export function loadAwards(): Awards {

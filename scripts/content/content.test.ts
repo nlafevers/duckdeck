@@ -7,6 +7,7 @@ import { buildPackManifest } from '../../src/content/manifest';
 import { makeCuratedPhoto } from '../../src/content/fixtures';
 import { listDifficulties } from '../../src/content/manifest-report';
 import { createPlayer } from '../../src/engine/player';
+import { createChallenge, defaultChallenge, listBirdSets } from '../../src/game/challenge';
 import { buildDeck } from '../../src/game/deck';
 import { listFilterOptions, resolveFilters } from '../../src/game/filters';
 import { createRound } from '../../src/game/round';
@@ -148,13 +149,55 @@ describe('development pack', () => {
   });
 });
 
-describe('the core pack with only the Pacific Flyway selected', () => {
-  // Most core species have no photos yet, so each gets three made-up ones.
+/** Most core species have no photos yet, so each gets three made-up ones. */
+function buildCorePack() {
   const curations = corePack().taxa.map((taxon, index) => ({
     taxon,
     photos: [1, 2, 3].map((photo) => makeCuratedPhoto(index * 10 + photo)),
   }));
-  const manifest = buildPackManifest({ ...library, curations }, 'ducks-and-coots', '0.1.0');
+  return buildPackManifest({ ...library, curations }, 'ducks-and-coots', '0.1.0');
+}
+
+describe('ID challenges with the core pack', () => {
+  const manifest = buildCorePack();
+  const deck = buildDeck([manifest], resolveFilters(listFilterOptions([manifest]), null));
+  const sets = listBirdSets(deck, library.lookAlikeGroups);
+
+  function setOf(id: string) {
+    const set = sets.find((entry) => entry.id === id);
+    if (!set) throw new Error(`There is no set ${id}`);
+    return set;
+  }
+
+  it('can draw from every look-alike group, all birds, and the rare ones', () => {
+    const groups = library.lookAlikeGroups.map(({ id }) => id);
+    expect(sets.map(({ id }) => id)).toEqual(['all', 'rare', ...groups]);
+  });
+
+  it('draws and offers only scaup and their look-alikes in a Scaup challenge', () => {
+    const scaup = ['greater-scaup', 'lesser-scaup', 'ring-necked-duck', 'tufted-duck'];
+    const settings = { ...defaultChallenge, birds: 'scaup' };
+    const options = { length: 10, player: createPlayer() };
+    const questions = Array.from({ length: 20 }, () =>
+      createChallenge(deck, setOf('scaup'), settings, options),
+    ).flat();
+    expect(questions).toHaveLength(200);
+    expect(new Set(questions.map(({ taxon }) => taxon.id))).toEqual(new Set(scaup));
+    for (const { choices } of questions) {
+      expect(choices.map(({ id }) => id).sort()).toEqual(scaup);
+    }
+  });
+
+  it('draws rare birds, such as the protected eiders, with the birds they resemble', () => {
+    const ids = setOf('rare').taxa.map(({ id }) => id);
+    expect(ids).toEqual(expect.arrayContaining(['stellers-eider', 'spectacled-eider']));
+    expect(ids).toEqual(expect.arrayContaining(['american-wigeon', 'mallard']));
+    expect(ids).not.toContain('ruddy-duck');
+  });
+});
+
+describe('the core pack with only the Pacific Flyway selected', () => {
+  const manifest = buildCorePack();
   const pacific = new Set(
     library.taxonRegions
       .filter(({ region }) => region === 'pacific-flyway')

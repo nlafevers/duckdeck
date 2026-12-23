@@ -1,10 +1,11 @@
-import { useState } from 'react';
 import type { Trait, Traits } from '../content/traits';
 import { traitTexts } from './trait-texts';
 
 interface TraitQuestionsProps {
   /** The traits to ask about, in order. */
   asked: readonly Trait[];
+  chosen: Traits;
+  onChoose: (traits: Traits) => void;
   /** Called without the traits that the player does not know. */
   onAnswer: (traits: Traits) => void;
 }
@@ -13,9 +14,7 @@ interface TraitQuestionsProps {
  * Asks about traits of the bird. The last answer finishes; the others can change until then. A
  * player who does not know can finish at any time.
  */
-export function TraitQuestions({ asked, onAnswer }: TraitQuestionsProps) {
-  const [chosen, setChosen] = useState<Traits>({});
-
+export function TraitQuestions({ asked, chosen, onChoose, onAnswer }: TraitQuestionsProps) {
   return (
     <div className="traits">
       {asked.map((trait) => (
@@ -34,7 +33,7 @@ export function TraitQuestions({ asked, onAnswer }: TraitQuestionsProps) {
               aria-pressed={chosen[trait] === value}
               onClick={() => {
                 const updated = { ...chosen, [trait]: value };
-                setChosen(updated);
+                onChoose(updated);
                 if (asked.every((other) => updated[other] !== undefined)) onAnswer(updated);
               }}
             >

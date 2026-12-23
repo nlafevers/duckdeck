@@ -1,9 +1,9 @@
 import type { Taxon } from '../content/schema';
 import { readTraits, traits, type Traits } from '../content/traits';
-import type { Asked, SpeciesWay } from '../engine/difficulty';
+import type { Asked, EngineCard, Limits, SpeciesWay } from '../engine/difficulty';
 import type { PlannedQuestion } from '../engine/learning-round';
 import { scoreAnswer, type Outcome } from '../engine/points';
-import type { Deck, DeckPhoto } from './deck';
+import type { Deck, DeckCard, DeckPhoto } from './deck';
 import { shuffle, type Random } from './random';
 
 export interface QuestionPart {
@@ -16,7 +16,7 @@ export interface QuestionPart {
 
 /** One card and everything that the player is asked about it. */
 export interface Question {
-  card: PlannedQuestion['card'];
+  card: EngineCard;
   source: DeckPhoto;
   /** The right species. */
   taxon: Taxon;
@@ -24,6 +24,12 @@ export interface Question {
   choices: Taxon[];
   /** The species first, then anything else that the question asks. */
   parts: readonly QuestionPart[];
+}
+
+const noLimits: Limits = { answerMs: null, photoMs: null };
+
+export function limitsOf({ parts }: Pick<Question, 'parts'>): Limits {
+  return parts[0]?.asked.limits ?? noLimits;
 }
 
 /** Help that the player took: a suggested name, or picking one of several birds that a name fits. */
@@ -53,28 +59,43 @@ export interface AnsweredQuestion {
   question: Question;
   response: Response;
   parts: readonly GradedPart[];
+  /** After a miss, a photo of the bird that the player named, if there is one. */
+  comparedWith: DeckPhoto | null;
 }
 
 /** Turns a planned question into one that can be shown. */
 export function createQuestion(
-  { card, parts }: PlannedQuestion,
-  { source, taxon }: { source: DeckPhoto; taxon: Taxon },
+  { parts }: Pick<PlannedQuestion, 'parts'>,
+  deckCard: DeckCard,
   deck: Pick<Deck, 'taxa' | 'distantLookAlikes'>,
   random: Random,
 ): Question {
+  const choices = parts.flatMap(({ asked: { way }, choiceCount }) =>
+    choiceCount > 0 && way !== 'both'
+      ? drawChoices(deckCard.taxon, way, choiceCount, deck, random)
+      : [],
+  );
+  return buildQuestion(
+    deckCard,
+    parts.map(({ asked }) => asked),
+    choices,
+  );
+}
+
+/** Puts a question together. Without choices, the player types the name of the species. */
+export function buildQuestion(
+  { card, source, taxon }: DeckCard,
+  asked: readonly Asked[],
+  choices: Taxon[],
+): Question {
   const known = readTraits(card.tags, taxon);
-  let choices: Taxon[] = [];
-  const shown = parts.map(({ asked, choiceCount }): QuestionPart => {
-    const { subject, way } = asked;
-    if (subject !== 'species') {
-      return { asked, choices: traitValues[subject], expected: known[subject] ?? '' };
-    }
-    if (choiceCount > 0 && way !== 'both') {
-      choices = drawChoices(taxon, way, choiceCount, deck, random);
-    }
-    return { asked, choices: choices.map(({ id }) => id), expected: taxon.id };
+  const parts = asked.map((part): QuestionPart => {
+    const { subject } = part;
+    return subject === 'species'
+      ? { asked: part, choices: choices.map(({ id }) => id), expected: taxon.id }
+      : { asked: part, choices: traitValues[subject], expected: known[subject] ?? '' };
   });
-  return { card, source, taxon, choices, parts: shown };
+  return { card, source, taxon, choices, parts };
 }
 
 /** The possible answers about each trait, in the order shown. */
@@ -120,7 +141,11 @@ function toTenths(points: number): number {
 }
 
 /** Judges every part of an answer on its own, and gives points for it (D-040). */
-export function gradeResponse(question: Question, response: Response): AnsweredQuestion {
+export function gradeResponse(
+  question: Question,
+  response: Response,
+  comparedWith: DeckPhoto | null = null,
+): AnsweredQuestion {
   const parts = question.parts.map((part): GradedPart => {
     const { asked, choices, expected } = part;
     const { subject } = asked;
@@ -134,7 +159,7 @@ export function gradeResponse(question: Question, response: Response): AnsweredQ
       points: toTenths(scoreAnswer(question.card, [scored])),
     };
   });
-  return { question, response, parts };
+  return { question, response, parts, comparedWith };
 }
 
 /** Adds up points without leaving traces of rounding, such as 0.30000000000000004. */

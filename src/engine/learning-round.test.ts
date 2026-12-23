@@ -53,6 +53,18 @@ describe('planLearningRound', () => {
     );
   });
 
+  it('brings back birds missed in a challenge, even when the player has outgrown them', () => {
+    const player = makePlayer(12, deck);
+    expect(plan(player).questions).toEqual([]);
+    const missed = deck.slice(0, 2).map(({ taxon }) => taxon.id);
+    for (const id of missed) player.toReview.add(id);
+    const round = plan(player);
+    expect(round.outgrown).toBe(true);
+    expect(round.questions.map(({ card, reason }) => [card.taxon.id, reason]).sort()).toEqual(
+      missed.map((id) => [id, 'review']).sort(),
+    );
+  });
+
   it('brings back birds before they are forgotten', () => {
     const known = deck.slice(0, 4);
     const ids = known.map(({ taxon }) => taxon.id).sort();

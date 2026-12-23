@@ -8,7 +8,7 @@ DuckDeck is an installable web app that will work offline in the field.
 
 ## Status
 
-Early development. You can play rounds of 5, 10, or 20 cards from a small set of photos, and choose which flyways they draw from. Rounds adapt to your answers, which are saved only on your device. The app asks once how well you know ducks. As you learn, questions ask for more: typing the name, or telling a bird's sex, age, and plumage as well. Birds come back before you forget them. A field journal keeps track of the species you have mastered. The species labels on these photos have not been checked by an expert yet. See [`ROADMAP.md`](ROADMAP.md) for progress.
+Early development. You can play rounds of 5, 10, or 20 cards from a small set of photos, and choose which flyways they draw from. Rounds adapt to your answers, which are saved only on your device. The app asks once how well you know ducks. As you learn, questions ask for more: typing the name, or telling a bird's sex, age, and plumage as well. Birds come back before you forget them, and after a miss the app shows the bird you named beside the right one. In ID Challenge Mode, you set the difficulty yourself: the birds, how much to name, and the time. A field journal keeps track of the species you have mastered. The species labels on these photos have not been checked by an expert yet. See [`ROADMAP.md`](ROADMAP.md) for progress.
 
 ## Run It Locally
 

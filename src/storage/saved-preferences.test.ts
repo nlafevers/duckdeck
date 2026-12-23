@@ -9,7 +9,12 @@ afterEach(() => {
 describe('saved preferences', () => {
   it('start with the defaults, and come back as saved', () => {
     expect(loadPreferences()).toEqual(defaultPreferences);
-    const chosen = { roundLength: 20, startingLevel: 'expert', suggestNames: true } as const;
+    const chosen = {
+      roundLength: 20,
+      startingLevel: 'expert',
+      suggestNames: true,
+      showRewards: false,
+    } as const;
     expect(savePreferences(chosen)).toBe(true);
     expect(loadPreferences()).toEqual(chosen);
   });

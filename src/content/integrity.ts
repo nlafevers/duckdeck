@@ -2,6 +2,7 @@ import { findCardProblems, findPhotoProblems } from './photos';
 import { toCards, toPhotos } from './curation';
 import type {
   Curation,
+  LookAlikeGroup,
   Pack,
   Region,
   RegionKind,
@@ -16,6 +17,7 @@ import { findDuplicates } from './duplicates';
 export interface ContentLibrary {
   sources: Source[];
   taxa: Taxon[];
+  lookAlikeGroups: LookAlikeGroup[];
   packs: Pack[];
   regionSets: RegionSet[];
   taxonRegions: TaxonRegion[];
@@ -38,6 +40,7 @@ export function findIntegrityProblems(library: ContentLibrary): string[] {
   return [
     ...findDuplicateProblems(library),
     ...findTaxonProblems(library.taxa),
+    ...findLookAlikeGroupProblems(library),
     ...library.regionSets.flatMap(findRegionProblems),
     ...findTaxonRegionProblems(library),
     ...findPackProblems(library),
@@ -46,10 +49,17 @@ export function findIntegrityProblems(library: ContentLibrary): string[] {
   ];
 }
 
-function findDuplicateProblems({ sources, taxa, packs, regionSets }: ContentLibrary): string[] {
+function findDuplicateProblems({
+  sources,
+  taxa,
+  lookAlikeGroups,
+  packs,
+  regionSets,
+}: ContentLibrary): string[] {
   const collections: [string, (string | number)[]][] = [
     ['source ID', sources.map((source) => source.id)],
     ['taxon ID', taxa.map((taxon) => taxon.id)],
+    ['look-alike group ID', lookAlikeGroups.map((group) => group.id)],
     ['pack ID', packs.map((pack) => pack.id)],
     ['region set ID', regionSets.map((set) => set.id)],
     ['region ID', regionSets.flatMap((set) => set.regions.map((region) => region.id))],
@@ -142,6 +152,18 @@ function findTaxonRegionProblems({ taxa, regionSets, taxonRegions }: ContentLibr
       ...(regionIds.has(region) ? [] : [`Abundance record: region ${region} does not exist`]),
     ]),
   ];
+}
+
+function findLookAlikeGroupProblems({ taxa, lookAlikeGroups }: ContentLibrary): string[] {
+  const taxonIds = new Set(taxa.map((taxon) => taxon.id));
+  return lookAlikeGroups.flatMap((group) => [
+    ...findDuplicates(group.taxa).map(
+      (id) => `Look-alike group ${group.id}: taxon ${String(id)} is listed twice`,
+    ),
+    ...group.taxa
+      .filter((id) => !taxonIds.has(id))
+      .map((id) => `Look-alike group ${group.id}: taxon ${id} does not exist`),
+  ]);
 }
 
 function findPackProblems(library: ContentLibrary): string[] {

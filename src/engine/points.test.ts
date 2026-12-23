@@ -16,7 +16,7 @@ const species = (outcome: Outcome, choiceCount = 4): ScoredPart => ({
   choiceCount,
   outcome,
 });
-const askSex: Asked = { subject: 'sex', way: 'both', timed: false };
+const askSex: Asked = { subject: 'sex', way: 'both' };
 
 describe('worthOf', () => {
   it('is 1.25 for the average card, which the typical player gets right 80% of the time', () => {

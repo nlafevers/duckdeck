@@ -8,9 +8,9 @@ interface CardPhotoProps {
   crop: Crop | null;
   alt: string;
   /** Called when the player can see the photo. */
-  onReady: () => void;
+  onReady?: () => void;
   /** Called when the player gives up on a photo that does not load. */
-  onSkip: () => void;
+  onSkip?: () => void;
 }
 
 /** Shows one card's part of a photo, as large as the screen allows. */
@@ -33,9 +33,11 @@ export function CardPhoto({ imageUrl, crop, alt, onReady, onSkip }: CardPhotoPro
           >
             Try again
           </button>
-          <button type="button" className="button button--quiet" onClick={onSkip}>
-            Skip this photo
-          </button>
+          {onSkip && (
+            <button type="button" className="button button--quiet" onClick={onSkip}>
+              Skip this photo
+            </button>
+          )}
         </div>
       </div>
     );
@@ -58,7 +60,7 @@ export function CardPhoto({ imageUrl, crop, alt, onReady, onSkip }: CardPhotoPro
           }}
           onLoad={({ currentTarget: { naturalWidth, naturalHeight } }) => {
             setAspectRatio((naturalWidth * width) / (naturalHeight * height));
-            onReady();
+            onReady?.();
           }}
           onError={() => {
             setFailed(true);

@@ -2,13 +2,14 @@
 
 Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describes the content model, and `src/content/schema.ts` defines the exact fields. Image files are never stored here (D-016).
 
-| Path             | Contents                                                                            |
-| :--------------- | :---------------------------------------------------------------------------------- |
-| `sources.json`   | Publications and pages that other files cite by ID                                  |
-| `taxa/`          | Taxa: names, group, codes, look-alikes, confusion baselines, and field-mark notes   |
-| `packs/`         | One file per pack, listing its taxa                                                 |
-| `region-sets/`   | One file per region set: flyways and the states, provinces, and territories in them |
-| `taxon-regions/` | How common each taxon is in each flyway, with sources                               |
+| Path                     | Contents                                                                            |
+| :----------------------- | :---------------------------------------------------------------------------------- |
+| `sources.json`           | Publications and pages that other files cite by ID                                  |
+| `taxa/`                  | Taxa: names, group, codes, look-alikes, confusion baselines, and field-mark notes   |
+| `look-alike-groups.json` | Groups of similar birds to choose from in ID Challenge Mode                         |
+| `packs/`                 | One file per pack, listing its taxa                                                 |
+| `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them |
+| `taxon-regions/`         | How common each taxon is in each flyway, with sources                               |
 
 After any change, run:
 
@@ -54,6 +55,7 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 - **iNaturalist taxon IDs** come from the active species in the [iNaturalist open data](https://github.com/inaturalist/inaturalist-open-data) taxa file.
 - **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.
 - **Look-alikes** must be listed on both taxa.
+- **Look-alike groups** hold only the birds that give the group its name. Rounds add their look-alikes.
 - **Confusion baselines** say how easily a bird is mistaken for another species: `low`, `medium`, or `high`. `breedingMale` is for drakes in breeding plumage, and `other` is for every other bird. Give both the same value when the sexes look alike. They are rough estimates that play corrects (D-030).
 - **Field marks** are short, plain notes in the project's own words. Do not copy them from field guides.
 

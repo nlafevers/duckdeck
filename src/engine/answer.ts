@@ -18,6 +18,8 @@ export interface Answer {
   card: string;
   /** Only learning mode changes skill and difficulty (D-041). */
   mode: 'learning' | 'challenge';
+  /** The photo of another bird that the player saw beside this one after a miss. */
+  comparedWith?: string | null;
   /** Milliseconds since 1970. */
   answeredAt: number;
   parts: readonly AnsweredPart[];

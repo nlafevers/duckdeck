@@ -23,13 +23,20 @@ export interface EngineCard {
 export type SpeciesWay =
   'unlike' | 'same-group' | 'look-alikes' | 'typed' | 'typed-with-suggestions';
 
+/** How much time the player has, in milliseconds. Null is as long as they like. */
+export interface Limits {
+  answerMs: number | null;
+  /** How long the photo shows. A second or two is called a flush. */
+  photoMs: number | null;
+}
+
 /** One subject that a question asks about, and how. */
 export interface Asked {
   subject: Subject;
   /** `both` offers the two possible answers about the sex, age, or eclipse plumage. */
   way: SpeciesWay | 'both';
-  /** Whether time to answer is limited. */
-  timed: boolean;
+  /** Left out when the player can take as long as they like. */
+  limits?: Limits;
 }
 
 export const difficultyParts = ['bird', 'view', 'photo', 'question'] as const;
@@ -56,8 +63,11 @@ export const noCorrections: Corrections = {
   question: new Map(),
 };
 
-function questionKey({ subject, way, timed }: Asked): string {
-  return `${subject}:${way}${timed ? '/timed' : ''}`;
+function questionKey({ subject, way, limits }: Asked): string {
+  const { answerMs = null, photoMs = null } = limits ?? {};
+  const answer = answerMs === null ? '' : `/answer-${String(answerMs)}`;
+  const photo = photoMs === null ? '' : `/photo-${String(photoMs)}`;
+  return `${subject}:${way}${answer}${photo}`;
 }
 
 /** Names each part of a card's difficulty. Cards that share a part share its key. */

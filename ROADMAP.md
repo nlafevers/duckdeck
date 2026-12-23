@@ -454,15 +454,46 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Have a knowledgeable person review the hunters' names in `content/taxa/`, together with the labels (DD-1.12).
     - Point players who have outgrown learning mode to the challenges (DD-1.9).
 
-- [ ] **DD-1.9** Teaching feedback and the fine details challenge
-  - **Detail:** sketch
-  - **Goal:** Every miss teaches the difference, and players who outgrow learning mode can take on the hardest identifications.
+- [x] **DD-1.9** Teaching feedback and ID Challenge Mode (Branch: milestone/dd-1.9-id-challenge, PR: #14)
+  - **Detail:** ready
+  - **Goal:** Every miss in Learning Mode teaches the difference, and players who outgrow Learning Mode can take on the hardest identifications.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.15
-  - **Scope:** Side-by-side comparison of the chosen and correct taxa with field-mark notes; the fine details challenge (D-041), with the player choosing the birds (such as one look-alike group or rare birds), how much to name, and a timer or flush; its own points.
-  - **Constraints:** D-041. Challenges do not change skill or photo difficulty.
+  - **Scope:**
+    - After a miss in Learning Mode, the chosen and the right bird side by side, each with a photo and its field marks. When no other bird was chosen, the field marks of the right one
+    - ID Challenge Mode (D-041, D-053), with choices for the birds (all, rare birds, or one look-alike group), how much to name, how to answer, and time limits for the answer and the photo
+    - A badge for each look-alike group that the player can tell apart, and special streaks for hens, drakes in eclipse, and young birds (D-057)
+    - A setting that hides badges and streaks (D-059)
+    - Points by fair odds, with a total of their own
+    - Birds missed in the challenge come up for review in Learning Mode
+    - The home screen offers both modes, and players who have outgrown Learning Mode are pointed to the challenge
+    - A version of the answer format that holds the mode, the limits, and the photo shown for comparison
+  - **Constraints:** D-026, D-027, D-037, D-040, D-041, D-053. Challenges do not change skill or photo difficulty.
   - **Out of scope:** hunting and survey challenges (Phase 2); confusion-data-driven answer choices (Phase 3)
-  - **Decisions needed:** how the challenge awards points (recommended: fair odds, as in D-040); the names of the challenges; whether missed birds are offered for review in learning mode (recommended: yes, as an offer)
-  - **Done when:** a browser test answers wrongly and sees both taxa compared; a Scaup challenge round draws only scaup and their look-alikes; a test shows that a challenge leaves the player's skill unchanged.
+  - **Decisions needed:** none (D-053)
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+  - **Done when:**
+    - A browser test answers wrongly and sees both taxa compared
+    - A Scaup challenge round draws only scaup and their look-alikes
+    - A test shows that a challenge leaves the player's skill unchanged
+    - A test shows that a bird missed in the challenge comes up in the next round of Learning Mode
+    - A browser test plays a challenge with a flush and finds its points in a total of their own
+    - Tests show that a badge needs every bird of its group, and when special streaks start and end
+  - **Plan:**
+    - [x] **DD-1.9.1** The engine: birds missed in a challenge are due for review, compared photos count as seen, and timers and flushes have a difficulty (Commit: 06633dc)
+    - [x] **DD-1.9.2** Look-alike groups as content, and rounds for the challenge (Commit: d83a463)
+    - [x] **DD-1.9.3** The new answer format, and points, streaks, and records per mode (Commit: 72ab439)
+    - [x] **DD-1.9.4** The comparison after a miss (Commit: c1e089e)
+    - [x] **DD-1.9.5** The screens: choosing a mode, setting up a challenge, timer and flush, and the summary (Commit: 71c4280)
+    - [x] **DD-1.9.6** Browser tests, decisions, and documentation (Commit: 17f5ff5)
+    - [x] **DD-1.9.7** Time menus, look-alike badges, special streaks, a setting that hides rewards, and comparisons in Learning Mode only (Commit: 6b3028f)
+  - **Notes:**
+    - The names, the points, and the review of missed birds are the maintainer's choices (D-053). The new decisions are D-054 to D-059 (accepted). The time menus, look-alike badges, special streaks, the setting that hides rewards, and no comparisons in challenges came from the maintainer's review.
+    - Two older tests failed at random, and no longer do: one took close to its time limit, and one expected three choices where a round may offer four.
+  - **Follow-ups:**
+    - Have a knowledgeable person review the look-alike groups in `content/look-alike-groups.json`, together with the labels (DD-1.12).
+    - Prefer photos whose difficulty is settled in challenges, and decide whether challenge answers may correct the difficulty of time limits (DD-1.16).
 
 - [ ] **DD-1.10** Install and offline play
   - **Detail:** sketch
@@ -549,7 +580,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Decisions needed:** who checks the limits each season; an official source for the Central and Pacific Flyway limits
   - **Done when:** validation rejects any stored limit or status without a source link; a browser test changes a limit and confirms the table; a state without stored limits can be used; the disclaimer appears with the table.
 
-- [ ] **DD-2.4** Hunting challenge
+- [ ] **DD-2.4** Hunt Challenge Mode
   - **Detail:** sketch
   - **Goal:** Players fill a legal bag in the fewest cards.
   - **Depends on:** DD-2.3
@@ -557,7 +588,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Decisions needed:** what a bird earns when the shot is legal but the name is wrong (recommended: part of its points); whether lifetime points can fall, and how far (recommended: yes, but never below zero); how many birds are not legal (recommended: about 3 in 10, to be tested); whether a larger limit makes a perfect hunt worth more (recommended: no)
   - **Done when:** a browser test plays a hunt to a full bag; tests show the scores in D-042, and that firing at every bird scores clearly below zero.
 
-- [ ] **DD-2.5** Survey challenge
+- [ ] **DD-2.5** Survey Challenge Mode
   - **Detail:** sketch
   - **Goal:** Players watch several photos and report what was there.
   - **Depends on:** DD-1.15

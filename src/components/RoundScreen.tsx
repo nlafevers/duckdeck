@@ -1,15 +1,21 @@
 import { useEffect, useState } from 'react';
 import type { Taxon } from '../content/schema';
+import type { Mode } from '../game/attempt';
+import type { ComparisonOptions } from '../game/comparison';
+import type { DeckPhoto } from '../game/deck';
 import { sumPoints, type AnsweredQuestion, type Question } from '../game/question';
 import { formatPoints } from './describe-points';
 import { QuestionView } from './QuestionView';
 
 interface RoundScreenProps {
+  mode: Mode;
   questions: readonly Question[];
   /** Every bird in the collection, to judge typed names. */
   names: readonly Taxon[];
-  /** Right answers in a row for a species, including the latest answer. */
+  /** Right answers in a row for a species, including the latest answer. Zero to not show them. */
   streakOf: (taxon: Taxon) => number;
+  /** Finds a photo of a bird that the player took the one in question for. */
+  findPhoto: (taxonId: string, options: Omit<ComparisonOptions, 'seen'>) => DeckPhoto | null;
   /** Called for every answer, as soon as it is given. */
   onAnswer: (answered: AnsweredQuestion, responseMs: number) => void;
   onFinish: (answers: AnsweredQuestion[]) => void;
@@ -17,9 +23,11 @@ interface RoundScreenProps {
 }
 
 export function RoundScreen({
+  mode,
   questions,
   names,
   streakOf,
+  findPhoto,
   onAnswer,
   onFinish,
   onQuit,
@@ -45,7 +53,7 @@ export function RoundScreen({
         </p>
         <p>Points: {formatPoints(sumPoints(answers.flatMap(({ parts }) => parts)))}</p>
         <button type="button" className="button button--quiet" onClick={onQuit}>
-          End round
+          {mode === 'learning' ? 'End round' : 'End challenge'}
         </button>
       </div>
       <QuestionView
@@ -54,6 +62,15 @@ export function RoundScreen({
         names={names}
         isLast={isLast}
         streak={streakOf(question.taxon)}
+        findComparison={
+          mode === 'learning'
+            ? ({ card }, chosen) =>
+                findPhoto(chosen, {
+                  like: card.tags,
+                  upcoming: new Set(questions.slice(index + 1).map((next) => next.card.photo)),
+                })
+            : null
+        }
         onAnswer={(answered, responseMs) => {
           setAnswers([...answers, answered]);
           onAnswer(answered, responseMs);

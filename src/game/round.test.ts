@@ -35,7 +35,11 @@ describe('createRound', () => {
     const photos = [0, 1].flatMap((copy) =>
       deck.photos.map((source) => {
         const id = `${source.photo.id}-${String(copy)}`;
-        const cards = source.cards.map((card) => ({ ...card, photo: id }));
+        const cards = source.cards.map((card) => ({
+          ...card,
+          id: `${card.id}-${String(copy)}`,
+          photo: id,
+        }));
         return { ...source, photo: { ...source.photo, id }, cards };
       }),
     );

@@ -3,9 +3,9 @@ import { appVersion } from '../app-version';
 import { idSchema, type Taxon } from '../content/schema';
 import { traits } from '../content/traits';
 import type { Answer } from '../engine/answer';
-import type { SpeciesWay } from '../engine/difficulty';
+import type { Asked, SpeciesWay } from '../engine/difficulty';
 import { engineVersion } from '../engine/version';
-import type { AnsweredQuestion } from './question';
+import { limitsOf, type AnsweredQuestion } from './question';
 
 /*
  * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026, D-037). The Phase 3 server will
@@ -81,12 +81,10 @@ const attemptPartSchema = z.strictObject({
   points: z.number().nonnegative(),
 });
 
-const attemptV3Schema = z.strictObject({
-  formatVersion: z.literal(3),
+const detailedFields = {
   ...sharedFields,
   /** A random ID, the same for all answers from this device. It says nothing about the person. */
   player: z.uuid(),
-  mode: z.enum(['learning']),
   photo: idSchema,
   parts: z.array(attemptPartSchema).min(1),
   /** Exactly what the player typed, or null when they picked from choices. */
@@ -98,17 +96,55 @@ const attemptV3Schema = z.strictObject({
   photoLimitMs: z.int().positive().nullable(),
   appVersion: z.string(),
   engineVersion: z.int().positive(),
+};
+
+/** Written by DD-1.15, when there was only one mode. */
+const attemptV3Schema = z.strictObject({
+  formatVersion: z.literal(3),
+  ...detailedFields,
+  mode: z.enum(['learning']),
+});
+
+export const modes = ['learning', 'id-challenge'] as const;
+export type Mode = (typeof modes)[number];
+
+const attemptV4Schema = z.strictObject({
+  formatVersion: z.literal(4),
+  ...detailedFields,
+  mode: z.enum(modes),
+  /** The birds that a challenge drew from, which the player knew. Null in learning mode. */
+  birdSet: idSchema.nullable(),
+  /** The photo of another bird that was shown beside this one after a miss. */
+  comparedWith: idSchema.nullable(),
 });
 
 export const attemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV1Schema,
   attemptV2Schema,
   attemptV3Schema,
+  attemptV4Schema,
 ]);
 export type Attempt = z.infer<typeof attemptSchema>;
-type EarlierAttempt = Exclude<Attempt, { formatVersion: 3 }>;
+type EarlierAttempt = Extract<Attempt, { formatVersion: 1 | 2 }>;
+
+function isEarlier(attempt: Attempt): attempt is EarlierAttempt {
+  return attempt.formatVersion < 3;
+}
+
+/** The mode that an answer comes from. There was only one before DD-1.9. */
+export function modeOf(attempt: Attempt): Mode {
+  return attempt.formatVersion === 4 ? attempt.mode : 'learning';
+}
+
+/** The points for each part. Answers from before DD-1.15 have none (D-048). */
+export function listPoints(attempt: Attempt): { points: number }[] {
+  return isEarlier(attempt) ? [] : attempt.parts;
+}
 
 export interface AttemptContext {
+  mode: Mode;
+  /** The birds that a challenge drew from. */
+  birdSet: string | null;
   player: string;
   round: string;
   responseMs: number;
@@ -116,16 +152,18 @@ export interface AttemptContext {
 }
 
 export function createAttempt(
-  { question, response, parts }: AnsweredQuestion,
-  { player, round, responseMs, answeredAt }: AttemptContext,
+  { question, response, parts, comparedWith }: AnsweredQuestion,
+  { mode, birdSet, player, round, responseMs, answeredAt }: AttemptContext,
 ): Attempt {
   const { card, source, taxon } = question;
+  const { answerMs, photoMs } = limitsOf(question);
   return {
-    formatVersion: 3,
+    formatVersion: 4,
     id: crypto.randomUUID(),
     player,
     round,
-    mode: 'learning',
+    mode,
+    birdSet,
     pack: source.pack,
     packVersion: source.packVersion,
     card: card.id,
@@ -141,8 +179,9 @@ export function createAttempt(
     })),
     typed: response.typed,
     hints: [...response.hints],
-    answerLimitMs: null,
-    photoLimitMs: null,
+    comparedWith: comparedWith?.photo.id ?? null,
+    answerLimitMs: answerMs,
+    photoLimitMs: photoMs,
     appVersion,
     engineVersion,
     answeredAt: answeredAt.toISOString(),
@@ -152,7 +191,7 @@ export function createAttempt(
 
 /** Whether the species was right, even if another part of the answer was not. */
 export function namedSpecies(attempt: Attempt): boolean {
-  if (attempt.formatVersion !== 3) return attempt.answer === attempt.taxon;
+  if (isEarlier(attempt)) return attempt.answer === attempt.taxon;
   return attempt.parts.some(
     ({ subject, given }) => subject === 'species' && given === attempt.taxon,
   );
@@ -164,25 +203,33 @@ type KnownTaxa = ReadonlyMap<string, Pick<Taxon, 'id' | 'group' | 'lookAlikes'>>
 export function toAnswer(attempt: Attempt, taxa: KnownTaxa): Answer {
   return {
     card: attempt.card,
-    mode: 'learning',
+    mode: modeOf(attempt) === 'learning' ? 'learning' : 'challenge',
+    comparedWith: attempt.formatVersion === 4 ? attempt.comparedWith : null,
     answeredAt: Date.parse(attempt.answeredAt),
-    parts:
-      attempt.formatVersion === 3
-        ? attempt.parts.map(({ subject, way, choices, expected, given }) => ({
-            asked: { subject, way, timed: attempt.answerLimitMs !== null },
-            choices,
-            given,
-            right: given === expected,
-          }))
-        : listEarlierParts(attempt, taxa),
+    parts: isEarlier(attempt)
+      ? listEarlierParts(attempt, taxa)
+      : attempt.parts.map(({ subject, way, choices, expected, given }) => ({
+          asked: {
+            subject,
+            way,
+            ...readLimits(attempt.answerLimitMs, attempt.photoLimitMs),
+          },
+          choices,
+          given,
+          right: given === expected,
+        })),
   };
+}
+
+function readLimits(answerMs: number | null, photoMs: number | null): Pick<Asked, 'limits'> {
+  return answerMs === null && photoMs === null ? {} : { limits: { answerMs, photoMs } };
 }
 
 function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['parts'] {
   const { taxon, answer, choices } = attempt;
-  const timed = attempt.formatVersion === 2 && attempt.timeLimitMs !== null;
+  const limits = readLimits(attempt.formatVersion === 2 ? attempt.timeLimitMs : null, null);
   const species = {
-    asked: { subject: 'species', way: findEarlierWay(attempt, taxa), timed },
+    asked: { subject: 'species', way: findEarlierWay(attempt, taxa), ...limits },
     choices,
     given: answer,
     right: answer === taxon,
@@ -192,7 +239,7 @@ function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['par
     const given = attempt.answerTraits[trait];
     // Players who did not know the species were not asked for more.
     if (given === undefined) return [];
-    const asked = { subject: trait, way: 'both', timed } as const;
+    const asked = { subject: trait, way: 'both', ...limits } as const;
     // Only the number of choices matters, and there were always two.
     return [{ asked, choices: ['', ''], given, right: given === attempt.traits[trait] }];
   });

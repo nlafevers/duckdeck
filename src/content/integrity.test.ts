@@ -44,6 +44,16 @@ describe('findIntegrityProblems', () => {
     expect(problems).toEqual(['Taxon mallard: look-alike mottled-duck does not list mallard back']);
   });
 
+  it('reports a look-alike group with a bird that does not exist or is listed twice', () => {
+    const problems = problemsAfter(({ lookAlikeGroups }) => {
+      at(lookAlikeGroups, 0).taxa.push('mallard', 'phantom-duck');
+    });
+    expect(problems).toEqual([
+      'Look-alike group mallards: taxon mallard is listed twice',
+      'Look-alike group mallards: taxon phantom-duck does not exist',
+    ]);
+  });
+
   it('reports duplicate IDs', () => {
     const problems = problemsAfter((library) => {
       library.sources.push(at(library.sources, 0));

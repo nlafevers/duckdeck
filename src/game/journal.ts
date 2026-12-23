@@ -99,9 +99,11 @@ export interface Awards {
   mastered: string[];
   /** One per species group and flyway, as `badgeId` names them. */
   badges: string[];
+  /** IDs of the look-alike groups that the player told apart in ID Challenge Mode. */
+  lookAlikeGroups: string[];
 }
 
-export const noAwards: Awards = { mastered: [], badges: [] };
+export const noAwards: Awards = { mastered: [], badges: [], lookAlikeGroups: [] };
 
 export function badgeId(flyway: string, group: SpeciesGroup): string {
   return `${flyway}/${group}`;
@@ -135,7 +137,7 @@ export function listBadges(manifests: readonly PackManifest[]): Badge[] {
   return [...badges.values()];
 }
 
-/** The awards the player has now: those earned before, and those the answers show. */
+/** The awards after answers in learning mode: those earned before, and those the answers show. */
 export function updateAwards(
   earlier: Awards,
   records: SpeciesRecords,
@@ -153,7 +155,7 @@ export function updateAwards(
   for (const { id, species } of listBadges(manifests)) {
     if (species.every((taxon) => mastered.has(taxon))) badges.add(id);
   }
-  return { mastered: [...mastered], badges: [...badges] };
+  return { ...earlier, mastered: [...mastered], badges: [...badges] };
 }
 
 export interface JournalSpecies {

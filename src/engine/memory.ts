@@ -55,6 +55,14 @@ export function recall(memory: Memory | undefined, now: number): Estimate {
 }
 
 /**
+ * The memory of a photo that was only shown for comparison. The player has seen it, but nothing
+ * says how much of it they remember, so it counts for nothing until they are asked about it.
+ */
+export function glimpse(now: number): Memory {
+  return { strength: recall(undefined, now), halfLife: firstHalfLife, practicedAt: now };
+}
+
+/**
  * The memory after the player saw the bird or photo and its name.
  *
  * @param recalled What was left of it just before, corrected by the player's answer.

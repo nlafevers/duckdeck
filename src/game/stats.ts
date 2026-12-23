@@ -1,8 +1,9 @@
-import type { PackManifest } from '../content/schema';
+import type { LookAlikeGroup, PackManifest } from '../content/schema';
 import { buildLearningDeck, type LearningDeck } from '../engine/learning-deck';
 import { listKnownBirds, type KnownBird } from '../engine/learning-round';
 import { replayAnswers, type Player, type StartingLevel } from '../engine/player';
-import { toAnswer, type Attempt } from './attempt';
+import { modeOf, toAnswer, type Attempt, type Mode } from './attempt';
+import { measureGroups, type GroupProgress } from './challenge-awards';
 import { listEngineCards } from './deck';
 import { recordSpecies, updateAwards, type Awards, type SpeciesRecords } from './journal';
 import { totalPoints } from './rewards';
@@ -10,8 +11,15 @@ import { totalPoints } from './rewards';
 /** Everything the app shows or uses about the player, worked out from the answer log. */
 export interface Stats {
   player: Player;
-  records: SpeciesRecords;
+  /** Every mode keeps its own totals (D-041). */
+  modes: Record<Mode, ModeStats>;
   awards: Awards;
+  /** How close the player is to telling apart the birds of each look-alike group. */
+  groups: GroupProgress[];
+}
+
+export interface ModeStats {
+  records: SpeciesRecords;
   points: number;
 }
 
@@ -19,21 +27,35 @@ export interface MeasureOptions {
   savedAwards: Awards;
   /** How the player answered "How well do you know ducks?", or null when they did not. */
   level: StartingLevel | null;
+  /** The groups that have a badge in ID Challenge Mode. */
+  lookAlikeGroups?: readonly LookAlikeGroup[];
 }
 
 export function measure(
   attempts: readonly Attempt[],
   manifests: readonly PackManifest[],
-  { savedAwards, level }: MeasureOptions,
+  { savedAwards, level, lookAlikeGroups = [] }: MeasureOptions,
 ): Stats {
-  const records = recordSpecies(attempts, manifests);
+  const measureMode = (mode: Mode): ModeStats => {
+    const own = attempts.filter((attempt) => modeOf(attempt) === mode);
+    return { records: recordSpecies(own, manifests), points: totalPoints(own) };
+  };
+  const learning = measureMode('learning');
+  // Earned badges stay, even when the player later mixes the birds up again.
+  const groups = measureGroups(attempts, lookAlikeGroups).map((progress) => ({
+    ...progress,
+    earned: progress.earned || savedAwards.lookAlikeGroups.includes(progress.group.id),
+  }));
   const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
   const answers = attempts.map((attempt) => toAnswer(attempt, taxa));
   return {
     player: replayAnswers(answers, listEngineCards(manifests), { level: level ?? undefined }),
-    records,
-    awards: updateAwards(savedAwards, records, manifests),
-    points: totalPoints(attempts),
+    modes: { learning, 'id-challenge': measureMode('id-challenge') },
+    awards: {
+      ...updateAwards(savedAwards, learning.records, manifests),
+      lookAlikeGroups: groups.filter(({ earned }) => earned).map(({ group }) => group.id),
+    },
+    groups,
   };
 }
 
@@ -52,10 +74,11 @@ export function buildReferenceDeck(manifests: readonly PackManifest[]): Learning
  */
 export function listBirdStates(
   deck: LearningDeck,
-  { player, records }: Pick<Stats, 'player' | 'records'>,
+  { player, modes }: Pick<Stats, 'player' | 'modes'>,
   now: number,
 ): KnownBird[] {
   return listKnownBirds(deck, player, now).filter(
-    ({ taxon, state }) => state === 'rusty' || (records.get(taxon.id)?.streak ?? 0) > 0,
+    ({ taxon, state }) =>
+      state === 'rusty' || (modes.learning.records.get(taxon.id)?.streak ?? 0) > 0,
   );
 }

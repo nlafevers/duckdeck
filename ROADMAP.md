@@ -604,8 +604,8 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Choose the photos to hold back (DD-1.12).
     - Players still cannot move their progress to another device. The answer file leaves out too much to be read back into the app.
 
-- [ ] **DD-1.12** Full Ducks & Coots pack content
-  - **Detail:** sketch
+- [-] **DD-1.12** Full Ducks & Coots pack content (Branch: milestone/dd-1.12-core-pack)
+  - **Detail:** ready
   - **Goal:** The core pack has enough well-labeled, tagged photos to build rounds for beginners and experts alike.
   - **Depends on:** DD-1.3, DD-1.6, DD-1.16
   - **Scope:**
@@ -618,6 +618,17 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Out of scope:** other packs (Phase 2)
   - **Decisions needed:** none. The rule for labels is D-067.
   - **Done when:** the coverage report shows every core game taxon with easy, medium, and hard photos where enough agreed photos exist, and lists the gaps; every protected look-alike has at least a few photos; validation rejects a release pack with a photo that is neither `agreed` nor `verified`.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: the coverage report, and screenshots of a round and the home screen with the full pack
+  - **Plan:**
+    - [ ] **DD-1.12.1** The label status `agreed`: the command that counts identifications, and the check on release packs
+    - [ ] **DD-1.12.2** Photos for the dabbling ducks and whistling-ducks
+    - [ ] **DD-1.12.3** Photos for the diving ducks, sea ducks, mergansers, Ruddy Duck, and American Coot
+    - [ ] **DD-1.12.4** Names, look-alikes, field marks, and eclipse plumage checked against publications that the content files cite
+    - [ ] **DD-1.12.5** The coverage report, and photos to hold back
+    - [ ] **DD-1.12.6** The full pack on the site in place of the preview, with a note on where labels come from
+    - [ ] **DD-1.12.7** Decisions and documentation
 
 - [ ] **DD-1.13** Photo hosting and first public release
   - **Detail:** sketch

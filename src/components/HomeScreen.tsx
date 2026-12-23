@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import type { KnownBird } from '../engine/learning-round';
 import type { Mode } from '../game/attempt';
 import type { SpecialStreak } from '../game/challenge-awards';
@@ -12,6 +13,11 @@ interface HomeScreenProps {
   /** Whether the selection has enough birds for a round. */
   playable: boolean;
   hasUnverified: boolean;
+  online: boolean;
+  /** Whether rounds use only downloaded photos, as they do without a connection. */
+  usesDownloads: boolean;
+  /** Shown above the modes, such as a new version of the app. */
+  notices: ReactNode;
   /** Whether there are enough photos for a challenge. */
   challengeable: boolean;
   /** Points earned in each mode, in total. */
@@ -25,6 +31,7 @@ interface HomeScreenProps {
   onChallenge: () => void;
   onJournal: () => void;
   onSettings: () => void;
+  onDownloads: () => void;
   onRetry: () => void;
 }
 
@@ -75,6 +82,9 @@ export function HomeScreen({
   selection,
   playable,
   hasUnverified,
+  online,
+  usesDownloads,
+  notices,
   challengeable,
   points,
   knownBirds,
@@ -84,16 +94,23 @@ export function HomeScreen({
   onChallenge,
   onJournal,
   onSettings,
+  onDownloads,
   onRetry,
 }: HomeScreenProps) {
   const birdsThatAre = (state: KnownBird['state']) =>
     knownBirds.filter((bird) => bird.state === state).map(({ taxon }) => taxon.commonName);
+  const tooFew = !usesDownloads
+    ? 'Your settings leave too few birds for a round. Turn on another flyway or pack, or play shorter rounds.'
+    : online
+      ? 'There are too few downloaded photos for a round. Download more, or turn off “Use only downloaded photos”.'
+      : 'You are offline, and there are too few downloaded photos for a round. Download some when you have a connection again.';
   return (
     <main className="screen home">
       <h1 className="home__title">DuckDeck</h1>
       <p className="home__tagline">
         Practice waterfowl identification with real photos, from close-up drakes to distant flocks.
       </p>
+      {notices}
       {status === 'failed' ? (
         <div role="alert">
           <p>The photo pack could not be loaded. Check your connection.</p>
@@ -122,11 +139,10 @@ export function HomeScreen({
       {status === 'loading' && <p>Loading…</p>}
       {status === 'ready' && (
         <>
-          <p>
-            {playable
-              ? selection
-              : 'Your settings leave too few birds for a round. Turn on another flyway or pack, or play shorter rounds.'}
-          </p>
+          <p>{playable ? selection : tooFew}</p>
+          {usesDownloads && playable && (
+            <p>{online ? '' : 'You are offline. '}Rounds use your downloaded photos.</p>
+          )}
           {streak > 0 && <p className="home__rewards">{streak}-day streak</p>}
           {specialStreaks.length > 0 && (
             <p className="home__birds">
@@ -141,6 +157,9 @@ export function HomeScreen({
             </button>
             <button type="button" className="button button--quiet" onClick={onSettings}>
               Settings
+            </button>
+            <button type="button" className="button button--quiet" onClick={onDownloads}>
+              Play offline
             </button>
           </div>
         </>

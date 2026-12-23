@@ -14,6 +14,7 @@ describe('saved preferences', () => {
       startingLevel: 'expert',
       suggestNames: true,
       showRewards: false,
+      onlyDownloaded: true,
     } as const;
     expect(savePreferences(chosen)).toBe(true);
     expect(loadPreferences()).toEqual(chosen);

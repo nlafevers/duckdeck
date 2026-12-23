@@ -596,7 +596,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.16.4** The tester's screen and the privacy note (Commit: 712e8cb)
     - [x] **DD-1.16.5** Held-back photos, browser test, decisions, and documentation (Commit: a513a51, 8c36945)
   - **Notes:**
-    - The new decisions are D-064 and D-066 (accepted), and D-065 (proposed).
+    - The new decisions are D-064 to D-066 (accepted).
     - `content/difficulty.json` is empty until testers send their first files, so difficulties are still the first guesses.
     - No photo is held back yet (D-066).
     - The maintainer shared a file from an Android phone after the merge, and the command read it.
@@ -609,14 +609,14 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Goal:** The core pack has enough well-labeled, tagged photos to build rounds for beginners and experts alike.
   - **Depends on:** DD-1.3, DD-1.6, DD-1.16
   - **Scope:**
-    - The label status `agreed`, with a command that reads from iNaturalist how many people agree on each photo, and a check that keeps other photos out of release packs (D-067)
+    - The label status `agreed`, with a command that reads from iNaturalist how many people agree on each photo, also for photos that are held back because of a doubt, and a check that keeps other photos out of release packs (D-067)
     - A target of about 15 photos per game taxon across poses, sexes, and distances, fewer where photos are scarce. Candidates come from iNaturalist first, then from Wikimedia Commons and the USFWS National Digital Library to fill gaps
     - Photos to hold back until the release (D-066)
     - The open follow-ups that asked for an expert, settled from cited publications instead: field marks, left-out rarities, sex, age, and plumage tags, eclipse plumage, hunters' names, and look-alike groups. What no publication settles is left out, or tagged `unknown`
     - A coverage report showing gaps, and a home screen that says where the labels come from
   - **Constraints:** D-067. No step waits for an expert.
   - **Out of scope:** other packs (Phase 2)
-  - **Decisions needed:** the rule for labels (D-067, proposed)
+  - **Decisions needed:** none. The rule for labels is D-067.
   - **Done when:** the coverage report shows every core game taxon with easy, medium, and hard photos where enough agreed photos exist, and lists the gaps; every protected look-alike has at least a few photos; validation rejects a release pack with a photo that is neither `agreed` nor `verified`.
 
 - [ ] **DD-1.13** Photo hosting and first public release
@@ -728,6 +728,7 @@ Goal: players can contribute new cards safely.
   - **Depends on:** DD-4.1
   - **Scope:** A review mode with packs of photos that need review. Reviewers answer the full question about each photo (species, sex, age, and eclipse plumage) and can say that a part cannot be told. The app does not show a right answer. The answers are counted like a poll, and photos with a clear result get their label.
   - **Decisions needed:** what counts as a clear result, without an expert to confirm it (D-067); how much each player's identification counts. points could set the weight, alone or together with the player's skill and mastered species, which say more about how well a player knows the bird (D-035, D-038)
+  - **Notes:** A small version for beta testers can come before Phase 3 if the beta test pulls many photos, or mostly those of birds with few photos (D-067).
   - **Done when:** a submitted card passes review, appears as provisional, and loses that status after enough answers.
 
 ---

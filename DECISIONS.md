@@ -617,7 +617,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-065: Work out difficulties again from all answer files each time (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The engine can fit players and photos together (D-037, D-045), but its results had no way into the app.
 - **Decision:**
   - `npm run answers:fit` reads every answer file, always starts from the first guesses, and writes `content/difficulty.json`. Each number there comes with how sure it is. The report lists the photos that changed most, and those whose label may be wrong.
@@ -636,13 +636,14 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-067: Trust photo labels that several people agree on, without waiting for an expert (2026-12-23)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The plan needed a waterfowl expert before the first release: to check the labels of the hardest photos, and to review tags, names, and look-alikes. The maintainer knows no such expert, and asked that no step depends on one for as long as possible.
 - **Decision:**
   - A photo's species counts as `agreed` when at least two people besides the photographer named the same species on iNaturalist and nobody disagrees, or when a wildlife agency published the photo with that name. Photos that the engine rates as hard need three. Release packs hold only photos that are `agreed` or `verified`.
   - Sex, age, and plumage are tagged only when the source says so, or when a published field mark for them can be seen in the photo. Otherwise the tag is `unknown`, and the game does not ask about it.
   - Names, look-alikes, and which birds have an eclipse plumage come from publications that the content files cite.
-  - When testers' answers or a player's report cast doubt on a label, the photo is held back (D-066) at once. It returns only when more people agree on it. Nobody has to settle the question.
+  - When testers' answers or a player's report cast doubt on a label, the photo is held back (D-066) at once. Another photo of the same bird takes its place. It returns only when more people agree on its name, either on iNaturalist, where a command can check for new identifications, or in a review mode.
+  - In the review mode (DD-4.2), players name doubtful photos without being shown a right answer, and their answers count like a poll. It comes in Phase 4. If the beta test pulls many photos, or mostly those of birds with few photos, a small review mode for testers comes earlier. It needs no server, because its answers can travel in the answer file (D-064).
   - The app says that the labels come from agreement between people and have not been checked by an expert.
   - `verified` still means that a person who knows waterfowl confirmed the photo. An expert who turns up can only improve the packs.
 - **Changes:** The label status of D-023, and the label review that D-024 expected before the first release.

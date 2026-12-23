@@ -699,3 +699,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** The zero of D-045.
 - **Alternatives considered:** Leaving zero where it was (a small first set of photos would define the scale forever); moving it with every new pack (a player's level and points would keep shifting); discarding the few answers so far (not necessary).
 - **Consequences:** Rounds stay the same: in 400 simulated first rounds per level, every number matched the one before the move. Only points change. The typical player, whose chance sets them (D-040), again gets the average card right 80% of the time, so that card earns 1.25 points instead of 1.36. The harder a card, the more it loses: in the engine report, points per round after a month fall from 26 to 21 for average players and from 36 to 27 for experts, and stay at 14 for beginners. Points already earned do not change. The engine's version rises to 3. Compared with the pack of 549 photos, players who know ducks well see birds in flight on about half of their cards instead of 15%, and type about seven names per round instead of eight.
+
+## D-073: License the content data under GPL-3.0, like the code (2026-12-23)
+
+- **Status:** accepted
+- **Context:** D-010 left open whether DuckDeck's own content data (species facts, field marks, and difficulty data) gets a separate license.
+- **Decision:** The content data is GPL-3.0, like the code. Photos keep their own licenses (D-005).
+- **Alternatives considered:** CC BY 4.0 (anyone could reuse the data in a closed project, and a license that has been given cannot be taken back).
+- **Consequences:** Nothing changes for now. The maintainer can still offer the data under a looser license later.

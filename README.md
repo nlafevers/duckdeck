@@ -45,4 +45,4 @@ DuckDeck uses only public domain, CC0, and CC BY photographs, each credited on t
 
 ## License
 
-DuckDeck's code is licensed under the [GNU General Public License v3.0](LICENSE). Photos keep their own licenses, listed in the app's credits.
+DuckDeck's code and its content data, such as species facts and field marks, are licensed under the [GNU General Public License v3.0](LICENSE). Photos keep their own licenses, listed in the app's credits.

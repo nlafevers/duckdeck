@@ -652,14 +652,14 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Decisions needed:**
     - Create the Cloudflare account (free tier) — maintainer action
     - Use a custom domain? If so, which one (`duckdeck.app` is likely taken)?
-    - License for DuckDeck's own content data (taxa, field-mark notes, difficulty data): keep GPL-3.0, or use a content license such as CC BY 4.0?
+    - License for DuckDeck's own content data: decided, GPL-3.0 (D-073)
   - **Done when:** the live site plays offline using only R2-hosted photos, and the release is tagged.
   - **Blocked:** 2026-12-23, scope change and new account. The maintainer has to choose where the photos live, and approve the plan below. The scope and D-004 name Cloudflare R2, but smaller files make a simpler way possible.
     - **GitHub Pages, with the app (recommended):** no new account, no cost, and players' devices contact only GitHub. Sites may have 1 GB and a soft limit of 100 GB of traffic a month, which is about 1,600 downloads of a flyway. The photos would be attached to a release on GitHub, not committed to the repository. If DuckDeck outgrows this, only the photos' addresses change.
     - **Cloudflare R2:** no limit on traffic. Cloudflare allows its free address only for development, so this needs an account, an R2 subscription with a free allowance, and a domain of our own, which costs money every year.
     - **Cloudflare Workers static assets:** free and without a limit on traffic or a domain, but with an account and an access key to look after.
   - **Plan (proposed, for GitHub Pages):**
-    - [ ] **DD-1.13.1** A command that turns every pack photo into a smaller WebP file of up to 1024 pixels, using the browser that the tests already need
+    - [x] **DD-1.13.1** A command that turns every pack photo into a smaller WebP file of up to 1024 pixels, using the browser that the tests already need (Commit: f4025de)
     - [ ] **DD-1.13.2** The photo files attached to a release, and a site build that fetches them and checks that each one is complete and unchanged
     - [ ] **DD-1.13.3** The app loads and downloads photos from its own site, removes copies saved from iNaturalist, and has a new privacy note
     - [ ] **DD-1.13.4** Source rules for the USFWS library and Wikimedia Commons, and their photos that fill gaps (about 20)

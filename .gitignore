@@ -17,3 +17,7 @@ content/.cache/
 .vscode/*
 !.vscode/extensions.json
 .idea/
+
+# Testers' answers and codes (never committed: the repository is public)
+/answers/
+duckdeck-answers-*.txt

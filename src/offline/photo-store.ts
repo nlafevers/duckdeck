@@ -38,7 +38,9 @@ export async function storePhotos(
   async function storeNext(): Promise<void> {
     for (let photo = queue.shift(); photo; photo = queue.shift()) {
       const { imageUrl } = photo;
-      const response = await fetch(imageUrl, { signal: stopping.signal });
+      // Always a fresh copy. The photos' site leaves out the header that lets the app read a photo
+      // when a page only shows it, so the browser's copy of a photo from a round cannot be saved.
+      const response = await fetch(imageUrl, { cache: 'no-store', signal: stopping.signal });
       if (!response.ok) {
         throw new Error(`${imageUrl} could not be downloaded (HTTP ${String(response.status)})`);
       }

@@ -44,6 +44,17 @@ describe('photos on the device', () => {
     expect(await listStoredPhotos()).toEqual(new Set(urls.slice(0, 1)));
   });
 
+  it('are downloaded afresh, because copies from a round cannot be saved', async () => {
+    // The browser refuses its own copy of a photo that a page only showed.
+    vi.mocked(fetch).mockImplementation((_url, options) =>
+      options?.cache === 'no-store'
+        ? Promise.resolve(new Response('photo'))
+        : Promise.reject(new TypeError('Failed to fetch')),
+    );
+    await storePhotos(photos, { signal, onStored: vi.fn() });
+    expect(await listStoredPhotos()).toEqual(new Set(urls));
+  });
+
   it('stop at the first one that fails, and keep the others', async () => {
     vi.mocked(fetch).mockImplementation((url) =>
       Promise.resolve(url === urls[8] ? new Response('', { status: 404 }) : new Response('photo')),

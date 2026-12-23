@@ -52,7 +52,7 @@ export function buildPackManifest(
   const cited = new Set([...library.regionSets, ...taxonRegions].flatMap(({ sources }) => sources));
 
   const result = packManifestSchema.safeParse({
-    schemaVersion: 3,
+    schemaVersion: 4,
     version,
     pack,
     sources: library.sources.filter(({ id }) => cited.has(id)),

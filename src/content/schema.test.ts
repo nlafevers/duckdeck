@@ -14,6 +14,7 @@ const photo = {
   source: 'inaturalist',
   sourceUrl: 'https://www.inaturalist.org/observations/1',
   imageUrl: 'https://example.org/1.jpg',
+  bytes: 200_000,
   author: 'A. Photographer',
   license: 'CC-BY-4.0',
   attribution: 'A. Photographer, CC BY 4.0',
@@ -93,7 +94,7 @@ describe('packManifestSchema', () => {
   it('accepts a manifest with photos and cards', () => {
     const { packs, sources, taxa, regionSets, taxonRegions } = makeLibrary();
     const manifest = {
-      schemaVersion: 3,
+      schemaVersion: 4,
       version: '0.1.0',
       pack: packs[0],
       sources,

@@ -296,7 +296,7 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2 (D-004). No server code in Phase 1.
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
-- **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does.
+- **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed.
 - **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037).
 - **Shared answers before Phase 3**: beta testers can send in their answer file, and a script fits the difficulties for the next photo pack (DD-1.16).
 
@@ -313,7 +313,7 @@ The pipeline is scripts in the same repository. Candidates that fail the license
 
 ### 5.3 Later phases
 
-- **Phase 3, shared results**: accounts, attempt-log sync, server-side fitting of photo and question difficulty, confusion data, leaderboards.
+- **Phase 3, shared results**: accounts, attempt-log sync for players who agreed to it (D-063), server-side fitting of photo and question difficulty, confusion data, leaderboards.
 - **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 

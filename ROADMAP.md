@@ -571,7 +571,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Goal:** Beta testers' answers correct the difficulty of photos and questions before there is a server.
   - **Depends on:** DD-1.15
   - **Scope:** A button that saves the player's answers to a file they can send; a tester code, so that a tester counts as the same player after clearing the browser's data; a script that fits the difficulties from answer files and writes them for the next pack build; a report of photos with suspected wrong labels; some photos held back from the beta.
-  - **Constraints:** D-037. Answer files hold nothing that identifies a person, and are never committed to the repository.
+  - **Constraints:** D-037, D-063. The app sends nothing by itself; the privacy note says what is in the file, who gets it, and what for. Answer files hold nothing that identifies a person, and are never committed to the repository.
   - **Out of scope:** accounts and automatic upload (Phase 3)
   - **Decisions needed:** how testers send their files, and who gets a tester code
   - **Done when:** a test fits simulated answer files and brings photo difficulties closer to the true ones; a repeat answer under the same tester code does not count twice.
@@ -661,8 +661,9 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
 - [ ] **DD-3.1** Results service and accounts
   - **Detail:** sketch
   - **Goal:** A hosted service accepts attempt logs from signed-in players.
+  - **Constraints:** D-063. Nothing is uploaded, including answers already saved, until the player has read the new privacy note and agreed. Players who do not agree can go on playing as before.
   - **Decisions needed:** hosting provider and cost limits; sign-in method; privacy policy
-  - **Done when:** a player can sign in and upload their existing on-device attempt log.
+  - **Done when:** a player can sign in and upload their existing on-device attempt log; a test shows that nothing is uploaded before the player agrees.
 
 - [ ] **DD-3.2** Shared calibration and confusion-driven answer choices
   - **Detail:** sketch

@@ -707,3 +707,18 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** The content data is GPL-3.0, like the code. Photos keep their own licenses (D-005).
 - **Alternatives considered:** CC BY 4.0 (anyone could reuse the data in a closed project, and a license that has been given cannot be taken back).
 - **Consequences:** Nothing changes for now. The maintainer can still offer the data under a looser license later.
+
+## D-074: Serve smaller copies of the photos from our own address at Cloudflare (2026-12-23)
+
+- **Status:** proposed
+- **Context:** D-004 and D-016 put resized photos on Cloudflare R2 for release packs, but leave open their format, their address, and how they get there. Cloudflare allows R2's free address only for development. The maintainer owns `obnubil8.click`, and does not want to spend GitHub's traffic allowance on photos.
+- **Decision:**
+  - The copies are WebP files at quality 80, up to 1024 pixels on the longest side, without camera data. On 90 random photos, they looked the same as the originals even in tight crops.
+  - Players load them from `https://duckdeck-photos.obnubil8.click/`, which belongs to the R2 bucket `duckdeck-photos`.
+  - `content/photo-files.json` records the name, size, and hash of each copy. A changed photo gets a new name, so browsers can keep each file for good, and older versions of the app go on working. Nothing is deleted from the bucket.
+  - Before each deployment, GitHub makes the missing copies again, compares them with the record, uploads them, and checks that every photo can be loaded and saved for offline play. If one cannot, the site keeps its old version.
+  - Only the production build uses the copies. The development server shows the originals, so new photos can be tried at once.
+  - The site build adds a mark of the content to the pack version, so that the version changes whenever a photo, tag, or fact does.
+- **Changes:** Completes D-004 and D-016. D-063's privacy note now names Cloudflare instead of Amazon.
+- **Alternatives considered:** GitHub Pages (no new account, but a soft limit of 100 GB of traffic a month, or about 1,600 downloads of a flyway); Cloudflare Workers static assets (no domain needed, but also an account and a key); AVIF (smaller, but not every browser can make or show it); uploading by hand (easy to forget, and nothing would check it).
+- **Consequences:** A flyway takes about a quarter of the space it did. Players have to download their flyways once more, and the app removes the old copies by itself. The site depends on the domain being renewed. R2 is free up to 10 GB of storage and 10 million photo requests a month, and costs $0.36 for each million after that, without a cap that stops it.

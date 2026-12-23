@@ -288,14 +288,14 @@ These are automatic tests with simulated players. A change to the engine must ke
 
 ```
 GitHub repo ──CI──▶ GitHub Pages            (app code: HTML, JS, CSS, pack manifests)
-                    Cloudflare R2            (resized photos, from DD-1.13 on)
+                    Cloudflare R2            (smaller copies of the photos)
 Player's phone ◀── browser loads app, installs to home screen, downloads packs
                    IndexedDB: attempt log
                    Service worker cache: app shell and downloaded packs
 ```
 
 - **Installable web app (PWA)** written in TypeScript (D-003, D-013).
-- **Hosting**: app on GitHub Pages, photos on Cloudflare R2 (D-004). No server code in Phase 1.
+- **Hosting**: app on GitHub Pages, photos on Cloudflare R2, at our own address (D-004, D-074). No server code in Phase 1.
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
 - **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed. Testers read what their answer file holds, who gets it, and what for, before they share it (D-064).
@@ -307,8 +307,9 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 ```
 Source APIs (iNaturalist, USFWS, Wikimedia) ──▶ candidate list with license data
       ──▶ curation: verify label, tag attributes, choose crops
-      ──▶ pack build: resize images, write manifest, validate schema
-      ──▶ publish: images to R2, manifest with the app
+      ──▶ smaller copies: made in a browser, with a record of their sizes and hashes
+      ──▶ pack build: write manifest, validate schema
+      ──▶ publish: missing copies to R2, check of every photo, then the manifest with the app
 ```
 
 The pipeline is scripts in the same repository. Candidates that fail the license policy are dropped automatically.

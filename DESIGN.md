@@ -143,9 +143,11 @@ A **card** is a photo plus a crop. One photo can yield several cards: a tight cr
 
 Photos come only from approved sources under approved licenses (D-005; see `AGENTS.md`). The app's credits screen is generated from photo records, and lists every photo of the installed packs (D-063).
 
+Some photos can be **held back** from the packs, so that they are new to everyone, testers included, when they come out (D-066).
+
 ### 3.6 Content packs as files
 
-Content ships as **versioned content packs**: a JSON manifest (taxa, regions, cards, photo metadata) plus image files (D-016). Packs are validated against a schema in CI. Images are referenced by URL and are not committed to the repository.
+Content ships as **versioned content packs**: a JSON manifest (taxa, regions, cards, photo metadata, and the difficulties worked out from testers' answers) plus image files (D-016). Packs are validated against a schema in CI. Images are referenced by URL and are not committed to the repository.
 
 ---
 
@@ -214,7 +216,7 @@ An answer counts toward a photo's difficulty only if all of these are true:
 - The player has never seen the photo before, in any mode.
 - The player's skill is known well enough, after about 30 answers. Their earlier first answers then count too.
 
-Photos never change on a player's own device, because one person cannot tell a hard photo from a personal weak spot. All counted answers from all players are fitted together from time to time, and the new difficulties ship with the next photo pack.
+Photos never change on a player's own device, because one person cannot tell a hard photo from a personal weak spot. All counted answers from all players are fitted together from time to time, and the new difficulties ship with the next photo pack. Each fit starts again from the first guesses and uses every answer received so far (D-065). The app then uses them wherever difficulty matters: choosing cards, judging answers, and points.
 
 ### 4.6 Learning rounds
 
@@ -296,9 +298,9 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2 (D-004). No server code in Phase 1.
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
-- **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed.
+- **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed. Testers read what their answer file holds, who gets it, and what for, before they share it (D-064).
 - **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037).
-- **Shared answers before Phase 3**: beta testers can send in their answer file, and a script fits the difficulties for the next photo pack (DD-1.16).
+- **Shared answers before Phase 3**: beta testers can send their answer file to the person who invited them, through their phone's share menu. The file holds a random tester code instead of a name (D-064). A script fits the difficulties for the next photo pack (D-065).
 
 ### 5.2 Content pipeline
 

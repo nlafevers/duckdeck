@@ -4,7 +4,7 @@ import { listKnownBirds, type KnownBird } from '../engine/learning-round';
 import { replayAnswers, type Player, type StartingLevel } from '../engine/player';
 import { modeOf, toAnswer, type Attempt, type Mode } from './attempt';
 import { measureGroups, type GroupProgress } from './challenge-awards';
-import { listEngineCards } from './deck';
+import { listCorrections, listEngineCards } from './deck';
 import { recordSpecies, updateAwards, type Awards, type SpeciesRecords } from './journal';
 import { totalPoints } from './rewards';
 
@@ -49,7 +49,10 @@ export function measure(
   const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
   const answers = attempts.map((attempt) => toAnswer(attempt, taxa));
   return {
-    player: replayAnswers(answers, listEngineCards(manifests), { level: level ?? undefined }),
+    player: replayAnswers(answers, listEngineCards(manifests), {
+      level: level ?? undefined,
+      corrections: listCorrections(manifests),
+    }),
     modes: { learning, 'id-challenge': measureMode('id-challenge') },
     awards: {
       ...updateAwards(savedAwards, learning.records, manifests),
@@ -62,10 +65,13 @@ export function measure(
 /** Every bird that the packs have photos of, to tell which ones the player knows. */
 export function buildReferenceDeck(manifests: readonly PackManifest[]): LearningDeck {
   const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
-  return buildLearningDeck({
-    taxa: [...taxa.values()].map((taxon) => ({ taxon, weight: 1 })),
-    cards: [...listEngineCards(manifests).values()],
-  });
+  return buildLearningDeck(
+    {
+      taxa: [...taxa.values()].map((taxon) => ({ taxon, weight: 1 })),
+      cards: [...listEngineCards(manifests).values()],
+    },
+    { corrections: listCorrections(manifests) },
+  );
 }
 
 /**

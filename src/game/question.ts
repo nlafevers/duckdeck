@@ -1,6 +1,13 @@
 import type { Taxon } from '../content/schema';
 import { readTraits, traits, type Traits } from '../content/traits';
-import type { Asked, EngineCard, Limits, SpeciesWay } from '../engine/difficulty';
+import {
+  noCorrections,
+  type Asked,
+  type Corrections,
+  type EngineCard,
+  type Limits,
+  type SpeciesWay,
+} from '../engine/difficulty';
 import type { PlannedQuestion } from '../engine/learning-round';
 import { scoreAnswer, type Outcome } from '../engine/points';
 import type { Deck, DeckCard, DeckPhoto } from './deck';
@@ -24,6 +31,8 @@ export interface Question {
   choices: Taxon[];
   /** The species first, then anything else that the question asks. */
   parts: readonly QuestionPart[];
+  /** What decides the points, together with the card and the parts. */
+  corrections: Corrections;
 }
 
 const noLimits: Limits = { answerMs: null, photoMs: null };
@@ -67,7 +76,7 @@ export interface AnsweredQuestion {
 export function createQuestion(
   { parts }: Pick<PlannedQuestion, 'parts'>,
   deckCard: DeckCard,
-  deck: Pick<Deck, 'taxa' | 'distantLookAlikes'>,
+  deck: Pick<Deck, 'taxa' | 'distantLookAlikes' | 'corrections'>,
   random: Random,
 ): Question {
   const choices = parts.flatMap(({ asked: { way }, choiceCount }) =>
@@ -79,6 +88,7 @@ export function createQuestion(
     deckCard,
     parts.map(({ asked }) => asked),
     choices,
+    deck.corrections,
   );
 }
 
@@ -87,6 +97,7 @@ export function buildQuestion(
   { card, source, taxon }: DeckCard,
   asked: readonly Asked[],
   choices: Taxon[],
+  corrections: Corrections = noCorrections,
 ): Question {
   const known = readTraits(card.tags, taxon);
   const parts = asked.map((part): QuestionPart => {
@@ -95,7 +106,7 @@ export function buildQuestion(
       ? { asked: part, choices: choices.map(({ id }) => id), expected: taxon.id }
       : { asked: part, choices: traitValues[subject], expected: known[subject] ?? '' };
   });
-  return { card, source, taxon, choices, parts };
+  return { card, source, taxon, choices, parts, corrections };
 }
 
 /** The possible answers about each trait, in the order shown. */
@@ -156,7 +167,7 @@ export function gradeResponse(
       ...part,
       given,
       outcome,
-      points: toTenths(scoreAnswer(question.card, [scored])),
+      points: toTenths(scoreAnswer(question.card, [scored], question.corrections)),
     };
   });
   return { question, response, parts, comparedWith };

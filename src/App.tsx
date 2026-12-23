@@ -9,6 +9,7 @@ import { HomeNotices } from './components/HomeNotices';
 import { OfflineScreen } from './components/OfflineScreen';
 import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
+import { ShareScreen } from './components/ShareScreen';
 import { StartingScreen } from './components/StartingScreen';
 import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest } from './content/schema';
@@ -40,6 +41,7 @@ import { loadAwards, saveAwards } from './storage/saved-awards';
 import { loadChallenge, saveChallenge } from './storage/saved-challenge';
 import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
+import { loadTesterCode, saveTesterCode } from './storage/saved-tester';
 import { useAttempts } from './storage/use-attempts';
 
 type Screen =
@@ -49,6 +51,7 @@ type Screen =
   | { name: 'downloads' }
   | { name: 'about' }
   | { name: 'credits' }
+  | { name: 'share' }
   | { name: 'starting-question' }
   | { name: 'outgrown' }
   | { name: 'challenge' }
@@ -128,6 +131,8 @@ export function App() {
   const [savedChallenge, setSavedChallenge] = useState(loadChallenge);
   const [settingsUnsaved, setSettingsUnsaved] = useState(false);
   const [answersUnsaved, setAnswersUnsaved] = useState(false);
+  const [testerCode, setTesterCode] = useState(loadTesterCode);
+  const [testerUnsaved, setTesterUnsaved] = useState(false);
 
   const manifests = packs.status === 'ready' ? packs.manifests : noManifests;
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
@@ -308,6 +313,9 @@ export function App() {
             setSettingsUnsaved(!saveFilters(changed));
           }}
           onPreferencesChange={changePreferences}
+          onShare={() => {
+            setScreen({ name: 'share' });
+          }}
           onDone={goHome}
         />
       );
@@ -352,6 +360,21 @@ export function App() {
 
     case 'credits':
       return <CreditsScreen manifests={manifests} onDone={goHome} />;
+
+    case 'share':
+      return (
+        <ShareScreen
+          attempts={attempts ?? noAttempts}
+          startingLevel={startingLevel}
+          code={testerCode}
+          saveFailed={testerUnsaved}
+          onCodeChange={(code) => {
+            setTesterCode(code);
+            setTesterUnsaved(!saveTesterCode(code));
+          }}
+          onDone={goHome}
+        />
+      );
 
     case 'starting-question':
       return <StartingScreen onChoose={chooseLevel} onBack={goHome} />;

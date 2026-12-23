@@ -1,4 +1,5 @@
 import { photoLicenseSchema, photoTagsSchema, type PackManifest, type Photo } from './schema';
+import { toCorrections } from '../engine/corrections';
 import { rateDifficulty } from '../engine/difficulty';
 import { formatTable, type Row } from './table';
 
@@ -27,7 +28,8 @@ function countDifficulties(difficulties: readonly number[]): Row[] {
 }
 
 /** Cards with how hard it is to name the species from unlike choices, in steps, easiest first. */
-export function listDifficulties({ taxa, photos, cards }: PackManifest) {
+export function listDifficulties({ taxa, photos, cards, difficulty }: PackManifest) {
+  const corrections = toCorrections([difficulty]);
   const asked = { subject: 'species', way: 'unlike' } as const;
   return cards
     .flatMap(({ id, photo: photoId, crop }) => {
@@ -37,6 +39,7 @@ export function listDifficulties({ taxa, photos, cards }: PackManifest) {
       const { value } = rateDifficulty(
         { id, photo: photoId, taxon, tags: photo.tags, crop },
         asked,
+        corrections,
       );
       return [{ id, photo: photoId, crop, difficulty: value }];
     })

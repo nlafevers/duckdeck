@@ -2,4 +2,4 @@
 export const sitePackIds: readonly string[] = ['development'];
 
 /** Raise this whenever the content of a site pack changes. The answer log records it. */
-export const sitePackVersion = '0.5.0';
+export const sitePackVersion = '0.6.0';

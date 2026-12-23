@@ -55,11 +55,14 @@ export function createRound(
   if (!isPlayable(deck, length)) {
     throw new Error('The deck has too few photos or species for a round');
   }
-  const { taxa, distantLookAlikes } = deck;
+  const { taxa, distantLookAlikes, corrections } = deck;
   const deckCards = new Map(listDeckCards(deck).map((entry) => [entry.card.id, entry]));
   const cards = [...deckCards.values()].map(({ card }) => card);
 
-  const learningDeck = buildLearningDeck({ taxa, cards, distantLookAlikes }, { suggestNames });
+  const learningDeck = buildLearningDeck(
+    { taxa, cards, distantLookAlikes },
+    { suggestNames, corrections },
+  );
   const plan = planLearningRound(learningDeck, player, {
     count: length,
     now,

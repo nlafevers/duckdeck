@@ -10,6 +10,8 @@ Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describ
 | `packs/`                 | One file per pack, listing its taxa                                                 |
 | `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them |
 | `taxon-regions/`         | How common each taxon is in each flyway, with sources                               |
+| `curation/`              | Accepted photos, with their credits, tags, and crops                                |
+| `difficulty.json`        | Difficulties worked out from testers' answers. Written by a command, never by hand  |
 
 After any change, run:
 
@@ -87,6 +89,8 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 
 A photo ID is the taxon ID, the source, and the source's own photo ID, for example `greater-scaup-inat-117021529`. IDs never change once published.
 
+To keep a photo out of the packs for now, add `"heldBack": true` to it (D-066). It is checked like every other photo.
+
 ### Label Status
 
 `verified` means a person who knows waterfowl has confirmed the species, sex, and age. Everything else is `unverified`, including research-grade observations, whose species was agreed on by the iNaturalist community. All photos start as `unverified`.
@@ -117,6 +121,34 @@ Nobody rates cards by hand (D-006). The app works out a first guess from the pho
 The tags for sex, age, and plumage are also the right answers when a question asks about them (`src/content/traits.ts`), so tag only what can be seen, and use `unknown` when in doubt. A photo gets no question about something that is unknown. The tags also decide which category it counts toward when a player masters the species (`src/game/journal.ts`, D-035).
 
 To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the guesses to fix a single card.
+
+#### Difficulty From Testers' Answers
+
+Beta testers send files with their answers (D-064). A command works out from them how hard the photos and questions really are (D-065):
+
+1. Choose a folder outside this repository, for example `~/duckdeck-answers`. Answer files and the list of codes are never committed.
+2. Make a code for each tester, and send each person their own:
+
+   ```bash
+   npm run answers:codes -- ~/duckdeck-answers 10
+   ```
+
+   The codes are added to `codes.txt` in that folder. Delete a line to stop accepting a code.
+
+3. Save every file that testers send in the same folder, and keep the old ones. The command counts repeated answers once.
+4. Work out the difficulties:
+
+   ```bash
+   npm run answers:fit -- ~/duckdeck-answers
+   ```
+
+   It writes `difficulty.json`, and prints which photos changed most and which labels need a check. Someone who knows waterfowl has to check those labels.
+
+5. Raise the pack version, and open a pull request with the new `difficulty.json`.
+
+A tester's answers count once they have about 30. Run step 4 again after changing tags or first guesses.
+
+#### Pack Version
 
 When the content of a pack on the site changes, raise `sitePackVersion` in `src/packs/site-packs.ts`.
 

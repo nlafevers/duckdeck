@@ -16,6 +16,8 @@ interface SettingsScreenProps {
   saveFailed: boolean;
   onChange: (filters: Filters) => void;
   onPreferencesChange: (preferences: Preferences) => void;
+  /** Opens the screen for beta testers. */
+  onShare: () => void;
   onDone: () => void;
 }
 
@@ -28,6 +30,7 @@ export function SettingsScreen({
   saveFailed,
   onChange,
   onPreferencesChange,
+  onShare,
   onDone,
 }: SettingsScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -140,6 +143,9 @@ export function SettingsScreen({
       )}
       <button type="button" className="button" onClick={onDone}>
         Done
+      </button>
+      <button type="button" className="link-button" onClick={onShare}>
+        I’m a beta tester
       </button>
     </main>
   );

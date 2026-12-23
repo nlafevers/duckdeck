@@ -2,6 +2,7 @@ import { findCardProblems, findPhotoProblems } from './photos';
 import { toCards, toPhotos } from './curation';
 import type {
   Curation,
+  DifficultyRecords,
   LookAlikeGroup,
   Pack,
   Region,
@@ -22,6 +23,7 @@ export interface ContentLibrary {
   regionSets: RegionSet[];
   taxonRegions: TaxonRegion[];
   curations: Curation[];
+  difficulty: DifficultyRecords;
 }
 
 const allowedParentKinds: Record<RegionKind, readonly RegionKind[]> = {

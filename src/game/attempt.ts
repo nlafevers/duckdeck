@@ -127,12 +127,25 @@ export const attemptSchema = z.discriminatedUnion('formatVersion', [
 export type Attempt = z.infer<typeof attemptSchema>;
 type EarlierAttempt = Extract<Attempt, { formatVersion: 1 | 2 }>;
 
-function isEarlier(attempt: Attempt): attempt is EarlierAttempt {
+/**
+ * An answer as testers share it (D-064). Reading one drops the device's random ID, which the tester
+ * code replaces, and the exact text that the player typed, because people can type anything.
+ */
+const unshared = { player: true, typed: true } as const;
+export const sharedAttemptSchema = z.discriminatedUnion('formatVersion', [
+  attemptV1Schema,
+  attemptV2Schema,
+  attemptV3Schema.omit(unshared).strip(),
+  attemptV4Schema.omit(unshared).strip(),
+]);
+export type SharedAttempt = z.infer<typeof sharedAttemptSchema>;
+
+function isEarlier(attempt: Attempt | SharedAttempt): attempt is EarlierAttempt {
   return attempt.formatVersion < 3;
 }
 
 /** The mode that an answer comes from. There was only one before DD-1.9. */
-export function modeOf(attempt: Attempt): Mode {
+export function modeOf(attempt: Attempt | SharedAttempt): Mode {
   return attempt.formatVersion === 4 ? attempt.mode : 'learning';
 }
 
@@ -200,7 +213,7 @@ export function namedSpecies(attempt: Attempt): boolean {
 type KnownTaxa = ReadonlyMap<string, Pick<Taxon, 'id' | 'group' | 'lookAlikes'>>;
 
 /** Turns a saved answer in any format into what the engine learns from. */
-export function toAnswer(attempt: Attempt, taxa: KnownTaxa): Answer {
+export function toAnswer(attempt: Attempt | SharedAttempt, taxa: KnownTaxa): Answer {
   return {
     card: attempt.card,
     mode: modeOf(attempt) === 'learning' ? 'learning' : 'challenge',

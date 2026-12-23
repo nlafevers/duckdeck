@@ -55,6 +55,7 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
 - **No AI attribution.** Commit messages, pull request titles, pull request descriptions, and branch names never mention or link to AI agents, models, coding tools, or agent sessions. No agent `Co-authored-by` trailers, no "Generated with" footers, no session URLs.
 - Never commit secrets, API keys, or credentials.
 - Never commit photos to this repository (see **Content Rules**).
+- Never commit beta testers' answer files or the list of tester codes (D-064).
 
 ## Commands
 
@@ -76,6 +77,8 @@ npm run content:report     # taxa per pack, group, and flyway
 npm run content:candidates -- <taxon ID>...   # find openly licensed photos on iNaturalist
 npm run content:sizes  # look up the file size of newly accepted photos
 npm run content:build -- <pack ID>            # build and validate a pack manifest
+npm run answers:codes -- <folder> [how many]  # make codes for beta testers
+npm run answers:fit -- <folder>               # work out difficulties from testers' answer files
 npm run engine:report  # how the game engine handles simulated players
 ```
 

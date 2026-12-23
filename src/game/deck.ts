@@ -1,5 +1,6 @@
 import type { Abundance, Card, PackManifest, Photo, Taxon } from '../content/schema';
-import type { EngineCard } from '../engine/difficulty';
+import { toCorrections } from '../engine/corrections';
+import type { Corrections, EngineCard } from '../engine/difficulty';
 import type { Filters } from './filters';
 
 /**
@@ -31,6 +32,8 @@ export interface Deck {
    * resemble. Empty unless the player asks for them.
    */
   distantLookAlikes: Taxon[];
+  /** What many players' answers changed about the first guesses of difficulty. */
+  corrections: Corrections;
 }
 
 export function buildDeck(manifests: readonly PackManifest[], filters: Filters): Deck {
@@ -71,7 +74,13 @@ export function buildDeck(manifests: readonly PackManifest[], filters: Filters):
     taxa: [...taxa.values()],
     photos: [...photos.values()],
     distantLookAlikes: [...distantLookAlikes.values()],
+    corrections: listCorrections(manifests),
   };
+}
+
+/** The worked-out difficulties that come with the packs. */
+export function listCorrections(manifests: readonly PackManifest[]): Corrections {
+  return toCorrections(manifests.map(({ difficulty }) => difficulty));
 }
 
 export function toEngineCard({ id, crop }: Card, photo: Photo, taxon: Taxon): EngineCard {
@@ -100,7 +109,9 @@ export function listDeckCards({ taxa, photos }: Pick<Deck, 'taxa' | 'photos'>): 
 }
 
 /** Every card of the packs, by ID, whatever the player's filters are. */
-export function listEngineCards(manifests: readonly PackManifest[]): Map<string, EngineCard> {
+export function listEngineCards(
+  manifests: readonly Pick<PackManifest, 'taxa' | 'photos' | 'cards'>[],
+): Map<string, EngineCard> {
   const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
   const photos = new Map(manifests.flatMap((manifest) => manifest.photos).map((p) => [p.id, p]));
   return new Map(

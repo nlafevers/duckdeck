@@ -1,9 +1,18 @@
 import type { Card, CuratedPhoto, Curation, Photo } from './schema';
 
+/** Without the photos that are held back from beta testers. */
+export function listReleased(curations: readonly Curation[]): Curation[] {
+  return curations.map((curation) => ({
+    ...curation,
+    photos: curation.photos.filter(({ heldBack }) => !heldBack),
+  }));
+}
+
 export function toPhotos({ taxon, photos }: Curation): Photo[] {
   return photos.map((curated) => {
-    const photo: Photo & Partial<Pick<CuratedPhoto, 'crops'>> = { ...curated, taxon };
+    const photo: Photo & Partial<Pick<CuratedPhoto, 'crops' | 'heldBack'>> = { ...curated, taxon };
     delete photo.crops;
+    delete photo.heldBack;
     return photo;
   });
 }

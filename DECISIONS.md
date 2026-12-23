@@ -678,3 +678,19 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Replaces D-024.
 - **Alternatives considered:** Waiting for DD-1.13 (beta testers would go on with ten species, and their answers would say nothing about the other 29); offering both packs (the preview's photos are in the full pack).
 - **Consequences:** Answers, skill, and the journal carry over, because they belong to species and photos. Downloads do not: players who saved the preview have to download the full pack, which takes about 170 to 180 MB per flyway, or 200 MB for all of them. DD-1.13 can make the photos smaller.
+
+## D-071: Tell adults by the date in spring (2026-12-23)
+
+- **Status:** proposed
+- **Context:** Mastering a species takes three photos of adult hens in flight (D-035), and only photos tagged as adults count. Hardly anyone notes a flying hen's age on iNaturalist, and hens and young birds look alike from fall to early spring.
+- **Decision:** A full-grown bird photographed in spring in North America, Europe, or northern Asia counts as an adult. Spring starts on April 1. It ends on May 15 for ducks that nest early, on June 30 for sea ducks that nest late and far north, and on May 31 for the others. Birds that can nest in winter are left out: whistling-ducks, Muscovy Duck, Mottled Duck, and American Coot. The lists are in `content/README.md`. A hen with ducklings counts as an adult at any time.
+- **Alternatives considered:** Only photos with a note about the age (31 species would have fewer than three adult hens in flight instead of 22, and 23 species none at all instead of 7); counting birds of unknown age as adults (it would also count birds in their first fall, which the game asks about); asking an expert (D-067).
+- **Consequences:** Ducklings need about 50 to 60 days before they fly, so a flying duck in these weeks hatched in an earlier year. Bird banders use the same reasoning, and count every bird as at least in its second year from January 1. Birds that are nearly one year old count as adults too, and some sea ducks do not look fully adult by then, so a drake's plumage still has to show what he is. 65 photos rely on this rule, and 42 of them are in the pack. If it turns out to be wrong, their age becomes `unknown`.
+
+## D-072: Allow the average card to be up to a step away from zero (2026-12-23)
+
+- **Status:** proposed
+- **Context:** Zero on the difficulty scale stands for the average card (D-037), and D-045 asks to check it when the core pack is complete. With many more birds in flight, the average card is now 0.6 steps harder than zero. A test allowed half a step.
+- **Decision:** Keep the scale and the first guesses as they are, and let the average be up to one step away.
+- **Alternatives considered:** Moving zero to the new average (it would change every player's level and points for no better questions, and again with each new pack); leaving out hard photos until the average fits (birds in flight are hard, and are what the pack lacked).
+- **Consequences:** A first guess is itself about one step off (D-045), so this is within what the scale can tell. Rounds still suit the player's level: in 400 simulated first rounds per level with this pack and the one before, the expected share of right answers stayed within 0.3 percentage points. Players who say they know ducks well now see birds in flight on about half of their cards instead of 15%, and type about seven names per round instead of eight. The typical player, whose chance sets the points (D-040), gets the average photo right about 74% of the time instead of 80%, so a right answer on it earns 1.36 points instead of 1.25. The fit (D-047) keeps the average where the first guesses put it, so the offset stays until this decision changes.

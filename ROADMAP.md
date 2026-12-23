@@ -534,14 +534,30 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - The build tool behind the service worker (`workbox-build` 7.4.1) uses a version of `glob` with a moderate security notice. It runs only during the build, on the project's own files. Update it when there is a fixed version.
     - Players on iPhones cannot move progress from the browser to the installed app. The answer file of DD-1.16 could become a way to do that.
 
-- [ ] **DD-1.11** Credits, about, and disclaimers
-  - **Detail:** sketch
+- [-] **DD-1.11** Credits, about, and disclaimers (Branch: milestone/dd-1.11-credits-about)
+  - **Detail:** ready
   - **Goal:** Every photo is credited and the app explains what it is and is not.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.4
-  - **Scope:** Credits screen generated from photo records; about screen; regulation disclaimer; privacy note (Phase 1 data never leaves the device).
-  - **Out of scope:** none
-  - **Decisions needed:** none yet
-  - **Done when:** a test confirms every photo in the installed packs appears on the credits screen with its license.
+  - **Scope:**
+    - A credits screen, made from the photo records of the installed packs: author, license, and original of every photo, by species, and the sources behind the flyway ranges
+    - An about screen: what DuckDeck is and for whom, what it is not, its version, its code and license, and how to report a mistake
+    - A notice that DuckDeck is for training only and that hunters must check their current regulations, also on the home screen
+    - A privacy note: what stays on the device, what other servers see, and how to delete it
+    - The licenses of the open-source software in the app, collected by the build
+  - **Constraints:** D-005, D-009, D-011. The privacy note has to match what the app does.
+  - **Out of scope:** regulation data (DD-2.3); a privacy policy for accounts (Phase 3)
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the home, about, and credits screens
+  - **Done when:**
+    - A test confirms that every photo in the installed packs appears on the credits screen with its license
+    - A browser test opens the about and credits screens from the home screen, also without a connection
+  - **Plan:**
+    - [ ] **DD-1.11.1** The credits screen
+    - [ ] **DD-1.11.2** The about screen, with the training notice, privacy, and software licenses
+    - [ ] **DD-1.11.3** Browser tests, decisions, and documentation
 
 - [ ] **DD-1.16** Shared answers from beta testers
   - **Detail:** sketch

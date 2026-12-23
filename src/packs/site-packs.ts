@@ -2,4 +2,4 @@
 export const sitePackIds: readonly string[] = ['ducks-and-coots'];
 
 /** Raise this whenever the content of a site pack changes. The answer log records it. */
-export const sitePackVersion = '0.7.0';
+export const sitePackVersion = '0.8.0';

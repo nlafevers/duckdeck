@@ -215,18 +215,18 @@
         "distance": "close",
         "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "bufflehead-inat-412432509",
@@ -248,6 +248,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["long white patch behind the eye"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -262,12 +267,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-257680465",
@@ -293,17 +293,17 @@
           "small gray bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-110986343",
@@ -325,6 +325,11 @@
         "distance": "far",
         "visibleFieldMarks": ["long white patch behind the eye"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -339,12 +344,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-178252500",
@@ -366,17 +366,17 @@
         "distance": "close",
         "visibleFieldMarks": ["long white patch behind the eye", "small gray bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-604970944",
@@ -398,17 +398,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-337961805",
@@ -430,17 +430,17 @@
         "distance": "close",
         "visibleFieldMarks": ["long white patch behind the eye", "small gray bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-12431597",
@@ -465,6 +465,12 @@
           "white sides and black back"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -479,13 +485,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "bufflehead-inat-459828601",
@@ -512,18 +512,18 @@
           "small gray bill"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "bufflehead-inat-465289250",
@@ -549,17 +549,17 @@
           "white sides and black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-776688736",
@@ -585,6 +585,11 @@
           "white sides and black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -599,12 +604,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-773916009",
@@ -630,17 +630,17 @@
           "white sides and black back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-58885641",
@@ -665,17 +665,17 @@
           "white sides and black back"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-594224845",
@@ -702,17 +702,17 @@
           "small gray bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-763811153",
@@ -737,6 +737,11 @@
           "white sides and black back"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -751,12 +756,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "bufflehead-inat-408638032",
@@ -778,10 +778,729 @@
         "distance": "medium",
         "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-698692885",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/381824968",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/698692885/large.jpg",
+      "bytes": 583581,
+      "author": "Ayden Valkenburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ayden Valkenburg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long white patch behind the eye", "white patch on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.51,
+            "y": 0.35,
+            "width": 0.3,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-757589355",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/411786597",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/757589355/large.jpg",
+      "bytes": 255492,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-189647672",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112290783",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189647672/large.jpg",
+      "bytes": 101397,
+      "author": "Mara Christensen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mara Christensen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["long white patch behind the eye", "white patch on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.41,
+            "y": 0.31,
+            "width": 0.2,
+            "height": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-581853141",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/321715011",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/581853141/large.jpg",
+      "bytes": 188106,
+      "author": "Steve Woodward",
+      "license": "CC0-1.0",
+      "attribution": "Steve Woodward, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "white sides and black back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-758196804",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/412089013",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758196804/large.jpg",
+      "bytes": 450266,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "green and purple sheen on the head",
+          "white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-771389835",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/418661126",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/771389835/large.jpg",
+      "bytes": 854071,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "white sides and black back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-574430050",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/317871053",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/574430050/large.jpg",
+      "bytes": 82506,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white cheek under a dark cap", "small, plump body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.47,
+            "y": 0.46,
+            "width": 0.22,
+            "height": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-574430834",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/317871053",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/574430834/large.jpg",
+      "bytes": 88579,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white cheek under a dark cap", "small, plump body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.44,
+            "width": 0.46,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-482590386",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268475466",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482590386/large.jpg",
+      "bytes": 140856,
+      "author": "Bjoern Rost",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bjoern Rost, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["long white patch behind the eye", "white patch on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.58,
+            "y": 0.53,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-648820008",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/355787353",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/648820008/large.jpg",
+      "bytes": 362066,
+      "author": "snowglobin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) snowglobin, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["long white patch behind the eye", "white patch on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.41,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-484055170",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269232018",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484055170/large.jpg",
+      "bytes": 280368,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white patch wrapping the back of the head",
+          "white sides and black back",
+          "white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.38,
+            "width": 0.39,
+            "height": 0.45
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-345091956",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196066894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345091956/large.jpg",
+      "bytes": 107725,
+      "author": "Jay Pruett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white cheek under a dark cap", "small, plump body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.21,
+            "width": 0.45,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-521898756",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/290145602",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/521898756/large.jpg",
+      "bytes": 143219,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white cheek under a dark cap", "small, plump body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.54,
+            "y": 0.24,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-536352096",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/297803792",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536352096/large.jpg",
+      "bytes": 38437,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.58,
+            "y": 0.38,
+            "width": 0.42,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "bufflehead-inat-363510938",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205576325",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363510938/large.jpeg",
+      "bytes": 393576,
+      "author": "Robbie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robbie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.44,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-363510921",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205576324",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363510921/large.jpeg",
+      "bytes": 371486,
+      "author": "Robbie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robbie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["long white patch behind the eye", "small, plump body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.49,
+            "y": 0.31,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-370492405",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/209355785",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/370492405/large.jpeg",
+      "bytes": 156216,
+      "author": "Daniel S. Katz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["long white patch behind the eye", "white patch on the inner wing"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-408718357",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/230205019",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408718357/large.jpeg",
+      "bytes": 122338,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long white patch behind the eye", "white patch on the inner wing"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.43,
+            "width": 0.31,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "bufflehead-inat-695416291",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/380133788",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/695416291/large.jpg",
+      "bytes": 154902,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.29,
+            "y": 0.45,
+            "width": 0.33,
+            "height": 0.24
+          }
         }
       ],
       "identifications": {

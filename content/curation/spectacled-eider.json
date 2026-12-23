@@ -26,17 +26,17 @@
           "feathering that reaches far down the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 50,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 50,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "spectacled-eider-inat-594360292",
@@ -58,6 +58,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["black breast and belly", "white back"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -72,12 +77,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "spectacled-eider-inat-230366475",
@@ -102,17 +102,17 @@
           "feathering that reaches far down the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "spectacled-eider-inat-458961778",
@@ -134,17 +134,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["large white circle around the eye", "black breast and belly"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "spectacled-eider-inat-580603372",
@@ -170,17 +170,17 @@
           "white back"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "spectacled-eider-inat-465932377",
@@ -207,17 +207,81 @@
           "white back"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
+      ]
+    },
+    {
+      "id": "spectacled-eider-inat-674272444",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/369155910",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/674272444/large.jpg",
+      "bytes": 205160,
+      "author": "Ann McKenzie",
+      "license": "CC0-1.0",
+      "attribution": "Ann McKenzie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["brown body with pale goggles around the eyes"]
+      },
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
-      }
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-inat-230366467",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135090514",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230366467/large.jpeg",
+      "bytes": 340525,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["brown body with pale goggles around the eyes", "barred brown body"]
+      },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     }
   ]
 }

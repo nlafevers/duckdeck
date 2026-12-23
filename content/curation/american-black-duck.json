@@ -21,6 +21,11 @@
         "distance": "far",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,12 +40,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-574384268",
@@ -68,17 +68,17 @@
           "dull greenish bill"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-447141925",
@@ -100,17 +100,17 @@
         "distance": "close",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head", "dull greenish bill"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-518954582",
@@ -132,17 +132,17 @@
         "distance": "close",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head", "dull greenish bill"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-478436692",
@@ -169,17 +169,17 @@
           "orange-red legs"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-264180566",
@@ -201,6 +201,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head", "yellow bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -215,12 +220,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-471675281",
@@ -242,6 +242,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["very dark brown body", "yellow bill", "orange-red legs"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -256,13 +262,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "american-black-duck-inat-116657388",
@@ -284,17 +284,17 @@
         "distance": "close",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head", "yellow bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-175369890",
@@ -316,17 +316,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["very dark brown body", "yellow bill", "orange-red legs"]
       },
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-6562074",
@@ -348,17 +348,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-390924064",
@@ -380,6 +380,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -394,13 +400,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "american-black-duck-inat-184246087",
@@ -422,6 +422,12 @@
         "distance": "far",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -436,13 +442,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "american-black-duck-inat-252122315",
@@ -464,6 +464,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -478,12 +483,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-626398891",
@@ -505,17 +505,17 @@
         "distance": "close",
         "visibleFieldMarks": ["very dark brown body", "yellow bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "american-black-duck-inat-104754292",
@@ -537,10 +537,467 @@
         "distance": "close",
         "visibleFieldMarks": ["very dark brown body", "paler gray-brown head", "yellow bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-black-duck-inat-205687677",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121544593",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205687677/large.jpeg",
+      "bytes": 170195,
+      "author": "Scott Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Scott Clark, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["very dark brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.4,
+            "width": 0.35,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-black-duck-inat-482500604",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268429894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482500604/large.jpg",
+      "bytes": 209469,
+      "author": "observerofbeauty",
+      "license": "CC0-1.0",
+      "attribution": "observerofbeauty, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["very dark brown body", "bright white underwings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.27,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-black-duck-inat-204077582",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120645551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204077582/large.jpg",
+      "bytes": 571892,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very dark brown body", "paler gray-brown head", "dull greenish bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-black-duck-inat-226452988",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/132986150",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226452988/large.jpg",
+      "bytes": 249474,
+      "author": "Renee MacQuarrie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Renee MacQuarrie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["very dark brown body", "paler gray-brown head"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-black-duck-inat-285863700",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/165165520",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/285863700/large.jpeg",
+      "bytes": 522520,
+      "author": "Cassidy Best",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cassidy Best, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.46,
+            "width": 0.44,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-black-duck-inat-285863673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/165165520",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/285863673/large.jpeg",
+      "bytes": 470229,
+      "author": "Cassidy Best",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cassidy Best, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.49,
+            "y": 0.58,
+            "width": 0.26,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "american-black-duck-inat-8603029",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6769234",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8603029/large.jpg",
+      "bytes": 86773,
+      "author": "Melissa McMasters",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Melissa McMasters, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["very dark brown body", "yellow bill", "violet-blue wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.46,
+            "width": 0.22,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-black-duck-inat-383245389",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/216687232",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/383245389/large.jpeg",
+      "bytes": 224315,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "very dark brown body",
+          "violet-blue wing patch",
+          "bright white underwings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.15,
+            "width": 0.37,
+            "height": 0.67
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-black-duck-inat-465002321",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259085894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465002321/large.jpg",
+      "bytes": 108640,
+      "author": "joy4birds",
+      "license": "CC0-1.0",
+      "attribution": "joy4birds, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very dark brown body", "bright white underwings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-black-duck-inat-41763096",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/26878589",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41763096/large.jpeg",
+      "bytes": 299208,
+      "author": "Ben Armstrong",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ben Armstrong, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.23,
+            "y": 0.52,
+            "width": 0.28,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-black-duck-inat-186799369",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110707139",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/186799369/large.jpg",
+      "bytes": 621005,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["very dark brown body", "yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.07,
+            "y": 0.25,
+            "width": 0.54,
+            "height": 0.58
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "american-black-duck-inat-8603028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6769234",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8603028/large.jpg",
+      "bytes": 161325,
+      "author": "Melissa McMasters",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Melissa McMasters, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["very dark brown body", "yellow bill", "bright white underwings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.36,
+            "width": 0.24,
+            "height": 0.24
+          }
         }
       ],
       "identifications": {

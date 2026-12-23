@@ -225,6 +225,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["gray bill", "upright shape"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -239,12 +244,7 @@
             "height": 0.72
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-46734173",
@@ -266,17 +266,17 @@
         "distance": "close",
         "visibleFieldMarks": ["gray bill", "upright shape"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-194198803",
@@ -304,18 +304,18 @@
           "pale wing stripe"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 2,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-235547150",
@@ -337,6 +337,12 @@
         "distance": "far",
         "visibleFieldMarks": ["pink-orange bill", "black belly", "upright shape"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -351,13 +357,7 @@
             "height": 0.27
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-70351037",
@@ -379,6 +379,12 @@
         "distance": "far",
         "visibleFieldMarks": ["pink-orange bill", "upright shape"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -393,13 +399,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-515810165",
@@ -421,6 +421,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["pink-orange bill", "upright shape"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -435,12 +440,7 @@
             "height": 0.33
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-142760875",
@@ -462,17 +462,17 @@
         "distance": "close",
         "visibleFieldMarks": ["pink-orange bill", "gray face", "black belly"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-183242754",
@@ -500,17 +500,17 @@
           "pale wing stripe"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-688157584",
@@ -532,6 +532,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["pink-orange bill", "gray face"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -546,12 +551,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-251049627",
@@ -573,17 +573,17 @@
         "distance": "close",
         "visibleFieldMarks": ["pink-orange bill", "pink legs", "gray face", "black belly"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-676573352",
@@ -605,6 +605,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["pink-orange bill", "gray face"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -619,12 +624,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-72309760",
@@ -646,6 +646,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["pale wing stripe", "long neck and trailing legs"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -660,12 +665,7 @@
             "height": 0.55
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-bellied-whistling-duck-inat-77028680",
@@ -687,17 +687,384 @@
         "distance": "close",
         "visibleFieldMarks": ["pink-orange bill", "gray face"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-705483322",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/385362743",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/705483322/large.jpg",
+      "bytes": 215966,
+      "author": "squalicorax",
+      "license": "CC0-1.0",
+      "attribution": "squalicorax, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["broad white wing stripe", "pink legs"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-613342516",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337400042",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613342516/large.jpg",
+      "bytes": 18245,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pink-orange bill",
+          "pink legs",
+          "gray face",
+          "broad white wing stripe"
+        ]
+      },
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
-      }
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-767970318",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416953003",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767970318/large.jpg",
+      "bytes": 71712,
+      "author": "Aitor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aitor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pink-orange bill", "gray face", "broad white wing stripe"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.28,
+            "width": 0.43,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-671041854",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/367455247",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/671041854/large.jpg",
+      "bytes": 84670,
+      "author": "Maranda Hawkins",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Maranda Hawkins, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pink-orange bill", "gray face", "black belly"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.16,
+            "width": 0.42,
+            "height": 0.58
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-712811822",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/389164257",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/712811822/large.jpg",
+      "bytes": 57242,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pink-orange bill", "gray face", "broad white wing stripe"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.11,
+            "width": 0.48,
+            "height": 0.46
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-705483298",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/385362743",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/705483298/large.jpg",
+      "bytes": 301943,
+      "author": "squalicorax",
+      "license": "CC0-1.0",
+      "attribution": "squalicorax, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pink-orange bill", "pink legs", "gray face", "black belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-765022244",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415461223",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765022244/large.jpg",
+      "bytes": 48140,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pink-orange bill", "pink legs", "black belly"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.3,
+            "width": 0.46,
+            "height": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-46734125",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29928475",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46734125/large.jpg",
+      "bytes": 492969,
+      "author": "Aitor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aitor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray bill", "upright shape"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-708096989",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/386729833",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/708096989/large.jpg",
+      "bytes": 247525,
+      "author": "Josiah Londerée",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black and yellow down"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-bellied-whistling-duck-inat-312399771",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/179353044",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/312399771/large.jpeg",
+      "bytes": 65539,
+      "author": "Mike Tilley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Tilley, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.07,
+            "y": 0.34,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
     }
   ]
 }

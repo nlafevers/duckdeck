@@ -21,6 +21,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white wing patch", "dark brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,12 +40,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-28181900",
@@ -62,17 +62,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["white wing patch", "dark brown body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-592061107",
@@ -98,17 +98,17 @@
           "feathers that reach far down the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-12266832",
@@ -135,6 +135,12 @@
           "orange-red bill tip"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -149,13 +155,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "white-winged-scoter-inat-180180623",
@@ -177,6 +177,11 @@
         "distance": "far",
         "visibleFieldMarks": ["white wing patch"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -191,12 +196,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-773915399",
@@ -223,17 +223,17 @@
           "orange-red bill tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-358617842",
@@ -259,17 +259,17 @@
           "orange-red bill tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-58950864",
@@ -295,6 +295,11 @@
           "orange-red bill tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -309,12 +314,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-114452270",
@@ -340,18 +340,18 @@
           "feathers that reach far down the bill"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-758259938",
@@ -373,6 +373,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white wing patch"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -387,12 +392,7 @@
             "height": 0.42
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-763565758",
@@ -414,17 +414,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["pale patches on the face", "dark brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-31288482",
@@ -446,6 +446,12 @@
         "distance": "far",
         "visibleFieldMarks": ["white wing patch", "pale patches on the face"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -460,13 +466,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "white-winged-scoter-inat-298671860",
@@ -488,6 +488,11 @@
         "distance": "far",
         "visibleFieldMarks": ["white wing patch", "dark brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -502,12 +507,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "white-winged-scoter-inat-346523704",
@@ -533,6 +533,222 @@
           "feathers that reach far down the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "white-winged-scoter-inat-594245802",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327983662",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/594245802/large.jpg",
+      "bytes": 50388,
+      "author": "Shanze Yoell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shanze Yoell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "white-winged-scoter-inat-772766181",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419331377",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772766181/large.jpg",
+      "bytes": 56483,
+      "author": "Mark Silverberg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mark Silverberg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white comma-shaped mark around the eye",
+          "black body",
+          "orange-red bill tip"
+        ]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "white-winged-scoter-inat-9100573",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7084058",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9100573/large.jpg",
+      "bytes": 248364,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark brown body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "white-winged-scoter-inat-573586906",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/317431394",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/573586906/large.jpg",
+      "bytes": 144565,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.42,
+            "width": 0.56,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-winged-scoter-inat-328882776",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/187987325",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328882776/large.jpg",
+      "bytes": 354601,
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "pale patches on the face", "dark brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.39,
+            "y": 0.3,
+            "width": 0.29,
+            "height": 0.23
+          }
+        }
+      ]
+    },
+    {
+      "id": "white-winged-scoter-inat-593011774",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327336859",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/593011774/large.jpg",
+      "bytes": 109525,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "pale patches on the face", "dark brown body"]
+      },
       "crops": [
         {
           "id": "full",
@@ -540,7 +756,85 @@
         }
       ],
       "identifications": {
-        "agreeing": 5,
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-356394936",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/201854999",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/356394936/large.jpg",
+      "bytes": 436270,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.32,
+            "width": 0.37,
+            "height": 0.29
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-201683466",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119317105",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201683466/large.jpeg",
+      "bytes": 563218,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.51,
+            "y": 0.13,
+            "width": 0.33,
+            "height": 0.46
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

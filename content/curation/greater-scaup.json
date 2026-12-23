@@ -213,6 +213,11 @@
           "brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -227,12 +232,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-103639896",
@@ -254,17 +254,17 @@
         "distance": "close",
         "visibleFieldMarks": ["wide blue-gray bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-254260019",
@@ -286,17 +286,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark green sheen on the head", "wide blue-gray bill", "yellow eye"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-28655249",
@@ -318,6 +318,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["smooth, rounded head", "clean white sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -332,12 +337,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-628549262",
@@ -359,6 +359,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["smooth, rounded head", "clean white sides", "yellow eye"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -373,12 +378,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-59991365",
@@ -405,6 +405,11 @@
           "wide blue-gray bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -419,12 +424,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-253613732",
@@ -446,17 +446,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["smooth, rounded head", "yellow eye"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-178514491",
@@ -483,6 +483,11 @@
           "pale gray back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -497,12 +502,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-26639728",
@@ -524,17 +524,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["smooth, rounded head", "wide blue-gray bill", "brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-30680298",
@@ -556,17 +556,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["smooth, rounded head", "dark green sheen on the head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-48745776",
@@ -588,6 +588,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["smooth, rounded head", "brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -602,12 +607,7 @@
             "height": 0.34
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-30925102",
@@ -634,17 +634,17 @@
           "large white patch at the base of the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "greater-scaup-inat-109333628",
@@ -673,10 +673,457 @@
           "pale gray back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-617268298",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339329957",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/617268298/large.jpg",
+      "bytes": 503000,
+      "author": "York Niu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) York Niu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white stripe that runs well out onto the wing", "brown body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-445806949",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249400666",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/445806949/large.jpg",
+      "bytes": 381648,
+      "author": "Julien Renoult",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white stripe that runs well out onto the wing",
+          "smooth, rounded head"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-567031646",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/313967049",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/567031646/large.jpg",
+      "bytes": 452963,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["small dark brown duckling"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.3,
+            "width": 0.3,
+            "height": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-567031642",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/313967049",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/567031642/large.jpg",
+      "bytes": 529718,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["small dark brown duckling"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.23,
+            "y": 0.61,
+            "width": 0.29,
+            "height": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-459648165",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256362364",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459648165/large.jpg",
+      "bytes": 421284,
+      "author": "Полина Полежанкина",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Полина Полежанкина, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["large white patch at the base of the bill", "brown body"]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.49,
+            "y": 0.24,
+            "width": 0.36,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-459626827",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256362364",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459626827/large.jpg",
+      "bytes": 254605,
+      "author": "Полина Полежанкина",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Полина Полежанкина, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["clean white sides", "smooth, rounded head"]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.54,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-58857418",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37156843",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58857418/large.jpeg",
+      "bytes": 351890,
+      "author": "Se Lena",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Se Lena, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white patch at the base of the bill",
+          "yellow eye",
+          "brown body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.23,
+            "width": 0.51,
+            "height": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-253923574",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147555343",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253923574/large.jpg",
+      "bytes": 146437,
+      "author": "Kevin Krebs",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kevin Krebs, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "smooth, rounded head",
+          "large white patch at the base of the bill",
+          "yellow eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-474010673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263819599",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474010673/large.jpg",
+      "bytes": 122924,
+      "author": "Peter Waycik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Waycik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white patch at the base of the bill",
+          "yellow eye",
+          "brown body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-146064832",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/88521626",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146064832/large.jpeg",
+      "bytes": 446955,
+      "author": "Валерия Ковалева",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["small dark brown duckling"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.23,
+            "width": 0.37,
+            "height": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-567058627",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/313980641",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/567058627/large.jpg",
+      "bytes": 70739,
+      "author": "mattnewnham",
+      "license": "CC0-1.0",
+      "attribution": "mattnewnham, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["brown body", "smooth, rounded head"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-scaup-inat-402080153",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226697851",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/402080153/large.jpeg",
+      "bytes": 163059,
+      "author": "William Harmon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Harmon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "wide blue-gray bill",
+          "white stripe that runs well out onto the wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.36,
+            "width": 0.39,
+            "height": 0.34
+          }
         }
       ],
       "identifications": {

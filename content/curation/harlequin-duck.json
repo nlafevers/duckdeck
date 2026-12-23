@@ -25,18 +25,18 @@
           "white lines on the breast and back"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "harlequin-duck-inat-58568923",
@@ -63,18 +63,18 @@
           "white lines on the breast and back"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 5,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "harlequin-duck-inat-687934237",
@@ -101,17 +101,17 @@
           "small bill on a round head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-6210410",
@@ -138,17 +138,17 @@
           "small bill on a round head"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-757714222",
@@ -175,17 +175,17 @@
           "small bill on a round head"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-757702957",
@@ -212,17 +212,17 @@
           "small bill on a round head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-172827406",
@@ -248,17 +248,17 @@
           "pale patches in front of the eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-60246823",
@@ -285,17 +285,17 @@
           "small bill on a round head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-185428323",
@@ -321,17 +321,17 @@
           "small bill on a round head"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-592100847",
@@ -358,17 +358,17 @@
           "white lines on the breast and back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-618751155",
@@ -393,6 +393,12 @@
           "white lines on the breast and back"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -407,13 +413,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "harlequin-duck-inat-252545498",
@@ -440,17 +440,17 @@
           "white lines on the breast and back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-5414379",
@@ -476,6 +476,11 @@
           "rusty-red sides"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -490,12 +495,7 @@
             "height": 0.42
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-463430416",
@@ -522,17 +522,17 @@
           "white lines on the breast and back"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-349899096",
@@ -560,17 +560,17 @@
           "slate-blue body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-344382237",
@@ -597,17 +597,17 @@
           "white lines on the breast and back"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-329757741",
@@ -629,17 +629,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty-red sides", "white lines on the breast and back"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-30134759",
@@ -664,17 +664,17 @@
           "round white spot behind the eye"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-109677808",
@@ -700,6 +700,11 @@
           "rusty-red sides"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -714,12 +719,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "harlequin-duck-inat-245196299",
@@ -745,14 +745,865 @@
           "white lines on the breast and back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-657797942",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360498848",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657797942/large.jpg",
+      "bytes": 592723,
+      "author": "Saryu Mae 前 朝琉",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye",
+          "rusty-red sides",
+          "white lines on the breast and back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.26,
+            "width": 0.45,
+            "height": 0.41
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-756959434",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/411494028",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/756959434/large.jpg",
+      "bytes": 472328,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye",
+          "white lines on the breast and back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.43,
+            "width": 0.3,
+            "height": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-678901783",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/371570434",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/678901783/large.jpg",
+      "bytes": 597754,
+      "author": "Griha Hasanov",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Griha Hasanov, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white lines on the breast and back"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-757589315",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/411786572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/757589315/large.jpg",
+      "bytes": 910291,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye",
+          "rusty-red sides",
+          "white lines on the breast and back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-685937349",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/375232946",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/685937349/large.jpg",
+      "bytes": 515687,
+      "author": "Константин Шатилов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Шатилов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye",
+          "rusty-red sides",
+          "white lines on the breast and back"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.36,
+            "width": 0.36,
+            "height": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-653436233",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/358210551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/653436233/large.jpg",
+      "bytes": 119766,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark brown body",
+          "round white spot behind the eye",
+          "pale patches in front of the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.28,
+            "width": 0.51,
+            "height": 0.43
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-428408170",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/240360251",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/428408170/large.jpg",
+      "bytes": 164429,
+      "author": "Rosario Douglas",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["dark brown body", "round white spot behind the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.39,
+            "width": 0.56,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-217821148",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128247653",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217821148/large.jpeg",
+      "bytes": 176189,
+      "author": "Louis Imbeau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Louis Imbeau, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.45,
+            "width": 0.33,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-217821024",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128247653",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217821024/large.jpeg",
+      "bytes": 163171,
+      "author": "Louis Imbeau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Louis Imbeau, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.38,
+            "width": 0.42,
+            "height": 0.23
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-279747932",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/161749824",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/279747932/large.jpeg",
+      "bytes": 722055,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown body", "round white spot behind the eye"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.01,
+            "y": 0.49,
+            "width": 0.28,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-525652073",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/292129622",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525652073/large.jpg",
+      "bytes": 414972,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark brown body",
+          "round white spot behind the eye",
+          "pale patches in front of the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.4,
+            "width": 0.48,
+            "height": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-380283937",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/215114014",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/380283937/large.jpg",
+      "bytes": 277476,
+      "author": "Corey Farwell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Corey Farwell, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["dark brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.38,
+            "width": 0.27,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-217821353",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128247653",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217821353/large.jpeg",
+      "bytes": 130625,
+      "author": "Louis Imbeau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Louis Imbeau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.39,
+            "width": 0.52,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-670557910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/367201088",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/670557910/large.jpg",
+      "bytes": 1056674,
+      "author": "Patrice Dupont",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrice Dupont, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown body", "round white spot behind the eye"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0.44,
+            "width": 0.52,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-24672090",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16402767",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24672090/large.jpg",
+      "bytes": 109812,
+      "author": "David Anderson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Anderson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark brown body",
+          "round white spot behind the eye",
+          "small bill on a round head"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-776663376",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421242582",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776663376/large.jpg",
+      "bytes": 425390,
+      "author": "gwynmwilliams",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) gwynmwilliams, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark brown body",
+          "round white spot behind the eye",
+          "pale patches in front of the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-301210596",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/173445962",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/301210596/large.jpg",
+      "bytes": 373122,
+      "author": "mushroomshindig",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) mushroomshindig, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0.39,
+            "width": 0.45,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-548016052",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/304016030",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/548016052/large.jpg",
+      "bytes": 218415,
+      "author": "solidstate",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) solidstate, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.33,
+            "width": 0.78,
+            "height": 0.26
+          }
+        }
+      ]
+    },
+    {
+      "id": "harlequin-duck-inat-268082404",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/155111595",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268082404/large.jpeg",
+      "bytes": 352782,
+      "author": "Валерия Ковалева",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["dark brown body", "round white spot behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.38,
+            "width": 0.25,
+            "height": 0.24
+          }
+        }
       ],
       "identifications": {
         "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "harlequin-duck-inat-201683506",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119317110",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201683506/large.jpeg",
+      "bytes": 460736,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["dark brown body", "round white spot behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.08,
+            "width": 0.24,
+            "height": 0.34
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "harlequin-duck-inat-217821096",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128247653",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217821096/large.jpeg",
+      "bytes": 151619,
+      "author": "Louis Imbeau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Louis Imbeau, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white crescent in front of the eye",
+          "round white spot behind the eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.17,
+            "y": 0.35,
+            "width": 0.42,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

@@ -21,6 +21,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["blue-gray bill with a black tip", "dull brownish-gray sides"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,13 +41,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 8,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "tufted-duck-inat-49125196",
@@ -63,6 +63,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["yellow eye", "dull brownish-gray sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -77,12 +82,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-566141527",
@@ -108,17 +108,17 @@
           "blue-gray bill with a black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-556329838",
@@ -140,6 +140,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["yellow eye", "dull brownish-gray sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -154,12 +159,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-152162167",
@@ -181,17 +181,17 @@
         "distance": "close",
         "visibleFieldMarks": ["yellow eye", "dull brownish-gray sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-723170521",
@@ -213,6 +213,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["short tuft at the back of the head", "dull brownish-gray sides"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -227,12 +232,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-731886601",
@@ -254,17 +254,17 @@
         "distance": "close",
         "visibleFieldMarks": ["dark brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-119284019",
@@ -286,6 +286,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["clean white sides", "yellow eye", "white belly"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -300,12 +305,7 @@
             "height": 0.46
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-356881497",
@@ -327,6 +327,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["yellow eye", "dark brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -341,12 +346,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-613622797",
@@ -368,18 +368,18 @@
         "distance": "close",
         "visibleFieldMarks": ["yellow eye", "dark brown body", "blue-gray bill with a black tip"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "tufted-duck-inat-621969371",
@@ -406,17 +406,17 @@
           "blue-gray bill with a black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-756294089",
@@ -438,17 +438,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["yellow eye", "dark brown body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-595496409",
@@ -470,6 +470,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["short tuft at the back of the head", "dark brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -484,12 +489,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-286992307",
@@ -516,17 +516,17 @@
           "blue-gray bill with a black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-404154947",
@@ -548,17 +548,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark brown body", "blue-gray bill with a black tip"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-6104379",
@@ -580,6 +580,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["clean white sides", "black back"]
       },
+      "identifications": {
+        "agreeing": 16,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -594,12 +599,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 16,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-5537306",
@@ -627,18 +627,18 @@
           "blue-gray bill with a black tip"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "tufted-duck-inat-188055616",
@@ -666,17 +666,17 @@
           "blue-gray bill with a black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-259001604",
@@ -703,17 +703,17 @@
           "blue-gray bill with a black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-113803721",
@@ -741,17 +741,17 @@
           "blue-gray bill with a black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-115815424",
@@ -777,6 +777,11 @@
           "black back"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -791,12 +796,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "tufted-duck-inat-19751579",
@@ -818,6 +818,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["clean white sides", "black back"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -830,6 +835,387 @@
             "y": 0.34,
             "width": 0.6,
             "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "tufted-duck-inat-318179524",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/182482867",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318179524/large.jpg",
+      "bytes": 824451,
+      "author": "Andrew Skotnicki",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Skotnicki, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy brown head and body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "tufted-duck-inat-725854156",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/395842328",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725854156/large.jpg",
+      "bytes": 904863,
+      "author": "Andrew Cunnington",
+      "license": "CC0-1.0",
+      "attribution": "Andrew Cunnington, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown body", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.44,
+            "width": 0.53,
+            "height": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "id": "tufted-duck-inat-543844045",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/301787870",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/543844045/large.jpg",
+      "bytes": 185979,
+      "author": "Fionn Ó Marcaigh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Fionn Ó Marcaigh, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dull brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.46,
+            "width": 0.39,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "tufted-duck-inat-483178967",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268802369",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483178967/large.jpeg",
+      "bytes": 136382,
+      "author": "Юлия Захаренко",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Юлия Захаренко, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["clean white sides", "black back", "bold white stripe along the wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.41,
+            "y": 0.41,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "tufted-duck-inat-265294128",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153590235",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/265294128/large.jpeg",
+      "bytes": 421186,
+      "author": "Jais Knudsen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jais Knudsen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bold white stripe along the wing", "dark brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.36,
+            "width": 0.29,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "tufted-duck-inat-587460356",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/324558492",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587460356/large.jpg",
+      "bytes": 484498,
+      "author": "Stanislav Murashkin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Stanislav Murashkin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown body", "bold white stripe along the wing"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.35,
+            "width": 0.44,
+            "height": 0.41
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-690705687",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/377692595",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/690705687/large.jpg",
+      "bytes": 666017,
+      "author": "Sim Elliott",
+      "license": "CC0-1.0",
+      "attribution": "Sim Elliott, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown down"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.27,
+            "width": 0.6,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-776940735",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421376501",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776940735/large.jpg",
+      "bytes": 447201,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.15,
+            "width": 0.29,
+            "height": 0.38
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-556318234",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/308359761",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556318234/large.jpg",
+      "bytes": 135298,
+      "author": "Marco Mussita",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marco Mussita, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dull brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.06,
+            "y": 0.59,
+            "width": 0.53,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "tufted-duck-inat-71443245",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45061739",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71443245/large.png",
+      "bytes": 92110,
+      "author": "Florin Feneru",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Florin Feneru, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "drooping tuft at the back of the head",
+          "clean white sides",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.51,
+            "width": 0.43,
+            "height": 0.49
           }
         }
       ],

@@ -21,6 +21,11 @@
         "distance": "far",
         "visibleFieldMarks": ["dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,12 +40,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-419126812",
@@ -67,17 +67,17 @@
           "orange-toned bill"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-270624224",
@@ -103,17 +103,17 @@
           "orange-toned bill"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-731131663",
@@ -139,17 +139,17 @@
           "paler, finely streaked head"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-25680146",
@@ -171,6 +171,12 @@
         "distance": "far",
         "visibleFieldMarks": ["dark mottled body", "paler, finely streaked head"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -185,13 +191,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "mexican-duck-inat-216604163",
@@ -213,6 +213,11 @@
         "distance": "far",
         "visibleFieldMarks": ["dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -227,12 +232,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-2352293",
@@ -258,17 +258,17 @@
           "paler, finely streaked head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-364745253",
@@ -290,6 +290,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark mottled body", "paler, finely streaked head"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -304,13 +310,7 @@
             "height": 0.36
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "mexican-duck-inat-13140516",
@@ -332,17 +332,17 @@
         "distance": "far",
         "visibleFieldMarks": ["dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-136181072",
@@ -364,6 +364,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark mottled body", "yellow to olive bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -378,12 +383,7 @@
             "height": 0.6
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-470631069",
@@ -405,6 +405,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark mottled body", "yellow to olive bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -419,12 +424,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-770097476",
@@ -446,6 +446,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark mottled body", "paler, finely streaked head"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -460,13 +466,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "mexican-duck-inat-144392590",
@@ -492,17 +492,17 @@
           "paler, finely streaked head"
         ]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "mexican-duck-inat-249441865",
@@ -524,17 +524,356 @@
         "distance": "close",
         "visibleFieldMarks": ["dark mottled body"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-5450590",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4506496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5450590/large.jpeg",
+      "bytes": 52107,
+      "author": "Juan Rafael Rodríguez Razgado",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Juan Rafael Rodríguez Razgado, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark mottled body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-374332688",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/211874802",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/374332688/large.jpg",
+      "bytes": 322554,
+      "author": "Jose Enrique",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jose Enrique, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-toned bill", "dark brown tail"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.41,
+            "width": 0.25,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-2178989",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1798223",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2178989/large.jpg",
+      "bytes": 327613,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark mottled body", "yellow to olive bill"]
+      },
       "identifications": {
         "agreeing": 2,
         "disagreeing": 0,
         "checked": "2026-12-23"
-      }
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.23,
+            "width": 0.52,
+            "height": 0.51
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-648336110",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/355540435",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/648336110/large.jpg",
+      "bytes": 160626,
+      "author": "Alberto Sánchez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark mottled body",
+          "yellow to olive bill",
+          "blue wing patch with thin white edges"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-653144611",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/358069444",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/653144611/large.jpg",
+      "bytes": 267315,
+      "author": "Kevin Floyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kevin Floyd, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark mottled body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.29,
+            "y": 0.37,
+            "width": 0.34,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-21513304",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14453409",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21513304/large.jpeg",
+      "bytes": 50855,
+      "author": "Juan Rafael Rodríguez Razgado",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Juan Rafael Rodríguez Razgado, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark mottled body", "blue wing patch with thin white edges"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-39151810",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25288230",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39151810/large.jpg",
+      "bytes": 266880,
+      "author": "Luis F. Ramírez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Luis F. Ramírez, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["small brown and yellow ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.39,
+            "y": 0.47,
+            "width": 0.22,
+            "height": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-132484230",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80819774",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/132484230/large.jpg",
+      "bytes": 585785,
+      "author": "DiegoH",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) DiegoH, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small brown and yellow duckling"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.04,
+            "y": 0.49,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "mexican-duck-inat-725466375",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/395647186",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725466375/large.jpg",
+      "bytes": 537312,
+      "author": "Alberto Sánchez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["downy brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.4,
+            "width": 0.4,
+            "height": 0.45
+          }
+        }
+      ]
     }
   ]
 }

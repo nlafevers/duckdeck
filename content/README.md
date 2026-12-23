@@ -119,6 +119,16 @@ Tags describe the bird the photo is about, as it appears in the full photo. When
 
 Tag sex, age, and plumage only when the source says so, or when a published field mark for them can be seen in the photo (D-067). For the `eclipse` tag, the source has to say that the bird is an adult male, unless the photo shows it. If it is unclear whether a hen is an adult, both her age and plumage are `unknown`.
 
+The date can also show that a bird is an adult (D-071). Last year's young are no longer in their first winter in spring, and this year's cannot fly yet. So in North America, Europe, and northern Asia, count a bird that can fly or is full-grown as an adult:
+
+| Birds                                                                                                                                        | From    | To      |
+| -------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- |
+| Wood Duck, Mallard, American Black Duck, Mexican Duck, and Hooded Merganser, which nest early                                                | April 1 | May 15  |
+| Eiders, scoters, Harlequin Duck, Long-tailed Duck, Bufflehead, Barrow's Goldeneye, and Red-breasted Merganser, which nest late and far north | April 1 | June 30 |
+| Other ducks                                                                                                                                  | April 1 | May 31  |
+
+Do not use the date for whistling-ducks, Muscovy Duck, Mottled Duck, and American Coot, which can nest in winter. A hen with ducklings is an adult at any time.
+
 | Tag                 | Values and meaning                                                                                                                                                                                                                                 |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in coots and whistling-ducks.                                                                                                         |

@@ -21,18 +21,18 @@
         "distance": "close",
         "visibleFieldMarks": ["cream forehead", "blue-gray bill with a black tip"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-573192787",
@@ -58,18 +58,18 @@
           "white shoulder patch"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-610152687",
@@ -91,17 +91,17 @@
         "distance": "close",
         "visibleFieldMarks": ["blue-gray bill with a black tip", "patchy rusty head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-31697452",
@@ -123,6 +123,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty-red head", "cream forehead", "white shoulder patch"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -137,12 +142,7 @@
             "height": 0.4
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-259387027",
@@ -164,6 +164,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -178,12 +183,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-60127760",
@@ -205,17 +205,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-603617239",
@@ -237,17 +237,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-247606181",
@@ -269,17 +269,17 @@
         "distance": "close",
         "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-611894152",
@@ -301,17 +301,17 @@
         "distance": "close",
         "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-31956297",
@@ -333,6 +333,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["warm brown head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -347,12 +352,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-611204029",
@@ -379,17 +379,17 @@
           "blue-gray bill with a black tip"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-6205708",
@@ -411,17 +411,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty-red head", "clean gray body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-254590038",
@@ -448,6 +448,11 @@
           "white shoulder patch"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -462,12 +467,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-455701155",
@@ -489,6 +489,11 @@
         "distance": "far",
         "visibleFieldMarks": ["rusty-red head", "clean gray body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -503,12 +508,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-28651574",
@@ -530,17 +530,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["white shoulder patch", "rich rusty-brown body"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-111780006",
@@ -567,18 +567,18 @@
           "white shoulder patch"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "eurasian-wigeon-inat-470117495",
@@ -606,6 +606,647 @@
           "white shoulder patch"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-458679155",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255899971",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458679155/large.jpeg",
+      "bytes": 393500,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-153020435",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/92418037",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/153020435/large.jpg",
+      "bytes": 123165,
+      "author": "Donald Davesne",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-646482503",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/354387643",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/646482503/large.jpg",
+      "bytes": 66109,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown head"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.38,
+            "width": 0.3,
+            "height": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-651343317",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/357139690",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/651343317/large.jpg",
+      "bytes": 80607,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["warm brown head"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.52,
+            "y": 0.4,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-656652126",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/359887275",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656652126/large.jpg",
+      "bytes": 85351,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown head"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.2,
+            "width": 0.29,
+            "height": 0.51
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-483477936",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268937385",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483477936/large.jpg",
+      "bytes": 110723,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "dusky underwing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.07,
+            "width": 0.8,
+            "height": 0.86
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-483475937",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268936547",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483475937/large.jpg",
+      "bytes": 87796,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty-red head", "cream forehead", "white shoulder patch"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0,
+            "width": 0.65,
+            "height": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-519300563",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/288766719",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/519300563/large.jpg",
+      "bytes": 299914,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty-red head", "cream forehead", "clean gray body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.53,
+            "width": 0.28,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-411306303",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/231568844",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/411306303/large.jpeg",
+      "bytes": 185677,
+      "author": "Ian Ballam",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ian Ballam, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.43,
+            "width": 0.34,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-444604324",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/248785517",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/444604324/large.jpeg",
+      "bytes": 564042,
+      "author": "Rhys",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rhys, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-467184042",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260175931",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467184042/large.jpg",
+      "bytes": 564725,
+      "author": "Dave",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dave, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-444604594",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/248785517",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/444604594/large.jpeg",
+      "bytes": 621157,
+      "author": "Rhys",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rhys, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-634798291",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/348099045",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/634798291/large.jpg",
+      "bytes": 491892,
+      "author": "Alexis Lours",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alexis Lours, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["warm brown head", "blue-gray bill with a black tip"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-532240031",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/295638350",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/532240031/large.jpg",
+      "bytes": 259620,
+      "author": "Вячеслав Шуплецов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Вячеслав Шуплецов, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.44,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "eurasian-wigeon-inat-127705456",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/78061896",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127705456/large.jpg",
+      "bytes": 85315,
+      "author": "Artem Kuznetsov",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Artem Kuznetsov, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["warm brown head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.64,
+            "y": 0.44,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-366467298",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/207195951",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366467298/large.jpg",
+      "bytes": 51304,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["warm brown head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.29,
+            "y": 0.27,
+            "width": 0.24,
+            "height": 0.25
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-28693943",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18739748",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28693943/large.jpg",
+      "bytes": 53496,
+      "author": "Вячеслав Юсупов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["warm brown head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.45,
+            "width": 0.31,
+            "height": 0.25
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-20084449",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/13643310",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20084449/large.jpg",
+      "bytes": 745878,
+      "author": "Paolo Zucca",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paolo Zucca, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown down and a rusty face"]
+      },
       "crops": [
         {
           "id": "full",
@@ -614,6 +1255,43 @@
       ],
       "identifications": {
         "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-44932200",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28808961",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44932200/large.jpg",
+      "bytes": 136287,
+      "author": "Борис Георги",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Борис Георги, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["dark brown down and a rusty face"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.41,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

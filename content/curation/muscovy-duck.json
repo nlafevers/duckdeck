@@ -21,17 +21,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["glossy black body", "large white wing patch"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-31388298",
@@ -53,17 +53,17 @@
         "distance": "close",
         "visibleFieldMarks": ["glossy black body", "green gloss on the back"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-12614485",
@@ -85,6 +85,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["glossy black body", "large white wing patch"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -99,12 +104,7 @@
             "height": 0.36
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-58472991",
@@ -130,17 +130,17 @@
           "green gloss on the back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-381059280",
@@ -162,17 +162,17 @@
         "distance": "close",
         "visibleFieldMarks": ["glossy black body", "large white wing patch", "crest on the head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-211568883",
@@ -194,6 +194,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["glossy black body", "large white wing patch", "crest on the head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -208,12 +213,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-252672785",
@@ -239,17 +239,17 @@
           "green gloss on the back"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-12252966",
@@ -271,6 +271,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["crest on the head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -285,12 +290,7 @@
             "height": 0.78
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-607989455",
@@ -312,17 +312,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["glossy black body", "crest on the head", "green gloss on the back"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "muscovy-duck-inat-62838554",
@@ -344,17 +344,125 @@
         "distance": "medium",
         "visibleFieldMarks": ["glossy black body", "green gloss on the back"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
+      ]
+    },
+    {
+      "id": "muscovy-duck-inat-667288619",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/365487515",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/667288619/large.jpg",
+      "bytes": 344293,
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy black body", "large white wing patch"]
+      },
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
-      }
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "muscovy-duck-inat-11790965",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8786152",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11790965/large.jpg",
+      "bytes": 230364,
+      "author": "Julien Renoult",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy black body", "large white wing patch"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.21,
+            "width": 0.6,
+            "height": 0.47
+          }
+        }
+      ]
+    },
+    {
+      "id": "muscovy-duck-inat-679220583",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/371742414",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/679220583/large.jpg",
+      "bytes": 247596,
+      "author": "Frank Thomas Sautter",
+      "license": "CC0-1.0",
+      "attribution": "Frank Thomas Sautter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "glossy black body",
+          "thin white line on the front of the wing seen from below"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     }
   ]
 }

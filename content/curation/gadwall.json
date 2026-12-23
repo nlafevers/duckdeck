@@ -21,6 +21,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["steep forehead"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,12 +40,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-727377669",
@@ -62,17 +62,17 @@
         "distance": "close",
         "visibleFieldMarks": ["white wing patch", "steep forehead", "plain gray-brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-55594513",
@@ -94,17 +94,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["steep forehead"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-28270883",
@@ -126,6 +126,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white wing patch"]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -140,12 +145,7 @@
             "height": 0.6
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-359122017",
@@ -167,17 +167,17 @@
         "distance": "close",
         "visibleFieldMarks": ["finely patterned gray body", "black rear end", "dark bill"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-590731598",
@@ -199,18 +199,18 @@
         "distance": "close",
         "visibleFieldMarks": ["white wing patch", "steep forehead"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "gadwall-inat-248887626",
@@ -232,6 +232,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["white wing patch", "thin bill with orange sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -246,12 +251,7 @@
             "height": 0.36
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-616716889",
@@ -273,17 +273,17 @@
         "distance": "close",
         "visibleFieldMarks": ["white wing patch", "thin bill with orange sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-172542272",
@@ -305,18 +305,18 @@
         "distance": "close",
         "visibleFieldMarks": ["white wing patch", "thin bill with orange sides", "white belly"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "gadwall-inat-57572907",
@@ -338,17 +338,17 @@
         "distance": "close",
         "visibleFieldMarks": ["steep forehead", "thin bill with orange sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-514881536",
@@ -370,18 +370,18 @@
         "distance": "close",
         "visibleFieldMarks": ["steep forehead", "thin bill with orange sides"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 2,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "gadwall-inat-249991796",
@@ -403,17 +403,17 @@
         "distance": "close",
         "visibleFieldMarks": ["white wing patch", "steep forehead", "thin bill with orange sides"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-686709755",
@@ -435,17 +435,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["finely patterned gray body", "black rear end"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-12984491",
@@ -467,17 +467,17 @@
         "distance": "close",
         "visibleFieldMarks": ["finely patterned gray body", "black rear end", "dark bill"]
       },
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-74043935",
@@ -499,17 +499,17 @@
         "distance": "close",
         "visibleFieldMarks": ["white wing patch", "finely patterned gray body", "black rear end"]
       },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-60376929",
@@ -535,6 +535,11 @@
           "thin bill with orange sides"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -549,12 +554,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "gadwall-inat-6627374",
@@ -576,6 +576,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["finely patterned gray body", "black rear end"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -588,6 +593,611 @@
             "y": 0.3,
             "width": 0.44,
             "height": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-766222126",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416080649",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766222126/large.jpg",
+      "bytes": 165569,
+      "author": "Gabriele Vaudano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Gabriele Vaudano, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "black rear end"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-61295375",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38556174",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61295375/large.jpeg",
+      "bytes": 147665,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black rear end", "dark bill"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.47,
+            "y": 0.19,
+            "width": 0.44,
+            "height": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-767502517",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416720093",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767502517/large.jpg",
+      "bytes": 148860,
+      "author": "Dmitry Mozzherin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dmitry Mozzherin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["steep forehead", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-684517656",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374496691",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/684517656/large.jpg",
+      "bytes": 487123,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-684517691",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374496691",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/684517691/large.jpg",
+      "bytes": 564454,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-291554349",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/168246081",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/291554349/large.jpg",
+      "bytes": 87317,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white belly", "steep forehead"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-772300521",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419108963",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772300521/large.jpg",
+      "bytes": 113290,
+      "author": "Lihai Song",
+      "license": "CC0-1.0",
+      "attribution": "Lihai Song, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["steep forehead", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-485138759",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269796717",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485138759/large.jpg",
+      "bytes": 379416,
+      "author": "bristolian",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) bristolian, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "finely patterned gray body", "dark bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.21,
+            "y": 0.32,
+            "width": 0.38,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-676401544",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/370258353",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/676401544/large.jpg",
+      "bytes": 131613,
+      "author": "Полина Полежанкина",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Полина Полежанкина, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["steep forehead", "thin bill with orange sides"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.41,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-399723606",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/225451895",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/399723606/large.jpg",
+      "bytes": 302184,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.48,
+            "width": 0.66,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "gadwall-inat-648817539",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/355782620",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/648817539/large.jpg",
+      "bytes": 220236,
+      "author": "snowglobin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) snowglobin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["orange bill", "thin bill with orange sides"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.41,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-633613928",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/347502023",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/633613928/large.jpg",
+      "bytes": 1002261,
+      "author": "Mathew Robinson",
+      "license": "CC0-1.0",
+      "attribution": "Mathew Robinson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin bill with orange sides",
+          "white patch on the inner back edge of the wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.59,
+            "y": 0.47,
+            "width": 0.33,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-476500965",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265294860",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476500965/large.jpg",
+      "bytes": 44055,
+      "author": "wweellll",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) wweellll, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.34,
+            "width": 0.5,
+            "height": 0.5
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-131520161",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80152709",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131520161/large.jpeg",
+      "bytes": 250986,
+      "author": "Ульяна Лалак",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ульяна Лалак, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["steep forehead", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-693047491",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/378912777",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/693047491/large.jpg",
+      "bytes": 223381,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body", "dark line through the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.47,
+            "width": 0.6,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-671291781",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/367581137",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/671291781/large.jpg",
+      "bytes": 664836,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "gadwall-inat-712790243",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/389154937",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/712790243/large.jpg",
+      "bytes": 442064,
+      "author": "shel kahn",
+      "license": "CC0-1.0",
+      "attribution": "shel kahn, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body", "dark line through the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.62,
+            "y": 0.49,
+            "width": 0.38,
+            "height": 0.26
           }
         }
       ],

@@ -21,6 +21,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["brown head with a pale collar", "gray body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,12 +40,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-455224442",
@@ -62,6 +62,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["golden eye", "brown head with a pale collar"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -76,12 +81,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-497241257",
@@ -108,6 +108,11 @@
           "gray body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -122,12 +127,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-475857647",
@@ -153,17 +153,17 @@
           "dark bill with a yellow tip"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-116413350",
@@ -185,17 +185,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["golden eye", "brown head with a pale collar", "gray body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-373576929",
@@ -217,17 +217,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["dark bill with a yellow tip", "gray body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-868",
@@ -253,17 +253,17 @@
           "dark bill with a yellow tip"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-349193412",
@@ -285,18 +285,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "common-goldeneye-inat-2029307",
@@ -318,6 +318,12 @@
         "distance": "far",
         "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -332,13 +338,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "common-goldeneye-inat-116410577",
@@ -360,6 +360,11 @@
         "distance": "far",
         "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -374,12 +379,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-434514738",
@@ -407,18 +407,18 @@
           "peaked crown"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "common-goldeneye-inat-629724706",
@@ -440,6 +440,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -454,12 +459,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-111375477",
@@ -481,6 +481,11 @@
         "distance": "far",
         "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -495,12 +500,7 @@
             "height": 0.12
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-454536137",
@@ -527,17 +527,17 @@
           "golden eye"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "common-goldeneye-inat-456963424",
@@ -559,10 +559,865 @@
         "distance": "close",
         "visibleFieldMarks": ["round white spot in front of the eye", "mostly white sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-766519102",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416229735",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766519102/large.jpg",
+      "bytes": 472561,
+      "author": "Ayden Valkenburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ayden Valkenburg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round white spot in front of the eye",
+          "dark green sheen on the head"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-767027328",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416483109",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767027328/large.jpg",
+      "bytes": 409725,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["round white spot in front of the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.41,
+            "width": 0.28,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-601877793",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331742438",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601877793/large.jpg",
+      "bytes": 289483,
+      "author": "Hunter Hammil",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hunter Hammil, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "brown head with a pale collar",
+          "large white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.52,
+            "y": 0.47,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-62045029",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39113647",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62045029/large.jpg",
+      "bytes": 305592,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["brown head with a pale collar", "golden eye", "gray body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.24,
+            "width": 0.57,
+            "height": 0.52
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-62045075",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39113647",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62045075/large.jpg",
+      "bytes": 271068,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown head with a pale collar",
+          "golden eye",
+          "gray body",
+          "large white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-747362002",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406751347",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/747362002/large.jpg",
+      "bytes": 96357,
+      "author": "Yehor Yatsiuk",
+      "license": "CC0-1.0",
+      "attribution": "Yehor Yatsiuk, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["large white patch on the inner wing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-524113100",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291309245",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524113100/large.jpg",
+      "bytes": 82748,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.54,
+            "y": 0.49,
+            "width": 0.25,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-203990913",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120598400",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203990913/large.jpg",
+      "bytes": 70256,
+      "author": "Marilyne Busque-Dubois",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilyne Busque-Dubois, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-203990892",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120598400",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203990892/large.jpg",
+      "bytes": 67960,
+      "author": "Marilyne Busque-Dubois",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilyne Busque-Dubois, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-696133394",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/380504899",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/696133394/large.jpg",
+      "bytes": 436419,
+      "author": "Ayden Valkenburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ayden Valkenburg, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy brown head"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-614443609",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337936829",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614443609/large.jpg",
+      "bytes": 412209,
+      "author": "Mykola Borysenko",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mykola Borysenko, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown head with a pale collar", "golden eye", "gray body"]
+      },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.21,
+            "width": 0.36,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-629105083",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/345220231",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629105083/large.jpg",
+      "bytes": 224363,
+      "author": "Habib Rehman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Habib Rehman, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "brown head with a pale collar",
+          "large white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.3,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-671602789",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/367756710",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/671602789/large.jpg",
+      "bytes": 334945,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown head with a pale collar"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.03,
+            "y": 0.51,
+            "width": 0.35,
+            "height": 0.39
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-614169937",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337804613",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614169937/large.jpg",
+      "bytes": 289492,
+      "author": "Mykola Borysenko",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mykola Borysenko, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "brown head with a pale collar",
+          "golden eye",
+          "large white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.38,
+            "width": 0.24,
+            "height": 0.26
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-671602880",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/367756712",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/671602880/large.jpg",
+      "bytes": 297100,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["round white spot in front of the eye"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.25,
+            "width": 0.29,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-662193199",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/362800307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/662193199/large.jpg",
+      "bytes": 567779,
+      "author": "Tom Heijnen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "round white spot in front of the eye",
+          "dark green sheen on the head",
+          "mostly white sides",
+          "large white patch on the inner wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.25,
+            "width": 0.43,
+            "height": 0.42
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-484760903",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269599309",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484760903/large.jpg",
+      "bytes": 419465,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["round white spot in front of the eye", "golden eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-goldeneye-inat-347300375",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197219166",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347300375/large.jpg",
+      "bytes": 567418,
+      "author": "Dave",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dave, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown head with a pale collar",
+          "dark bill with a yellow tip",
+          "large white patch on the inner wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.07,
+            "y": 0.15,
+            "width": 0.54,
+            "height": 0.37
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-347300344",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197219166",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347300344/large.jpg",
+      "bytes": 345608,
+      "author": "Dave",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dave, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["brown head with a pale collar", "dark bill with a yellow tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.57,
+            "y": 0.15,
+            "width": 0.22,
+            "height": 0.61
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-380951678",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/215469425",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/380951678/large.jpeg",
+      "bytes": 132099,
+      "author": "OlleHanna",
+      "license": "CC0-1.0",
+      "attribution": "OlleHanna, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.66,
+            "y": 0.24,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-701638403",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/383356904",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/701638403/large.jpg",
+      "bytes": 186954,
+      "author": "Leo Cantiran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Leo Cantiran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["brown head with a pale collar", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.39,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-508368048",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/282939975",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/508368048/large.jpg",
+      "bytes": 618924,
+      "author": "Alix Sanchis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alix Sanchis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white cheek under a dark cap"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.59,
+            "y": 0.58,
+            "width": 0.37,
+            "height": 0.25
+          }
         }
       ],
       "identifications": {

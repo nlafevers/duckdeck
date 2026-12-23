@@ -25,7 +25,8 @@ test('a downloaded pack can be played without a connection, also after a reload'
   await page.getByRole('button', { name: 'Play offline' }).click();
   const pack = page.getByRole('region', { name: 'Ducks & Coots' });
   await pack.getByRole('button', { name: 'Download Atlantic Flyway' }).click();
-  await expect(pack.getByText(/\d+ photos, on this device/)).toBeVisible();
+  // Hundreds of photos take a while, even here.
+  await expect(pack.getByText(/\d+ photos, on this device/)).toBeVisible({ timeout: 20_000 });
 
   await context.setOffline(true);
   await page.reload();

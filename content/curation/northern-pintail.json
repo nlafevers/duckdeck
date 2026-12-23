@@ -247,17 +247,17 @@
           "blue-gray bill with a black stripe"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-774224444",
@@ -279,17 +279,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["plain warm-brown head", "gray bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-775287705",
@@ -311,17 +311,17 @@
         "distance": "close",
         "visibleFieldMarks": ["plain warm-brown head", "gray bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-61232351",
@@ -343,18 +343,18 @@
         "distance": "close",
         "visibleFieldMarks": ["plain warm-brown head", "long slender neck", "gray bill"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "northern-pintail-inat-707203379",
@@ -376,17 +376,17 @@
         "distance": "close",
         "visibleFieldMarks": ["plain warm-brown head", "long slender neck", "gray bill"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-736132652",
@@ -408,6 +408,11 @@
         "distance": "far",
         "visibleFieldMarks": ["plain warm-brown head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -422,12 +427,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-774063699",
@@ -453,6 +453,12 @@
           "long pointed tail"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -467,13 +473,7 @@
             "height": 0.46
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "northern-pintail-inat-464545165",
@@ -499,17 +499,17 @@
           "blue-gray bill with a black stripe"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-58830078",
@@ -536,17 +536,17 @@
           "blue-gray bill with a black stripe"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-464639551",
@@ -572,17 +572,17 @@
           "long pointed tail"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-242932184",
@@ -604,17 +604,17 @@
         "distance": "close",
         "visibleFieldMarks": ["long slender neck", "gray bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-724340",
@@ -636,18 +636,18 @@
         "distance": "medium",
         "visibleFieldMarks": ["white stripe up the side of a long neck", "long pointed tail"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 5,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "northern-pintail-inat-228954186",
@@ -669,17 +669,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["long pointed tail", "long slender neck"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-58831262",
@@ -706,17 +706,17 @@
           "blue-gray bill with a black stripe"
         ]
       },
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 7,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-5949106",
@@ -738,6 +738,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["long pointed tail", "gray body with long black-edged back feathers"]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -752,12 +757,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-462251032",
@@ -784,17 +784,17 @@
           "blue-gray bill with a black stripe"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "northern-pintail-inat-173995763",
@@ -820,6 +820,11 @@
           "long pointed tail"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -834,9 +839,646 @@
             "height": 0.2
           }
         }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-760101481",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/413027720",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760101481/large.jpg",
+      "bytes": 163981,
+      "author": "Gordon Best",
+      "license": "CC0-1.0",
+      "attribution": "Gordon Best, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white stripe up the side of a long neck", "brown head"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-774247866",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420056666",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774247866/large.jpg",
+      "bytes": 371106,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white stripe up the side of a long neck",
+          "brown head",
+          "long pointed tail"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-774437490",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420147308",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774437490/large.jpg",
+      "bytes": 617916,
+      "author": "Damien Wallace",
+      "license": "CC0-1.0",
+      "attribution": "Damien Wallace, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long slender neck", "blue-gray bill with a black stripe"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.25,
+            "width": 0.43,
+            "height": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-775540132",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420642923",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775540132/large.jpg",
+      "bytes": 116832,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white stripe up the side of a long neck"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.46,
+            "width": 0.46,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-49933543",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31875296",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49933543/large.jpg",
+      "bytes": 463705,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["long slender neck", "long pointed tail"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-570152377",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/315609230",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/570152377/large.jpg",
+      "bytes": 903672,
+      "author": "Priya Sandhu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Priya Sandhu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "plain warm-brown head",
+          "long slender neck",
+          "blue-gray bill with a black stripe"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-227064657",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/133316428",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/227064657/large.jpg",
+      "bytes": 124547,
+      "author": "Михаил Голомысов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Михаил Голомысов, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain warm-brown head", "long slender neck", "gray bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.21,
+            "width": 0.4,
+            "height": 0.55
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-500270206",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/278610176",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/500270206/large.jpeg",
+      "bytes": 94725,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain warm-brown head", "long slender neck", "gray bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.53,
+            "width": 0.29,
+            "height": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-646482931",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/354387706",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/646482931/large.jpg",
+      "bytes": 71781,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain warm-brown head", "gray bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.32,
+            "width": 0.34,
+            "height": 0.38
+          }
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-646482950",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/354387716",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/646482950/large.jpg",
+      "bytes": 92204,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white stripe up the side of a long neck",
+          "brown head",
+          "long pointed tail"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "northern-pintail-inat-58856844",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37156447",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58856844/large.jpg",
+      "bytes": 61351,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["plain warm-brown head", "long slender neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.49,
+            "width": 0.24,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-pintail-inat-490544977",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/272665194",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/490544977/large.jpg",
+      "bytes": 364811,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain warm-brown head", "long slender neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0,
+            "width": 0.37,
+            "height": 0.57
+          }
+        }
       ],
       "identifications": {
         "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-pintail-inat-70873769",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/44704151",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/70873769/large.jpg",
+      "bytes": 90537,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain warm-brown head", "long slender neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.06,
+            "y": 0.18,
+            "width": 0.31,
+            "height": 0.31
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-pintail-inat-371018157",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/209690637",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/371018157/large.jpeg",
+      "bytes": 114218,
+      "author": "SIA",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) SIA, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white stripe up the side of a long neck",
+          "brown head",
+          "long pointed tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-pintail-inat-45374090",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29088174",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45374090/large.jpg",
+      "bytes": 185041,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small brown ducklings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.42,
+            "width": 0.52,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-pintail-inat-57722903",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36510405",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57722903/large.jpg",
+      "bytes": 205840,
+      "author": "Георгий Виноградов (Georgy Vinogradov)",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale stripe starting up the neck",
+          "blue-gray bill with a black stripe"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.32,
+            "width": 0.34,
+            "height": 0.55
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "northern-pintail-inat-57722910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36510405",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57722910/large.jpg",
+      "bytes": 127282,
+      "author": "Георгий Виноградов (Georgy Vinogradov)",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Георгий Виноградов (Georgy Vinogradov), some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale stripe starting up the neck",
+          "blue-gray bill with a black stripe"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

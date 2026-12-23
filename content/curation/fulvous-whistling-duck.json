@@ -26,18 +26,18 @@
           "dark gray bill"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-722321572",
@@ -59,6 +59,12 @@
         "distance": "far",
         "visibleFieldMarks": ["tawny-buff head and underparts", "long-necked shape"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -73,13 +79,7 @@
             "height": 0.38
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-214804929",
@@ -106,17 +106,17 @@
           "gray legs"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-161568985",
@@ -138,18 +138,18 @@
         "distance": "close",
         "visibleFieldMarks": ["long-necked shape", "dark gray bill"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-4871833",
@@ -176,17 +176,17 @@
           "dark gray bill"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-488087968",
@@ -212,6 +212,11 @@
           "creamy streaks along the flanks"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -226,12 +231,7 @@
             "height": 0.2
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-44686599",
@@ -253,6 +253,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["long-necked shape"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -267,12 +272,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-89471921",
@@ -294,17 +294,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["tawny-buff head and underparts", "long-necked shape"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-252611435",
@@ -330,17 +330,17 @@
           "creamy streaks along the flanks"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-467437219",
@@ -368,17 +368,17 @@
           "gray legs"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-143241079",
@@ -400,6 +400,11 @@
         "distance": "far",
         "visibleFieldMarks": ["tawny-buff head and underparts", "long-necked shape"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -414,12 +419,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-24392806",
@@ -445,6 +445,11 @@
           "creamy streaks along the flanks"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -459,12 +464,7 @@
             "height": 0.32
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-624397390",
@@ -490,17 +490,17 @@
           "creamy streaks along the flanks"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-176147563",
@@ -522,6 +522,11 @@
         "distance": "far",
         "visibleFieldMarks": ["long-necked shape"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -536,12 +541,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "fulvous-whistling-duck-inat-7765882",
@@ -568,14 +568,232 @@
           "dark gray bill"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
+      ]
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-641562757",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/351557345",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/641562757/large.jpg",
+      "bytes": 108093,
+      "author": "Rodrigo Castillo Tapia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rodrigo Castillo Tapia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["long-necked shape", "dark wings"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.42,
+            "width": 0.41,
+            "height": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-239409393",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/139917798",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/239409393/large.jpg",
+      "bytes": 196919,
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark gray bill",
+          "long-necked shape"
+        ]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-559836832",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/310204610",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/559836832/large.jpg",
+      "bytes": 29123,
+      "author": "Agustin Aga",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Agustin Aga, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark gray bill",
+          "long-necked shape"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-337097143",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192069954",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337097143/large.jpeg",
+      "bytes": 376157,
+      "author": "Frank Thomas Sautter",
+      "license": "CC0-1.0",
+      "attribution": "Frank Thomas Sautter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tawny-buff head and underparts", "long-necked shape"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-213420511",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/125825431",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/213420511/large.jpg",
+      "bytes": 236280,
+      "author": "Paulo Mascaretti",
+      "license": "CC0-1.0",
+      "attribution": "Paulo Mascaretti, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "tawny-buff head and underparts",
+          "dark, barred back",
+          "white band across the rump"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-753566169",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/409802889",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/753566169/large.jpg",
+      "bytes": 509666,
+      "author": "DiegoH",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) DiegoH, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["tawny-buff head and underparts", "white band across the rump"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.33,
+            "width": 0.35,
+            "height": 0.24
+          }
+        }
       ],
       "identifications": {
-        "agreeing": 5,
+        "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

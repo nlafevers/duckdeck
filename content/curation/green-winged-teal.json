@@ -26,17 +26,17 @@
           "buff patch beside the tail"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-450806991",
@@ -58,18 +58,18 @@
         "distance": "close",
         "visibleFieldMarks": ["small mottled brown body"]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "green-winged-teal-inat-72229669",
@@ -91,6 +91,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["green wing patch", "small mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -105,12 +110,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 8,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-599587764",
@@ -136,17 +136,17 @@
           "dark line through the eye"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 5,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-611169365",
@@ -168,17 +168,17 @@
         "distance": "close",
         "visibleFieldMarks": ["green wing patch", "small mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-775372220",
@@ -200,17 +200,17 @@
         "distance": "close",
         "visibleFieldMarks": ["small dark bill", "small mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-590622348",
@@ -232,17 +232,17 @@
         "distance": "close",
         "visibleFieldMarks": ["green wing patch", "small mottled brown body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-618550827",
@@ -268,17 +268,17 @@
           "upright white stripe at the shoulder"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-468486719",
@@ -305,18 +305,18 @@
           "spotted buff breast"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "green-winged-teal-inat-524589694",
@@ -338,17 +338,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty head", "green band through the eye", "spotted buff breast"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-774063782",
@@ -370,6 +370,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty head", "green band through the eye"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -384,12 +389,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-258259259",
@@ -416,17 +416,17 @@
           "buff patch beside the tail"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-178966976",
@@ -453,17 +453,17 @@
           "buff patch beside the tail"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-345845028",
@@ -490,17 +490,17 @@
           "spotted buff breast"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-488504553",
@@ -527,17 +527,17 @@
           "spotted buff breast"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "green-winged-teal-inat-461081879",
@@ -559,6 +559,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["rusty head", "upright white stripe at the shoulder"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -573,13 +579,7 @@
             "height": 0.46
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "green-winged-teal-inat-341971714",
@@ -606,14 +606,470 @@
           "buff patch beside the tail"
         ]
       },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-775366203",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420613731",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775366203/large.jpg",
+      "bytes": 247945,
+      "author": "Tejas M",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["small dark bill", "small mottled brown body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-601487779",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331549372",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601487779/large.jpg",
+      "bytes": 298767,
+      "author": "Tejas M",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["small mottled brown body", "small dark bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.47,
+            "y": 0.1,
+            "width": 0.32,
+            "height": 0.71
+          }
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-482037082",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268186574",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482037082/large.jpeg",
+      "bytes": 292958,
+      "author": "carnifex",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) carnifex, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["green wing patch", "small mottled brown body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-663059200",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/363247679",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/663059200/large.jpg",
+      "bytes": 66389,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "green wing patch without blue on the shoulder"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.43,
+            "width": 0.32,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-483475934",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268936546",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483475934/large.jpg",
+      "bytes": 52070,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty head", "green band through the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-765059492",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415479633",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765059492/large.jpg",
+      "bytes": 587397,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty head", "green wing patch without blue on the shoulder"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.27,
+            "width": 0.45,
+            "height": 0.45
+          }
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-764395890",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415152024",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/764395890/large.jpg",
+      "bytes": 197123,
+      "author": "Phil James",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Phil James, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["small mottled brown body", "small dark bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-479037382",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/266611546",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/479037382/large.jpeg",
+      "bytes": 316344,
+      "author": "Radu Teodoreanu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "small mottled brown body",
+          "green wing patch",
+          "dark line through the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.41,
+            "width": 0.29,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-618702017",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340034866",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/618702017/large.jpg",
+      "bytes": 484992,
+      "author": "Alison JC Brown",
+      "license": "CC0-1.0",
+      "attribution": "Alison JC Brown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small mottled brown body",
+          "green wing patch",
+          "dark line through the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "green-winged-teal-inat-353979238",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200613216",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353979238/large.jpg",
+      "bytes": 319797,
+      "author": "Полина Полежанкина",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Полина Полежанкина, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["small mottled brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.17,
+            "width": 0.43,
+            "height": 0.25
+          }
+        }
       ],
       "identifications": {
-        "agreeing": 5,
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-638222740",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/349840309",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/638222740/large.jpg",
+      "bytes": 361523,
+      "author": "Donsky",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donsky, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["small mottled brown body", "small dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.48,
+            "width": 0.2,
+            "height": 0.27
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-490587767",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/272686178",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/490587767/large.jpg",
+      "bytes": 679976,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty head",
+          "green band through the eye",
+          "green wing patch without blue on the shoulder"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.38,
+            "width": 0.34,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       }

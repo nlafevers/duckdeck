@@ -21,6 +21,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["bright yellow-orange knob on the bill"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -35,12 +40,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-585020187",
@@ -66,17 +66,17 @@
           "pale cheeks below a dark cap"
         ]
       },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 6,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-296159879",
@@ -98,17 +98,17 @@
         "distance": "close",
         "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-347687204",
@@ -130,6 +130,11 @@
         "distance": "far",
         "visibleFieldMarks": ["pale cheeks below a dark cap"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -144,12 +149,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-2991683",
@@ -171,6 +171,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["brown body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -185,12 +190,7 @@
             "height": 0.36
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-461739662",
@@ -212,6 +212,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -226,13 +232,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "black-scoter-inat-1555489",
@@ -254,17 +254,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-465383634",
@@ -290,17 +290,17 @@
           "round head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-65540185",
@@ -322,17 +322,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["all-black body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-115774936",
@@ -354,6 +354,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -368,12 +373,7 @@
             "height": 0.22
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-110700881",
@@ -399,18 +399,18 @@
           "pale cheeks below a dark cap"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "black-scoter-inat-601920127",
@@ -436,17 +436,17 @@
           "round head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-464151635",
@@ -468,17 +468,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-107286231",
@@ -504,6 +504,11 @@
           "pale cheeks below a dark cap"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -518,12 +523,7 @@
             "height": 0.24
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-107424450",
@@ -549,6 +549,11 @@
           "round head"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -563,12 +568,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "black-scoter-inat-295542940",
@@ -590,6 +590,12 @@
         "distance": "far",
         "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -604,13 +610,456 @@
             "height": 0.16
           }
         }
-      ],
+      ]
+    },
+    {
+      "id": "black-scoter-inat-585020290",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/323327209",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/585020290/large.jpg",
+      "bytes": 100008,
+      "author": "Bjoern Rost",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bjoern Rost, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright yellow-orange knob on the bill",
+          "all-black body",
+          "silvery outer wing from below"
+        ]
+      },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-593011860",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327336907",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/593011860/large.jpg",
+      "bytes": 187055,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body", "round head"]
+      },
       "identifications": {
         "agreeing": 3,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.13,
+            "width": 0.61,
+            "height": 0.57
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-624698272",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/342992385",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/624698272/large.jpg",
+      "bytes": 187766,
+      "author": "Jake McCumber",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jake McCumber, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-435295589",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/244063088",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435295589/large.jpg",
+      "bytes": 352487,
+      "author": "Joeb",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joeb, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow-orange knob on the bill", "all-black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-259177603",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150321037",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259177603/large.jpg",
+      "bytes": 277372,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow at the base of the bill", "all-black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-259177592",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150321037",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259177592/large.jpg",
+      "bytes": 317968,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow at the base of the bill", "all-black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-467447879",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260307359",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467447879/large.jpeg",
+      "bytes": 291657,
+      "author": "Timothy A. Parsons",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy A. Parsons, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale cheeks below a dark cap"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.3,
+            "width": 0.46,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-179984120",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107058890",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179984120/large.jpeg",
+      "bytes": 159753,
+      "author": "Laura Mae",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Mae, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body", "round head"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.42,
+            "width": 0.23,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-172736011",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103237747",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172736011/large.jpeg",
+      "bytes": 579810,
+      "author": "Eric Schmidt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Schmidt, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.47,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-scoter-inat-346420718",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196785510",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346420718/large.jpg",
+      "bytes": 226487,
+      "author": "Charlie O'Brien",
+      "license": "CC0-1.0",
+      "attribution": "Charlie O'Brien, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.35,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-346420699",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196785510",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346420699/large.jpg",
+      "bytes": 225364,
+      "author": "Charlie O'Brien",
+      "license": "CC0-1.0",
+      "attribution": "Charlie O'Brien, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.42,
+            "width": 0.2,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "black-scoter-inat-245696836",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143273213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245696836/large.jpg",
+      "bytes": 35920,
+      "author": "Marilyne Busque-Dubois",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilyne Busque-Dubois, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale cheeks below a dark cap", "brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.28,
+            "width": 0.56,
+            "height": 0.47
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
     }
   ]
 }

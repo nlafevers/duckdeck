@@ -21,17 +21,17 @@
         "distance": "medium",
         "visibleFieldMarks": ["peaked back of the head", "dull brown sides"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-232031426",
@@ -53,6 +53,12 @@
         "distance": "medium",
         "visibleFieldMarks": ["pale area at the base of the bill", "brown body"]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -67,13 +73,7 @@
             "height": 0.3
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "ring-necked-duck-inat-170149890",
@@ -101,6 +101,11 @@
           "brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -115,12 +120,7 @@
             "height": 0.36
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-186477738",
@@ -146,17 +146,17 @@
           "brown body"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-348040145",
@@ -182,17 +182,17 @@
           "white ring around the eye"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-183715284",
@@ -214,6 +214,11 @@
         "distance": "medium",
         "visibleFieldMarks": ["peaked back of the head", "brown body"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -228,12 +233,7 @@
             "height": 0.18
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-6201213",
@@ -259,6 +259,11 @@
           "white ring around the eye"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -273,12 +278,7 @@
             "height": 0.26
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-764329750",
@@ -300,6 +300,11 @@
         "distance": "far",
         "visibleFieldMarks": ["peaked back of the head"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -314,12 +319,7 @@
             "height": 0.16
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-110623258",
@@ -348,18 +348,18 @@
           "chestnut ring around the neck"
         ]
       },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null
-        }
-      ],
+      "heldBack": true,
       "identifications": {
         "agreeing": 4,
         "disagreeing": 0,
         "checked": "2026-12-23"
       },
-      "heldBack": true
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-632346810",
@@ -387,17 +387,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-349936604",
@@ -425,17 +425,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-613167143",
@@ -461,17 +461,17 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-527309884",
@@ -498,6 +498,12 @@
           "black back"
         ]
       },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -512,13 +518,7 @@
             "height": 0.28
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      },
-      "heldBack": true
+      ]
     },
     {
       "id": "ring-necked-duck-inat-466982826",
@@ -545,17 +545,17 @@
           "black back"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-258493134",
@@ -584,17 +584,17 @@
           "white edge at the base of the bill"
         ]
       },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
           "crop": null
         }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-767608957",
@@ -616,6 +616,11 @@
         "distance": "far",
         "visibleFieldMarks": ["gray sides with a white spur at the shoulder"]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -630,12 +635,7 @@
             "height": 0.14
           }
         }
-      ],
-      "identifications": {
-        "agreeing": 3,
-        "disagreeing": 0,
-        "checked": "2026-12-23"
-      }
+      ]
     },
     {
       "id": "ring-necked-duck-inat-676941491",
@@ -663,6 +663,11 @@
           "yellow eye"
         ]
       },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
       "crops": [
         {
           "id": "full",
@@ -675,6 +680,380 @@
             "y": 0.28,
             "width": 0.44,
             "height": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "ring-necked-duck-inat-763926005",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414922787",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763926005/large.jpg",
+      "bytes": 485076,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white ring near the tip of the bill", "gray stripe along the wing"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.15,
+            "width": 0.45,
+            "height": 0.61
+          }
+        }
+      ]
+    },
+    {
+      "id": "ring-necked-duck-inat-757188373",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/411584551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/757188373/large.jpg",
+      "bytes": 438074,
+      "author": "Jason E. Farabaugh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason E. Farabaugh, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["peaked back of the head", "dull brown sides"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "ring-necked-duck-inat-595934873",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328827158",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595934873/large.jpg",
+      "bytes": 103329,
+      "author": "Andrew Lai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Lai, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white ring near the tip of the bill",
+          "pale area at the base of the bill",
+          "gray stripe along the wing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.27,
+            "width": 0.33,
+            "height": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "id": "ring-necked-duck-inat-421434663",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/236860721",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/421434663/large.jpeg",
+      "bytes": 237004,
+      "author": "Jared Shorma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.57,
+            "width": 0.46,
+            "height": 0.32
+          }
+        }
+      ]
+    },
+    {
+      "id": "ring-necked-duck-inat-701215184",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/383137558",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/701215184/large.jpg",
+      "bytes": 589316,
+      "author": "Bailey Duncan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bailey Duncan, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body", "dark cap on a pale face"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.34,
+            "width": 0.33,
+            "height": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "id": "ring-necked-duck-inat-244609817",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142654501",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244609817/large.jpeg",
+      "bytes": 160970,
+      "author": "Eric Schmidt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Schmidt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.26,
+            "width": 0.24,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-374890307",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/212141819",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/374890307/large.jpg",
+      "bytes": 188402,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white ring near the tip of the bill", "peaked back of the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-28736772",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18765539",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28736772/large.jpeg",
+      "bytes": 138350,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["downy body", "dark cap on a pale face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.29,
+            "y": 0.4,
+            "width": 0.56,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-421434817",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/236860721",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/421434817/large.jpeg",
+      "bytes": 255664,
+      "author": "Jared Shorma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.66,
+            "y": 0.23,
+            "width": 0.29,
+            "height": 0.24
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-23"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-28736654",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18765539",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28736654/large.jpeg",
+      "bytes": 142091,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["dark cap on a pale face"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.53,
+            "width": 0.33,
+            "height": 0.24
           }
         }
       ],

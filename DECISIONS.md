@@ -558,3 +558,32 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** A setting, "Show badges and streaks", is on at first. When it is off, no screen shows a badge or a streak of any kind. DuckDeck still counts them, so they are all there when the player turns the setting on again. Points and mastered species stay, because they show what the player has learned.
 - **Alternatives considered:** Not counting while the setting is off (players who change their mind would lose what they had earned); hiding points and mastered species too.
 - **Consequences:** Rewards that are added later, in any mode, follow this setting.
+
+## D-060: Download photos by flyway, and use only those without a connection (2026-12-22)
+
+- **Status:** proposed
+- **Context:** DuckDeck should work in the field (D-003). The app is small, but photos are not: the 54 photos of the development pack take 18 MB.
+- **Decision:**
+  - The service worker saves the app and its pack manifests on the first visit. Photos are saved only when the player asks for them.
+  - A "Play offline" screen lists every pack by flyway, with the number of photos and their size. The player can stop a download and go on later. A photo that several flyways share is saved once, and removed when no chosen flyway needs it.
+  - Without a connection, rounds, challenges, and comparisons draw only from downloaded photos. An option, "Use only downloaded photos", does the same with a connection, because phones often report a connection that is too weak to load photos.
+  - With the first download, the app asks the browser to keep its data when space runs low.
+  - The record of every photo holds its file size. `npm run content:sizes` looks it up.
+- **Alternatives considered:** Saving every photo that the player sees (takes space without asking, and no flyway is ever complete); downloading everything at once (too much once there are more packs); one download per pack without flyways.
+- **Consequences:** While the packs load photos from iNaturalist, downloads depend on its servers (D-016). DD-1.13 moves them to DuckDeck's own storage, with smaller files. A player without downloads can open the app offline, but not play.
+
+## D-061: Offer to install the app, and let the player accept new versions (2026-12-22)
+
+- **Status:** proposed
+- **Context:** Some browsers clear the data of sites that are not installed (D-003). On iPhones and iPads, an installed app has its own storage, apart from the browser's, so progress from the browser does not come along. A new version that takes over by itself could interrupt a round.
+- **Decision:** The home screen offers to install DuckDeck from the first visit, until the player installs it or chooses "Not now". Where the browser has an install prompt, the button opens it. iPhones and iPads get instructions, and are told to install before they play. A new version downloads in the background. The home screen then shows "Update now", or the new version starts by itself once all of DuckDeck's windows were closed.
+- **Alternatives considered:** Offering to install after a few rounds (iPhone players would lose those rounds); updating without asking.
+- **Consequences:** Players can stay on an old version for a while. The app and its pack manifests always come from the same version.
+
+## D-062: Draw the app icon in the build (2026-12-22)
+
+- **Status:** proposed
+- **Context:** An app that can be installed needs icons, and the repository holds no image files (`ROADMAP.md`, stop conditions).
+- **Decision:** The icon is the head of a drake Mallard, written as simple shapes in `scripts/icons/icon.ts`. The build draws the image files from it, without another dependency.
+- **Alternatives considered:** Committing image files; a library that converts images (large, and partly under licenses that need a review).
+- **Consequences:** A new icon from a designer would have to be redrawn as shapes, or needs an exception to the rule.

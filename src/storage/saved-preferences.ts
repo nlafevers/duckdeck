@@ -13,6 +13,8 @@ export interface Preferences {
   suggestNames: boolean;
   /** Whether to show badges and streaks. They count either way. */
   showRewards: boolean;
+  /** Whether to leave out photos that are not on the device, also with a connection. */
+  onlyDownloaded: boolean;
 }
 
 export const defaultPreferences: Preferences = {
@@ -20,6 +22,7 @@ export const defaultPreferences: Preferences = {
   startingLevel: null,
   suggestNames: false,
   showRewards: true,
+  onlyDownloaded: false,
 };
 
 /** Preferences saved by an earlier version lack the newer ones. */
@@ -28,6 +31,7 @@ const preferencesSchema = z.object({
   startingLevel: z.enum(['beginner', 'average', 'expert']).nullable().default(null),
   suggestNames: z.boolean().default(false),
   showRewards: z.boolean().default(true),
+  onlyDownloaded: z.boolean().default(false),
 });
 
 /** The preferences saved on this device, or the defaults. */

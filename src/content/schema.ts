@@ -204,6 +204,8 @@ export const photoSchema = z.strictObject({
   sourceUrl: httpsUrlSchema,
   /** The image file itself (D-016). */
   imageUrl: httpsUrlSchema,
+  /** The size of the image file, to tell players how much a download takes. */
+  bytes: z.int().positive(),
   author: textSchema,
   license: photoLicenseSchema,
   attribution: textSchema,
@@ -251,7 +253,7 @@ export type Curation = z.infer<typeof curationSchema>;
 
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({
-  schemaVersion: z.literal(3),
+  schemaVersion: z.literal(4),
   version: z.string().regex(/^\d+\.\d+\.\d+$/, 'must be a version, such as "1.0.0"'),
   pack: packSchema,
   sources: z.array(sourceSchema),

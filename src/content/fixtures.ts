@@ -35,6 +35,7 @@ export function makeCuratedPhoto(
     source: 'inaturalist',
     sourceUrl: `https://www.inaturalist.org/observations/${id}`,
     imageUrl: `https://inaturalist-open-data.s3.amazonaws.com/photos/${id}/large.jpg`,
+    bytes: 200_000,
     author: 'A. Photographer',
     license: 'CC-BY-4.0',
     attribution: '(c) A. Photographer, some rights reserved (CC BY)',
@@ -169,7 +170,7 @@ export function makePlayableManifest(): PackManifest {
     makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
   );
   return {
-    schemaVersion: 3,
+    schemaVersion: 4,
     version: '0.1.0',
     pack: {
       id: 'test-pack',

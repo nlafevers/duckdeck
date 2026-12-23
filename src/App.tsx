@@ -3,6 +3,8 @@ import { ChallengeScreen } from './components/ChallengeScreen';
 import { HomeScreen } from './components/HomeScreen';
 import { JournalScreen } from './components/JournalScreen';
 import { OutgrownScreen } from './components/OutgrownScreen';
+import { HomeNotices } from './components/HomeNotices';
+import { OfflineScreen } from './components/OfflineScreen';
 import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
 import { StartingScreen } from './components/StartingScreen';
@@ -20,12 +22,16 @@ import {
   type FilterOptions,
   type Filters,
 } from './game/filters';
+import { listDownloads, onlyStored } from './game/downloads';
 import { listBadges, listJournal, streakStart } from './game/journal';
 import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
 import { buildReferenceDeck, listBirdStates, measure, type Stats } from './game/stats';
 import { collection, lookAlikeGroups } from './packs/collection';
+import { canStorePhotos } from './offline/photo-store';
+import { useDownloads } from './offline/use-downloads';
+import { useOnline } from './offline/use-online';
 import { usePacks } from './packs/use-packs';
 import { loadPlayerId } from './storage/player-id';
 import { loadAwards, saveAwards } from './storage/saved-awards';
@@ -38,6 +44,7 @@ type Screen =
   | { name: 'home' }
   | { name: 'settings' }
   | { name: 'journal' }
+  | { name: 'downloads' }
   | { name: 'starting-question' }
   | { name: 'outgrown' }
   | { name: 'challenge' }
@@ -56,6 +63,7 @@ interface RoundContext {
 
 const noManifests: PackManifest[] = [];
 const noAttempts: Attempt[] = [];
+const noPhotos: ReadonlySet<string> = new Set();
 
 function describeSelection(options: FilterOptions, filters: Filters): string {
   if (filters.flyways.length === options.flyways.length) return 'All flyways';
@@ -121,7 +129,16 @@ export function App() {
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
   const filters = useMemo(() => resolveFilters(options, savedFilters), [options, savedFilters]);
   const { attempts, addAttempt } = useAttempts();
-  const deck = useMemo(() => buildDeck(manifests, filters), [manifests, filters]);
+  const online = useOnline();
+  const availableDownloads = useMemo(() => listDownloads(manifests), [manifests]);
+  const downloads = useDownloads(availableDownloads);
+  /** The photos that can be shown now. Null means all of them. */
+  const usesDownloads = !online || preferences.onlyDownloaded;
+  const usablePhotos = usesDownloads ? (downloads.stored ?? noPhotos) : null;
+  const deck = useMemo(() => {
+    const full = buildDeck(manifests, filters);
+    return usablePhotos ? onlyStored(full, usablePhotos) : full;
+  }, [manifests, filters, usablePhotos]);
   const [savedAwards] = useState(loadAwards);
   const [playerId] = useState(loadPlayerId);
   const { roundLength, startingLevel, suggestNames, showRewards } = preferences;
@@ -144,6 +161,11 @@ export function App() {
     () => buildDeck(manifests, resolveFilters(options, null)).photos,
     [manifests, options],
   );
+  const usableForComparison = usablePhotos
+    ? everyPhoto.filter(({ photo }) => usablePhotos.has(photo.imageUrl))
+    : everyPhoto;
+  /** Whether everything saved on the device has been read. */
+  const isReady = attempts !== null && (!usesDownloads || downloads.stored !== null);
   const now = new Date();
   const referenceDeck = useMemo(() => buildReferenceDeck(manifests), [manifests]);
   const knownBirds = listBirdStates(referenceDeck, stats, now.getTime());
@@ -165,6 +187,10 @@ export function App() {
 
   function openSettings() {
     setScreen({ name: 'settings' });
+  }
+
+  function openDownloads() {
+    setScreen({ name: 'downloads' });
   }
 
   function openChallenge() {
@@ -230,10 +256,13 @@ export function App() {
     case 'home':
       return (
         <HomeScreen
-          status={packs.status === 'ready' && !attempts ? 'loading' : packs.status}
+          status={packs.status === 'ready' && !isReady ? 'loading' : packs.status}
           selection={describeSelection(options, filters)}
           playable={playable}
           hasUnverified={deck.photos.some(({ photo }) => photo.labelStatus === 'unverified')}
+          online={online}
+          usesDownloads={usesDownloads}
+          notices={<HomeNotices onInstallHelp={openDownloads} />}
           challengeable={birdSet !== undefined}
           points={{
             learning: stats.modes.learning.points,
@@ -248,6 +277,7 @@ export function App() {
             setScreen({ name: 'journal' });
           }}
           onSettings={openSettings}
+          onDownloads={openDownloads}
           onRetry={retry}
         />
       );
@@ -278,6 +308,21 @@ export function App() {
           showRewards={showRewards}
           lookAlikeGroups={stats.groups}
           birds={collection}
+          onDone={goHome}
+        />
+      );
+
+    case 'downloads':
+      return (
+        <OfflineScreen
+          available={availableDownloads}
+          downloads={downloads}
+          online={online}
+          supported={canStorePhotos()}
+          onlyDownloaded={preferences.onlyDownloaded}
+          onOnlyDownloadedChange={(onlyDownloaded) => {
+            changePreferences({ ...preferences, onlyDownloaded });
+          }}
           onDone={goHome}
         />
       );
@@ -326,7 +371,7 @@ export function App() {
             showRewards ? (stats.modes[screen.mode].records.get(id)?.streak ?? 0) : 0
           }
           findPhoto={(taxonId, options) =>
-            findComparison(everyPhoto, taxonId, { ...options, seen: stats.player.photos })
+            findComparison(usableForComparison, taxonId, { ...options, seen: stats.player.photos })
           }
           onAnswer={(answered, responseMs) => {
             const attempt = createAttempt(answered, {

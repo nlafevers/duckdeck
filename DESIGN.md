@@ -294,8 +294,8 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 
 - **Installable web app (PWA)** written in TypeScript (D-003, D-013).
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2 (D-004). No server code in Phase 1.
-- **Offline**: a service worker caches the app; players download packs per flyway for offline play.
-- **Storage**: all player data stays on the device in Phase 1. Players are prompted to install to the home screen, because some browsers clear data for sites that are not installed and not used for several weeks.
+- **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
+- **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
 - **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037).
 - **Shared answers before Phase 3**: beta testers can send in their answer file, and a script fits the difficulties for the next photo pack (DD-1.16).
 

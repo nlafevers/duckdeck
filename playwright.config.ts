@@ -13,6 +13,9 @@ export default defineConfig({
   use: {
     baseURL: `http://localhost:${String(port)}/duckdeck/`,
     trace: 'off',
+    // Tests stand in for the photos' site, which they cannot do for a service worker's requests.
+    // Only the tests of offline play turn it on.
+    serviceWorkers: 'block',
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },

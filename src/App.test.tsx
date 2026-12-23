@@ -1,9 +1,10 @@
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
 import { makeAttempt, makeAttemptV2, makePlayableManifest } from './content/fixtures';
 import { namedSpecies, type Attempt } from './game/attempt';
+import { FakeCache } from './offline/fake-cache';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 
 vi.mock('./storage/attempt-log', () => ({ listAttempts: vi.fn(), recordAttempt: vi.fn() }));
@@ -589,5 +590,119 @@ describe('ID Challenge Mode', () => {
     await playRound(() => true);
     await userEvent.click(screen.getByRole('button', { name: 'Change challenge' }));
     expect(screen.getByRole('button', { name: 'Start challenge' })).toBeInTheDocument();
+  });
+});
+
+describe('playing offline', () => {
+  let cache: FakeCache;
+
+  function goOffline(offline: boolean) {
+    vi.spyOn(navigator, 'onLine', 'get').mockReturnValue(!offline);
+    act(() => {
+      window.dispatchEvent(new Event(offline ? 'offline' : 'online'));
+    });
+  }
+
+  beforeEach(() => {
+    cache = new FakeCache();
+    vi.stubGlobal('caches', { open: () => Promise.resolve(cache) });
+    Object.defineProperty(navigator, 'serviceWorker', { value: {}, configurable: true });
+    vi.mocked(fetch).mockImplementation((url) =>
+      Promise.resolve(
+        (url as string).endsWith('.json') ? Response.json(manifest) : new Response('photo'),
+      ),
+    );
+  });
+
+  afterEach(() => {
+    Reflect.deleteProperty(navigator, 'serviceWorker');
+  });
+
+  async function openDownloads() {
+    await userEvent.click(await screen.findByRole('button', { name: 'Play offline' }));
+    return within(await screen.findByRole('region', { name: 'Test pack' }));
+  }
+
+  it('downloads the photos of a flyway, and removes only what no other flyway needs', async () => {
+    render(<App />);
+    const pack = await openDownloads();
+    expect(pack.getByText('18 photos, 3.6 MB')).toBeInTheDocument();
+    expect(pack.getByText('15 photos, 3.0 MB')).toBeInTheDocument();
+
+    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    expect(await pack.findByText('15 photos, on this device')).toBeInTheDocument();
+    expect(pack.getByText('18 photos, 3 left to download, 0.6 MB')).toBeInTheDocument();
+    expect(cache.saved.size).toBe(15);
+
+    await userEvent.click(pack.getByRole('button', { name: 'Download East' }));
+    expect(await pack.findByText('18 photos, on this device')).toBeInTheDocument();
+    await userEvent.click(pack.getByRole('button', { name: 'Remove East' }));
+    expect(await screen.findByText('On this device: 15 photos, 3.0 MB')).toBeInTheDocument();
+
+    // The choice is remembered, so the photos can still be removed later.
+    cleanup();
+    render(<App />);
+    await userEvent.click((await openDownloads()).getByRole('button', { name: 'Remove West' }));
+    expect(await screen.findByText('On this device: 0 photos, 0 MB')).toBeInTheDocument();
+    expect(cache.saved.size).toBe(0);
+  });
+
+  it('says so when a download fails', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    render(<App />);
+    const pack = await openDownloads();
+    vi.mocked(fetch).mockRejectedValue(new TypeError('Failed to fetch'));
+    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('Check your connection');
+
+    vi.mocked(fetch).mockResolvedValue(new Response('photo'));
+    vi.spyOn(cache, 'put').mockRejectedValue(new DOMException('Full', 'QuotaExceededError'));
+    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await waitFor(() => {
+      expect(screen.getByRole('alert')).toHaveTextContent('out of space');
+    });
+  });
+
+  it('can leave out other photos with a connection too, and remembers it', async () => {
+    render(<App />);
+    await openDownloads();
+    await userEvent.click(screen.getByRole('checkbox', { name: 'Use only downloaded photos' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    expect(screen.getByText(/turn off “Use only downloaded photos”/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
+
+    const pack = await openDownloads();
+    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await pack.findByText('15 photos, on this device');
+    cleanup();
+    render(<App />);
+    expect(await screen.findByText('Rounds use your downloaded photos.')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeEnabled();
+  });
+
+  it('draws only downloaded photos without a connection', async () => {
+    render(<App />);
+    expect(await screen.findByText('All flyways')).toBeInTheDocument();
+    goOffline(true);
+    expect(screen.getByText(/too few downloaded photos/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
+
+    goOffline(false);
+    const pack = await openDownloads();
+    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await pack.findByText('15 photos, on this device');
+    goOffline(true);
+    expect(pack.getByRole('button', { name: 'Download East' })).toBeDisabled();
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    expect(screen.getByText(/Rounds use your downloaded photos/)).toBeInTheDocument();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Learning Mode' }));
+    await userEvent.click(screen.getByRole('button', { name: levels.beginner }));
+    for (let card = 1; card <= 10; card++) {
+      expect(cache.saved.has(photo().getAttribute('src') ?? '')).toBe(true);
+      expect(await answer(true)).not.toBe('Wood Duck');
+      await userEvent.click(screen.getByRole('button', { name: /Next card|See results/ }));
+    }
+    expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
   });
 });

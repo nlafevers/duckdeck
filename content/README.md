@@ -75,8 +75,9 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 
 2. Look at each photo at full size. Skip photos with watermarks or date stamps, birds in cages, a prominent second species, or a bird too small or blurred to identify.
 3. Add the accepted photos to `content/curation/<taxon ID>.json`. Copy the credit fields from the candidate file without changing them, and add tags and crops.
-4. Run `npm run content:validate`.
-5. Build a pack that contains the taxon and read the report:
+4. Run `npm run content:sizes`. It looks up the size of each new image, so that players see how much a download takes.
+5. Run `npm run content:validate`.
+6. Build a pack that contains the taxon and read the report:
 
    ```bash
    npm run content:build -- development

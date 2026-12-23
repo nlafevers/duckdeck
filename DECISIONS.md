@@ -522,7 +522,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-056: Compare birds after a miss in Learning Mode, and count compared photos as seen (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The comparison shows the player a photo with its name. That changes what a later answer to the same photo says about it (D-037).
 - **Decision:**
   - After a wrong species, both birds are side by side, each with a photo and its field marks. After "I don't know", or a mistake about the sex, age, or plumage, only the field marks of the right bird are added. This happens only in Learning Mode, as the maintainer decided. In a challenge, the player sees the photo again with the right name.
@@ -533,8 +533,8 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-057: Give ID Challenge Mode badges and special streaks (2026-12-22)
 
-- **Status:** proposed
-- **Context:** D-041 gives every mode points, badges, and streaks of its own. The maintainer asked for a badge for each look-alike group whose birds the player can tell apart, and for special streaks for hens, drakes in eclipse, and young birds. A special streak needs 9 of the last 10 right, and ends when the day streak does. More rewards may follow. The other rules here are proposals.
+- **Status:** accepted
+- **Context:** D-041 gives every mode points, badges, and streaks of its own. The maintainer asked for a badge for each look-alike group whose birds the player can tell apart, and for special streaks for hens, drakes in eclipse, and young birds. A special streak needs 9 of the last 10 right, and ends when the day streak does. More rewards may follow.
 - **Decision:**
   - **Look-alike badges:** a player earns the badge of a group once they named the species right on at least 9 of their last 10 cards of every bird in the group. This has to be true of all its birds at the same time. The birds that they are mistaken for do not count. The player keeps the badge. The field journal shows how far along each group is.
   - **Special streaks:** one each for hens, drakes in eclipse, and young birds, whatever the species. A streak starts after 10 such cards with at most one miss, and grows with every card, also with a miss that it survives. When it ends, the next one starts from nothing. A card counts as right when the species is right.
@@ -545,7 +545,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-058: Work out the difficulty of a time limit from its length (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** A harder question has to pay more (D-040), and D-055 allows 19 combinations of limits. There are no answers yet to measure their difficulty.
 - **Decision:** Half the time makes a limit twice as hard. A limit of _t_ seconds to answer adds 8 / _t_ steps: 0.8 for 10 seconds, 0.4 for 20, and 0.27 for 30. A photo that shows for _t_ seconds adds 2 / _t_ steps: 1 for 2 seconds, as much as a bird in flight, 0.67 for 3, 0.4 for 5, and 0.2 for 10. With both limits, the two are added, except when the photo shows for as long as the player has to answer.
 - **Alternatives considered:** A separate guess for each length (seven guesses instead of two, with no more data behind them).
@@ -553,7 +553,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-059: Let players hide badges and streaks (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The maintainer expects that badges and streaks annoy some players, and asked for a setting that turns them off, or at least hides them.
 - **Decision:** A setting, "Show badges and streaks", is on at first. When it is off, no screen shows a badge or a streak of any kind. DuckDeck still counts them, so they are all there when the player turns the setting on again. Points and mastered species stay, because they show what the player has learned.
 - **Alternatives considered:** Not counting while the setting is off (players who change their mind would lose what they had earned); hiding points and mastered species too.

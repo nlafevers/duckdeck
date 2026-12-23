@@ -489,7 +489,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.9.6** Browser tests, decisions, and documentation (Commit: 17f5ff5)
     - [x] **DD-1.9.7** Time menus, look-alike badges, special streaks, a setting that hides rewards, and comparisons in Learning Mode only (Commit: 6b3028f)
   - **Notes:**
-    - The names, the points, and the review of missed birds are the maintainer's choices (D-053). The new decisions are D-054 and D-055 (accepted), and D-056 to D-059 (proposed). The time menus, look-alike badges, special streaks, the setting that hides rewards, and no comparisons in challenges came from the maintainer's review.
+    - The names, the points, and the review of missed birds are the maintainer's choices (D-053). The new decisions are D-054 to D-059 (accepted). The time menus, look-alike badges, special streaks, the setting that hides rewards, and no comparisons in challenges came from the maintainer's review.
     - Two older tests failed at random, and no longer do: one took close to its time limit, and one expected three choices where a round may offer four.
   - **Follow-ups:**
     - Have a knowledgeable person review the look-alike groups in `content/look-alike-groups.json`, together with the labels (DD-1.12).

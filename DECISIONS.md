@@ -681,7 +681,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-071: Tell adults by the date in spring (2026-12-23)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Mastering a species takes three photos of adult hens in flight (D-035), and only photos tagged as adults count. Hardly anyone notes a flying hen's age on iNaturalist, and hens and young birds look alike from fall to early spring.
 - **Decision:** A full-grown bird photographed in spring in North America, Europe, or northern Asia counts as an adult. Spring starts on April 1. It ends on May 15 for ducks that nest early, on June 30 for sea ducks that nest late and far north, and on May 31 for the others. Birds that can nest in winter are left out: whistling-ducks, Muscovy Duck, Mottled Duck, and American Coot. The lists are in `content/README.md`. A hen with ducklings counts as an adult at any time.
 - **Alternatives considered:** Only photos with a note about the age (31 species would have fewer than three adult hens in flight instead of 22, and 23 species none at all instead of 7); counting birds of unknown age as adults (it would also count birds in their first fall, which the game asks about); asking an expert (D-067).

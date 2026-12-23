@@ -128,7 +128,7 @@ describe('mastering a species', () => {
   });
 
   it('lasts, even when the answers no longer show it', () => {
-    const awards = { mastered: ['mallard'], badges: ['east/dabbler'] };
+    const awards = { ...noAwards, mastered: ['mallard'], badges: ['east/dabbler'] };
     expect(awardsFor([], awards).mastered).toEqual(['mallard']);
     expect(awardsFor([], awards).badges).toContain('east/dabbler');
   });

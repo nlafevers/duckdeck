@@ -30,8 +30,11 @@ interface QuestionViewProps {
   isLast: boolean;
   /** Right answers in a row for this species, including the answer to this question. */
   streak: number;
-  /** Finds a photo to show beside this one when the player took it for another bird. */
-  findComparison: (question: Question, chosen: string) => DeckPhoto | null;
+  /**
+   * Finds a photo to show beside this one when the player took it for another bird. Null in the
+   * challenges, which name the bird after a miss, but do not teach the difference (D-056).
+   */
+  findComparison: ((question: Question, chosen: string) => DeckPhoto | null) | null;
   onAnswer: (answered: AnsweredQuestion, responseMs: number) => void;
   onNext: () => void;
 }
@@ -128,7 +131,7 @@ export function QuestionView({
     const graded = gradeResponse(
       question,
       { species, traits: traits ?? {}, typed, hints },
-      species && species.id !== taxon.id ? findComparison(question, species.id) : null,
+      species && species.id !== taxon.id ? (findComparison?.(question, species.id) ?? null) : null,
     );
     setAnswered(graded);
     onAnswer(graded, performance.now() - shownAt);
@@ -139,9 +142,10 @@ export function QuestionView({
   const points = sumPoints(answered?.parts ?? []);
   const said = answered && describeResponse(answered);
   const note = naming && describeNote(naming);
-  /** The bird that the player took this one for. */
-  const chosen = answered && naming?.taxon?.id !== taxon.id ? naming?.taxon : null;
   const isMissed = answered !== null && !isCorrect(answered);
+  const isTaught = isMissed && findComparison !== null;
+  /** The bird to compare with: the one that the player took this one for. */
+  const chosen = isTaught && naming?.taxon?.id !== taxon.id ? naming?.taxon : null;
 
   return (
     <>
@@ -272,7 +276,7 @@ export function QuestionView({
           }}
         />
       )}
-      {isMissed && !chosen && (
+      {isTaught && !chosen && (
         <section className="comparison__bird" aria-label="Field marks">
           <h2>Field marks: {taxon.commonName}</h2>
           <FieldMarks taxon={taxon} />

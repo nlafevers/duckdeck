@@ -28,7 +28,7 @@ function countDifficulties(difficulties: readonly number[]): Row[] {
 
 /** Cards with how hard it is to name the species from unlike choices, in steps, easiest first. */
 export function listDifficulties({ taxa, photos, cards }: PackManifest) {
-  const asked = { subject: 'species', way: 'unlike', time: 'free' } as const;
+  const asked = { subject: 'species', way: 'unlike' } as const;
   return cards
     .flatMap(({ id, photo: photoId, crop }) => {
       const photo = photos.find((item) => item.id === photoId);

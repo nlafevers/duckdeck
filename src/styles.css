@@ -80,6 +80,7 @@ body {
 .mode:focus-visible,
 .link-button:focus-visible,
 input:focus-visible,
+select:focus-visible,
 summary:focus-visible,
 a:focus-visible {
   outline: 3px solid var(--color-reed);
@@ -262,6 +263,25 @@ a:focus-visible {
 
 .checkboxes__description {
   padding-left: 2.5rem;
+}
+
+.select {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.25rem;
+}
+
+.select select {
+  min-width: 9rem;
+  min-height: 2.75rem;
+  padding: 0 0.5rem;
+  border: 2px solid var(--color-reed);
+  border-radius: 0.75rem;
+  color: var(--color-ink);
+  background: #fff;
+  font: inherit;
 }
 
 .round {

@@ -1,9 +1,10 @@
 import { z } from 'zod';
 import {
+  answerTimes,
   answerWays,
   defaultChallenge,
   namings,
-  times,
+  photoTimes,
   type ChallengeSettings,
 } from '../game/challenge';
 import { loadValue, saveValue } from './saved-value';
@@ -14,7 +15,8 @@ const challengeSchema = z.object({
   birds: z.string(),
   naming: z.enum(namings),
   answerBy: z.enum(answerWays),
-  time: z.enum(times),
+  answerTime: z.literal(answerTimes),
+  photoTime: z.literal(photoTimes),
 });
 
 /** The player's last ID challenge on this device, or the default one. */

@@ -2,7 +2,7 @@ import type { PhotoTags } from '../content/schema';
 import { lookOf } from '../engine/first-guesses';
 import type { DeckPhoto } from './deck';
 
-/* After a miss, the bird that the player named is shown beside the right one (D-056). */
+/* After a miss in Learning Mode, the bird that the player named is shown beside the right one (D-056). */
 
 export interface ComparisonOptions {
   /** What the photo of the right bird shows. */

@@ -121,10 +121,12 @@ describe('createChallenge', () => {
     expect(subjectsFor({ naming: 'everything' }, 'american-coot')).toEqual(['species', 'age']);
   });
 
-  it('marks every part of a question with the time limit', () => {
-    const [round] = play(setOf('all'), { naming: 'everything', time: 'flush' });
-    const times = round?.flatMap(({ parts }) => parts.map(({ asked }) => asked.time));
-    expect(new Set(times)).toEqual(new Set(['flush']));
+  it('marks every part of a question with the time limits', () => {
+    const [round] = play(setOf('all'), { naming: 'everything', answerTime: 10, photoTime: 2 });
+    expect(round).toHaveLength(10);
+    for (const { asked } of round?.flatMap(({ parts }) => parts) ?? []) {
+      expect(asked.limits).toEqual({ answerMs: 10_000, photoMs: 2_000 });
+    }
   });
 
   it('draws hard photos more often than easy ones', () => {

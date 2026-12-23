@@ -4,8 +4,8 @@ import {
   knownSubjects,
   rateDifficulty,
   type Asked,
+  type Limits,
   type SpeciesWay,
-  type Time,
 } from '../engine/difficulty';
 import { findRecentPhotos } from '../engine/learning-round';
 import type { Player } from '../engine/player';
@@ -25,7 +25,11 @@ export type Naming = (typeof namings)[number];
 export const answerWays = ['choices', 'typed'] as const;
 export type AnswerWay = (typeof answerWays)[number];
 
-export const times = ['free', 'timer', 'flush'] as const satisfies readonly Time[];
+/** In seconds. Null is as long as the player likes. */
+export const answerTimes = [10, 20, 30, null] as const;
+export type AnswerTime = (typeof answerTimes)[number];
+export const photoTimes = [2, 3, 5, 10, null] as const;
+export type PhotoTime = (typeof photoTimes)[number];
 
 export interface ChallengeSettings {
   /** The ID of a bird set. */
@@ -33,14 +37,17 @@ export interface ChallengeSettings {
   naming: Naming;
   /** Applies only to sets with too many birds to show all of them as choices. */
   answerBy: AnswerWay;
-  time: Time;
+  answerTime: AnswerTime;
+  /** How long the photo shows. */
+  photoTime: PhotoTime;
 }
 
 export const defaultChallenge: ChallengeSettings = {
   birds: 'all',
   naming: 'species',
   answerBy: 'choices',
-  time: 'free',
+  answerTime: null,
+  photoTime: null,
 };
 
 /** Birds that a challenge can draw from. */
@@ -157,9 +164,11 @@ export interface ChallengeOptions {
 export function createChallenge(
   deck: Deck,
   set: BirdSet,
-  { naming, answerBy, time }: ChallengeSettings,
+  { naming, answerBy, answerTime, photoTime }: ChallengeSettings,
   { length, player, suggestNames = false, random = Math.random }: ChallengeOptions,
 ): Question[] {
+  const toMs = (seconds: number | null) => (seconds === null ? null : seconds * 1000);
+  const limits: Limits = { answerMs: toMs(answerTime), photoMs: toMs(photoTime) };
   const isTyped = answerBy === 'typed' && !showsAllBirds(set);
   const members = new Set(set.taxa.map(({ id }) => id));
   const recent = findRecentPhotos(player);
@@ -176,7 +185,7 @@ export function createChallenge(
       : suggestNames
         ? 'typed-with-suggestions'
         : 'typed';
-    const species: Asked = { subject: 'species', way, time };
+    const species: Asked = { subject: 'species', way, limits };
     const listTraits = ({ card }: DeckCard) =>
       knownSubjects(card).filter((subject) =>
         wantedTraits[naming].some((wanted) => wanted === subject),
@@ -195,7 +204,7 @@ export function createChallenge(
       random,
     );
     if (!drawn) break;
-    const others = listTraits(drawn).map((subject): Asked => ({ subject, way: 'both', time }));
+    const others = listTraits(drawn).map((subject): Asked => ({ subject, way: 'both', limits }));
     questions.push(buildQuestion(drawn, [species, ...others], choices));
     left = left.filter(({ card }) => card.photo !== drawn.card.photo);
   }

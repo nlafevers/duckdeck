@@ -4,7 +4,7 @@ import { act } from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { makeDeck } from '../content/fixtures';
 import type { Trait } from '../content/traits';
-import type { SpeciesWay, Time } from '../engine/difficulty';
+import type { Limits, SpeciesWay } from '../engine/difficulty';
 import { toEngineCard, type DeckPhoto } from '../game/deck';
 import { createQuestion } from '../game/question';
 import { seededRandom } from '../game/random';
@@ -19,9 +19,11 @@ interface ShowOptions {
   way?: SpeciesWay;
   others?: Trait[];
   streak?: number;
-  time?: Time;
+  limits?: Limits;
   /** The photo to show of the bird that the player named. */
   comparedWith?: DeckPhoto | null;
+  /** Whether the player learns the difference after a miss, as in Learning Mode. */
+  teaches?: boolean;
 }
 
 /** Shows a question about a Mallard: an adult drake in breeding plumage. */
@@ -29,8 +31,9 @@ function show({
   way = 'typed',
   others = [],
   streak = 0,
-  time = 'free',
+  limits = { answerMs: null, photoMs: null },
   comparedWith = null,
+  teaches = true,
 }: ShowOptions = {}) {
   const card = source?.cards[0];
   if (!card || !entry) throw new Error('The deck is empty');
@@ -40,9 +43,9 @@ function show({
   const deckCard = { card: toEngineCard(card, source.photo, taxon), source, taxon };
   const planned = {
     parts: [
-      { asked: { subject: 'species', way, time } as const, choiceCount, ...estimate },
+      { asked: { subject: 'species', way, limits } as const, choiceCount, ...estimate },
       ...others.map((subject) => ({
-        asked: { subject, way: 'both', time } as const,
+        asked: { subject, way: 'both', limits } as const,
         choiceCount: 2,
         ...estimate,
       })),
@@ -55,7 +58,7 @@ function show({
       names={collection}
       streak={streak}
       isLast={false}
-      findComparison={() => comparedWith}
+      findComparison={teaches ? () => comparedWith : null}
       onAnswer={onAnswer}
       onNext={vi.fn()}
     />,
@@ -281,9 +284,26 @@ describe('after a miss', () => {
     expect(marks.getByText('A field mark.')).toBeInTheDocument();
     expect(screen.queryByRole('article')).not.toBeInTheDocument();
   });
+
+  it('only names the bird in a challenge', async () => {
+    const onAnswer = show({ comparedWith: woodDuck, teaches: false });
+    await userEvent.type(nameBox(), 'wood duck{Enter}');
+    expect(screen.getByRole('status')).toHaveTextContent('The answer is');
+    expect(screen.getByRole('status')).toHaveTextContent('You said');
+    expect(screen.getByAltText('Mallard')).toHaveAttribute('src', source?.photo.imageUrl);
+    expect(screen.queryByRole('article')).not.toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: 'Field marks' })).not.toBeInTheDocument();
+    expect(onAnswer).toHaveBeenCalledExactlyOnceWith(
+      expect.objectContaining({ comparedWith: null }),
+      expect.any(Number),
+    );
+  });
 });
 
 describe('a time limit', () => {
+  const timer = { answerMs: 10_000, photoMs: null };
+  const flush = { answerMs: null, photoMs: 2_000 };
+
   beforeEach(() => {
     vi.useFakeTimers();
   });
@@ -298,11 +318,11 @@ describe('a time limit', () => {
   }
 
   it('ends the question, and keeps what the player has answered so far', () => {
-    const onAnswer = show({ way: 'unlike', others: ['sex', 'age'], time: 'timer' });
-    expect(screen.getByRole('timer')).toHaveTextContent('15');
+    const onAnswer = show({ way: 'unlike', others: ['sex', 'age'], limits: timer });
+    expect(screen.getByRole('timer')).toHaveTextContent('10');
     fireEvent.click(screen.getByRole('button', { name: 'Mallard' }));
     fireEvent.click(screen.getByRole('button', { name: 'Drake' }));
-    wait(14);
+    wait(9);
     expect(screen.getByRole('timer')).toHaveTextContent('1');
     expect(onAnswer).not.toHaveBeenCalled();
     wait(1);
@@ -315,7 +335,7 @@ describe('a time limit', () => {
   });
 
   it('stops when the player answers in time', () => {
-    const onAnswer = show({ way: 'unlike', time: 'timer' });
+    const onAnswer = show({ way: 'unlike', limits: timer });
     fireEvent.click(screen.getByRole('button', { name: 'Mallard' }));
     wait(20);
     expect(onAnswer).toHaveBeenCalledOnce();
@@ -323,7 +343,7 @@ describe('a time limit', () => {
   });
 
   it('hides the photo after a flush, until the player answers', () => {
-    show({ way: 'unlike', time: 'flush' });
+    show({ way: 'unlike', limits: flush });
     wait(1.9);
     expect(screen.getByAltText('The bird to identify')).toBeInTheDocument();
     wait(0.2);

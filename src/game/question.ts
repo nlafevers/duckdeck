@@ -1,6 +1,6 @@
 import type { Taxon } from '../content/schema';
 import { readTraits, traits, type Traits } from '../content/traits';
-import type { Asked, EngineCard, SpeciesWay, Time } from '../engine/difficulty';
+import type { Asked, EngineCard, Limits, SpeciesWay } from '../engine/difficulty';
 import type { PlannedQuestion } from '../engine/learning-round';
 import { scoreAnswer, type Outcome } from '../engine/points';
 import type { Deck, DeckCard, DeckPhoto } from './deck';
@@ -26,21 +26,10 @@ export interface Question {
   parts: readonly QuestionPart[];
 }
 
-export interface Limits {
-  /** How long the player has to answer, or null for as long as they like. */
-  answerMs: number | null;
-  /** How long the photo shows, or null for as long as the question does. */
-  photoMs: number | null;
-}
-
-const limits: Record<Time, Limits> = {
-  free: { answerMs: null, photoMs: null },
-  timer: { answerMs: 15_000, photoMs: null },
-  flush: { answerMs: null, photoMs: 2_000 },
-};
+const noLimits: Limits = { answerMs: null, photoMs: null };
 
 export function limitsOf({ parts }: Pick<Question, 'parts'>): Limits {
-  return limits[parts[0]?.asked.time ?? 'free'];
+  return parts[0]?.asked.limits ?? noLimits;
 }
 
 /** Help that the player took: a suggested name, or picking one of several birds that a name fits. */

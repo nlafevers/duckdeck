@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
-import type { Taxon } from '../content/schema';
+import type { LookAlikeGroup, Taxon } from '../content/schema';
 import type { Mode } from '../game/attempt';
+import type { SpecialStreak } from '../game/challenge-awards';
 import { groupNames } from '../game/group-names';
 import type { Badge } from '../game/journal';
 import { modeNames } from '../game/mode-names';
@@ -12,14 +13,19 @@ import {
   type AnsweredQuestion,
 } from '../game/question';
 import { describePoints } from './describe-points';
+import { describeStreaks } from './describe-streaks';
 
 /** What a round changed for the player. */
 export interface RoundRewards {
-  /** Days of play in a row, in any mode. */
-  streak: number;
+  /** Days of play in a row, in any mode, or null to leave them out. */
+  streak: number | null;
   /** Species that the round's answers mastered. */
   mastered: Taxon[];
   badges: Badge[];
+  /** Look-alike groups that the player can now tell apart. */
+  lookAlikeGroups: LookAlikeGroup[];
+  /** Streaks for hens, drakes in eclipse, and young birds that are going on after a challenge. */
+  specialStreaks: SpecialStreak[];
   /** Species from the round with enough right answers in a row. */
   speciesStreaks: { taxon: Taxon; streak: number }[];
 }
@@ -49,7 +55,7 @@ export function SummaryScreen({
   onChallenge,
   onHome,
 }: SummaryScreenProps) {
-  const { streak, mastered, badges, speciesStreaks } = rewards;
+  const { streak, mastered, badges, lookAlikeGroups, specialStreaks, speciesStreaks } = rewards;
   const points = sumPoints(answers.flatMap(({ parts }) => parts));
   const partlyRight = answers.filter(isPartlyRight).length;
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -75,7 +81,8 @@ export function SummaryScreen({
           </p>
           {partlyRight > 0 && <p>{partlyRight} partly right</p>}
           <p>
-            <strong>+{describePoints(points)}</strong> · {streak}-day streak
+            <strong>+{describePoints(points)}</strong>
+            {streak !== null && ` · ${String(streak)}-day streak`}
           </p>
         </>
       ) : (
@@ -95,6 +102,16 @@ export function SummaryScreen({
           </strong>
         </p>
       ))}
+      {lookAlikeGroups.map(({ id, name }) => (
+        <p key={id} className="summary__award">
+          Badge earned: <strong>{name}</strong>. You can tell them apart.
+        </p>
+      ))}
+      {specialStreaks.length > 0 && (
+        <p className="summary__award">
+          Special streaks: <strong>{describeStreaks(specialStreaks)}</strong>
+        </p>
+      )}
       {speciesStreaks.length > 0 && (
         <p className="summary__award">
           Species streaks:{' '}

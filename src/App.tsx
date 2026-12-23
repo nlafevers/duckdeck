@@ -11,6 +11,7 @@ import type { PackManifest } from './content/schema';
 import { createPlayer, type StartingLevel } from './engine/player';
 import { createAttempt, modeOf, type Attempt, type Mode } from './game/attempt';
 import { createChallenge, listBirdSets } from './game/challenge';
+import { listSpecialStreaks, type SpecialStreak } from './game/challenge-awards';
 import { findComparison } from './game/comparison';
 import { buildDeck } from './game/deck';
 import {
@@ -70,12 +71,19 @@ function describeRewards(
   before: Stats,
   after: Stats,
   streak: number,
+  specialStreaks: SpecialStreak[],
   manifests: readonly PackManifest[],
 ): RoundRewards {
   const taxa = new Map(manifests.flatMap((manifest) => manifest.taxa).map((t) => [t.id, t]));
   const answered = new Map(answers.map(({ question: { taxon } }) => [taxon.id, taxon]));
   return {
     streak,
+    specialStreaks: mode === 'id-challenge' ? specialStreaks : [],
+    lookAlikeGroups: after.groups
+      .filter(({ group: { id }, earned }) => {
+        return earned && !before.awards.lookAlikeGroups.includes(id);
+      })
+      .map(({ group }) => group),
     mastered: after.awards.mastered
       .filter((id) => !before.awards.mastered.includes(id))
       .flatMap((id) => taxa.get(id) ?? []),
@@ -85,6 +93,18 @@ function describeRewards(
     speciesStreaks: [...answered.values()]
       .map((taxon) => ({ taxon, streak: after.modes[mode].records.get(taxon.id)?.streak ?? 0 }))
       .filter((entry) => entry.streak >= streakStart),
+  };
+}
+
+/** The rewards without badges and streaks, for players who turned them off. */
+function hideRewards(rewards: RoundRewards): RoundRewards {
+  return {
+    ...rewards,
+    streak: null,
+    badges: [],
+    lookAlikeGroups: [],
+    specialStreaks: [],
+    speciesStreaks: [],
   };
 }
 
@@ -104,14 +124,19 @@ export function App() {
   const deck = useMemo(() => buildDeck(manifests, filters), [manifests, filters]);
   const [savedAwards] = useState(loadAwards);
   const [playerId] = useState(loadPlayerId);
-  const { roundLength, startingLevel, suggestNames } = preferences;
+  const { roundLength, startingLevel, suggestNames, showRewards } = preferences;
   const stats = useMemo(
-    () => measure(attempts ?? noAttempts, manifests, { savedAwards, level: startingLevel }),
+    () =>
+      measure(attempts ?? noAttempts, manifests, {
+        savedAwards,
+        level: startingLevel,
+        lookAlikeGroups,
+      }),
     [attempts, manifests, savedAwards, startingLevel],
   );
   const { awards } = stats;
   useEffect(() => {
-    if (awards.mastered.length > 0) saveAwards(awards);
+    if (awards.mastered.length > 0 || awards.lookAlikeGroups.length > 0) saveAwards(awards);
   }, [awards]);
 
   /** Also from outside the player's flyways, because typed names can be any bird. */
@@ -127,6 +152,7 @@ export function App() {
   /** The first set when the player's flyways and packs no longer have the saved one. */
   const birdSet = birdSets.find(({ id }) => id === savedChallenge.birds) ?? birdSets[0];
   const streak = practiceStreak(attempts ?? noAttempts, now);
+  const specialStreaks = listSpecialStreaks(attempts ?? noAttempts, manifests, now);
 
   function changePreferences(updated: Preferences) {
     setPreferences(updated);
@@ -214,7 +240,8 @@ export function App() {
             'id-challenge': stats.modes['id-challenge'].points,
           }}
           knownBirds={knownBirds}
-          streak={streak}
+          streak={showRewards ? streak : 0}
+          specialStreaks={showRewards ? specialStreaks : []}
           onLearn={startRound}
           onChallenge={openChallenge}
           onJournal={() => {
@@ -248,6 +275,9 @@ export function App() {
         <JournalScreen
           groups={listJournal(manifests, stats.modes.learning.records, stats.awards)}
           knownBirds={knownBirds}
+          showRewards={showRewards}
+          lookAlikeGroups={stats.groups}
+          birds={collection}
           onDone={goHome}
         />
       );
@@ -292,7 +322,9 @@ export function App() {
           mode={screen.mode}
           questions={screen.questions}
           names={collection}
-          streakOf={({ id }) => stats.modes[screen.mode].records.get(id)?.streak ?? 0}
+          streakOf={({ id }) =>
+            showRewards ? (stats.modes[screen.mode].records.get(id)?.streak ?? 0) : 0
+          }
           findPhoto={(taxonId, options) =>
             findComparison(everyPhoto, taxonId, { ...options, seen: stats.player.photos })
           }
@@ -319,19 +351,21 @@ export function App() {
         />
       );
 
-    case 'summary':
+    case 'summary': {
+      const rewards = describeRewards(
+        screen.mode,
+        screen.answers,
+        screen.before,
+        stats,
+        streak,
+        specialStreaks,
+        manifests,
+      );
       return (
         <SummaryScreen
           mode={screen.mode}
           answers={screen.answers}
-          rewards={describeRewards(
-            screen.mode,
-            screen.answers,
-            screen.before,
-            stats,
-            streak,
-            manifests,
-          )}
+          rewards={showRewards ? rewards : hideRewards(rewards)}
           outgrown={screen.outgrown}
           saveFailed={answersUnsaved}
           onPlayAgain={screen.mode === 'learning' ? startRound : playChallenge}
@@ -340,5 +374,6 @@ export function App() {
           onHome={goHome}
         />
       );
+    }
   }
 }

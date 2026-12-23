@@ -260,7 +260,7 @@ test('"I don\'t know" shows the bird and its name, and earns what a blind guess 
   expect([3, 4]).toContain(part.choices.length);
   const points = scoreAnswer({ ...card, taxon, tags: photo.tags }, [
     {
-      asked: { subject: 'species', way: 'unlike', time: 'free' },
+      asked: { subject: 'species', way: 'unlike' },
       choiceCount: part.choices.length,
       outcome: 'unknown',
     },
@@ -317,7 +317,7 @@ test('a Scaup challenge with a flush draws only scaup, and has points of its own
   await page.getByRole('button', { name: 'ID Challenge Mode' }).click();
   await page.getByRole('radio', { name: 'Scaup' }).check();
   await page.getByRole('radio', { name: 'The species, and drake or hen' }).check();
-  await page.getByRole('radio', { name: 'Flush' }).check();
+  await page.getByLabel('To see the photo').selectOption('2 seconds');
   const start = page.getByRole('button', { name: 'Start challenge' });
   await expect(start).toBeInViewport({ ratio: 1 });
   await start.click();

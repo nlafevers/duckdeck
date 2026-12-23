@@ -31,16 +31,31 @@ describe('rateDifficulty', () => {
     expect(ways).toEqual([...ways].sort((a, b) => a - b));
   });
 
-  it('gets harder with a timer, and harder still with a flush', () => {
-    const times = (['free', 'timer', 'flush'] as const).map(
-      (time) => rateDifficulty(drake, { ...askSpecies(), time }).value,
-    );
-    expect(times).toEqual([...times].sort((a, b) => a - b));
-    expect(new Set(times).size).toBe(3);
+  it('gets harder the less time there is to answer, or to see the photo', () => {
+    const withLimits = (answer: number | null, photo: number | null) =>
+      rateDifficulty(drake, {
+        ...askSpecies(),
+        limits: {
+          answerMs: answer && answer * 1000,
+          photoMs: photo && photo * 1000,
+        },
+      }).value;
+    const free = rateDifficulty(drake, askSpecies()).value;
+    expect(withLimits(null, null)).toBe(free);
+    for (const steps of [
+      [30, 20, 10].map((seconds) => withLimits(seconds, null)),
+      [10, 5, 3, 2].map((seconds) => withLimits(null, seconds)),
+    ]) {
+      expect([free, ...steps]).toEqual([free, ...steps].sort((a, b) => a - b));
+      expect(new Set(steps).size).toBe(steps.length);
+    }
+    expect(withLimits(10, 2)).toBeGreaterThan(withLimits(null, 2));
+    // A photo that shows until time is up is no harder than the timer alone.
+    expect(withLimits(10, 10)).toBe(withLimits(10, null));
   });
 
   it('depends on what is asked', () => {
-    const sex: Asked = { subject: 'sex', way: 'both', time: 'free' };
+    const sex: Asked = { subject: 'sex', way: 'both' };
     expect(rateDifficulty(hen, sex).value).toBeLessThan(rateDifficulty(hen, askSpecies()).value);
   });
 

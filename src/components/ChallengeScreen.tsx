@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react';
 import {
+  answerTimes,
+  photoTimes,
   showsAllBirds,
   type AnswerWay,
   type BirdSet,
@@ -7,8 +9,8 @@ import {
   type Naming,
 } from '../game/challenge';
 import { modeNames } from '../game/mode-names';
-import type { Time } from '../engine/difficulty';
 import { RadioGroup } from './RadioGroup';
+import { SelectField } from './SelectField';
 
 interface ChallengeScreenProps {
   /** The sets of birds that the player's flyways and packs have enough photos of. */
@@ -34,11 +36,9 @@ const answerOptions: { value: AnswerWay; label: string }[] = [
   { value: 'typed', label: 'Type the name' },
 ];
 
-const timeOptions: { value: Time; label: string; description?: string }[] = [
-  { value: 'free', label: 'As long as I like' },
-  { value: 'timer', label: 'Timer', description: 'You have 15 seconds for each card.' },
-  { value: 'flush', label: 'Flush', description: 'The photo shows for 2 seconds.' },
-];
+function describeTime(seconds: number | null): string {
+  return seconds === null ? 'Unlimited' : `${String(seconds)} seconds`;
+}
 
 function describeSet(set: BirdSet): string {
   if (!showsAllBirds(set)) return `${String(set.taxa.length)} species`;
@@ -104,14 +104,25 @@ export function ChallengeScreen({
           }}
         />
       )}
-      <RadioGroup
-        legend="How much time?"
-        options={timeOptions}
-        selected={settings.time}
-        onChange={(time) => {
-          onChange({ ...settings, time });
-        }}
-      />
+      <fieldset className="checkboxes">
+        <legend>How much time?</legend>
+        <SelectField
+          label="To answer"
+          options={answerTimes.map((value) => ({ value, label: describeTime(value) }))}
+          selected={settings.answerTime}
+          onChange={(answerTime) => {
+            onChange({ ...settings, answerTime });
+          }}
+        />
+        <SelectField
+          label="To see the photo"
+          options={photoTimes.map((value) => ({ value, label: describeTime(value) }))}
+          selected={settings.photoTime}
+          onChange={(photoTime) => {
+            onChange({ ...settings, photoTime });
+          }}
+        />
+      </fieldset>
       {cards < roundLength && (
         <p>There are {cards} photos of these birds, so the round is that long.</p>
       )}

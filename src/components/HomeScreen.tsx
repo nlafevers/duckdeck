@@ -1,7 +1,9 @@
 import type { KnownBird } from '../engine/learning-round';
 import type { Mode } from '../game/attempt';
+import type { SpecialStreak } from '../game/challenge-awards';
 import { modeNames } from '../game/mode-names';
 import { describePoints } from './describe-points';
+import { describeStreaks } from './describe-streaks';
 
 interface HomeScreenProps {
   status: 'loading' | 'ready' | 'failed';
@@ -17,6 +19,8 @@ interface HomeScreenProps {
   knownBirds: readonly KnownBird[];
   /** Days of play in a row, in any mode. */
   streak: number;
+  /** From ID Challenge Mode. */
+  specialStreaks: readonly SpecialStreak[];
   onLearn: () => void;
   onChallenge: () => void;
   onJournal: () => void;
@@ -75,6 +79,7 @@ export function HomeScreen({
   points,
   knownBirds,
   streak,
+  specialStreaks,
   onLearn,
   onChallenge,
   onJournal,
@@ -123,6 +128,11 @@ export function HomeScreen({
               : 'Your settings leave too few birds for a round. Turn on another flyway or pack, or play shorter rounds.'}
           </p>
           {streak > 0 && <p className="home__rewards">{streak}-day streak</p>}
+          {specialStreaks.length > 0 && (
+            <p className="home__birds">
+              <strong>Special streaks:</strong> {describeStreaks(specialStreaks)}
+            </p>
+          )}
           <BirdList title="Rusty" hint="due for review" names={birdsThatAre('rusty')} />
           <BirdList title="Sharp" hint="you know them now" names={birdsThatAre('sharp')} />
           <div className="actions">

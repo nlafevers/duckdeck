@@ -119,13 +119,17 @@ describe('toAnswer', () => {
   it('reads the time limit, the mode, and the photo shown for comparison', () => {
     const read = (attempt: Attempt) => {
       const { parts, mode, comparedWith } = toAnswer(attempt, taxa);
-      return [parts[0]?.asked.time, mode, comparedWith];
+      return [parts[0]?.asked.limits, mode, comparedWith];
     };
-    expect(read(makeAttempt())).toEqual(['free', 'learning', null]);
-    expect(read(makeAttempt({ answerLimitMs: 15_000 }))).toEqual(['timer', 'learning', null]);
+    expect(read(makeAttempt())).toEqual([undefined, 'learning', null]);
+    expect(read(makeAttempt({ answerLimitMs: 20_000 }))).toEqual([
+      { answerMs: 20_000, photoMs: null },
+      'learning',
+      null,
+    ]);
     expect(
       read(makeAttempt({ mode: 'id-challenge', photoLimitMs: 2_000, comparedWith: 'photo-2' })),
-    ).toEqual(['flush', 'challenge', 'photo-2']);
+    ).toEqual([{ answerMs: null, photoMs: 2_000 }, 'challenge', 'photo-2']);
   });
 
   it('works out how earlier questions were asked from their choices', () => {
@@ -146,7 +150,7 @@ describe('toAnswer', () => {
       timeLimitMs: 40_000,
     });
     expect(toAnswer(partly, taxa).parts).toMatchObject([
-      { asked: { subject: 'species', time: 'timer' }, right: true },
+      { asked: { subject: 'species', limits: { answerMs: 40_000, photoMs: null } }, right: true },
       { asked: { subject: 'sex', way: 'both' }, given: 'hen', right: false },
       { asked: { subject: 'age' }, right: true },
     ]);

@@ -114,7 +114,7 @@ describe('replayAnswers', () => {
   it('learns about every part of a question', () => {
     const answer = makeAnswer(first);
     const sex = {
-      asked: { subject: 'sex', way: 'both', time: 'free' },
+      asked: { subject: 'sex', way: 'both' },
       choices: ['drake', 'hen'],
       given: 'hen',
       right: false,

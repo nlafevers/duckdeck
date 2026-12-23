@@ -193,8 +193,7 @@ export function fitCommunity({ players, cards }: Community): Corrections {
 /** How hard each photo is to name from unlike choices, according to the engine. */
 export function rateAll({ world }: Community, corrections: Corrections): number[] {
   return world.cards.map(
-    (card) =>
-      rateDifficulty(card, { subject: 'species', way: 'unlike', time: 'free' }, corrections).value,
+    (card) => rateDifficulty(card, { subject: 'species', way: 'unlike' }, corrections).value,
   );
 }
 
@@ -204,7 +203,7 @@ export function photoError(community: Community, corrections: Corrections): numb
   const errors = rateAll(community, corrections).map((rated, index) => {
     const card = world.cards[index];
     if (!card) throw new Error('Every rating belongs to a card');
-    return rated - world.difficultyOf(card, { subject: 'species', way: 'unlike', time: 'free' });
+    return rated - world.difficultyOf(card, { subject: 'species', way: 'unlike' });
   });
   const average = mean(errors);
   return typicalError(errors.map((error) => error - average));
@@ -283,7 +282,7 @@ export function mixWaysOfAsking(players = 150) {
       if (random() < 0.5) return;
       const typed = random() < (isMostlyTyped(index) ? 0.8 : 0.2);
       const way: SpeciesWay = typed ? 'typed' : 'unlike';
-      const asked = { subject: 'species', way, time: 'free' } as const;
+      const asked = { subject: 'species', way } as const;
       const part = { asked, choiceCount: typed ? 0 : 4, difficulty: 0, chance: 0 };
       // The questions are far apart, so memory of the bird does not get in the way.
       const now = player.answers.length * 30 * day;
@@ -294,11 +293,11 @@ export function mixWaysOfAsking(players = 150) {
   const errors = rateAll(community, corrections).map((rated, index) => {
     const card = world.cards[index];
     if (!card) throw new Error('Every rating belongs to a card');
-    return rated - world.difficultyOf(card, { subject: 'species', way: 'unlike', time: 'free' });
+    return rated - world.difficultyOf(card, { subject: 'species', way: 'unlike' });
   });
   const errorOf = (typed: boolean) =>
     mean(errors.filter((_, index) => isMostlyTyped(index) === typed));
-  const typing = { subject: 'species', way: 'typed', time: 'free' } as const;
+  const typing = { subject: 'species', way: 'typed' } as const;
   const [card] = world.cards;
   if (!card) throw new Error('The world has cards');
   return {

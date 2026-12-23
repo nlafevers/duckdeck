@@ -1,6 +1,6 @@
 import type { Confusion, Crop, PhotoTags, Taxon } from '../content/schema';
 import type { Subject } from '../content/traits';
-import type { Asked, Time } from './difficulty';
+import type { Asked, Limits } from './difficulty';
 
 /*
  * First guesses about difficulty, in steps (DESIGN.md §4.2, D-045, D-050). They depend on what a
@@ -77,8 +77,21 @@ const ways: Record<Asked['way'], number> = {
   typed: 1.7,
   'typed-with-suggestions': 1.7,
 };
-/** A glimpse makes a bird about as hard as seeing it in flight. */
-const times: Record<Time, number> = { free: 0, timer: 0.4, flush: 1 };
+/*
+ * Half the time makes a limit twice as hard. A photo that shows for 2 seconds makes a bird about as
+ * hard as seeing it in flight, and 20 seconds to answer cost 0.4 steps.
+ */
+const photoStepSeconds = 2;
+const answerStepSeconds = 8;
+
+function guessLimits({ answerMs, photoMs }: Limits): number {
+  // A photo that shows until the answer is due is no limit of its own.
+  const isPhotoShorter = photoMs !== null && (answerMs === null || photoMs < answerMs);
+  return (
+    (isPhotoShorter ? (photoStepSeconds * 1000) / photoMs : 0) +
+    (answerMs === null ? 0 : (answerStepSeconds * 1000) / answerMs)
+  );
+}
 
 /** The kind of bird: its species, and what this bird of the species looks like. */
 export function guessBird(
@@ -108,6 +121,6 @@ export function guessView(tags: PhotoTags, crop: Crop | null, subject: Subject):
   );
 }
 
-export function guessQuestion({ way, time }: Asked): number {
-  return ways[way] + times[time];
+export function guessQuestion({ way, limits }: Asked): number {
+  return ways[way] + (limits ? guessLimits(limits) : 0);
 }

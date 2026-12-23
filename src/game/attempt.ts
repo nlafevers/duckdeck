@@ -3,7 +3,7 @@ import { appVersion } from '../app-version';
 import { idSchema, type Taxon } from '../content/schema';
 import { traits } from '../content/traits';
 import type { Answer } from '../engine/answer';
-import type { SpeciesWay, Time } from '../engine/difficulty';
+import type { Asked, SpeciesWay } from '../engine/difficulty';
 import { engineVersion } from '../engine/version';
 import { limitsOf, type AnsweredQuestion } from './question';
 
@@ -209,7 +209,11 @@ export function toAnswer(attempt: Attempt, taxa: KnownTaxa): Answer {
     parts: isEarlier(attempt)
       ? listEarlierParts(attempt, taxa)
       : attempt.parts.map(({ subject, way, choices, expected, given }) => ({
-          asked: { subject, way, time: readTime(attempt) },
+          asked: {
+            subject,
+            way,
+            ...readLimits(attempt.answerLimitMs, attempt.photoLimitMs),
+          },
           choices,
           given,
           right: given === expected,
@@ -217,20 +221,15 @@ export function toAnswer(attempt: Attempt, taxa: KnownTaxa): Answer {
   };
 }
 
-function readTime({
-  answerLimitMs,
-  photoLimitMs,
-}: Pick<z.infer<typeof attemptV4Schema>, 'answerLimitMs' | 'photoLimitMs'>): Time {
-  if (photoLimitMs !== null) return 'flush';
-  return answerLimitMs === null ? 'free' : 'timer';
+function readLimits(answerMs: number | null, photoMs: number | null): Pick<Asked, 'limits'> {
+  return answerMs === null && photoMs === null ? {} : { limits: { answerMs, photoMs } };
 }
 
 function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['parts'] {
   const { taxon, answer, choices } = attempt;
-  const isTimed = attempt.formatVersion === 2 && attempt.timeLimitMs !== null;
-  const time: Time = isTimed ? 'timer' : 'free';
+  const limits = readLimits(attempt.formatVersion === 2 ? attempt.timeLimitMs : null, null);
   const species = {
-    asked: { subject: 'species', way: findEarlierWay(attempt, taxa), time },
+    asked: { subject: 'species', way: findEarlierWay(attempt, taxa), ...limits },
     choices,
     given: answer,
     right: answer === taxon,
@@ -240,7 +239,7 @@ function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['par
     const given = attempt.answerTraits[trait];
     // Players who did not know the species were not asked for more.
     if (given === undefined) return [];
-    const asked = { subject: trait, way: 'both', time } as const;
+    const asked = { subject: trait, way: 'both', ...limits } as const;
     // Only the number of choices matters, and there were always two.
     return [{ asked, choices: ['', ''], given, right: given === attempt.traits[trait] }];
   });

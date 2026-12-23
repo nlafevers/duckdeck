@@ -56,8 +56,8 @@ function ask({
   });
   const planned = {
     parts: [
-      plan({ subject: 'species', way, time: 'free' }, choiceCount),
-      ...others.map((subject) => plan({ subject, way: 'both', time: 'free' }, 2)),
+      plan({ subject: 'species', way }, choiceCount),
+      ...others.map((subject) => plan({ subject, way: 'both' }, 2)),
     ],
   };
   return createQuestion(

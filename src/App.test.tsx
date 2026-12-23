@@ -80,14 +80,14 @@ async function answer(correctly: boolean): Promise<string> {
   return right;
 }
 
-async function playRound(isRight: (card: number) => boolean): Promise<string[]> {
+async function playRound(isRight: (card: number) => boolean, length = 10): Promise<string[]> {
   const missed: string[] = [];
-  for (let card = 1; card <= 10; card++) {
-    expect(screen.getByText(`Card ${String(card)} of 10`)).toBeInTheDocument();
+  for (let card = 1; card <= length; card++) {
+    expect(screen.getByText(`Card ${String(card)} of ${String(length)}`)).toBeInTheDocument();
     const name = await answer(isRight(card));
     if (!isRight(card)) missed.push(name);
     await userEvent.click(
-      screen.getByRole('button', { name: card === 10 ? 'See results' : 'Next card' }),
+      screen.getByRole('button', { name: card === length ? 'See results' : 'Next card' }),
     );
   }
   return missed;
@@ -394,6 +394,52 @@ describe('points and rewards', () => {
     );
   });
 
+  it('hides badges and streaks when the player turns them off, but keeps counting', async () => {
+    const modes = ['learning', 'id-challenge'] as const;
+    vi.mocked(listAttempts).mockResolvedValue(
+      modes.flatMap((mode) =>
+        manifest.taxa.flatMap(({ id }) =>
+          Array.from({ length: 6 }, () =>
+            makeAttempt({ mode, taxon: id, answeredAt: new Date().toISOString() }),
+          ),
+        ),
+      ),
+    );
+    const toggle = async () => {
+      await userEvent.click(screen.getByRole('button', { name: 'Settings' }));
+      await userEvent.click(screen.getByRole('checkbox', { name: 'Show badges and streaks' }));
+      await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    };
+    const openJournal = () =>
+      userEvent.click(screen.getByRole('button', { name: 'Field journal' }));
+    const rewards = /badge|streak|in a row/i;
+
+    render(<App />);
+    expect(await screen.findByText('1-day streak')).toBeInTheDocument();
+    await toggle();
+    expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+    await openJournal();
+    expect(screen.getByText('0 of 6 species mastered')).toBeInTheDocument();
+    expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+
+    await userEvent.click(screen.getByRole('button', { name: 'ID Challenge Mode' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start challenge' }));
+    for (let card = 1; card <= 10; card++) {
+      await answer(true);
+      expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+      await userEvent.click(screen.getByRole('button', { name: /Next card|See results/ }));
+    }
+    expect(screen.getByText('10 of 10 correct')).toBeInTheDocument();
+    expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    await toggle();
+    expect(screen.getByText('1-day streak')).toBeInTheDocument();
+    await openJournal();
+    expect(screen.getAllByText(/6 in a row/).length).toBeGreaterThan(0);
+  });
+
   it('plays rounds of the length that the player chose, and remembers it', async () => {
     render(<App />);
     await userEvent.click(await screen.findByRole('button', { name: 'Settings' }));
@@ -425,19 +471,22 @@ describe('ID Challenge Mode', () => {
     // All six birds of the fixture fit among the choices, so there is nothing to type.
     expect(screen.getByText(/you choose among all of them/)).toBeInTheDocument();
     await userEvent.click(screen.getByRole('radio', { name: /sex, age, and eclipse/ }));
-    await userEvent.click(screen.getByRole('radio', { name: 'Timer' }));
+    await userEvent.selectOptions(screen.getByLabelText('To answer'), '20 seconds');
+    await userEvent.selectOptions(screen.getByLabelText('To see the photo'), '5 seconds');
     await userEvent.click(screen.getByRole('button', { name: 'Start challenge' }));
 
-    expect(screen.getByText('Then: sex, age, eclipse plumage')).toBeInTheDocument();
+    // Coots have no more to tell than their age.
+    expect(screen.getByText(/^Then: .*age/)).toBeInTheDocument();
     expect(choices()).toHaveLength(6);
     await answer(true);
     expect(savedAnswers()).toMatchObject([
-      { mode: 'id-challenge', birdSet: 'all', answerLimitMs: 15_000, photoLimitMs: null },
+      { mode: 'id-challenge', birdSet: 'all', answerLimitMs: 20_000, photoLimitMs: 5_000 },
     ]);
 
     await userEvent.click(screen.getByRole('button', { name: 'End challenge' }));
     await userEvent.click(screen.getByRole('button', { name: 'ID Challenge Mode' }));
-    expect(screen.getByRole('radio', { name: 'Timer' })).toBeChecked();
+    expect(screen.getByLabelText('To answer')).toHaveDisplayValue('20 seconds');
+    expect(screen.getByLabelText('To see the photo')).toHaveDisplayValue('5 seconds');
   });
 
   it('keeps its own points, and sends missed birds to Learning Mode', async () => {
@@ -446,6 +495,8 @@ describe('ID Challenge Mode', () => {
     const missed = await playRound((card) => card > 2);
     expect(screen.getByRole('heading', { name: 'Challenge complete' })).toBeInTheDocument();
     expect(screen.getByText('8 of 10 correct')).toBeInTheDocument();
+    // Comparisons are for Learning Mode, even when a photo of the other bird is at hand.
+    for (const saved of savedAnswers()) expect(saved).toMatchObject({ comparedWith: null });
     expect(screen.getByText(/your next rounds of Learning Mode/)).toBeInTheDocument();
     const toReview = [...new Set(missed)].sort();
     expect(screen.getAllByRole('listitem').map(({ textContent }) => textContent)).toEqual(toReview);
@@ -471,6 +522,65 @@ describe('ID Challenge Mode', () => {
       await userEvent.click(screen.getByRole('button', { name: /Next card|See results/ }));
     }
     expect(asked.sort()).toEqual(toReview);
+  });
+
+  it('gives a badge for telling look-alikes apart, and keeps it', async () => {
+    const earlier = (taxon: string, marks: string) =>
+      Array.from(marks, (mark) =>
+        makeAttempt({
+          mode: 'id-challenge',
+          birdSet: 'all',
+          answeredAt: new Date().toISOString(),
+          taxon,
+          given: mark === '+' ? taxon : 'mallard',
+        }),
+      );
+    vi.mocked(listAttempts).mockResolvedValue([
+      ...earlier('canvasback', '++++++++++'),
+      ...earlier('redhead', '-++++++++'),
+    ]);
+    // With photos of only two birds, the round asks about every photo, so Redheads come up.
+    const photos = manifest.photos.filter(({ taxon }) => ['redhead', 'bufflehead'].includes(taxon));
+    const ids = new Set(photos.map(({ id }) => id));
+    const cards = manifest.cards.filter(({ photo }) => ids.has(photo));
+    vi.mocked(fetch).mockImplementation(() =>
+      Promise.resolve(Response.json({ ...manifest, photos, cards })),
+    );
+    await openChallenge();
+    await userEvent.click(screen.getByRole('button', { name: 'Start challenge' }));
+    await playRound(() => true, photos.length);
+    expect(screen.getByText(/You can tell them apart/)).toHaveTextContent('Canvasback and Redhead');
+
+    cleanup();
+    vi.mocked(listAttempts).mockResolvedValue([]);
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));
+    const group = screen.getByRole('region', { name: 'Look-alikes in ID Challenge Mode' });
+    expect(within(group).getAllByText('Badge earned')).toHaveLength(1);
+  });
+
+  it('shows special streaks on the home screen', async () => {
+    const [first] = manifest.photos;
+    if (!first) throw new Error('The fixture has no photos');
+    const hen = { ...first, id: 'hen-photo', tags: { ...first.tags, sex: 'female' as const } };
+    vi.mocked(fetch).mockImplementation(() =>
+      Promise.resolve(Response.json({ ...manifest, photos: [...manifest.photos, hen] })),
+    );
+    const answeredAt = new Date().toISOString();
+    vi.mocked(listAttempts).mockResolvedValue(
+      Array.from({ length: 12 }, () =>
+        makeAttempt({
+          mode: 'id-challenge',
+          birdSet: 'all',
+          answeredAt,
+          photo: hen.id,
+          taxon: hen.taxon,
+          given: hen.taxon,
+        }),
+      ),
+    );
+    render(<App />);
+    expect(await screen.findByText(/hens \(12 cards\)/)).toHaveTextContent('Special streaks:');
   });
 
   it('goes back to the setup from its summary', async () => {

@@ -12,7 +12,7 @@ interface RoundScreenProps {
   questions: readonly Question[];
   /** Every bird in the collection, to judge typed names. */
   names: readonly Taxon[];
-  /** Right answers in a row for a species, including the latest answer. */
+  /** Right answers in a row for a species, including the latest answer. Zero to not show them. */
   streakOf: (taxon: Taxon) => number;
   /** Finds a photo of a bird that the player took the one in question for. */
   findPhoto: (taxonId: string, options: Omit<ComparisonOptions, 'seen'>) => DeckPhoto | null;
@@ -62,11 +62,14 @@ export function RoundScreen({
         names={names}
         isLast={isLast}
         streak={streakOf(question.taxon)}
-        findComparison={({ card }, chosen) =>
-          findPhoto(chosen, {
-            like: card.tags,
-            upcoming: new Set(questions.slice(index + 1).map((next) => next.card.photo)),
-          })
+        findComparison={
+          mode === 'learning'
+            ? ({ card }, chosen) =>
+                findPhoto(chosen, {
+                  like: card.tags,
+                  upcoming: new Set(questions.slice(index + 1).map((next) => next.card.photo)),
+                })
+            : null
         }
         onAnswer={(answered, responseMs) => {
           setAnswers([...answers, answered]);

@@ -20,7 +20,7 @@ export function makeEngineCard(id: string, options: CardOptions = {}): EngineCar
 }
 
 export function askSpecies(way: SpeciesWay = 'same-group'): Asked {
-  return { subject: 'species', way, time: 'free' };
+  return { subject: 'species', way };
 }
 
 interface AnswerOptions {

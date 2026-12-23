@@ -11,12 +11,15 @@ export interface Preferences {
   startingLevel: StartingLevel | null;
   /** Whether typing suggests a name once the letters fit a single bird. */
   suggestNames: boolean;
+  /** Whether to show badges and streaks. They count either way. */
+  showRewards: boolean;
 }
 
 export const defaultPreferences: Preferences = {
   roundLength: defaultRoundLength,
   startingLevel: null,
   suggestNames: false,
+  showRewards: true,
 };
 
 /** Preferences saved by an earlier version lack the newer ones. */
@@ -24,6 +27,7 @@ const preferencesSchema = z.object({
   roundLength: z.literal(roundLengths),
   startingLevel: z.enum(['beginner', 'average', 'expert']).nullable().default(null),
   suggestNames: z.boolean().default(false),
+  showRewards: z.boolean().default(true),
 });
 
 /** The preferences saved on this device, or the defaults. */

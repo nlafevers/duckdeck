@@ -110,6 +110,23 @@ export function SettingsScreen({
             Shows a bird’s name once the letters fit no other bird.
           </p>
         </div>
+        <div className="checkboxes__option">
+          <label>
+            <input
+              type="checkbox"
+              checked={preferences.showRewards}
+              aria-describedby="rewards-description"
+              onChange={() => {
+                onPreferencesChange({ ...preferences, showRewards: !preferences.showRewards });
+              }}
+            />
+            Show badges and streaks
+          </label>
+          <p id="rewards-description" className="checkboxes__description">
+            When this is off, DuckDeck still keeps count, so nothing is lost if you turn it on
+            again.
+          </p>
+        </div>
       </div>
       <p role="status">
         {playable

@@ -135,14 +135,14 @@ Beta testers send files with their answers (D-064). A command works out from the
 
    The codes are added to `codes.txt` in that folder. Delete a line to stop accepting a code.
 
-3. Save every file that testers send in the same folder, and keep the old ones. The command counts repeated answers once.
+3. Save every file that testers send in the same folder, under any name that ends in `.txt`. A file holds everything from that device, so a newer one can replace the older one, unless the tester cleared the browser's data in between. The command counts repeated answers once.
 4. Work out the difficulties:
 
    ```bash
    npm run answers:fit -- ~/duckdeck-answers
    ```
 
-   It writes `difficulty.json`, and prints which photos changed most and which labels need a check. Someone who knows waterfowl has to check those labels.
+   It writes `difficulty.json`, and prints which photos changed most and which labels need a check. Hold those photos back (`"heldBack": true`) until their label is settled.
 
 5. Raise the pack version, and open a pull request with the new `difficulty.json`.
 

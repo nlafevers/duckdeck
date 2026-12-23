@@ -566,15 +566,35 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Change the privacy note when photos move to DuckDeck's own storage (DD-1.13) and when testers share answers (DD-1.16).
     - Give players without a GitHub account a way to report mistakes before the public release (DD-1.13).
 
-- [ ] **DD-1.16** Shared answers from beta testers
-  - **Detail:** sketch
+- [-] **DD-1.16** Shared answers from beta testers (Branch: milestone/dd-1.16-shared-answers)
+  - **Detail:** ready
   - **Goal:** Beta testers' answers correct the difficulty of photos and questions before there is a server.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.15
-  - **Scope:** A button that saves the player's answers to a file they can send; a tester code, so that a tester counts as the same player after clearing the browser's data; a script that fits the difficulties from answer files and writes them for the next pack build; a report of photos with suspected wrong labels; some photos held back from the beta.
+  - **Scope:**
+    - A screen for testers: enter a tester code, read what the answer file holds, who gets it, and what for, and share the file through the phone's share menu, or save it where there is none
+    - Tester codes: a command that makes random ones, and a check for typing mistakes. A tester counts as the same player after clearing the browser's data
+    - A command that reads answer files, works out the difficulties, and writes them into the content files for the next pack build
+    - The app uses the difficulties that come with a pack for rounds, skill, and points
+    - A report of photos with suspected wrong labels
+    - A way to hold photos back from the packs, so that some stay new to testers
   - **Constraints:** D-037, D-063. The app sends nothing by itself; the privacy note says what is in the file, who gets it, and what for. Answer files hold nothing that identifies a person, and are never committed to the repository.
-  - **Out of scope:** accounts and automatic upload (Phase 3)
-  - **Decisions needed:** how testers send their files, and who gets a tester code
-  - **Done when:** a test fits simulated answer files and brings photo difficulties closer to the true ones; a repeat answer under the same tester code does not count twice.
+  - **Out of scope:** accounts and automatic upload (Phase 3); reading an answer file back into the app
+  - **Decisions needed:** none. The maintainer chose the phone's share menu for sending files, and codes only for people they invite (D-064).
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the tester's screen, and the report from simulated answer files
+  - **Done when:**
+    - A test fits simulated answer files and brings photo difficulties closer to the true ones
+    - A test shows that a repeat answer under the same tester code does not count twice
+    - A browser test plays a round, enters a code, and saves an answer file that the command can read
+    - A test shows that a pack with worked-out difficulties changes how the app rates a card
+  - **Plan:**
+    - [ ] **DD-1.16.1** Tester codes and the answer file
+    - [ ] **DD-1.16.2** Difficulties in packs, used throughout the app
+    - [ ] **DD-1.16.3** The commands that make codes and work out difficulties from answer files
+    - [ ] **DD-1.16.4** The tester's screen and the privacy note
+    - [ ] **DD-1.16.5** Held-back photos, browser test, decisions, and documentation
 
 - [ ] **DD-1.12** Full Ducks & Coots pack content
   - **Detail:** sketch

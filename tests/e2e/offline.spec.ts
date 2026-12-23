@@ -1,11 +1,17 @@
 import { expect, test } from '@playwright/test';
 import { z } from 'zod';
+import { photoSite } from '../../src/packs/site-packs';
 import { loadAnswers, photoStandIn, playPerfectRound, startAs } from './play';
 
 test.use({ serviceWorkers: 'allow' });
 
+/** Every site that the browser asked for something, also in the background. */
+let contacted: Set<string>;
+
 test.beforeEach(async ({ context, page }) => {
-  await context.route('https://inaturalist-open-data.s3.amazonaws.com/**', (route) =>
+  contacted = new Set();
+  context.on('request', (request) => contacted.add(new URL(request.url()).origin));
+  await context.route(`${photoSite}**`, (route) =>
     route.fulfill({
       contentType: 'image/svg+xml',
       headers: { 'Access-Control-Allow-Origin': '*' },
@@ -17,7 +23,7 @@ test.beforeEach(async ({ context, page }) => {
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
 });
 
-test('a downloaded pack can be played without a connection, also after a reload', async ({
+test('a downloaded pack can be played without a connection, and no other site is contacted', async ({
   context,
   page,
 }) => {
@@ -34,6 +40,10 @@ test('a downloaded pack can be played without a connection, also after a reload'
   await startAs(page, 'new to ducks');
   await playPerfectRound(page, answers);
   await expect(page.getByText('10 of 10 correct')).toBeVisible();
+  // The about screen promises players that there are no others.
+  expect([...contacted].sort()).toEqual(
+    [new URL(photoSite).origin, new URL(page.url()).origin].sort(),
+  );
 });
 
 test('without a connection or downloads, the app opens and says what to do', async ({

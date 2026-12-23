@@ -77,7 +77,7 @@ export function AboutScreen({ hasUnchecked, onCredits, onDone }: AboutScreenProp
           itself.
         </p>
         <p>
-          The app comes from GitHub, and the photos come from iNaturalist’s photo storage at Amazon.
+          The app comes from GitHub, and the photos come from DuckDeck’s own storage at Cloudflare.
           Like every website, they can see your internet address when your device loads something
           from them.
         </p>

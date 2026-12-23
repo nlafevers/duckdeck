@@ -2,10 +2,11 @@ import { readFile } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 import { mergeAnswerFiles, readAnswerFile } from '../../src/game/answer-file';
 import { createTesterCode } from '../../src/game/tester-code';
+import { photoSite } from '../../src/packs/site-packs';
 import { loadAnswers, photoStandIn, playPerfectRound, startAs } from './play';
 
 test('a beta tester plays a round and saves an answer file', async ({ page }) => {
-  await page.route('https://inaturalist-open-data.s3.amazonaws.com/**', (route) =>
+  await page.route(`${photoSite}**`, (route) =>
     route.fulfill({ contentType: 'image/svg+xml', body: photoStandIn }),
   );
   // Where there is no share menu, the browser saves the file.

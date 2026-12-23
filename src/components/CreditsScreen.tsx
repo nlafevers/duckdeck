@@ -33,8 +33,8 @@ export function CreditsScreen({ manifests, onDone }: CreditsScreenProps) {
       <section className="panel" aria-labelledby="photo-credits">
         <h2 id="photo-credits">Photos</h2>
         <p className="credits__note">
-          “Cropped” means that some cards show only a part of the photo. The photographers have no
-          part in DuckDeck and do not endorse it.
+          DuckDeck shows smaller copies of the photos, and “cropped” means that some cards show only
+          a part of the photo. The photographers have no part in DuckDeck and do not endorse it.
         </p>
         <div className="credits__species">
           {species.map(({ taxon, photos: ofSpecies }) => (

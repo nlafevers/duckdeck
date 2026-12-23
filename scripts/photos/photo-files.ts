@@ -2,27 +2,9 @@ import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import * as prettier from 'prettier';
-import { z } from 'zod';
+import { photoFilesSchema, type PhotoFile, type PhotoFiles } from '../../src/content/photo-files';
 import type { Photo } from '../../src/content/schema';
 import { contentDir } from '../content/load';
-
-/*
- * The record of the smaller copies of the pack photos, by photo ID. The copies themselves are never
- * committed. The record says which ones belong to the packs, and whether one is unchanged.
- */
-
-const photoFileSchema = z.strictObject({
-  /** The photo ID and the start of the content's hash, so that a changed photo has a new name. */
-  file: z.string().regex(/^[a-z0-9-]+\.webp$/),
-  bytes: z.int().positive(),
-  sha256: z.string().regex(/^[0-9a-f]{64}$/),
-  /** The original that the copy was made from. */
-  original: z.url({ protocol: /^https$/ }),
-});
-export type PhotoFile = z.infer<typeof photoFileSchema>;
-
-export const photoFilesSchema = z.record(z.string(), photoFileSchema);
-export type PhotoFiles = z.infer<typeof photoFilesSchema>;
 
 export const photoFilesPath = path.join(contentDir, 'photo-files.json');
 /** Where the copies are kept on this computer. */

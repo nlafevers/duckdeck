@@ -307,7 +307,10 @@ export type FittedDifficulty = z.infer<typeof fittedDifficultySchema>;
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({
   schemaVersion: z.literal(5),
-  version: z.string().regex(/^\d+\.\d+\.\d+$/, 'must be a version, such as "1.0.0"'),
+  /** The part after "+" is a mark of the content. The site build adds it (D-074). */
+  version: z
+    .string()
+    .regex(/^\d+\.\d+\.\d+(\+[0-9a-f]{8})?$/, 'must be a version, such as "1.0.0"'),
   pack: packSchema,
   sources: z.array(sourceSchema),
   regionSets: z.array(regionSetSchema).min(1),

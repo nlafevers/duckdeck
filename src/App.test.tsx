@@ -649,6 +649,18 @@ describe('playing offline', () => {
     expect(cache.saved.size).toBe(0);
   });
 
+  it('removes photos that no pack uses anymore', async () => {
+    const [current] = manifest.photos;
+    const old = 'https://old.example.org/photo.jpg';
+    for (const url of [old, current?.imageUrl ?? '']) await cache.put(url, new Response());
+    localStorage.setItem('duckdeck.downloads', JSON.stringify(['test-pack/east']));
+    render(<App />);
+    await waitFor(() => {
+      expect(cache.saved.has(old)).toBe(false);
+    });
+    expect(cache.saved.has(current?.imageUrl ?? '')).toBe(true);
+  });
+
   it('says so when a download fails', async () => {
     vi.spyOn(console, 'error').mockImplementation(() => undefined);
     render(<App />);

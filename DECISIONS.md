@@ -601,3 +601,35 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - The build collects the licenses of the software in the app into one file, which works without a connection too.
 - **Alternatives considered:** A notice that players must accept before the first round (one more step, and few people read them); an email address for reports (a personal address in public, and spam).
 - **Consequences:** The privacy note must change with the app: when photos move to DuckDeck's own storage (DD-1.13), when testers share answers (DD-1.16), and with accounts (Phase 3). Players without a GitHub account cannot report mistakes yet.
+
+## D-064: Let invited testers send their answers as a file (2026-12-22)
+
+- **Status:** proposed
+- **Context:** Before there is a server (Phase 3), the difficulty of photos can only be corrected if testers send in their answers (D-037). Players were told that their answers stay on the device (D-063).
+- **Decision:**
+  - Testers share a file through their phone's share menu, for example by text message or email, with the person who invited them. Where there is no share menu for files, the browser saves the file. The app sends nothing by itself. The maintainer chose this over an online form.
+  - Only people whom the maintainer invites get a tester code. `npm run answers:codes` makes random ones, with a check for typing mistakes. The list stays outside the repository, and files with other codes are left out. A tester uses the same code on every device and after clearing the browser's data, so that a photo they have seen before does not count as new.
+  - The file holds the tester code, what the player said about knowing ducks, the app version, and every answer: the photo, the question, what was chosen, when, how long it took, and the kind of round. It leaves out the words the player typed and the random number that stands for the device.
+  - The screen says what is in the file, who gets it, and what for, before the button that shares it. It opens from a link in the settings, and all players can see it.
+  - Answer files are never committed to the repository, which is public.
+- **Alternatives considered:** An online form (another service that keeps personal data); codes that testers make up (they could be guessed, or be a person's name); letting everyone send files (nobody could tell careless answers from honest ones).
+- **Consequences:** The code itself says nothing about a person, but the message that brings the file does, and a list of who has which code would too. The maintainer keeps both private. The file is a text file, because phones do not share JSON files.
+
+## D-065: Work out difficulties again from all answer files each time (2026-12-22)
+
+- **Status:** proposed
+- **Context:** The engine can fit players and photos together (D-037, D-045), but its results had no way into the app.
+- **Decision:**
+  - `npm run answers:fit` reads every answer file, always starts from the first guesses, and writes `content/difficulty.json`. Each number there comes with how sure it is. The report lists the photos that changed most, and those whose label may be wrong.
+  - An answer that is in several files counts once, and so does a photo that a tester sees again.
+  - The pack build adds the difficulties of its own birds and photos to the manifest. The app uses them for choosing cards, for skill, and for points. Players keep the points they already have (D-048).
+- **Alternatives considered:** Adjusting the last result with only the new files (the outcome would depend on their order, and mistakes would stay); letting the app fit difficulties itself (one player's answers cannot tell a hard photo from a weak spot).
+- **Consequences:** All answer files must be kept. The fit has to run again when tags or first guesses change. The difficulties are public, but only as totals over all testers.
+
+## D-066: Hold photos back with a mark in the content files (2026-12-22)
+
+- **Status:** proposed
+- **Context:** Testers see the same photos for months. Photos they have never seen show whether the difficulties also hold for new photos, and give them something new at the release.
+- **Decision:** A curated photo with `"heldBack": true` is checked like every other photo but stays out of the packs. No photo is held back yet, because the development pack has only five or six per species. The full Ducks & Coots pack (DD-1.12) decides which ones to hold back.
+- **Alternatives considered:** Keeping the photos on a separate branch (they would miss the checks); holding back photos now (rounds would repeat the few that are left).
+- **Consequences:** The repository is public, so a curious tester can find the held-back photos. That is fine for this purpose.

@@ -561,7 +561,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-060: Download photos by flyway, and use only those without a connection (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** DuckDeck should work in the field (D-003). The app is small, but photos are not: the 54 photos of the development pack take 18 MB.
 - **Decision:**
   - The service worker saves the app and its pack manifests on the first visit. Photos are saved only when the player asks for them.
@@ -570,11 +570,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - With the first download, the app asks the browser to keep its data when space runs low.
   - The record of every photo holds its file size. `npm run content:sizes` looks it up.
 - **Alternatives considered:** Saving every photo that the player sees (takes space without asking, and no flyway is ever complete); downloading everything at once (too much once there are more packs); one download per pack without flyways.
-- **Consequences:** While the packs load photos from iNaturalist, downloads depend on its servers (D-016). DD-1.13 moves them to DuckDeck's own storage, with smaller files. A player without downloads can open the app offline, but not play.
+- **Consequences:** While the packs load photos from iNaturalist, downloads depend on its servers (D-016). They always fetch a fresh copy, because the browser's own copy of a photo that was only shown cannot be saved. DD-1.13 moves them to DuckDeck's own storage, with smaller files. A player without downloads can open the app offline, but not play.
 
 ## D-061: Offer to install the app, and let the player accept new versions (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Some browsers clear the data of sites that are not installed (D-003). On iPhones and iPads, an installed app has its own storage, apart from the browser's, so progress from the browser does not come along. A new version that takes over by itself could interrupt a round.
 - **Decision:** The home screen offers to install DuckDeck from the first visit, until the player installs it or chooses "Not now". Where the browser has an install prompt, the button opens it. iPhones and iPads get instructions, and are told to install before they play. A new version downloads in the background. The home screen then shows "Update now", or the new version starts by itself once all of DuckDeck's windows were closed.
 - **Alternatives considered:** Offering to install after a few rounds (iPhone players would lose those rounds); updating without asking.
@@ -582,7 +582,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-062: Draw the app icon in the build (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** An app that can be installed needs icons, and the repository holds no image files (`ROADMAP.md`, stop conditions).
 - **Decision:** The icon is the head of a drake Mallard, written as simple shapes in `scripts/icons/icon.ts`. The build draws the image files from it, without another dependency.
 - **Alternatives considered:** Committing image files; a library that converts images (large, and partly under licenses that need a review).

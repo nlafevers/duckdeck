@@ -524,12 +524,13 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.10.4** Installing the app, and moving to a new version (Commit: 6c576f1)
     - [x] **DD-1.10.5** Browser tests, decisions, and documentation (Commit: 7daf063)
   - **Notes:**
-    - The new decisions are D-060 to D-062 (proposed).
+    - The new decisions are D-060 to D-062 (accepted). The icon is accepted for now.
     - The development pack takes 18.1 MB. All of its ten species live in every flyway, so its four downloads are the same photos. They differ once the full pack is there (DD-1.12).
     - Tasks 3 and 4 share a commit, because they share the home screen and the offline screen.
     - Moving to a new version was tried by hand with two builds. The browser tests cover downloading, reloading without a connection, and a full round.
   - **Follow-ups:**
-    - Try installing and playing offline on a real iPhone and a real Android phone. The tests use Chromium only.
+    - Installing works on a real Android phone. Downloading failed there for photos that a round had already shown, which PR #16 fixes. The browser tests missed it, because they stand in for the photos' site and that turns off the browser's cache.
+    - Try downloading and playing offline again on the Android phone, and everything on an iPhone.
     - The build tool behind the service worker (`workbox-build` 7.4.1) uses a version of `glob` with a moderate security notice. It runs only during the build, on the project's own files. Update it when there is a fixed version.
     - Players on iPhones cannot move progress from the browser to the installed app. The answer file of DD-1.16 could become a way to do that.
 

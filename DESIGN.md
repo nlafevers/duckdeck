@@ -204,7 +204,7 @@ Memory by bird decides which birds come back for review, when new ones are added
 
 ### 4.4 Label quality
 
-A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged for label review. Hard cards (subspecies, hens of similar species) get review by a knowledgeable person before release.
+A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged and held back until its label is settled. Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067).
 
 ### 4.5 How estimates learn
 

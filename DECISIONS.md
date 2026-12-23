@@ -604,7 +604,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-064: Let invited testers send their answers as a file (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Before there is a server (Phase 3), the difficulty of photos can only be corrected if testers send in their answers (D-037). Players were told that their answers stay on the device (D-063).
 - **Decision:**
   - Testers share a file through their phone's share menu, for example by text message or email, with the person who invited them. Where there is no share menu for files, the browser saves the file. The app sends nothing by itself. The maintainer chose this over an online form.
@@ -617,19 +617,35 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-065: Work out difficulties again from all answer files each time (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The engine can fit players and photos together (D-037, D-045), but its results had no way into the app.
 - **Decision:**
   - `npm run answers:fit` reads every answer file, always starts from the first guesses, and writes `content/difficulty.json`. Each number there comes with how sure it is. The report lists the photos that changed most, and those whose label may be wrong.
   - An answer that is in several files counts once, and so does a photo that a tester sees again.
   - The pack build adds the difficulties of its own birds and photos to the manifest. The app uses them for choosing cards, for skill, and for points. Players keep the points they already have (D-048).
-- **Alternatives considered:** Adjusting the last result with only the new files (the outcome would depend on their order, and mistakes would stay); letting the app fit difficulties itself (one player's answers cannot tell a hard photo from a weak spot).
-- **Consequences:** All answer files must be kept. The fit has to run again when tags or first guesses change. The difficulties are public, but only as totals over all testers.
+- **Alternatives considered:** Updating the last result with only the new files. In simulations with 60 testers, this came nearly as close to the true difficulties: photos were off by 0.56 steps, against 0.55 after starting over, and 0.95 with only the first guesses. But an answer that turns out to be careless, or a photo whose tags were wrong, could not be taken out again, and starting over takes about 2 seconds for 400 testers with 67,000 answers. A server with many more players (DD-3.2) can use it. Also letting the app fit difficulties itself (one player's answers cannot tell a hard photo from a weak spot).
+- **Consequences:** The answer files must be kept. A file holds everything from that device, so a newer one from the same device replaces the older one, unless the tester cleared the browser's data in between. The fit has to run again when tags or first guesses change. The difficulties are public, but only as totals over all testers.
 
 ## D-066: Hold photos back with a mark in the content files (2026-12-22)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Testers see the same photos for months. Photos they have never seen show whether the difficulties also hold for new photos, and give them something new at the release.
 - **Decision:** A curated photo with `"heldBack": true` is checked like every other photo but stays out of the packs. No photo is held back yet, because the development pack has only five or six per species. The full Ducks & Coots pack (DD-1.12) decides which ones to hold back.
 - **Alternatives considered:** Keeping the photos on a separate branch (they would miss the checks); holding back photos now (rounds would repeat the few that are left).
 - **Consequences:** The repository is public, so a curious tester can find the held-back photos. That is fine for this purpose.
+
+## D-067: Trust photo labels that several people agree on, without waiting for an expert (2026-12-23)
+
+- **Status:** accepted
+- **Context:** The plan needed a waterfowl expert before the first release: to check the labels of the hardest photos, and to review tags, names, and look-alikes. The maintainer knows no such expert, and asked that no step depends on one for as long as possible.
+- **Decision:**
+  - A photo's species counts as `agreed` when at least two people besides the photographer named the same species on iNaturalist and nobody disagrees, or when a wildlife agency published the photo with that name. Photos that the engine rates as hard need three. Release packs hold only photos that are `agreed` or `verified`.
+  - Sex, age, and plumage are tagged only when the source says so, or when a published field mark for them can be seen in the photo. Otherwise the tag is `unknown`, and the game does not ask about it.
+  - Names, look-alikes, and which birds have an eclipse plumage come from publications that the content files cite.
+  - When testers' answers or a player's report cast doubt on a label, the photo is held back (D-066) at once. Another photo of the same bird takes its place. It returns only when more people agree on its name, either on iNaturalist, where a command can check for new identifications, or in a review mode.
+  - In the review mode (DD-4.2), players name doubtful photos without being shown a right answer, and their answers count like a poll. It comes in Phase 4. If the beta test pulls many photos, or mostly those of birds with few photos, a small review mode for testers comes earlier. It needs no server, because its answers can travel in the answer file (D-064).
+  - The app says that the labels come from agreement between people and have not been checked by an expert.
+  - `verified` still means that a person who knows waterfowl confirmed the photo. An expert who turns up can only improve the packs.
+- **Changes:** The label status of D-023, and the label review that D-024 expected before the first release.
+- **Alternatives considered:** iNaturalist's research grade alone (two people in total are enough for it); three people besides the photographer for every photo (few photos of some birds are left, such as about 45 of the Mexican Duck); only photos from wildlife agencies (too few, and mostly easy ones); finding or paying an expert.
+- **Consequences:** Samples of up to 100 photos per species suggest that nearly every core species has hundreds of openly licensed photos with enough agreement. Spectacled Eider (10) and Steller's Eider (about 70) have the fewest. People who agree can still be wrong together, most likely about look-alikes such as the scaups, and the hardest photos are the ones that people agree on least. So the packs hold fewer very hard photos, and some wrong labels may remain until answers reveal them. Of the 54 development photos, 34 already have two others who agree, and none has a disagreement.

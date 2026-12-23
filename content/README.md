@@ -57,6 +57,8 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 - **iNaturalist taxon IDs** come from the active species in the [iNaturalist open data](https://github.com/inaturalist/inaturalist-open-data) taxa file.
 - **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.
 - **Look-alikes** must be listed on both taxa.
+- **Eclipse**: `hasEclipse` says whether drakes change to a dull plumage much like a hen's after breeding. It is `false` where publications say that they look about the same all year (D-068). The game then never asks about eclipse plumage, and mastering the species does not need it.
+- **Sources** are the publications that the names, look-alikes, and eclipse plumage come from. Leave out what no publication supports.
 - **Look-alike groups** hold only the birds that give the group its name. Rounds add their look-alikes.
 - **Confusion baselines** say how easily a bird is mistaken for another species: `low`, `medium`, or `high`. `breedingMale` is for drakes in breeding plumage, and `other` is for every other bird. Give both the same value when the sexes look alike. They are rough estimates that play corrects (D-030).
 - **Field marks** are short, plain notes in the project's own words. Do not copy them from field guides.
@@ -78,26 +80,44 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 2. Look at each photo at full size. Skip photos with watermarks or date stamps, birds in cages, a prominent second species, or a bird too small or blurred to identify.
 3. Add the accepted photos to `content/curation/<taxon ID>.json`. Copy the credit fields from the candidate file without changing them, and add tags and crops.
 4. Run `npm run content:sizes`. It looks up the size of each new image, so that players see how much a download takes.
-5. Run `npm run content:validate`.
-6. Build a pack that contains the taxon and read the report:
+5. Run `npm run content:labels`. It counts how many people agree on the species, and sets the label status.
+6. Run `npm run content:validate`.
+7. Build a pack that contains the taxon and read the report. It lists what the pack has of each species, and what is missing:
 
    ```bash
-   npm run content:build -- development
+   npm run content:build -- ducks-and-coots
    ```
 
    The manifest goes to `content/.cache/packs/<pack ID>.json`. Building a pack does not publish it.
 
 A photo ID is the taxon ID, the source, and the source's own photo ID, for example `greater-scaup-inat-117021529`. IDs never change once published.
 
-To keep a photo out of the packs for now, add `"heldBack": true` to it (D-066). It is checked like every other photo.
-
 ### Label Status
 
-`verified` means a person who knows waterfowl has confirmed the species, sex, and age. Everything else is `unverified`, including research-grade observations, whose species was agreed on by the iNaturalist community. All photos start as `unverified`.
+The label status says who stands behind the species in a photo (D-067):
+
+| Value        | Meaning                                                                                                                                                                                            |
+| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `verified`   | A person who knows waterfowl has confirmed the photo                                                                                                                                               |
+| `agreed`     | At least two people besides the photographer name the species on iNaturalist, and nobody names another. Photos that are hard to name need three. Photos that a wildlife agency published count too |
+| `unverified` | Neither. The photo has to be held back                                                                                                                                                             |
+
+`npm run content:labels` counts the people again for every iNaturalist photo, writes the counts and the status that follows from them, and prints what changed. Validation refuses a photo that claims more agreement than it has, and packs refuse `unverified` photos.
+
+When an answer file or a player's report casts doubt on a photo, hold it back at once, and put another photo of the same bird in its place. It can return when more people agree on its name.
+
+### Held-Back Photos
+
+`"heldBack": true` keeps a photo out of the packs. There are two reasons for it:
+
+- Nobody stands behind its species yet, or there is a doubt.
+- It is new to every tester. Up to three photos of each species with at least 14 are kept for later, to see whether the difficulties also hold for photos that nobody has practiced (D-069).
 
 ### Tags
 
 Tags describe the bird the photo is about, as it appears in the full photo. When a tag cannot be judged, use `unknown`.
+
+Tag sex, age, and plumage only when the source says so, or when a published field mark for them can be seen in the photo (D-067). For the `eclipse` tag, the source has to say that the bird is an adult male, unless the photo shows it. If it is unclear whether a hen is an adult, both her age and plumage are `unknown`.
 
 | Tag                 | Values and meaning                                                                                                                                                                                                                                 |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -152,8 +172,6 @@ A tester's answers count once they have about 30. Run step 4 again after changin
 
 When the content of a pack on the site changes, raise `sitePackVersion` in `src/packs/site-packs.ts`.
 
-### Development Pack
+### Packs on the Site
 
-`packs/development.json`, which players see as "Ducks & Coots preview", is a small set for building and testing the game. It has about five photos for each of ten taxa from all seven species groups, including the Greater and Lesser Scaup look-alike pair. The live site uses it until the first release pack is ready (D-024). It points at images on iNaturalist's servers, and none of its labels have been verified, which the home screen tells players.
-
-The site build turns it into `packs/development.json`, so it needs no separate build step. The development server rebuilds it on every page load.
+`src/packs/site-packs.ts` lists the packs that the site build makes, so they need no separate build step. The development server builds them again on every page load. Until DD-1.13, the packs point at images on iNaturalist's open-data storage (D-070).

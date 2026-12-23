@@ -107,7 +107,7 @@ The mode has rewards of its own (D-057):
 
 A **taxon** is anything a card can name as the answer: a species, a subspecies, or a population that matters for regulations (e.g. Dusky Canada Goose). Taxa form a tree, so answering with the parent species of a correct subspecies can earn partial credit.
 
-Fields: stable ID (D-014), common and scientific names, the names that hunters use, rank (`species`, `subspecies`, `population`), parent, species group (dabbler, diver, sea duck, merganser, stiff-tail, whistling-duck, goose, swan, crane, rail, and so on), 4-letter banding code where one exists, look-alike taxa, and field-mark notes used by teaching feedback.
+Fields: stable ID (D-014), common and scientific names, the names that hunters use, rank (`species`, `subspecies`, `population`), parent, species group (dabbler, diver, sea duck, merganser, stiff-tail, whistling-duck, goose, swan, crane, rail, and so on), 4-letter banding code where one exists, look-alike taxa, field-mark notes used by teaching feedback, whether drakes have a separate eclipse plumage (D-068), and the publications that all of this comes from.
 
 ### 3.2 Packs
 
@@ -143,7 +143,7 @@ A **card** is a photo plus a crop. One photo can yield several cards: a tight cr
 
 Photos come only from approved sources under approved licenses (D-005; see `AGENTS.md`). The app's credits screen is generated from photo records, and lists every photo of the installed packs (D-063).
 
-Some photos can be **held back** from the packs, so that they are new to everyone, testers included, when they come out (D-066).
+Some photos can be **held back** from the packs, so that they are new to everyone, testers included, when they come out (D-066, D-069).
 
 ### 3.6 Content packs as files
 
@@ -204,7 +204,7 @@ Memory by bird decides which birds come back for review, when new ones are added
 
 ### 4.4 Label quality
 
-A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged and held back until its label is settled. Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067).
+A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged and held back until its label is settled. Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067). The app tells players so.
 
 ### 4.5 How estimates learn
 
@@ -323,12 +323,12 @@ The pipeline is scripts in the same repository. Candidates that fail the license
 
 ## 6. Content Sources
 
-| Source                         | License handling                                    | Notes                                                                                                                          |
-| :----------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------- |
-| iNaturalist                    | Filter to CC0 and CC BY; keep per-photo attribution | Large variety, including imperfect photos that suit stronger players. Use research-grade observations and still verify labels. |
-| USFWS National Digital Library | Mostly public domain; check each image              | High quality                                                                                                                   |
-| Wikimedia Commons              | Public domain, CC0, and CC BY only                  | Excellent featured photos                                                                                                      |
-| U.S. federal government works  | Public domain                                       | Includes the USFWS "Ducks at a Distance" flight illustrations                                                                  |
+| Source                         | License handling                                    | Notes                                                                                                                                           |
+| :----------------------------- | :-------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
+| iNaturalist                    | Filter to CC0 and CC BY; keep per-photo attribution | Large variety, including imperfect photos that suit stronger players. Use research-grade observations, and count how many people agree (D-067). |
+| USFWS National Digital Library | Mostly public domain; check each image              | High quality                                                                                                                                    |
+| Wikimedia Commons              | Public domain, CC0, and CC BY only                  | Excellent featured photos                                                                                                                       |
+| U.S. federal government works  | Public domain                                       | Includes the USFWS "Ducks at a Distance" flight illustrations                                                                                   |
 
 Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, ND, or SA-licensed material (D-005).
 

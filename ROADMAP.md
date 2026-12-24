@@ -649,7 +649,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Depends on:** DD-1.10, DD-1.11, DD-1.12
   - **Scope:** R2 bucket and upload pipeline for resized images; release manifests pointing at R2 (D-004, D-016); pack versioning; release notes and a `v1.0.0` tag.
   - **Out of scope:** app store wrapping (D-003)
-  - **Decisions needed:** none. The maintainer chose the license of the content data (D-073), and prepares the domain `obnubil8.click` for R2 (D-074).
+  - **Decisions needed:** none. The maintainer chose the license of the content data (D-073) and accepted how the photos are hosted (D-074).
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Before the merge: start the deploy workflow on the milestone's branch. It has to publish all photos and find that every one works.
@@ -661,7 +661,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.13.3** A command that uploads missing copies and checks every photo, run before each deployment (Commit: 11e6e9a)
     - [x] **DD-1.13.4** Browser tests: offline play contacts no other site, and copies come out the same on every computer (Commit: ef04bf9, 11e6e9a)
     - [x] **DD-1.13.5** Decisions and setup steps (Commit: dc85b80)
-    - [ ] **DD-1.13.6** Cloudflare account, domain, bucket, and keys (maintainer), and a trial of the upload before the merge
+    - [x] **DD-1.13.6** Cloudflare account, domain, bucket, and keys (maintainer), and a trial of the upload before the merge (Commit: 084795a)
     - [ ] **DD-1.13.7** After the merge, and with the maintainer's go-ahead: release notes, and the `v1.0.0` tag and release
   - **Notes:**
     - The copies of all 858 photos take 57 MB. The originals took 304 MB in full size, and about 200 MB as the site used them.

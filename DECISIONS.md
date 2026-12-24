@@ -710,7 +710,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-074: Serve smaller copies of the photos from our own address at Cloudflare (2026-12-23)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-004 and D-016 put resized photos on Cloudflare R2 for release packs, but leave open their format, their address, and how they get there. Cloudflare allows R2's free address only for development. The maintainer owns `obnubil8.click`, and does not want to spend GitHub's traffic allowance on photos.
 - **Decision:**
   - The copies are WebP files at quality 80, up to 1024 pixels on the longest side, without camera data. On 90 random photos, they looked the same as the originals even in tight crops.

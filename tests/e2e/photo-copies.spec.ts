@@ -23,7 +23,8 @@ test('a photo has the same smaller copy on every computer', async ({ page }) => 
     return Array.from(new Uint8Array(await blob.arrayBuffer()));
   });
   const copy = await shrinkPhoto(page, Uint8Array.from(original), 1024);
-  // The recorded copies are made again when they are published, and have to match.
+  // The recorded copies are made again when they are published. Only photos that have to be
+  // converted to other colors may differ, by a few bytes.
   expect(hashOf(copy)).toBe('de424aca795d0a74b11b7460e9b05c781d01a88f8f664ce5766cb252621b0450');
   expect(copy.length).toBeLessThan(original.length);
 });

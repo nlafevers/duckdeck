@@ -716,7 +716,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - The copies are WebP files at quality 80, up to 1024 pixels on the longest side, without camera data. On 90 random photos, they looked the same as the originals even in tight crops.
   - Players load them from `https://duckdeck-photos.obnubil8.click/`, which belongs to the R2 bucket `duckdeck-photos`.
   - `content/photo-files.json` records the name, size, and hash of each copy. A changed photo gets a new name, so browsers can keep each file for good, and older versions of the app go on working. Nothing is deleted from the bucket.
-  - Before each deployment, GitHub makes the missing copies again, compares them with the record, uploads them, and checks that every photo can be loaded and saved for offline play. If one cannot, the site keeps its old version.
+  - Before each deployment, GitHub makes the missing copies again, compares their sizes with the record, uploads them, and checks that every photo can be loaded and saved for offline play. If one cannot, the site keeps its old version.
   - Only the production build uses the copies. The development server shows the originals, so new photos can be tried at once.
   - The site build adds a mark of the content to the pack version, so that the version changes whenever a photo, tag, or fact does.
 - **Changes:** Completes D-004 and D-016. D-063's privacy note now names Cloudflare instead of Amazon.

@@ -666,6 +666,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
   - **Notes:**
     - The copies of all 858 photos take 57 MB. The originals took 304 MB in full size, and about 200 MB as the site used them.
     - The 104 photos that are held back for later checks (D-069) stay held back, because no testers' answers have come in yet.
+    - In the first trial of the upload, 857 of 858 copies matched the record exactly. The other needed a color conversion, which processors round differently, so the check now allows a difference of 1% in size.
   - **Follow-ups:**
     - Wikimedia Commons and the USFWS library have public domain photos for about 20 gaps, such as hen Spectacled Eiders and a Pintail drake in eclipse. They need source rules in `src/content/photos.ts`.
     - Players without a GitHub account have no way to report a mistake.

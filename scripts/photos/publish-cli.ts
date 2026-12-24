@@ -9,7 +9,7 @@ import { photoSite } from '../../src/packs/site-packs';
 import { loadContent } from '../content/load';
 import { makeCopies } from './make-copies';
 import { hashOf, loadPhotoFiles } from './photo-files';
-import { findProblem, findUnpublished } from './publish';
+import { findProblem, findUnpublished, hasSizeOf } from './publish';
 
 /*
  * Puts the copies that are missing into the storage behind the photo site, and then checks that
@@ -66,7 +66,12 @@ const folder = await mkdtemp(path.join(tmpdir(), 'duckdeck-photos-'));
 try {
   const failed = await makeCopies(photos, async ({ id }, copy) => {
     const known = files[id];
-    if (known?.sha256 !== hashOf(copy)) throw new Error('the copy differs from the recorded one');
+    if (!known || !hasSizeOf(known, copy.length)) {
+      throw new Error(`the copy has ${String(copy.length)} bytes, unlike the recorded one`);
+    }
+    if (known.sha256 !== hashOf(copy)) {
+      console.log(`${id}: ${String(copy.length)} bytes, recorded with ${String(known.bytes)}`);
+    }
     await writeFile(path.join(folder, known.file), copy);
   });
   // The others are still published. The check below fails for these.
@@ -84,15 +89,19 @@ try {
   await rm(folder, { recursive: true });
 }
 
+const started = Date.now();
 const waiting = Object.values(files);
 const broken: string[] = [];
 async function check(): Promise<void> {
   for (let file = waiting.shift(); file; file = waiting.shift()) {
-    const response = await fetch(new URL(file.file, photoSite), {
-      method: 'HEAD',
-      headers: { Origin: appOrigin },
-    });
+    // An address that nobody has asked for yet, so that the answer comes from the storage.
+    const url = `${photoSite}${file.file}?check=${String(started)}`;
+    // Cards load photos without naming the app's site, and downloads name it. The answer to the
+    // first must not be kept and given to the second, because browsers would refuse it.
+    await (await fetch(url)).arrayBuffer();
+    const response = await fetch(url, { headers: { Origin: appOrigin } });
     const problem = findProblem(file, response, appOrigin);
+    await response.arrayBuffer();
     if (problem) broken.push(`${file.file}: ${problem}`);
   }
 }

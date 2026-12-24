@@ -14,9 +14,36 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Started by hand on another branch, this only publishes the photos, so that they can be checked
+# before the branch is merged.
 jobs:
+  photos:
+    name: Publish photos
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - run: npm ci
+
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+
+      - run: npm run content:publish
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
   build:
     name: Build site
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -37,7 +64,7 @@ jobs:
 
   deploy:
     name: Deploy
-    needs: build
+    needs: [photos, build]
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { appVersion } from '../app-version';
 
 const repository = 'https://github.com/nlafevers/duckdeck';
+const reportAddress = 'duckdeck@obnubil8.click';
 
 function OutsideLink({ href, children }: { href: string; children: string }) {
   return (
@@ -77,7 +78,7 @@ export function AboutScreen({ hasUnchecked, onCredits, onDone }: AboutScreenProp
           itself.
         </p>
         <p>
-          The app comes from GitHub, and the photos come from iNaturalist’s photo storage at Amazon.
+          The app comes from GitHub, and the photos come from DuckDeck’s own storage at Cloudflare.
           Like every website, they can see your internet address when your device loads something
           from them.
         </p>
@@ -107,9 +108,11 @@ export function AboutScreen({ hasUnchecked, onCredits, onDone }: AboutScreenProp
           .
         </p>
         <p>
-          Did you find a wrong answer or another mistake?{' '}
-          <OutsideLink href={`${repository}/issues`}>Report it on GitHub</OutsideLink>. You need a
-          GitHub account for that, and everyone can read what you write.
+          Did you find a wrong answer or another mistake? Write to{' '}
+          <a href={`mailto:${reportAddress}?subject=DuckDeck`}>{reportAddress}</a>, and please say
+          which bird it was and who took the photo. If you have a GitHub account, you can also{' '}
+          <OutsideLink href={`${repository}/issues`}>report it there</OutsideLink>, where everyone
+          can read it.
         </p>
         <p className="credits__note">Version {appVersion}</p>
       </section>

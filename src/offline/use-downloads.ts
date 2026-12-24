@@ -47,6 +47,17 @@ export function useDownloads(available: readonly Download[]): Downloads {
     };
   }, []);
 
+  // Photos that no download needs anymore, such as those from before a pack moved to another site,
+  // would take up space until the next download.
+  useEffect(() => {
+    if (available.length === 0) return;
+    listStoredPhotos()
+      .then((urls) => removePhotos(findUnneeded(available, loadChosenDownloads(), urls)))
+      .then(readStored)
+      .then(setStored)
+      .catch(console.error);
+  }, [available]);
+
   function choose(updated: string[]) {
     setChosen(updated);
     saveChosenDownloads(updated);

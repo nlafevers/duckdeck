@@ -12,6 +12,7 @@ Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describ
 | `taxon-regions/`         | How common each taxon is in each flyway, with sources                               |
 | `curation/`              | Accepted photos, with their credits, tags, and crops                                |
 | `difficulty.json`        | Difficulties worked out from testers' answers. Written by a command, never by hand  |
+| `photo-files.json`       | Names, sizes, and hashes of the smaller photo copies. Written by a command          |
 
 After any change, run:
 
@@ -81,8 +82,9 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 3. Add the accepted photos to `content/curation/<taxon ID>.json`. Copy the credit fields from the candidate file without changing them, and add tags and crops.
 4. Run `npm run content:sizes`. It looks up the size of each new image, so that players see how much a download takes.
 5. Run `npm run content:labels`. It counts how many people agree on the species, and sets the label status.
-6. Run `npm run content:validate`.
-7. Build a pack that contains the taxon and read the report. It lists what the pack has of each species, and what is missing:
+6. Run `npm run content:photos`. It makes a smaller WebP copy of each new photo in `content/.cache/photos/`, and records the copies in `content/photo-files.json`. Commit the record, never the copies.
+7. Run `npm run content:validate`.
+8. Build a pack that contains the taxon and read the report. It lists what the pack has of each species, and what is missing:
 
    ```bash
    npm run content:build -- ducks-and-coots
@@ -174,14 +176,36 @@ Beta testers send files with their answers (D-064). A command works out from the
 
    It writes `difficulty.json`, and prints which photos changed most and which labels need a check. Hold those photos back (`"heldBack": true`) until their label is settled.
 
-5. Raise the pack version, and open a pull request with the new `difficulty.json`.
+5. Open a pull request with the new `difficulty.json`.
 
 A tester's answers count once they have about 30. Run step 4 again after changing tags or first guesses.
 
 #### Pack Version
 
-When the content of a pack on the site changes, raise `sitePackVersion` in `src/packs/site-packs.ts`.
+The site build adds a mark of the content to the version, so it changes by itself. Raise `sitePackVersion` in `src/packs/site-packs.ts` for larger changes, such as many new photos or species.
 
 ### Packs on the Site
 
-`src/packs/site-packs.ts` lists the packs that the site build makes, so they need no separate build step. The development server builds them again on every page load. Until DD-1.13, the packs point at images on iNaturalist's open-data storage (D-070).
+`src/packs/site-packs.ts` lists the packs that the site build makes, so they need no separate build step. The development server builds them again on every page load, and shows the original photos.
+
+The site itself shows the smaller copies from `https://duckdeck-photos.obnubil8.click/` (D-074). The workflow that deploys the site first runs `npm run content:publish`. It uploads the copies that are missing, and then checks every photo. If a photo does not work, the site keeps its old version. Started by hand on another branch, the workflow only publishes that branch's photos.
+
+#### Setting Up the Storage
+
+This has to be done only once, by the maintainer:
+
+1. In Cloudflare R2, create the bucket `duckdeck-photos`. Under its custom domains, connect `duckdeck-photos.obnubil8.click`.
+2. Give the bucket this CORS policy, so that the app can save photos for offline play:
+
+   ```json
+   [
+     {
+       "AllowedOrigins": ["https://nlafevers.github.io"],
+       "AllowedMethods": ["GET", "HEAD"],
+       "MaxAgeSeconds": 86400
+     }
+   ]
+   ```
+
+3. Create an R2 API token that can read and write objects in this bucket only.
+4. In the repository's settings on GitHub, under **Secrets and variables > Actions**, add `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, and `R2_SECRET_ACCESS_KEY`. Never put them in a file or a message.

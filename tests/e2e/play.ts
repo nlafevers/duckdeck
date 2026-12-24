@@ -3,7 +3,7 @@ import { traitTexts } from '../../src/components/trait-texts';
 import { packManifestSchema } from '../../src/content/schema';
 import { readTraits, traits, type Traits } from '../../src/content/traits';
 
-/** Stands in for every photo, so the tests do not depend on iNaturalist's servers. */
+/** Stands in for every photo, so the tests do not depend on the photo site. */
 export const photoStandIn = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768">
   <rect width="1024" height="768" fill="#9bb"/><circle cx="512" cy="384" r="150" fill="#543"/>
 </svg>`;

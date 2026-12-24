@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { packManifestSchema } from '../../src/content/schema';
 import { scoreAnswer } from '../../src/engine/points';
+import { photoSite } from '../../src/packs/site-packs';
 import {
   answerCorrectly,
   loadAnswers,
@@ -11,7 +12,7 @@ import {
 } from './play';
 
 test.beforeEach(async ({ page }) => {
-  await page.route('https://inaturalist-open-data.s3.amazonaws.com/**', (route) =>
+  await page.route(`${photoSite}**`, (route) =>
     route.fulfill({ contentType: 'image/svg+xml', body: photoStandIn }),
   );
   await page.goto('./');

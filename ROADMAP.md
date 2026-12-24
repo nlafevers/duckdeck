@@ -643,17 +643,33 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - No publication was found that settles the list of left-out rarities anew. It still rests on the sources for D-021.
     - A download takes 257 to 277 MB per flyway, up from 170 to 180 MB before the second search. DD-1.13 should make the photos smaller.
 
-- [ ] **DD-1.13** Photo hosting and first public release
-  - **Detail:** sketch
+- [-] **DD-1.13** Photo hosting and first public release (Branch: milestone/dd-1.13-photo-hosting, PR: #22)
+  - **Detail:** ready
   - **Goal:** Release packs are served from Cloudflare R2, and DuckDeck 1.0 is announced publicly.
   - **Depends on:** DD-1.10, DD-1.11, DD-1.12
   - **Scope:** R2 bucket and upload pipeline for resized images; release manifests pointing at R2 (D-004, D-016); pack versioning; release notes and a `v1.0.0` tag.
   - **Out of scope:** app store wrapping (D-003)
-  - **Decisions needed:**
-    - Create the Cloudflare account (free tier) — maintainer action
-    - Use a custom domain? If so, which one (`duckdeck.app` is likely taken)?
-    - License for DuckDeck's own content data (taxa, field-mark notes, difficulty data): keep GPL-3.0, or use a content license such as CC BY 4.0?
+  - **Decisions needed:** none. The maintainer chose the license of the content data (D-073) and accepted how the photos are hosted (D-074).
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Before the merge: start the deploy workflow on the milestone's branch. It has to publish all photos and find that every one works.
+    - After the merge: download a flyway on the live site and play a round in airplane mode
   - **Done when:** the live site plays offline using only R2-hosted photos, and the release is tagged.
+  - **Plan:**
+    - [x] **DD-1.13.1** A command that turns every pack photo into a smaller WebP file of up to 1024 pixels, using the browser that the tests already need (Commit: f4025de)
+    - [x] **DD-1.13.2** Packs that point at the copies on our own address, with versions that change with the content, and a new privacy note. The app removes copies saved from iNaturalist. (Commit: ef04bf9)
+    - [x] **DD-1.13.3** A command that uploads missing copies and checks every photo, run before each deployment (Commit: 11e6e9a)
+    - [x] **DD-1.13.4** Browser tests: offline play contacts no other site, and copies come out the same on every computer (Commit: ef04bf9, 11e6e9a)
+    - [x] **DD-1.13.5** Decisions and setup steps (Commit: dc85b80)
+    - [x] **DD-1.13.6** Cloudflare account, domain, bucket, and keys (maintainer), and a trial of the upload before the merge (Commit: 084795a)
+    - [x] **DD-1.13.7** An email address for reports of mistakes (D-075) (Commit: 35a0120)
+    - [ ] **DD-1.13.8** After the merge, and with the maintainer's go-ahead: release notes, and the `v1.0.0` tag and release
+  - **Notes:**
+    - The copies of all 858 photos take 57 MB. The originals took 304 MB in full size, and about 200 MB as the site used them.
+    - The 104 photos that are held back for later checks (D-069) stay held back, because no testers' answers have come in yet.
+    - In the first trial of the upload, 857 of 858 copies matched the record exactly. The other needed a color conversion, which processors round differently, so the check now allows a difference of 1% in size.
+  - **Follow-ups:**
+    - Wikimedia Commons and the USFWS library have public domain photos for about 20 gaps, such as hen Spectacled Eiders and a Pintail drake in eclipse. They need source rules in `src/content/photos.ts`.
 
 Acceptance criteria for Phase 1:
 

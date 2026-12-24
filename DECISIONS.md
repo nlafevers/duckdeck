@@ -699,3 +699,35 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** The zero of D-045.
 - **Alternatives considered:** Leaving zero where it was (a small first set of photos would define the scale forever); moving it with every new pack (a player's level and points would keep shifting); discarding the few answers so far (not necessary).
 - **Consequences:** Rounds stay the same: in 400 simulated first rounds per level, every number matched the one before the move. Only points change. The typical player, whose chance sets them (D-040), again gets the average card right 80% of the time, so that card earns 1.25 points instead of 1.36. The harder a card, the more it loses: in the engine report, points per round after a month fall from 26 to 21 for average players and from 36 to 27 for experts, and stay at 14 for beginners. Points already earned do not change. The engine's version rises to 3. Compared with the pack of 549 photos, players who know ducks well see birds in flight on about half of their cards instead of 15%, and type about seven names per round instead of eight.
+
+## D-073: License the content data under GPL-3.0, like the code (2026-12-23)
+
+- **Status:** accepted
+- **Context:** D-010 left open whether DuckDeck's own content data (species facts, field marks, and difficulty data) gets a separate license.
+- **Decision:** The content data is GPL-3.0, like the code. Photos keep their own licenses (D-005).
+- **Alternatives considered:** CC BY 4.0 (anyone could reuse the data in a closed project, and a license that has been given cannot be taken back).
+- **Consequences:** Nothing changes for now. The maintainer can still offer the data under a looser license later.
+
+## D-074: Serve smaller copies of the photos from our own address at Cloudflare (2026-12-23)
+
+- **Status:** accepted
+- **Context:** D-004 and D-016 put resized photos on Cloudflare R2 for release packs, but leave open their format, their address, and how they get there. Cloudflare allows R2's free address only for development. The maintainer owns `obnubil8.click`, and does not want to spend GitHub's traffic allowance on photos.
+- **Decision:**
+  - The copies are WebP files at quality 80, up to 1024 pixels on the longest side, without camera data. On 90 random photos, they looked the same as the originals even in tight crops.
+  - Players load them from `https://duckdeck-photos.obnubil8.click/`, which belongs to the R2 bucket `duckdeck-photos`.
+  - `content/photo-files.json` records the name, size, and hash of each copy. A changed photo gets a new name, so browsers can keep each file for good, and older versions of the app go on working. Nothing is deleted from the bucket.
+  - Before each deployment, GitHub makes the missing copies again, compares their sizes with the record, uploads them, and checks that every photo can be loaded and saved for offline play. If one cannot, the site keeps its old version.
+  - Only the production build uses the copies. The development server shows the originals, so new photos can be tried at once.
+  - The site build adds a mark of the content to the pack version, so that the version changes whenever a photo, tag, or fact does.
+- **Changes:** Completes D-004 and D-016. D-063's privacy note now names Cloudflare instead of Amazon.
+- **Alternatives considered:** GitHub Pages (no new account, but a soft limit of 100 GB of traffic a month, or about 1,600 downloads of a flyway); Cloudflare Workers static assets (no domain needed, but also an account and a key); AVIF (smaller, but not every browser can make or show it); uploading by hand (easy to forget, and nothing would check it).
+- **Consequences:** A flyway takes about 50 MB instead of 257 to 277 MB. Players have to download their flyways once more, and the app removes the old copies by itself. The site depends on the domain being renewed. R2 is free up to 10 GB of storage and 10 million photo requests a month, and costs $0.36 for each million after that, without a cap that stops it.
+
+## D-075: Take reports of mistakes by email too (2026-12-24)
+
+- **Status:** accepted
+- **Context:** Players without a GitHub account could not report mistakes (D-063). An email address was turned down then, because it would have put a personal address in public.
+- **Decision:** The about screen gives `duckdeck@obnubil8.click`, which Cloudflare forwards to the maintainer's inbox. GitHub issues stay as the second way.
+- **Changes:** Replaces the part of D-063 on reporting mistakes.
+- **Alternatives considered:** An online form (another service that keeps players' data); GitHub only.
+- **Consequences:** The address will get some spam, and forwarding can be turned off at any time. A reply shows the maintainer's own address, unless they send it from another one.

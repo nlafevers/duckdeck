@@ -1,7 +1,7 @@
 {
   "name": "duckdeck",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A game for practicing waterfowl identification, built for hunters, birders, and surveyors.",
   "license": "GPL-3.0-only",
   "type": "module",
@@ -25,6 +25,8 @@
     "content:sizes": "tsx scripts/content/sizes-cli.ts",
     "content:labels": "tsx scripts/content/labels-cli.ts",
     "content:build": "tsx scripts/content/build-cli.ts",
+    "content:photos": "tsx scripts/photos/photos-cli.ts",
+    "content:publish": "tsx scripts/photos/publish-cli.ts",
     "answers:codes": "tsx scripts/answers/codes-cli.ts",
     "answers:fit": "tsx scripts/answers/fit-cli.ts",
     "engine:report": "tsx scripts/engine/report-cli.ts"

@@ -662,7 +662,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.13.4** Browser tests: offline play contacts no other site, and copies come out the same on every computer (Commit: ef04bf9, 11e6e9a)
     - [x] **DD-1.13.5** Decisions and setup steps (Commit: dc85b80)
     - [x] **DD-1.13.6** Cloudflare account, domain, bucket, and keys (maintainer), and a trial of the upload before the merge (Commit: 084795a)
-    - [ ] **DD-1.13.7** An email address for reports of mistakes (D-075)
+    - [x] **DD-1.13.7** An email address for reports of mistakes (D-075) (Commit: 35a0120)
     - [ ] **DD-1.13.8** After the merge, and with the maintainer's go-ahead: release notes, and the `v1.0.0` tag and release
   - **Notes:**
     - The copies of all 858 photos take 57 MB. The originals took 304 MB in full size, and about 200 MB as the site used them.

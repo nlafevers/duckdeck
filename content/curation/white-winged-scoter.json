@@ -838,6 +838,38 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "white-winged-scoter-fws-pair-white-winged-scoters",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pair-white-winged-scoters",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/1996-06/594.jpg",
+      "bytes": 182721,
+      "author": "Mark Bertram",
+      "license": "public-domain",
+      "attribution": "Mark Bertram, from the U.S. Fish and Wildlife Service",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale patches on the face", "white wing patch", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.38,
+            "width": 0.36,
+            "height": 0.38
+          }
+        }
+      ]
     }
   ]
 }

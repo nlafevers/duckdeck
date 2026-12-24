@@ -94,6 +94,15 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 
 A photo ID is the taxon ID, the source, and the source's own photo ID, for example `greater-scaup-inat-117021529`. IDs never change once published.
 
+### Photos From the U.S. Fish and Wildlife Service
+
+The [National Digital Library](https://www.fws.gov/search/images) fills gaps, such as hens on the nest. Add its photos by hand, because its rules for automatic visitors do not allow searching it with a script:
+
+- Use a photo only if its page says **Public Domain**. Others are "used by permission", which does not cover DuckDeck. Leave out photos by professional photographers who do not work for an agency, because the page may be wrong about them.
+- `source` is `usfws`, `sourceUrl` is the photo's page, `imageUrl` is the original file, and `license` is `public-domain`. Credit the photographer and the agency, for example `Tim Bowman/USFWS`. The photo ID uses the last part of the page's address, for example `canvasback-fws-canvasback-hen`.
+- The agency named the bird, so the label is `agreed`. Check that the title, the caption, and the field marks fit together, because a few pages have the wrong caption.
+- If a photo shows a pair or a brood, choose the bird that the pack needs, crop the others out, and tag only that bird.
+
 ### Label Status
 
 The label status says who stands behind the species in a photo (D-067):

@@ -937,6 +937,38 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "redhead-fws-redhead-duck-1",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/redhead-duck-1",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-05/redhead-duck-mike-budd.jpg",
+      "bytes": 309809,
+      "author": "Mike Budd/USFWS",
+      "license": "public-domain",
+      "attribution": "Mike Budd/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "round rusty-red head",
+          "blue-gray bill with a black tip",
+          "black chest",
+          "gray stripe along the wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     }
   ]
 }

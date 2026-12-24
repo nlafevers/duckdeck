@@ -99,13 +99,18 @@ describe('core pack', () => {
   });
 
   it('credits the author of every photo and links to its source', () => {
-    for (const { id, attribution, license, sourceUrl } of photos) {
+    for (const { id, attribution, author, license, source, sourceUrl } of photos) {
+      expect(sourceUrl, id).toMatch(/^https:/);
+      if (source === 'usfws') {
+        expect(attribution, id).toContain(author);
+        expect(attribution, id).toMatch(/USFWS|U\.S\. Fish and Wildlife Service/);
+        continue;
+      }
       // iNaturalist credits some people by their login, so this does not look for the author.
       expect(attribution, id).toMatch(
         /^\(c\) \S.*, some rights reserved|^\S.*, no rights reserved/,
       );
       expect(attribution, id).toContain(license === 'CC0-1.0' ? 'CC0' : 'CC BY');
-      expect(sourceUrl, id).toMatch(/^https:/);
     }
   });
 

@@ -1062,6 +1062,47 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "ring-necked-duck-fws-little-pend-oreille-nwr-ringneck-ducks-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/little-pend-oreille-nwr-ringneck-ducks-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2025-06/little-pend-orielle-nwlr_bird_ring-neck_0826.jpg",
+      "bytes": 21765600,
+      "author": "Bridget Mayfield/USFWS",
+      "license": "public-domain",
+      "attribution": "Bridget Mayfield/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white ring near the tip of the bill",
+          "yellow eye",
+          "black back",
+          "gray stripe along the wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.36,
+            "width": 0.26,
+            "height": 0.28
+          }
+        }
+      ]
     }
   ]
 }

@@ -1018,6 +1018,38 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "blue-winged-teal-fws-blue-winged-teal-hen-and-ducklings",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/blue-winged-teal-hen-and-ducklings",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2022-09/blue-winged-teal-brood-sandra-uecker-usfws.jpg",
+      "bytes": 3025033,
+      "author": "Sandra Uecker/USFWS",
+      "license": "public-domain",
+      "attribution": "Sandra Uecker/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body", "dark line through the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.66,
+            "y": 0.42,
+            "width": 0.31,
+            "height": 0.26
+          }
+        }
+      ]
     }
   ]
 }

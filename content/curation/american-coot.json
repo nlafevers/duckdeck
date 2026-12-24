@@ -747,6 +747,73 @@
           "crop": null
         }
       ]
+    },
+    {
+      "id": "american-coot-fws-american-coot",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/american-coot",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/american-coot-nctc.jpg",
+      "bytes": 2567776,
+      "author": "Robert H. Burton/USFWS",
+      "license": "public-domain",
+      "attribution": "Robert H. Burton/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thick white bill",
+          "black head on a slate-gray body",
+          "chicken-like shape"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-coot-fws-american-coot-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/american-coot-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-03/DESO_ALu_1030_American_Coot_Flock_4.JPG",
+      "bytes": 4594510,
+      "author": "Alyssa Lu/USFWS",
+      "license": "public-domain",
+      "attribution": "Alyssa Lu/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale bill", "chicken-like shape"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.46,
+            "y": 0.5,
+            "width": 0.24,
+            "height": 0.32
+          }
+        }
+      ]
     }
   ]
 }

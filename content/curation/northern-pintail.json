@@ -1482,6 +1482,33 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "northern-pintail-fws-adult-male-northern-pintail-eclipse-plumage",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/adult-male-northern-pintail-eclipse-plumage",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-09/adult-male-northern-pintail-in-eclipse-plumage.philthorpe.usfws_.jpg",
+      "bytes": 1233269,
+      "author": "Phil Thorpe/USFWS",
+      "license": "public-domain",
+      "attribution": "Phil Thorpe/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["blue-gray bill with a black stripe", "plain warm-brown head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     }
   ]
 }

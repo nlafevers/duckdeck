@@ -1206,6 +1206,38 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "gadwall-fws-gadwall-flight",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/gadwall-flight",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2016-07/23448.jpg",
+      "bytes": 15974857,
+      "author": "Tom Koerner/USFWS",
+      "license": "public-domain",
+      "attribution": "Tom Koerner/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill with orange sides", "white belly"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.52,
+            "y": 0.34,
+            "width": 0.27,
+            "height": 0.26
+          }
+        }
+      ]
     }
   ]
 }

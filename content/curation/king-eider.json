@@ -809,6 +809,73 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "king-eider-fws-female-king-eider-nest",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/female-king-eider-nest",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2018-06/30981.jpg",
+      "bytes": 15681515,
+      "author": "Lisa Hupp/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa Hupp/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["short dark bill", "brown body with dark V-shaped marks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.2,
+            "width": 0.32,
+            "height": 0.45
+          }
+        }
+      ]
+    },
+    {
+      "id": "king-eider-fws-male-king-eider-lifts-tundra-pond-alaska-peter-pearsall-usfwsjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/male-king-eider-lifts-tundra-pond-alaska-peter-pearsall-usfwsjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2023-11/A%20male%20king%20eider%20lifts%20off%20from%20a%20tundra%20pond%20in%20Alaska%20by%20Peter%20Pearsall%20USFWS.jpg",
+      "bytes": 482899,
+      "author": "Peter Pearsall/USFWS",
+      "license": "public-domain",
+      "attribution": "Peter Pearsall/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange shield above a short red bill",
+          "pale blue-gray crown",
+          "black back behind a white chest"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     }
   ]
 }

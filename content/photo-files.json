@@ -119,6 +119,18 @@
     "sha256": "dac78cebb5c9e30549e23081192b4043659b69016a39d475004be722d5c08ab4",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8603029/large.jpg"
   },
+  "american-coot-fws-american-coot": {
+    "file": "american-coot-fws-american-coot-9eddb4b8.webp",
+    "bytes": 173070,
+    "sha256": "9eddb4b851f30baae26f1d0951ab3a26389aa93df3d1e4acfd86a9446b34a2b6",
+    "original": "https://www.fws.gov/sites/default/files/2021-12/american-coot-nctc.jpg"
+  },
+  "american-coot-fws-american-coot-0": {
+    "file": "american-coot-fws-american-coot-0-b00cab27.webp",
+    "bytes": 99050,
+    "sha256": "b00cab270c5d6740cf02f2e715ef67c742ec3f6096c0b1d2960f9f4169d9e0db",
+    "original": "https://www.fws.gov/sites/default/files/2021-03/DESO_ALu_1030_American_Coot_Flock_4.JPG"
+  },
   "american-coot-inat-107702562": {
     "file": "american-coot-inat-107702562-f0942eea.webp",
     "bytes": 40920,
@@ -737,6 +749,12 @@
     "sha256": "e68577b5f0f3538595810db343fd3effe1e82b5d141f744b7b0009b38392d3e2",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/65540185/large.jpg"
   },
+  "blue-winged-teal-fws-blue-winged-teal-hen-and-ducklings": {
+    "file": "blue-winged-teal-fws-blue-winged-teal-hen-and-ducklings-a37ee31c.webp",
+    "bytes": 78690,
+    "sha256": "a37ee31c4625638a3a98fa164ea9a422666c1f11c4d983076829f99f32cf2dc7",
+    "original": "https://www.fws.gov/sites/default/files/banner_images/2022-09/blue-winged-teal-brood-sandra-uecker-usfws.jpg"
+  },
   "blue-winged-teal-inat-107654866": {
     "file": "blue-winged-teal-inat-107654866-5104afd1.webp",
     "bytes": 134008,
@@ -1018,6 +1036,24 @@
     "bytes": 39026,
     "sha256": "2fcef2759978e5d6ebeaaa2b3c9d86c467dae9f096ca863d75b149b8ab5f766b",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776688736/large.jpg"
+  },
+  "canvasback-fws-canvasback-brood": {
+    "file": "canvasback-fws-canvasback-brood-e465a077.webp",
+    "bytes": 61826,
+    "sha256": "e465a0772b1b503e9c312311140938ae98e2d08e9a1d8d5b7a4d899498824529",
+    "original": "https://www.fws.gov/sites/default/files/images/2008-06/139.jpg"
+  },
+  "canvasback-fws-canvasback-drakes": {
+    "file": "canvasback-fws-canvasback-drakes-204a165f.webp",
+    "bytes": 83960,
+    "sha256": "204a165f180d3e76161e6c9ada6149b4f7924f3fd2e6f1bb8da5881ade762acd",
+    "original": "https://www.fws.gov/sites/default/files/images/2005-06/140.jpg"
+  },
+  "canvasback-fws-canvasback-hen": {
+    "file": "canvasback-fws-canvasback-hen-bf80dcd0.webp",
+    "bytes": 73374,
+    "sha256": "bf80dcd04ca55b7ac0a3ea801a1e8c5280ea4b188c0b527207ef6aa5543ba82a",
+    "original": "https://www.fws.gov/sites/default/files/images/2005-05/111.jpg"
   },
   "canvasback-inat-120690329": {
     "file": "canvasback-inat-120690329-85026f0b.webp",
@@ -2003,6 +2039,12 @@
     "sha256": "5aabed68473c309483a6be247f8919d486f9af7cb8c71b0dd9a4064a653d8a5f",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/89471921/large.jpg"
   },
+  "gadwall-fws-gadwall-flight": {
+    "file": "gadwall-fws-gadwall-flight-244aaca3.webp",
+    "bytes": 62076,
+    "sha256": "244aaca3210ea936f06339a2cf140e7f7b821f78adc4c4a293d80ce2f468a2a8",
+    "original": "https://www.fws.gov/sites/default/files/images/2016-07/23448.jpg"
+  },
   "gadwall-inat-12984491": {
     "file": "gadwall-inat-12984491-8c0e2cb3.webp",
     "bytes": 30080,
@@ -2764,6 +2806,18 @@
     "bytes": 73962,
     "sha256": "2c5e28ac8ca12823b3b2c0809b8a513f41732cd9c77836e095215bcbd3b86143",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/83853071/large.jpeg"
+  },
+  "king-eider-fws-female-king-eider-nest": {
+    "file": "king-eider-fws-female-king-eider-nest-3e9c3ded.webp",
+    "bytes": 66520,
+    "sha256": "3e9c3ded85b35973840f55cbb3179dc89ed701f3a7930c972627dfae5405c496",
+    "original": "https://www.fws.gov/sites/default/files/images/2018-06/30981.jpg"
+  },
+  "king-eider-fws-male-king-eider-lifts-tundra-pond-alaska-peter-pearsall-usfwsjpg": {
+    "file": "king-eider-fws-male-king-eider-lifts-tundra-pond-alaska-peter-pearsall-usfwsjpg-f5c8201e.webp",
+    "bytes": 38410,
+    "sha256": "f5c8201e5f071dabf31fa7860b95df1ed2131a4d794d6896f331dd3579898644",
+    "original": "https://www.fws.gov/sites/default/files/2023-11/A%20male%20king%20eider%20lifts%20off%20from%20a%20tundra%20pond%20in%20Alaska%20by%20Peter%20Pearsall%20USFWS.jpg"
   },
   "king-eider-inat-104333502": {
     "file": "king-eider-inat-104333502-d51acb61.webp",
@@ -3569,6 +3623,12 @@
     "sha256": "f98bbe4271e0f6a82b8cf5d910b11414e08566b1e90085c7fcc9dc4cc9f298c8",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/679220583/large.jpg"
   },
+  "northern-pintail-fws-adult-male-northern-pintail-eclipse-plumage": {
+    "file": "northern-pintail-fws-adult-male-northern-pintail-eclipse-plumage-666e7baf.webp",
+    "bytes": 79786,
+    "sha256": "666e7baf116fce9fb43bbe79c1d553dadbaa9cb34406f94d006688e4172f4523",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-09/adult-male-northern-pintail-in-eclipse-plumage.philthorpe.usfws_.jpg"
+  },
   "northern-pintail-inat-173995763": {
     "file": "northern-pintail-inat-173995763-a696ef4a.webp",
     "bytes": 73422,
@@ -4043,6 +4103,12 @@
     "sha256": "c454c3ab6a19c6f4bb9b3127811898bd7465f90071566b19fcc418ff8d2833dc",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/642051851/large.jpg"
   },
+  "redhead-fws-redhead-duck-1": {
+    "file": "redhead-fws-redhead-duck-1-209f764c.webp",
+    "bytes": 11554,
+    "sha256": "209f764c08a54803e3d195e5c824fa0dc4adc04446ffbe00918cb6cdaf276fd7",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-05/redhead-duck-mike-budd.jpg"
+  },
   "redhead-inat-105104767": {
     "file": "redhead-inat-105104767-df3588dc.webp",
     "bytes": 148968,
@@ -4150,6 +4216,12 @@
     "bytes": 32242,
     "sha256": "a48f17f0f85fa4da09483f15343c92582a096e20ba6cdb799f822c491b16da46",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/660356786/large.jpg"
+  },
+  "ring-necked-duck-fws-little-pend-oreille-nwr-ringneck-ducks-0": {
+    "file": "ring-necked-duck-fws-little-pend-oreille-nwr-ringneck-ducks-0-c4fdd7cb.webp",
+    "bytes": 118886,
+    "sha256": "c4fdd7cbbfc4ce4e0878497de192d1bdaa38875513bb7f1814e0015cb23a84b7",
+    "original": "https://www.fws.gov/sites/default/files/images/2025-06/little-pend-orielle-nwlr_bird_ring-neck_0826.jpg"
   },
   "ring-necked-duck-inat-170149890": {
     "file": "ring-necked-duck-inat-170149890-5711684c.webp",
@@ -4438,6 +4510,48 @@
     "bytes": 78808,
     "sha256": "46c73cfd760c5124735cbd0060bfbc733c2423ee592e246ffb775ece2190bd3f",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/760622475/large.jpg"
+  },
+  "spectacled-eider-fws-spectacled-eider-0": {
+    "file": "spectacled-eider-fws-spectacled-eider-0-54533d64.webp",
+    "bytes": 23698,
+    "sha256": "54533d64f71515b52fad64f84c58544f3da896e20e7ddb9d7279ff34021df8f3",
+    "original": "https://www.fws.gov/sites/default/files/images/2006-02/2299.jpg"
+  },
+  "spectacled-eider-fws-spectacled-eider-female-and-male": {
+    "file": "spectacled-eider-fws-spectacled-eider-female-and-male-db44f550.webp",
+    "bytes": 62252,
+    "sha256": "db44f5503c7edb2056f8dc4d9a8f238d198564de9867bbd4d2fcdd32b4f37912",
+    "original": "https://www.fws.gov/sites/default/files/images/2006-02/1541.jpg"
+  },
+  "spectacled-eider-fws-spectacled-eider-female-nest": {
+    "file": "spectacled-eider-fws-spectacled-eider-female-nest-58a4c29b.webp",
+    "bytes": 207436,
+    "sha256": "58a4c29b6512feaaf0fa4e4ee0459f53474dbcc95bfc610f79125486fd3c3453",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-03-2/3275.jpg"
+  },
+  "spectacled-eider-fws-spectacled-eider-male-and-female-mark-lindberg-usfwsjpg": {
+    "file": "spectacled-eider-fws-spectacled-eider-male-and-female-mark-lindberg-usfwsjpg-70a58f4f.webp",
+    "bytes": 106256,
+    "sha256": "70a58f4fd8d2eae0dc8f3858eef24cbd7532fe25d91baa6ab728235fc7ad871e",
+    "original": "https://www.fws.gov/sites/default/files/2023-11/Spectacled%20Eider%20Male%20and%20Female%20by%20Mark%20Lindberg%20USFWS%20LARGE.jpg"
+  },
+  "spectacled-eider-fws-spectacled-eiders": {
+    "file": "spectacled-eider-fws-spectacled-eiders-ae426cea.webp",
+    "bytes": 26122,
+    "sha256": "ae426cea6d4c043890e8c394998d341d373a921ba9d106f42435cb16170afd34",
+    "original": "https://www.fws.gov/sites/default/files/images/1977-10/1221.jpg"
+  },
+  "spectacled-eider-fws-spectacled-eiders-0": {
+    "file": "spectacled-eider-fws-spectacled-eiders-0-69b7fdaa.webp",
+    "bytes": 17154,
+    "sha256": "69b7fdaad08190cf6466af00d6c7e2fe0c52ae9dcfc39443d2af6d648ce69e6b",
+    "original": "https://www.fws.gov/sites/default/files/images/2001-07/17-2.jpg"
+  },
+  "spectacled-eider-fws-spectacled-eiders-5": {
+    "file": "spectacled-eider-fws-spectacled-eiders-5-0b79219b.webp",
+    "bytes": 55540,
+    "sha256": "0b79219be1c0f79723f64670684549a9dd13940ac4f5bd786f9d91325ca93183",
+    "original": "https://www.fws.gov/sites/default/files/images/2001-07/4409.jpg"
   },
   "spectacled-eider-inat-230366467": {
     "file": "spectacled-eider-inat-230366467-7192c67d.webp",
@@ -4864,6 +4978,12 @@
     "bytes": 28012,
     "sha256": "19b591a0eacc78d02d4fd06bc9114122674fa9c0ad0f5f09a31b6e8521ff5486",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776940735/large.jpg"
+  },
+  "white-winged-scoter-fws-pair-white-winged-scoters": {
+    "file": "white-winged-scoter-fws-pair-white-winged-scoters-b6dc49e8.webp",
+    "bytes": 51742,
+    "sha256": "b6dc49e8ed1cd40dd815c5fdabc4bc2edb436949ddbada7d83e0415bf833ab31",
+    "original": "https://www.fws.gov/sites/default/files/images/1996-06/594.jpg"
   },
   "white-winged-scoter-inat-108046536": {
     "file": "white-winged-scoter-inat-108046536-b19986c3.webp",

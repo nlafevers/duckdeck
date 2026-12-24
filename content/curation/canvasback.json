@@ -1003,6 +1003,102 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "canvasback-fws-canvasback-hen",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/canvasback-hen",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2005-05/111.jpg",
+      "bytes": 1324813,
+      "author": "Donna A. Dewhurst/USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A. Dewhurst/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, sloping forehead and bill",
+          "light brown head and neck",
+          "black bill",
+          "pale gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "canvasback-fws-canvasback-brood",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/canvasback-brood",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2008-06/139.jpg",
+      "bytes": 228575,
+      "author": "Donna A. Dewhurst/USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A. Dewhurst/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.76,
+            "y": 0.42,
+            "width": 0.24,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "canvasback-fws-canvasback-drakes",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/canvasback-drakes",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2005-06/140.jpg",
+      "bytes": 272004,
+      "author": "Donna A. Dewhurst/USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A. Dewhurst/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty-red head",
+          "white body",
+          "black chest",
+          "long, sloping forehead and bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     }
   ]
 }

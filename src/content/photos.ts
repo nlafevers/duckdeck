@@ -19,6 +19,12 @@ const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
       /^https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/photos\/\d+\/(medium|large|original)\.(jpg|jpeg|png)$/,
     licenses: ['CC0-1.0', 'CC-BY-4.0'],
   },
+  usfws: {
+    sourceUrl: /^https:\/\/www\.fws\.gov\/media\/[a-z0-9-]+$/,
+    imageUrl: /^https:\/\/www\.fws\.gov\/sites\/default\/files\/[^\s?#]+\.(jpg|jpeg|png)$/i,
+    // The library also has photos that are "used by permission", which others may not use.
+    licenses: ['public-domain'],
+  },
 };
 
 export function findPhotoProblems(photos: readonly Photo[], taxa: readonly Taxon[]): string[] {

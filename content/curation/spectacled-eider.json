@@ -282,6 +282,252 @@
           "crop": null
         }
       ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eider-female-and-male",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eider-female-and-male",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-02/1541.jpg",
+      "bytes": 237006,
+      "author": "Laura L. Whitehouse/USFWS",
+      "license": "public-domain",
+      "attribution": "Laura L. Whitehouse/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown body with pale goggles around the eyes",
+          "barred brown body",
+          "feathering that reaches far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.13,
+            "width": 0.46,
+            "height": 0.75
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eider-male-and-female-mark-lindberg-usfwsjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eider-male-and-female-mark-lindberg-usfwsjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2023-11/Spectacled%20Eider%20Male%20and%20Female%20by%20Mark%20Lindberg%20USFWS%20LARGE.jpg",
+      "bytes": 17001105,
+      "author": "Mark Lindberg/USFWS",
+      "license": "public-domain",
+      "attribution": "Mark Lindberg/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown body with pale goggles around the eyes", "barred brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.17,
+            "y": 0.37,
+            "width": 0.27,
+            "height": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eiders-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eiders-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2001-07/17-2.jpg",
+      "bytes": 59996,
+      "author": "Greg Balogh",
+      "license": "public-domain",
+      "attribution": "Greg Balogh, from the U.S. Fish and Wildlife Service",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown body with pale goggles around the eyes", "barred brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.08,
+            "y": 0.46,
+            "width": 0.25,
+            "height": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eider-female-nest",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eider-female-nest",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-2/3275.jpg",
+      "bytes": 476502,
+      "author": "Tim Bowman/USFWS",
+      "license": "public-domain",
+      "attribution": "Tim Bowman/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["brown body with pale goggles around the eyes", "barred brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.22,
+            "width": 0.24,
+            "height": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eiders",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eiders",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/1977-10/1221.jpg",
+      "bytes": 71120,
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "public-domain",
+      "attribution": "U.S. Fish and Wildlife Service",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["black breast and belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.55,
+            "width": 0.6,
+            "height": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eiders-5",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eiders-5",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2001-07/4409.jpg",
+      "bytes": 130978,
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "public-domain",
+      "attribution": "U.S. Fish and Wildlife Service",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white circle around the eye",
+          "orange bill",
+          "black breast and belly",
+          "white back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.35,
+            "width": 0.3,
+            "height": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eider-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eider-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-02/2299.jpg",
+      "bytes": 140381,
+      "author": "Laura L. Whitehouse/USFWS",
+      "license": "public-domain",
+      "attribution": "Laura L. Whitehouse/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white circle around the eye",
+          "orange bill",
+          "black breast and belly",
+          "green patch at the back of the head",
+          "feathering that reaches far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
     }
   ]
 }

@@ -131,6 +131,23 @@ describe('findManifestProblems', () => {
     ]);
   });
 
+  it('accepts only public domain photos from the U.S. Fish and Wildlife Service', () => {
+    const photo = {
+      source: 'usfws',
+      sourceUrl: 'https://www.fws.gov/media/canvasback-hen',
+      imageUrl: 'https://www.fws.gov/sites/default/files/images/2005-05/111.jpg',
+      license: 'public-domain',
+    } as const;
+    expect(findManifestProblems(withPhoto(build(), photo))).toEqual([]);
+    expect(findManifestProblems(withPhoto(build(), { ...photo, license: 'CC-BY-4.0' }))).toEqual([
+      'Photo inat-1: usfws does not offer the license CC-BY-4.0',
+    ]);
+    const imageUrl = 'https://example.org/sites/default/files/111.jpg';
+    expect(findManifestProblems(withPhoto(build(), { ...photo, imageUrl }))).toEqual([
+      'Photo inat-1: image URL is not an openly licensed image on usfws',
+    ]);
+  });
+
   it('reports a card whose photo is missing', () => {
     const manifest = build();
     manifest.cards.push({

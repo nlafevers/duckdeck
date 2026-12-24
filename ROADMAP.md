@@ -662,14 +662,14 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.13.4** Browser tests: offline play contacts no other site, and copies come out the same on every computer (Commit: ef04bf9, 11e6e9a)
     - [x] **DD-1.13.5** Decisions and setup steps (Commit: dc85b80)
     - [x] **DD-1.13.6** Cloudflare account, domain, bucket, and keys (maintainer), and a trial of the upload before the merge (Commit: 084795a)
-    - [ ] **DD-1.13.7** After the merge, and with the maintainer's go-ahead: release notes, and the `v1.0.0` tag and release
+    - [ ] **DD-1.13.7** An email address for reports of mistakes (D-075)
+    - [ ] **DD-1.13.8** After the merge, and with the maintainer's go-ahead: release notes, and the `v1.0.0` tag and release
   - **Notes:**
     - The copies of all 858 photos take 57 MB. The originals took 304 MB in full size, and about 200 MB as the site used them.
     - The 104 photos that are held back for later checks (D-069) stay held back, because no testers' answers have come in yet.
     - In the first trial of the upload, 857 of 858 copies matched the record exactly. The other needed a color conversion, which processors round differently, so the check now allows a difference of 1% in size.
   - **Follow-ups:**
     - Wikimedia Commons and the USFWS library have public domain photos for about 20 gaps, such as hen Spectacled Eiders and a Pintail drake in eclipse. They need source rules in `src/content/photos.ts`.
-    - Players without a GitHub account have no way to report a mistake.
 
 Acceptance criteria for Phase 1:
 

@@ -732,6 +732,10 @@ describe('the about and credits screens', () => {
     expect(screen.getByRole('region', { name: 'Your privacy' })).toHaveTextContent(
       'stay on this device',
     );
+    expect(screen.getByRole('link', { name: 'duckdeck@obnubil8.click' })).toHaveAttribute(
+      'href',
+      expect.stringMatching(/^mailto:duckdeck@obnubil8\.click/),
+    );
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
     expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeInTheDocument();
   });

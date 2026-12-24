@@ -722,3 +722,12 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Completes D-004 and D-016. D-063's privacy note now names Cloudflare instead of Amazon.
 - **Alternatives considered:** GitHub Pages (no new account, but a soft limit of 100 GB of traffic a month, or about 1,600 downloads of a flyway); Cloudflare Workers static assets (no domain needed, but also an account and a key); AVIF (smaller, but not every browser can make or show it); uploading by hand (easy to forget, and nothing would check it).
 - **Consequences:** A flyway takes about 50 MB instead of 257 to 277 MB. Players have to download their flyways once more, and the app removes the old copies by itself. The site depends on the domain being renewed. R2 is free up to 10 GB of storage and 10 million photo requests a month, and costs $0.36 for each million after that, without a cap that stops it.
+
+## D-075: Take reports of mistakes by email too (2026-12-24)
+
+- **Status:** accepted
+- **Context:** Players without a GitHub account could not report mistakes (D-063). An email address was turned down then, because it would have put a personal address in public.
+- **Decision:** The about screen gives `duckdeck@obnubil8.click`, which Cloudflare forwards to the maintainer's inbox. GitHub issues stay as the second way.
+- **Changes:** Replaces the part of D-063 on reporting mistakes.
+- **Alternatives considered:** An online form (another service that keeps players' data); GitHub only.
+- **Consequences:** The address will get some spam, and forwarding can be turned off at any time. A reply shows the maintainer's own address, unless they send it from another one.

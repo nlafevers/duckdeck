@@ -643,7 +643,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - No publication was found that settles the list of left-out rarities anew. It still rests on the sources for D-021.
     - A download takes 257 to 277 MB per flyway, up from 170 to 180 MB before the second search. DD-1.13 should make the photos smaller.
 
-- [-] **DD-1.13** Photo hosting and first public release (Branch: milestone/dd-1.13-photo-hosting, PR: #22)
+- [x] **DD-1.13** Photo hosting and first public release (Branch: milestone/dd-1.13-photo-hosting, PR: #22)
   - **Detail:** ready
   - **Goal:** Release packs are served from Cloudflare R2, and DuckDeck 1.0 is announced publicly.
   - **Depends on:** DD-1.10, DD-1.11, DD-1.12
@@ -663,13 +663,15 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - [x] **DD-1.13.5** Decisions and setup steps (Commit: dc85b80)
     - [x] **DD-1.13.6** Cloudflare account, domain, bucket, and keys (maintainer), and a trial of the upload before the merge (Commit: 084795a)
     - [x] **DD-1.13.7** An email address for reports of mistakes (D-075) (Commit: 35a0120)
-    - [ ] **DD-1.13.8** After the merge, and with the maintainer's go-ahead: release notes, and the `v1.0.0` tag and release
+    - [x] **DD-1.13.8** After the merge, and with the maintainer's go-ahead: release notes, and the `v1.0.0` tag and release
   - **Notes:**
     - The copies of all 858 photos take 57 MB. The originals took 304 MB in full size, and about 200 MB as the site used them.
     - The 104 photos that are held back for later checks (D-069) stay held back, because no testers' answers have come in yet.
+    - The maintainer tested offline play on a phone and published `v1.0.0` on 2026-12-24.
     - In the first trial of the upload, 857 of 858 copies matched the record exactly. The other needed a color conversion, which processors round differently, so the check now allows a difference of 1% in size.
   - **Follow-ups:**
-    - Wikimedia Commons and the USFWS library have public domain photos for about 20 gaps, such as hen Spectacled Eiders and a Pintail drake in eclipse. They need source rules in `src/content/photos.ts`.
+    - Done after the release: 20 public domain photos from the USFWS library, among them hen Spectacled Eiders and a Pintail drake in eclipse.
+    - Most drakes in eclipse and some young birds are still missing. Wikimedia Commons has public domain agency photos too, but would need a source rule in `src/content/photos.ts`.
 
 Acceptance criteria for Phase 1:
 

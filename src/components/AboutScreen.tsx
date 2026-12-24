@@ -57,9 +57,10 @@ export function AboutScreen({ hasUnchecked, onCredits, onDone }: AboutScreenProp
         </p>
         {hasUnchecked && (
           <p>
-            The species in each photo is what several people on iNaturalist agreed on. Sex, age, and
-            plumage come from the photographer’s notes or from what the photo shows. No expert has
-            checked all of the photos, so a few answers may be wrong.
+            The species in each photo is what several people on iNaturalist agreed on, or what the
+            U.S. Fish and Wildlife Service published. Sex, age, and plumage come from the
+            photographer’s notes or from what the photo shows. No expert has checked all of the
+            photos, so a few answers may be wrong.
           </p>
         )}
       </section>

@@ -488,5 +488,117 @@
     "publisher": "Cornell Lab of Ornithology",
     "url": "https://www.allaboutbirds.org/guide/Ruddy_Duck/species-compare",
     "accessed": "2026-12-23"
+  },
+  {
+    "id": "fws-population-status-2026",
+    "title": "Waterfowl Population Status, 2026",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/sites/default/files/documents/2026-09/waterfowl-population-status-report-2026.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-canada-goose",
+    "title": "Canada Goose",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/canada-goose",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-cackling-goose",
+    "title": "Cackling Goose Identification: Field Marks and Calls",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/cackling-goose",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-ross-goose",
+    "title": "Ross's Goose",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/ross-goose",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-white-fronted-goose",
+    "title": "Greater White-fronted Goose",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/white-fronted-goose",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-brant",
+    "title": "Brant Identification: Field Marks and Calls",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/brant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-emperor-goose",
+    "title": "Emperor Goose",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/emperor-goose",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-calling-geese",
+    "title": "Calling All Geese",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/duck-calling/calling-all-geese",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "wdfw-goose-guide",
+    "title": "Pacific Northwest Goose Management",
+    "publisher": "Washington Department of Fish and Wildlife",
+    "url": "https://wdfw.wa.gov/sites/default/files/publications/01930/wdfw01930.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "wdfw-dusky",
+    "title": "Dusky Canada Goose",
+    "publisher": "Washington Department of Fish and Wildlife",
+    "url": "https://wdfw.wa.gov/species-habitats/species/branta-canadensis-occidentalis",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "adfg-geese",
+    "title": "Wildlife Notebook Series: Geese",
+    "publisher": "Alaska Department of Fish and Game",
+    "url": "https://www.adfg.alaska.gov/static/education/wns/geese.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "sibley-cackling",
+    "title": "Distinguishing Cackling and Canada Goose",
+    "publisher": "Sibley Guides",
+    "url": "https://sibleyguides.com/identification-of-cackling-and-canada-goose/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-snow-goose",
+    "title": "Snow Goose",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/snow-goose",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-white-fronted-goose",
+    "title": "Greater White-Fronted Goose",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/greater-white-fronted-goose",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-snow-goose",
+    "title": "Snow Goose: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h1690id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-cackling-goose",
+    "title": "Cackling Goose: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Cackling_Goose/species-compare",
+    "accessed": "2026-12-25"
   }
 ]

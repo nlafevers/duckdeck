@@ -1,0 +1,1867 @@
+{
+  "taxon": "cackling-goose",
+  "photos": [
+    {
+      "id": "cackling-goose-inat-164573922",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/98798452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164573922/large.jpeg",
+      "bytes": 515702,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "short, stubby bill"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-171381891",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102513194",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171381891/large.jpeg",
+      "bytes": 377309,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "short, stubby bill",
+          "white neck ring"
+        ],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-635896401",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/348650646",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/635896401/large.jpg",
+      "bytes": 553565,
+      "author": "The Vertebrate Pokédex",
+      "license": "CC0-1.0",
+      "attribution": "The Vertebrate Pokédex, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "white neck ring",
+          "short, stubby bill",
+          "short neck",
+          "black neck"
+        ],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-635896453",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/348650646",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/635896453/large.jpg",
+      "bytes": 503817,
+      "author": "The Vertebrate Pokédex",
+      "license": "CC0-1.0",
+      "attribution": "The Vertebrate Pokédex, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "white neck ring",
+          "short, stubby bill",
+          "short neck"
+        ],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-532010787",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/295519498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/532010787/large.jpg",
+      "bytes": 120485,
+      "author": "cello caruso-turiello",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short, stubby bill"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-532010862",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/295519498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/532010862/large.jpg",
+      "bytes": 362946,
+      "author": "cello caruso-turiello",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short, stubby bill"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-2826633",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2516098",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2826633/large.jpg",
+      "bytes": 524697,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "white neck ring"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.233,
+            "y": 0.3,
+            "width": 0.647,
+            "height": 0.427
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-250732281",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145910191",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250732281/large.jpg",
+      "bytes": 998175,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "white neck ring",
+          "short, stubby bill",
+          "short neck"
+        ],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-5736650",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4738585",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5736650/large.jpeg",
+      "bytes": 354665,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short, stubby bill"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.531,
+            "y": 0.062,
+            "width": 0.318,
+            "height": 0.285
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-5736458",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4738585",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5736458/large.jpeg",
+      "bytes": 362275,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short, stubby bill"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-250732274",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145910190",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250732274/large.jpg",
+      "bytes": 999947,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short, stubby bill"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-600481906",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331060548",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/600481906/large.jpg",
+      "bytes": 499574,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short neck"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-243583559",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142107597",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243583559/large.jpg",
+      "bytes": 223959,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "dark brown breast"],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-600370193",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331005176",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/600370193/large.jpg",
+      "bytes": 1154433,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "short neck",
+          "dark brown breast"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-438448196",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245676904",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438448196/large.jpeg",
+      "bytes": 475707,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "steep forehead",
+          "dark brown breast"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-632039492",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/346708393",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632039492/large.jpg",
+      "bytes": 677615,
+      "author": "Simone Littledale",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Simone Littledale, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "short neck",
+          "dark brown breast"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.254,
+            "y": 0.262,
+            "width": 0.362,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-601576245",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331593559",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601576245/large.jpg",
+      "bytes": 363996,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "short neck",
+          "dark brown breast"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-264991675",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153426642",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264991675/large.jpg",
+      "bytes": 176548,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "steep forehead",
+          "short neck"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-63681400",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40095010",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63681400/large.jpg",
+      "bytes": 1026324,
+      "author": "nmoorhatch",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) nmoorhatch, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "steep forehead",
+          "dark brown breast"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-243733384",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142184809",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243733384/large.jpg",
+      "bytes": 290223,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "dark brown breast"],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-326277161",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/186671754",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/326277161/large.jpg",
+      "bytes": 388318,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "steep forehead",
+          "dark brown breast"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-336585113",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/191810073",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/336585113/large.jpg",
+      "bytes": 489866,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "short neck",
+          "dark brown breast"
+        ],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.052,
+            "y": 0.162,
+            "width": 0.808,
+            "height": 0.7
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-589801678",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325728548",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/589801678/large.jpg",
+      "bytes": 614123,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short neck", "dark brown breast"],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-589801468",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325728547",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/589801468/large.jpg",
+      "bytes": 596241,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["white chin strap", "short neck", "dark brown breast"],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-596430491",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329071960",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/596430491/large.jpg",
+      "bytes": 906141,
+      "author": "Steph Brulot-Sawchyn",
+      "license": "CC0-1.0",
+      "attribution": "Steph Brulot-Sawchyn, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "dark brown breast"],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-590247290",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325950866",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590247290/large.jpg",
+      "bytes": 209880,
+      "author": "Daniel Patterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Patterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white chin strap", "dark brown breast", "short neck"],
+        "form": "cackling-goose-minima"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-5237635",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4370196",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5237635/large.jpeg",
+      "bytes": 245688,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.207,
+            "y": 0.338,
+            "width": 0.653,
+            "height": 0.662
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-472808339",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263208991",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472808339/large.jpeg",
+      "bytes": 88739,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-255852163",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148559554",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255852163/large.jpeg",
+      "bytes": 266186,
+      "author": "Anders Hastings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "short neck"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.455,
+            "width": 0.401,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-452863958",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/252956773",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/452863958/large.jpg",
+      "bytes": 118429,
+      "author": "Joshua Smith",
+      "license": "CC0-1.0",
+      "attribution": "Joshua Smith, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.078,
+            "y": 0.397,
+            "width": 0.789,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-12134629",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9002531",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12134629/large.jpeg",
+      "bytes": 149984,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-2877798",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2578307",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2877798/large.jpg",
+      "bytes": 424928,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.285,
+            "y": 0.393,
+            "width": 0.298,
+            "height": 0.221
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-476117464",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265101227",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476117464/large.jpeg",
+      "bytes": 240474,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.142,
+            "y": 0.297,
+            "width": 0.518,
+            "height": 0.447
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-21801591",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14621582",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21801591/large.jpeg",
+      "bytes": 623615,
+      "author": "Matt Schenck",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Schenck, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.505,
+            "y": 0.333,
+            "width": 0.324,
+            "height": 0.528
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-29858907",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19412652",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29858907/large.jpeg",
+      "bytes": 359432,
+      "author": "Joseph D Kurtz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.461,
+            "y": 0.428,
+            "width": 0.186,
+            "height": 0.365
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-11505459",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8604017",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11505459/large.jpeg",
+      "bytes": 566839,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "short neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-461489208",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257277155",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461489208/large.jpeg",
+      "bytes": 300454,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short neck", "pale breast"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.005,
+            "y": 0.369,
+            "width": 0.396,
+            "height": 0.62
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-608470240",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334992458",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608470240/large.jpg",
+      "bytes": 120777,
+      "author": "John Matthew Erickson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.052,
+            "y": 0.257,
+            "width": 0.712,
+            "height": 0.416
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-175141670",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104515178",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175141670/large.jpeg",
+      "bytes": 357888,
+      "author": "Patty Lane",
+      "license": "CC0-1.0",
+      "attribution": "Patty Lane, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "steep forehead"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.212,
+            "y": 0.41,
+            "width": 0.772,
+            "height": 0.46
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-109574848",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67767053",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109574848/large.jpeg",
+      "bytes": 171329,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "short neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.427,
+            "y": 0.342,
+            "width": 0.337,
+            "height": 0.272
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-605161849",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333343035",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605161849/large.jpg",
+      "bytes": 137365,
+      "author": "Tristan A. McKnight",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tristan A. McKnight, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "short, stubby bill", "short neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.22,
+            "width": 0.68,
+            "height": 0.45
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-inat-175141633",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104515178",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175141633/large.jpeg",
+      "bytes": 417996,
+      "author": "Patty Lane",
+      "license": "CC0-1.0",
+      "attribution": "Patty Lane, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "steep forehead",
+          "short neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "cackling-goose-fws-aleutian-cackling-goose-buldir-island",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/aleutian-cackling-goose-buldir-island",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-11/_MG_7163.JPG",
+      "bytes": 7196372,
+      "author": "Ronan Dugan/USFWS",
+      "license": "public-domain",
+      "attribution": "Ronan Dugan/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray and yellow down"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.142,
+            "y": 0.405,
+            "width": 0.428,
+            "height": 0.583
+          }
+        }
+      ]
+    },
+    {
+      "id": "cackling-goose-fws-aleutian-cackling-geese",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/aleutian-cackling-geese",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-11/Aleutian%20Cackling%20Goose%20Dave%20Ledig.JPG",
+      "bytes": 2079316,
+      "author": "David Ledig/USFWS",
+      "license": "public-domain",
+      "attribution": "David Ledig/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "white neck ring"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.293,
+            "y": 0.156,
+            "width": 0.536,
+            "height": 0.84
+          }
+        }
+      ]
+    },
+    {
+      "id": "cackling-goose-fws-aleutian-cackling-geese-field",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/aleutian-cackling-geese-field",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2022-09/Image114.jpg",
+      "bytes": 2900869,
+      "author": "Michael Peters/USFWS",
+      "license": "public-domain",
+      "attribution": "Michael Peters/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white chin strap", "white neck ring", "short, stubby bill"],
+        "form": "cackling-goose-aleutian"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "cackling-goose-fws-cackling-goose",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/cackling-goose",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2015-06/31081.jpg",
+      "bytes": 8952318,
+      "author": "Kristine/USFWS",
+      "license": "public-domain",
+      "attribution": "Kristine/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white chin strap",
+          "short, stubby bill",
+          "steep forehead",
+          "dark brown breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

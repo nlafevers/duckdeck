@@ -1,0 +1,1999 @@
+{
+  "taxon": "canada-goose",
+  "photos": [
+    {
+      "id": "canada-goose-inat-604037903",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332796390",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604037903/large.jpg",
+      "bytes": 142706,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "dark brown breast"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.554,
+            "y": 0.469,
+            "width": 0.313,
+            "height": 0.413
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-604038066",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332796408",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604038066/large.jpg",
+      "bytes": 217300,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "dark brown breast",
+          "red neck collar"
+        ],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.194,
+            "y": 0.452,
+            "width": 0.401,
+            "height": 0.448
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-242026449",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141296745",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242026449/large.jpeg",
+      "bytes": 272793,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "dark brown breast",
+          "red neck collar"
+        ],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-640446161",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/350986550",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/640446161/large.jpg",
+      "bytes": 169833,
+      "author": "Russ Namitz",
+      "license": "CC0-1.0",
+      "attribution": "Russ Namitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown breast", "red neck collar"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-588233682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/324941066",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588233682/large.jpg",
+      "bytes": 264006,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white chin strap", "dark brown breast", "red neck collar"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.453,
+            "y": 0.434,
+            "width": 0.298,
+            "height": 0.224
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-605569299",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333543784",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605569299/large.jpg",
+      "bytes": 1040488,
+      "author": "Aaron Liston",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aaron Liston, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "dark brown breast",
+          "red neck collar"
+        ],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.128,
+            "width": 0.518,
+            "height": 0.603
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-604037969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332796398",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604037969/large.jpg",
+      "bytes": 182840,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "dark brown breast"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-242026502",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141296748",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242026502/large.jpeg",
+      "bytes": 75961,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black neck", "white chin strap"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.466,
+            "y": 0.507,
+            "width": 0.194,
+            "height": 0.189
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-604038098",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332796409",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604038098/large.jpg",
+      "bytes": 266760,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "dark brown breast",
+          "red neck collar"
+        ],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.104,
+            "y": 0.369,
+            "width": 0.66,
+            "height": 0.275
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-172735625",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103237730",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172735625/large.jpeg",
+      "bytes": 568620,
+      "author": "Eric Schmidt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Schmidt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "pale breast below the black neck",
+          "long neck"
+        ],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-396628871",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/223822569",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/396628871/large.jpeg",
+      "bytes": 579201,
+      "author": "Kaden Slone",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kaden Slone, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-361042847",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/204274485",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/361042847/large.jpg",
+      "bytes": 101581,
+      "author": "Sean Haight",
+      "license": "CC0-1.0",
+      "attribution": "Sean Haight, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "pale breast below the black neck",
+          "white band above the black tail"
+        ],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-327343242",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/187210516",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327343242/large.jpeg",
+      "bytes": 517521,
+      "author": "Rudyard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rudyard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-673500987",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/368737962",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/673500987/large.jpg",
+      "bytes": 489345,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.13,
+            "y": 0.51,
+            "width": 0.465,
+            "height": 0.431
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-58887664",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37174243",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58887664/large.jpg",
+      "bytes": 310055,
+      "author": "syvwlch",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) syvwlch, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "pale breast below the black neck",
+          "long bill"
+        ],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-356116345",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/201713225",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/356116345/large.jpeg",
+      "bytes": 295726,
+      "author": "scaup",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) scaup, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-2829359",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2521605",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2829359/large.jpg",
+      "bytes": 576587,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap"],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-8026344",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6363342",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8026344/large.jpeg",
+      "bytes": 504939,
+      "author": "Shirley Zundell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.318,
+            "width": 0.367,
+            "height": 0.391
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-378011775",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/213886542",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/378011775/large.jpeg",
+      "bytes": 448176,
+      "author": "Habib Rehman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Habib Rehman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-515434121",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286697084",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/515434121/large.jpg",
+      "bytes": 598194,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-669148966",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/366459868",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/669148966/large.jpg",
+      "bytes": 395206,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-201782455",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119371335",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201782455/large.jpeg",
+      "bytes": 393735,
+      "author": "Mila C.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mila C., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-202513296",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119775826",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/202513296/large.jpeg",
+      "bytes": 784752,
+      "author": "Ghostomelon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ghostomelon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-58436096",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36918411",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58436096/large.jpeg",
+      "bytes": 192518,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.117,
+            "y": 0.128,
+            "width": 0.883,
+            "height": 0.856
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-510030587",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/283829310",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/510030587/large.jpg",
+      "bytes": 617551,
+      "author": "Shaun Coleman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shaun Coleman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.207,
+            "y": 0.556,
+            "width": 0.316,
+            "height": 0.44
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-592860079",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327265292",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/592860079/large.jpg",
+      "bytes": 312928,
+      "author": "Nicholas Stockmaster",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nicholas Stockmaster, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "white band above the black tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.026,
+            "y": 0.131,
+            "width": 0.259,
+            "height": 0.275
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-477095205",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265598495",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/477095205/large.jpg",
+      "bytes": 219127,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-139117844",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/84632711",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/139117844/large.jpg",
+      "bytes": 532325,
+      "author": "Sandy Wolkenberg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-606089342",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333826593",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/606089342/large.jpg",
+      "bytes": 980345,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "pale breast below the black neck",
+          "long neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-25830350",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17067510",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25830350/large.jpeg",
+      "bytes": 126507,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-169824622",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101680585",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169824622/large.jpg",
+      "bytes": 299765,
+      "author": "Daniel Patterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Patterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck", "long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-412418919",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/232158954",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/412418919/large.jpeg",
+      "bytes": 205865,
+      "author": "B Jaeger-Stanley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) B Jaeger-Stanley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-99242834",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61979103",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99242834/large.jpg",
+      "bytes": 351732,
+      "author": "Sandy Wolkenberg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast below the black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-339460890",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193255872",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339460890/large.jpg",
+      "bytes": 284130,
+      "author": "Donald Davesne",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "pale breast below the black neck",
+          "long neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-61511068",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38675945",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61511068/large.jpg",
+      "bytes": 420009,
+      "author": "Sydney Dragon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sydney Dragon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "pale breast below the black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-179977150",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107057600",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179977150/large.jpeg",
+      "bytes": 421271,
+      "author": "Mila C.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mila C., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-355413854",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/201346004",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/355413854/large.jpg",
+      "bytes": 92778,
+      "author": "Jeremiah Degenhardt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-113534189",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69901936",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113534189/large.jpeg",
+      "bytes": 216967,
+      "author": "Liam Steele",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Liam Steele, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-126121588",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/77125730",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/126121588/large.jpeg",
+      "bytes": 171376,
+      "author": "Bonnie Semmling",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bonnie Semmling, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.298,
+            "y": 0.381,
+            "width": 0.414,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-131617871",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80309746",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131617871/large.jpg",
+      "bytes": 254815,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-76223579",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/48051608",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76223579/large.jpg",
+      "bytes": 339030,
+      "author": "Zygy",
+      "license": "CC0-1.0",
+      "attribution": "Zygy, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck", "long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-248900070",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144952011",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248900070/large.jpeg",
+      "bytes": 975550,
+      "author": "Corey Farwell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Corey Farwell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "pale breast below the black neck",
+          "long neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-374536963",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/211906693",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/374536963/large.jpg",
+      "bytes": 410120,
+      "author": "bayathread",
+      "license": "CC0-1.0",
+      "attribution": "bayathread, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.453,
+            "y": 0.083,
+            "width": 0.389,
+            "height": 0.913
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-640811944",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/351179696",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/640811944/large.jpg",
+      "bytes": 368978,
+      "author": "Erik Schiff",
+      "license": "CC0-1.0",
+      "attribution": "Erik Schiff, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-487446528",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/271008443",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/487446528/large.jpeg",
+      "bytes": 702487,
+      "author": "Sam E",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam E, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-29921056",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19448621",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29921056/large.jpeg",
+      "bytes": 594011,
+      "author": "Peter Quakenbush",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Quakenbush, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black neck", "white chin strap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-71533142",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45119893",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71533142/large.jpeg",
+      "bytes": 196255,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "long neck",
+          "pale breast below the black neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-6410209",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5195294",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6410209/large.jpeg",
+      "bytes": 225763,
+      "author": "Isaac Krone",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-inat-183043889",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108693708",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183043889/large.jpeg",
+      "bytes": 79373,
+      "author": "Robert Harris",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Harris, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "canada-goose-fws-dusky-canada-geese",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/dusky-canada-geese",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2012-03/30921.jpg",
+      "bytes": 754845,
+      "author": "George/USFWS",
+      "license": "public-domain",
+      "attribution": "George/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "dark brown breast"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.104,
+            "y": 0.197,
+            "width": 0.673,
+            "height": 0.503
+          }
+        }
+      ]
+    },
+    {
+      "id": "canada-goose-fws-dusky-canada-goosejpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/dusky-canada-goosejpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/Dusky%20Canada%20Goose%20George%20Gentry%20at%20William%20L.%20Finley%20NWR.jpg",
+      "bytes": 2434952,
+      "author": "George Gentry/USFWS",
+      "license": "public-domain",
+      "attribution": "George Gentry/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "white chin strap", "dark brown breast", "long bill"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "canada-goose-fws-flock-dusky-canada-geese",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/flock-dusky-canada-geese",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2009-01/18688.jpg",
+      "bytes": 4431191,
+      "author": "George/USFWS",
+      "license": "public-domain",
+      "attribution": "George/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "dark brown breast"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.306,
+            "y": 0.197,
+            "width": 0.523,
+            "height": 0.443
+          }
+        }
+      ]
+    },
+    {
+      "id": "canada-goose-fws-lesser-canada-geese-flight",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/lesser-canada-geese-flight",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-05/36.jpg",
+      "bytes": 2898745,
+      "author": "Donna A./USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A./USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black neck",
+          "white chin strap",
+          "pale breast below the black neck",
+          "white band above the black tail"
+        ],
+        "form": "other"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "taxon": "canada-goose",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 95% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "canada-goose",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 77% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "canada-goose",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 67% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "canada-goose",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 52% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "cackling-goose",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 0.3% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "cackling-goose",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 0.6% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "cackling-goose",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "du-cackling-goose"],
+    "note": "About 17% of the flyway’s goose harvest in the ten-year average, the largest share of any flyway."
+  },
+  {
+    "taxon": "cackling-goose",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "fws-population-status-2026"],
+    "note": "About 13% of the flyway’s goose harvest in the ten-year average. The small and the Aleutian Cackling Goose winter here."
+  },
+  {
+    "taxon": "snow-goose",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 3% of the flyway’s goose harvest in the ten-year average, counting the blue form."
+  },
+  {
+    "taxon": "snow-goose",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 7% of the flyway’s goose harvest in the ten-year average, counting the blue form."
+  },
+  {
+    "taxon": "snow-goose",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 17% of the flyway’s goose harvest in the ten-year average, counting the blue form."
+  },
+  {
+    "taxon": "snow-goose",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 23% of the flyway’s goose harvest in the ten-year average, counting the blue form."
+  },
+  {
+    "taxon": "rosss-goose",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Less than 0.1% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "rosss-goose",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 1.2% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "rosss-goose",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 3.5% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "rosss-goose",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "du-ross-goose"],
+    "note": "About 5% of the flyway’s goose harvest in the ten-year average; California takes the most of any state."
+  },
+  {
+    "taxon": "greater-white-fronted-goose",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "Less than 0.1% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "greater-white-fronted-goose",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 14% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "greater-white-fronted-goose",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 6% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "greater-white-fronted-goose",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 15% of the flyway’s goose harvest in the ten-year average."
+  },
+  {
+    "taxon": "brant",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "fws-population-status-2026"],
+    "note": "About 2.6% of the flyway’s goose harvest in the ten-year average, all of it along the coast, where Atlantic Brant winter."
+  },
+  {
+    "taxon": "brant",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-harvest-2025-26", "fws-population-status-2026"],
+    "note": "About 0.6% of the flyway’s goose harvest in the ten-year average. Numerous, but only along the coast, where Black Brant winter."
+  },
+  {
+    "taxon": "emperor-goose",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["fws-population-status-2026", "du-emperor-goose"],
+    "note": "About 24,000 birds in the 2026 survey, nearly all of them on the coast of Alaska."
+  }
+]

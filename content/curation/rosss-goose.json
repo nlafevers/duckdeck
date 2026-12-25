@@ -1,0 +1,1270 @@
+{
+  "taxon": "rosss-goose",
+  "photos": [
+    {
+      "id": "rosss-goose-inat-590875062",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326266401",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590875062/large.jpg",
+      "bytes": 474257,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray wash on the head", "short, stubby pink bill", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-359211651",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203319371",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359211651/large.jpeg",
+      "bytes": 46258,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.091,
+            "y": 0.265,
+            "width": 0.716,
+            "height": 0.401
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-334520893",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190778044",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334520893/large.jpeg",
+      "bytes": 223214,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips", "short, stubby pink bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.272,
+            "y": 0.374,
+            "width": 0.329,
+            "height": 0.303
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-170380060",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101979310",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170380060/large.jpeg",
+      "bytes": 37862,
+      "author": "Steve Woodward",
+      "license": "CC0-1.0",
+      "attribution": "Steve Woodward, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-596887100",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329300807",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/596887100/large.jpg",
+      "bytes": 371034,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "short, stubby pink bill",
+          "round head",
+          "black wingtips"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.271,
+            "width": 0.64,
+            "height": 0.395
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-6410296",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5195346",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6410296/large.jpeg",
+      "bytes": 144843,
+      "author": "Isaac Krone",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "short neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.091,
+            "y": 0.494,
+            "width": 0.88,
+            "height": 0.272
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-606026445",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333795025",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/606026445/large.jpg",
+      "bytes": 486717,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "small beside a Canada Goose"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.181,
+            "y": 0.28,
+            "width": 0.35,
+            "height": 0.408
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-108954598",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67436928",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108954598/large.jpg",
+      "bytes": 176955,
+      "author": "Melanie Gaddy",
+      "license": "CC0-1.0",
+      "attribution": "Melanie Gaddy, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head",
+          "pink legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.091,
+            "y": 0.168,
+            "width": 0.561,
+            "height": 0.756
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-438039778",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245473070",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438039778/large.jpeg",
+      "bytes": 91021,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-588355531",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325119225",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588355531/large.jpg",
+      "bytes": 326292,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-401092997",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226177773",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/401092997/large.jpg",
+      "bytes": 744997,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "short, stubby pink bill", "round head", "short neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-258097782",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149754818",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258097782/large.jpg",
+      "bytes": 188670,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-585292659",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/323465845",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/585292659/large.jpg",
+      "bytes": 115393,
+      "author": "scaup",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) scaup, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-352667761",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199942044",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352667761/large.jpeg",
+      "bytes": 660343,
+      "author": "Seth Wollney",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Seth Wollney, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "pink legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.163,
+            "width": 0.3,
+            "height": 0.689
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-59597315",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37577959",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59597315/large.jpg",
+      "bytes": 339097,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-470368881",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261780708",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470368881/large.jpeg",
+      "bytes": 719200,
+      "author": "Russell Parsons",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Russell Parsons, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "short, stubby pink bill", "round head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-618977923",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340166816",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/618977923/large.jpg",
+      "bytes": 149827,
+      "author": "Andrew Lai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Lai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-7700433",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6144838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7700433/large.jpeg",
+      "bytes": 163988,
+      "author": "Henggang Cui",
+      "license": "CC0-1.0",
+      "attribution": "Henggang Cui, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-179210632",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106653851",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179210632/large.jpeg",
+      "bytes": 80848,
+      "author": "Doug Overman",
+      "license": "CC0-1.0",
+      "attribution": "Doug Overman, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "short, stubby pink bill",
+          "short neck",
+          "black wingtips"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.311,
+            "y": 0.276,
+            "width": 0.375,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-463946914",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258567981",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463946914/large.jpeg",
+      "bytes": 452439,
+      "author": "Patty Lane",
+      "license": "CC0-1.0",
+      "attribution": "Patty Lane, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "short, stubby pink bill", "round head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-59596915",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37577769",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59596915/large.jpg",
+      "bytes": 452021,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-454536584",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253814659",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454536584/large.jpeg",
+      "bytes": 159437,
+      "author": "Dominic",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dominic, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-13036495",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9553512",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13036495/large.jpeg",
+      "bytes": 460034,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-258826966",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150139759",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258826966/large.jpeg",
+      "bytes": 207105,
+      "author": "gpete",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) gpete, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "short, stubby pink bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-183221293",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108781589",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183221293/large.jpeg",
+      "bytes": 88296,
+      "author": "Russ Namitz",
+      "license": "CC0-1.0",
+      "attribution": "Russ Namitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "short, stubby pink bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-576569178",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/318988866",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576569178/large.jpg",
+      "bytes": 185866,
+      "author": "John G. Phillips",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John G. Phillips, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head",
+          "pink legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-128287960",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/78393805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/128287960/large.jpeg",
+      "bytes": 181223,
+      "author": "Daniel S. Katz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-143237000",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/86911333",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/143237000/large.jpg",
+      "bytes": 179907,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-346429902",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196790236",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346429902/large.jpg",
+      "bytes": 71122,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "short neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-170376572",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101976147",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170376572/large.jpg",
+      "bytes": 151626,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-536162826",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/297700668",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536162826/large.jpg",
+      "bytes": 125179,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head",
+          "pink legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-184731907",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109590712",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/184731907/large.jpeg",
+      "bytes": 416719,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-362122233",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/204846565",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/362122233/large.jpeg",
+      "bytes": 102945,
+      "author": "Don Wellmann",
+      "license": "CC0-1.0",
+      "attribution": "Don Wellmann, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "short, stubby pink bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "rosss-goose-inat-2716452",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2436500",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2716452/large.jpg",
+      "bytes": 487572,
+      "author": "Dr. Andrew G. Cannizzaro",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Cannizzaro, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "short, stubby pink bill",
+          "round head",
+          "pink legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

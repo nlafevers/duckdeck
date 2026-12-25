@@ -1,0 +1,1983 @@
+{
+  "taxon": "brant",
+  "photos": [
+    {
+      "id": "brant-inat-345862876",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196446944",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345862876/large.jpeg",
+      "bytes": 720945,
+      "author": "Seth Wollney",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Seth Wollney, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-108086012",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66969694",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108086012/large.jpeg",
+      "bytes": 158817,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-15263753",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10872936",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15263753/large.jpeg",
+      "bytes": 426887,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-12839077",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9442757",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12839077/large.jpeg",
+      "bytes": 539226,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.078,
+            "y": 0.4,
+            "width": 0.232,
+            "height": 0.189
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-58398852",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36895492",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58398852/large.jpeg",
+      "bytes": 245649,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black head, neck, and breast", "white rump"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.572,
+            "width": 0.912,
+            "height": 0.328
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-546834590",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/303392636",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/546834590/large.jpg",
+      "bytes": 159982,
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ryan F. Mandelbaum, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-32247903",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20897914",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32247903/large.jpg",
+      "bytes": 530057,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-594222600",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327970820",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/594222600/large.jpg",
+      "bytes": 645134,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-599830822",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330744497",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599830822/large.jpg",
+      "bytes": 500801,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-595398851",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328558830",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595398851/large.jpg",
+      "bytes": 777664,
+      "author": "foxsu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) foxsu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-469434274",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261310897",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469434274/large.jpeg",
+      "bytes": 167824,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white rump", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-345713220",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196374461",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345713220/large.jpeg",
+      "bytes": 671281,
+      "author": "Seth Wollney",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Seth Wollney, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-104562191",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/64989050",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/104562191/large.jpeg",
+      "bytes": 161414,
+      "author": "Tyler Ekholm",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tyler Ekholm, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-28430989",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18580732",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28430989/large.jpeg",
+      "bytes": 652881,
+      "author": "Doug Brush",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Doug Brush, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "white rump"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-615353816",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338380818",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/615353816/large.jpg",
+      "bytes": 359630,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-32910905",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21284840",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32910905/large.jpeg",
+      "bytes": 219372,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-533670282",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/296384453",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/533670282/large.jpg",
+      "bytes": 123328,
+      "author": "Dmitry Mozzherin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dmitry Mozzherin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-255523344",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148387713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255523344/large.jpeg",
+      "bytes": 181043,
+      "author": "Dominique",
+      "license": "CC0-1.0",
+      "attribution": "Dominique, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-114133116",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70233387",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114133116/large.jpg",
+      "bytes": 296567,
+      "author": "Barry",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Barry, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-344689446",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195866252",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344689446/large.jpeg",
+      "bytes": 29173,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "pale belly", "white rump"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.376,
+            "y": 0.353,
+            "width": 0.336,
+            "height": 0.259
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-158742432",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/95608504",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/158742432/large.jpg",
+      "bytes": 220613,
+      "author": "Asher P Higgins",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Asher P Higgins, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.207,
+            "y": 0.276,
+            "width": 0.635,
+            "height": 0.37
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-33408764",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21583693",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33408764/large.jpg",
+      "bytes": 492081,
+      "author": "Rose Zappa",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rose Zappa, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["black head, neck, and breast", "pale belly"],
+        "form": "brant-atlantic"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.13,
+            "y": 0.276,
+            "width": 0.543,
+            "height": 0.525
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-177498826",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105747154",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177498826/large.jpeg",
+      "bytes": 184301,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "dark belly",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-177498808",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105747154",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177498808/large.jpeg",
+      "bytes": 211780,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "dark belly",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-452811135",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/252951776",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/452811135/large.jpg",
+      "bytes": 359653,
+      "author": "Archer Silverman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Archer Silverman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "dark belly",
+          "broad necklace that meets in front"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-108127708",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66992604",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108127708/large.jpg",
+      "bytes": 108265,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "dark belly",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-5445853",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4503694",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5445853/large.jpg",
+      "bytes": 888277,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "dark belly"],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.142,
+            "y": 0.459,
+            "width": 0.526,
+            "height": 0.189
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-268598910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/155389943",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268598910/large.jpeg",
+      "bytes": 209810,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "dark belly",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-260871142",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151213281",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260871142/large.jpeg",
+      "bytes": 233520,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-223881",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167466",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223881/large.jpg",
+      "bytes": 252513,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-2912246",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2606922",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2912246/large.jpg",
+      "bytes": 497667,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "dark belly", "white rump"],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.405,
+            "width": 0.927,
+            "height": 0.241
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-342408174",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194747561",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342408174/large.jpg",
+      "bytes": 458225,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "dark belly",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-103797378",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/64553324",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/103797378/large.jpeg",
+      "bytes": 52296,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "dark belly", "white rump"],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.104,
+            "y": 0.198,
+            "width": 0.608,
+            "height": 0.54
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-260871154",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151213281",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260871154/large.jpeg",
+      "bytes": 198542,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "dark belly",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-108127684",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66992604",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108127684/large.jpg",
+      "bytes": 137530,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "dark belly",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-309934",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/248293",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/309934/large.jpg",
+      "bytes": 282743,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "dark belly",
+          "broad necklace that meets in front"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.065,
+            "y": 0.237,
+            "width": 0.872,
+            "height": 0.447
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-358148938",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202764154",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/358148938/large.jpeg",
+      "bytes": 177735,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "formIdentifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-2594982",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2338288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2594982/large.jpg",
+      "bytes": 270793,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "pale bars on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-595610516",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328664241",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595610516/large.jpg",
+      "bytes": 702902,
+      "author": "Chris Spain",
+      "license": "CC0-1.0",
+      "attribution": "Chris Spain, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "white necklace",
+          "pale bars on the wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-58685725",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37058856",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58685725/large.jpg",
+      "bytes": 196789,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "white necklace",
+          "pale bars on the wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-444469343",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1034950",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/444469343/large.jpeg",
+      "bytes": 273396,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "pale bars on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-105186518",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/65361794",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105186518/large.jpg",
+      "bytes": 147152,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "white necklace",
+          "pale bars on the wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.402,
+            "y": 0.249,
+            "width": 0.582,
+            "height": 0.487
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-336904325",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/191971476",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/336904325/large.jpg",
+      "bytes": 138523,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "white rump"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.091,
+            "y": 0.301,
+            "width": 0.789,
+            "height": 0.344
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-718306083",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/391992221",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/718306083/large.jpg",
+      "bytes": 96877,
+      "author": "velodrome",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) velodrome, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black head, neck, and breast", "white rump"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.376,
+            "y": 0.42,
+            "width": 0.375,
+            "height": 0.175
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-inat-239441370",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/139933440",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/239441370/large.jpeg",
+      "bytes": 373978,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black head, neck, and breast", "pale belly", "white rump"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brant-fws-pacific-black-brant-flight-izembek-lagoon",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pacific-black-brant-flight-izembek-lagoon",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-08/pacific-black-brant-in-flight-izembek-lisa-hupp.jpg",
+      "bytes": 10842499,
+      "author": "Lisa Hupp/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa Hupp/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black head, neck, and breast", "white rump", "dark belly"],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.246,
+            "y": 0.14,
+            "width": 0.751,
+            "height": 0.334
+          }
+        }
+      ]
+    },
+    {
+      "id": "brant-fws-black-brant-flightjpeg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/black-brant-flightjpeg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-11/black%20brant.jpeg",
+      "bytes": 295437,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head, neck, and breast", "white necklace", "white rump"],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "brant-fws-black-brants-flight",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/black-brants-flight",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2015-12/29910.jpg",
+      "bytes": 4514206,
+      "author": "Peter/USFWS",
+      "license": "public-domain",
+      "attribution": "Peter/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["white necklace"],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "brant-fws-pacific-black-brant-fly-over-izembek-lagoon",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pacific-black-brant-fly-over-izembek-lagoon",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03/brant-izembek-kristine-sowl-winter.jpg",
+      "bytes": 199510,
+      "author": "Kristine Sowl/USFWS",
+      "license": "public-domain",
+      "attribution": "Kristine Sowl/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "brant-fws-black-brant",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/black-brant",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2015-06/31074.jpg",
+      "bytes": 9241577,
+      "author": "Kristine/USFWS",
+      "license": "public-domain",
+      "attribution": "Kristine/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black head, neck, and breast",
+          "broad necklace that meets in front",
+          "white flank patch"
+        ],
+        "form": "brant-black"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

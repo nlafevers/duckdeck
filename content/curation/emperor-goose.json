@@ -1,0 +1,853 @@
+{
+  "taxon": "emperor-goose",
+  "photos": [
+    {
+      "id": "emperor-goose-inat-171989063",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102837215",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171989063/large.jpg",
+      "bytes": 149944,
+      "author": "Thorsten Hackbarth",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head and back of the neck",
+          "black throat",
+          "scaled gray body",
+          "orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-514846257",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286386475",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/514846257/large.jpg",
+      "bytes": 95668,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head and back of the neck", "gray underwings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.281,
+            "y": 0.43,
+            "width": 0.34,
+            "height": 0.161
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-63627662",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40062600",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63627662/large.jpg",
+      "bytes": 335104,
+      "author": "Adam J. Searcy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adam J. Searcy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white head and back of the neck", "orange legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.338,
+            "width": 0.231,
+            "height": 0.143
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-99016875",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61846574",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99016875/large.jpeg",
+      "bytes": 396537,
+      "author": "Валерия Ковалева",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray underwings", "dark gray head", "orange legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-108280499",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61846574",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108280499/large.jpeg",
+      "bytes": 342903,
+      "author": "Валерия Ковалева",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray underwings", "white tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.091,
+            "y": 0.309,
+            "width": 0.821,
+            "height": 0.4
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-2848072",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2557833",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2848072/large.jpg",
+      "bytes": 763541,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white head and back of the neck", "black throat", "scaled gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.377,
+            "width": 0.155,
+            "height": 0.253
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-56510220",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35807867",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56510220/large.jpeg",
+      "bytes": 725278,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head and back of the neck", "black throat", "scaled gray body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.292,
+            "y": 0.412,
+            "width": 0.352,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-166221805",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/99680651",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/166221805/large.jpeg",
+      "bytes": 169671,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark gray head", "scaled gray body", "white tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-678913719",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/371576896",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/678913719/large.jpg",
+      "bytes": 263004,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head and back of the neck", "black throat", "scaled gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.039,
+            "y": 0.278,
+            "width": 0.919,
+            "height": 0.361
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-64766495",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40853389",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64766495/large.jpg",
+      "bytes": 163895,
+      "author": "Konshau Duman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Konshau Duman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head and back of the neck", "black throat", "orange legs"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.325,
+            "y": 0.329,
+            "width": 0.427,
+            "height": 0.29
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-258212283",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149813772",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258212283/large.jpeg",
+      "bytes": 375898,
+      "author": "Игорь Загребин",
+      "license": "CC0-1.0",
+      "attribution": "Игорь Загребин, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white head and back of the neck", "black throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.453,
+            "y": 0.477,
+            "width": 0.207,
+            "height": 0.193
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-164148421",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/98573888",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164148421/large.jpeg",
+      "bytes": 270147,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark gray head", "scaled gray body", "orange legs", "white tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-inat-258214520",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149814747",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258214520/large.jpeg",
+      "bytes": 547393,
+      "author": "Игорь Загребин",
+      "license": "CC0-1.0",
+      "attribution": "Игорь Загребин, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white head and back of the neck", "black throat", "scaled gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.513,
+            "y": 0.43,
+            "width": 0.173,
+            "height": 0.229
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "emperor-goose-fws-emperors-izembek-katrina-liebichjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperors-izembek-katrina-liebichjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2021-08/emperors%20izembek%20Katrina%20Liebich.jpg",
+      "bytes": 3835369,
+      "author": "Katrina Liebich/USFWS",
+      "license": "public-domain",
+      "attribution": "Katrina Liebich/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head and back of the neck", "gray underwings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.35,
+            "width": 0.762,
+            "height": 0.288
+          }
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-flight-close-view",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-flight-close-view",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-1/271.jpg",
+      "bytes": 429606,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white head and back of the neck", "gray underwings", "orange legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-07/1821.jpg",
+      "bytes": 10882215,
+      "author": "Donna A./USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A./USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rust-stained head", "black throat", "scaled gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2016-02/23486.jpg",
+      "bytes": 2258314,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head and back of the neck",
+          "black throat",
+          "scaled gray body",
+          "orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-1",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-1",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2016-12/26537.jpg",
+      "bytes": 17285895,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white head and back of the neck",
+          "black throat",
+          "scaled gray body",
+          "orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.479,
+            "y": 0.089,
+            "width": 0.194,
+            "height": 0.323
+          }
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-geese",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-geese",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-5/13110.jpg",
+      "bytes": 8921379,
+      "author": "Dave/USFWS",
+      "license": "public-domain",
+      "attribution": "Dave/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head and back of the neck",
+          "black throat",
+          "scaled gray body",
+          "orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-and-chicks",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-and-chicks",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-2/3798.jpg",
+      "bytes": 496578,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rust-stained head", "scaled gray body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.163,
+            "y": 0.063,
+            "width": 0.593,
+            "height": 0.784
+          }
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-family-group",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-family-group",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-07/1908.jpg",
+      "bytes": 3039505,
+      "author": "Donna A./USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A./USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray down"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.563,
+            "y": 0.335,
+            "width": 0.437,
+            "height": 0.335
+          }
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-nestingjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-nestingjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2020-10/Emperor%20Goose%20Nesting.jpg",
+      "bytes": 2525254,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rust-stained head", "scaled gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.614,
+            "width": 0.466,
+            "height": 0.224
+          }
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-goslings",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-goslings",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-2/4017.jpg",
+      "bytes": 989061,
+      "author": "Tim/USFWS",
+      "license": "public-domain",
+      "attribution": "Tim/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rust-stained head", "scaled gray body", "orange legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-goose-2",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-goose-2",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2016-12/26538.jpg",
+      "bytes": 5841840,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white head and back of the neck",
+          "black throat",
+          "scaled gray body",
+          "orange legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

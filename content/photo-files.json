@@ -881,6 +881,306 @@
     "sha256": "c3eca4bcd5b0183f46df7b0049111cc964c21bc7e0d00dfd5f3a9dda58e400fc",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/761638706/large.jpg"
   },
+  "brant-fws-black-brant": {
+    "file": "brant-fws-black-brant-b7ee90c6.webp",
+    "bytes": 51214,
+    "sha256": "b7ee90c60d907bb51993be160267c1f9527486804a0d6c540243b28e90787f73",
+    "original": "https://www.fws.gov/sites/default/files/images/2015-06/31074.jpg"
+  },
+  "brant-fws-black-brant-flightjpeg": {
+    "file": "brant-fws-black-brant-flightjpeg-fcdf1a66.webp",
+    "bytes": 57524,
+    "sha256": "fcdf1a668c3103e388875bff9d54bab48c337f49b63473a83593acd1c3249a87",
+    "original": "https://www.fws.gov/sites/default/files/2021-11/black%20brant.jpeg"
+  },
+  "brant-fws-black-brants-flight": {
+    "file": "brant-fws-black-brants-flight-0492676e.webp",
+    "bytes": 11882,
+    "sha256": "0492676e5cd9674d43e1e564d5c2bf475a7a55657058dece4341944e8bdb6a76",
+    "original": "https://www.fws.gov/sites/default/files/images/2015-12/29910.jpg"
+  },
+  "brant-fws-pacific-black-brant-flight-izembek-lagoon": {
+    "file": "brant-fws-pacific-black-brant-flight-izembek-lagoon-b5f4b9c8.webp",
+    "bytes": 43036,
+    "sha256": "b5f4b9c87ff79ed3a05b959008c3b43a6065989927cdbf47e25063389eb198cf",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-08/pacific-black-brant-in-flight-izembek-lisa-hupp.jpg"
+  },
+  "brant-fws-pacific-black-brant-fly-over-izembek-lagoon": {
+    "file": "brant-fws-pacific-black-brant-fly-over-izembek-lagoon-6a54c9a9.webp",
+    "bytes": 30612,
+    "sha256": "6a54c9a91d7e1600d3f14bcf8795f5473ff1c6c9badbb01241f599b927cb33b3",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-03/brant-izembek-kristine-sowl-winter.jpg"
+  },
+  "brant-inat-103797378": {
+    "file": "brant-inat-103797378-6de5d0fd.webp",
+    "bytes": 12764,
+    "sha256": "6de5d0fdf72096362864cd7b2b5efb02e6c5589764b7669e6a0b3e12735b0701",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/103797378/large.jpeg"
+  },
+  "brant-inat-104562191": {
+    "file": "brant-inat-104562191-ded21e6c.webp",
+    "bytes": 80260,
+    "sha256": "ded21e6c4a595f35c262b091ed00c6342b261a559ed4b173653e0b9639a6e480",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/104562191/large.jpeg"
+  },
+  "brant-inat-105186518": {
+    "file": "brant-inat-105186518-d7892ac6.webp",
+    "bytes": 62286,
+    "sha256": "d7892ac6f2ad6b7d0eb98e0f7fbb87de519837c31edaa786b15aa24642ca9eae",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/105186518/large.jpg"
+  },
+  "brant-inat-108086012": {
+    "file": "brant-inat-108086012-30d7a87e.webp",
+    "bytes": 57982,
+    "sha256": "30d7a87e8ab6e19ac73a0055d4081642220ce27f2638889e706f39e58a1d9bcb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108086012/large.jpeg"
+  },
+  "brant-inat-108127684": {
+    "file": "brant-inat-108127684-e99aed45.webp",
+    "bytes": 46610,
+    "sha256": "e99aed451627c5be0f401810ce62db45bc5d35a95b801847f590780f779e3eaf",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108127684/large.jpg"
+  },
+  "brant-inat-108127708": {
+    "file": "brant-inat-108127708-098bc322.webp",
+    "bytes": 44440,
+    "sha256": "098bc32222334798f94d56b793986f19da77161bd0d4555c78d00016333361e1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108127708/large.jpg"
+  },
+  "brant-inat-114133116": {
+    "file": "brant-inat-114133116-6fc94c0f.webp",
+    "bytes": 94882,
+    "sha256": "6fc94c0fcaf67c33203acfd4c546041e5d12425dfbcded6961e215af23caa3a4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/114133116/large.jpg"
+  },
+  "brant-inat-12839077": {
+    "file": "brant-inat-12839077-14f4c4b2.webp",
+    "bytes": 54512,
+    "sha256": "14f4c4b2824eb7f968a6f43a4415b0a20567b747c0794c1cb90efd66878d9239",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12839077/large.jpeg"
+  },
+  "brant-inat-15263753": {
+    "file": "brant-inat-15263753-6863f003.webp",
+    "bytes": 43670,
+    "sha256": "6863f0035e17d1e2fe4cb171756c0981417e75fd06530f66fe6c4ef7d8f3c3fb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/15263753/large.jpeg"
+  },
+  "brant-inat-158742432": {
+    "file": "brant-inat-158742432-16e5ae46.webp",
+    "bytes": 58064,
+    "sha256": "16e5ae46225638bfdaca9757d67757f561b0bc2f01d708290a0ac13885070983",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158742432/large.jpg"
+  },
+  "brant-inat-177498808": {
+    "file": "brant-inat-177498808-20e05bb8.webp",
+    "bytes": 95450,
+    "sha256": "20e05bb8937c8fe981722fdf6770d835f8747bb50c03b4e5ff690018017c91bb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177498808/large.jpeg"
+  },
+  "brant-inat-177498826": {
+    "file": "brant-inat-177498826-4d6b5aae.webp",
+    "bytes": 83800,
+    "sha256": "4d6b5aae0b91bfc516e6e441aa2664ca004dcf37ff0a3e1e3bfa92683be2bc87",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/177498826/large.jpeg"
+  },
+  "brant-inat-223881": {
+    "file": "brant-inat-223881-59d3ad8c.webp",
+    "bytes": 88284,
+    "sha256": "59d3ad8cf351bebeb46d1ad46dcffb0a99a0f881c7f84c67941471f3b428348e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/223881/large.jpg"
+  },
+  "brant-inat-239441370": {
+    "file": "brant-inat-239441370-541c04f0.webp",
+    "bytes": 8076,
+    "sha256": "541c04f08ff5d4fe9a31eabd5bbf027f84c702f48272b17af56e2ecfda4bef5a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/239441370/large.jpeg"
+  },
+  "brant-inat-255523344": {
+    "file": "brant-inat-255523344-01e70fbf.webp",
+    "bytes": 69294,
+    "sha256": "01e70fbf65030d67a9b2708cf3e9a0fb8c87938ecd5ec49cab77ee04f88026fc",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255523344/large.jpeg"
+  },
+  "brant-inat-2594982": {
+    "file": "brant-inat-2594982-6a01c5b1.webp",
+    "bytes": 91124,
+    "sha256": "6a01c5b111a62480dc248a6cbc12da8454fd3aef495823402ea4bbf1c817cdcf",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2594982/large.jpg"
+  },
+  "brant-inat-260871142": {
+    "file": "brant-inat-260871142-817ead79.webp",
+    "bytes": 114218,
+    "sha256": "817ead7971659e3f068f0e82df3f3fbf50789d26239af8de659a794ff4bca523",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/260871142/large.jpeg"
+  },
+  "brant-inat-260871154": {
+    "file": "brant-inat-260871154-4a602abc.webp",
+    "bytes": 75878,
+    "sha256": "4a602abce182b10b22ff60a2bf757ff226ee7272b446543413471a8c6ea1250e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/260871154/large.jpeg"
+  },
+  "brant-inat-268598910": {
+    "file": "brant-inat-268598910-1c008a78.webp",
+    "bytes": 107466,
+    "sha256": "1c008a7859eaecb959a61d343c064696bc65cf0732491a3dc9f33f727d9587bb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268598910/large.jpeg"
+  },
+  "brant-inat-28430989": {
+    "file": "brant-inat-28430989-9f5f64b7.webp",
+    "bytes": 97244,
+    "sha256": "9f5f64b76486658287f3831c3f47714dbf089dc036cf439da366dbea73b9207c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28430989/large.jpeg"
+  },
+  "brant-inat-2912246": {
+    "file": "brant-inat-2912246-531d5a99.webp",
+    "bytes": 37284,
+    "sha256": "531d5a9956c25e1df188281ca33130fc546d53e6cc5db45a0eb7a1a161e40915",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2912246/large.jpg"
+  },
+  "brant-inat-309934": {
+    "file": "brant-inat-309934-7108a7e1.webp",
+    "bytes": 39916,
+    "sha256": "7108a7e19ec3608c733cae73c2e3371535c15b63568d2fba139df5b1816127ce",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/309934/large.jpg"
+  },
+  "brant-inat-32247903": {
+    "file": "brant-inat-32247903-0d2b982c.webp",
+    "bytes": 221222,
+    "sha256": "0d2b982c40baae8055489810311a8a88a6e77c3c1150e25132b2490f3ce44265",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32247903/large.jpg"
+  },
+  "brant-inat-32910905": {
+    "file": "brant-inat-32910905-d1ec282c.webp",
+    "bytes": 38532,
+    "sha256": "d1ec282cf58f140305941db161bb067864a8845309399fbcefd16ab51e771127",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32910905/large.jpeg"
+  },
+  "brant-inat-33408764": {
+    "file": "brant-inat-33408764-cdcd7647.webp",
+    "bytes": 111216,
+    "sha256": "cdcd764788adb89bb702b3ae17d1731821c86c327f47a0c6e6a4223bca445c8e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33408764/large.jpg"
+  },
+  "brant-inat-336904325": {
+    "file": "brant-inat-336904325-3b938d7f.webp",
+    "bytes": 21488,
+    "sha256": "3b938d7f6e4bf9a11cab463e6a54bbc09ed7b1e9f986882219548fe855d0b57a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/336904325/large.jpg"
+  },
+  "brant-inat-342408174": {
+    "file": "brant-inat-342408174-7f1199dc.webp",
+    "bytes": 56492,
+    "sha256": "7f1199dc5800c0e89692a0c2263b47aa6f2ee54b73f170dd18b4b7b219c1e2a5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/342408174/large.jpg"
+  },
+  "brant-inat-344689446": {
+    "file": "brant-inat-344689446-cc7ce2f9.webp",
+    "bytes": 2224,
+    "sha256": "cc7ce2f9d5b29e690df46120e8e694c26712cda22b63bdbaf9706d3b3241991b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344689446/large.jpeg"
+  },
+  "brant-inat-345713220": {
+    "file": "brant-inat-345713220-a6447e0a.webp",
+    "bytes": 101588,
+    "sha256": "a6447e0a20255cc79ed9eff898310275edf7361d1c52cfa92bfada9b163f6a34",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/345713220/large.jpeg"
+  },
+  "brant-inat-345862876": {
+    "file": "brant-inat-345862876-0f7b79a2.webp",
+    "bytes": 135914,
+    "sha256": "0f7b79a2ad8ba38a794f34eb17d4c823d0cce19392a3dc7311f0245ab70c8c8b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/345862876/large.jpeg"
+  },
+  "brant-inat-358148938": {
+    "file": "brant-inat-358148938-184ca966.webp",
+    "bytes": 77032,
+    "sha256": "184ca966cab93acecf4fe0b5bf509f16f972c76bfbfaa3b78802b7d5576a3e30",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/358148938/large.jpeg"
+  },
+  "brant-inat-444469343": {
+    "file": "brant-inat-444469343-623c86a7.webp",
+    "bytes": 106976,
+    "sha256": "623c86a757cf0cf365415207af5b99e2ee991ed484645b0dcdb3269cfb8f4fd3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/444469343/large.jpeg"
+  },
+  "brant-inat-452811135": {
+    "file": "brant-inat-452811135-cf84f6fb.webp",
+    "bytes": 60698,
+    "sha256": "cf84f6fb2ff55b9529bd5389e2053803e064d0179e0122c95e03682bf66aac4d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/452811135/large.jpg"
+  },
+  "brant-inat-469434274": {
+    "file": "brant-inat-469434274-2f795fdc.webp",
+    "bytes": 16100,
+    "sha256": "2f795fdc5511418d48e0626a9a234a583930c62cc61631a1d907933cac682839",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/469434274/large.jpeg"
+  },
+  "brant-inat-533670282": {
+    "file": "brant-inat-533670282-0b9cf2c4.webp",
+    "bytes": 42816,
+    "sha256": "0b9cf2c4648f48055d2ebc967b8a3beab1c7f5948a794adc8127f500d0b28c25",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/533670282/large.jpg"
+  },
+  "brant-inat-5445853": {
+    "file": "brant-inat-5445853-7af02e26.webp",
+    "bytes": 73938,
+    "sha256": "7af02e26a32935b29477631fd2c04ef3926aa344a1c5b0feaabd4e7b4ec9705e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5445853/large.jpg"
+  },
+  "brant-inat-546834590": {
+    "file": "brant-inat-546834590-45ba66d3.webp",
+    "bytes": 75134,
+    "sha256": "45ba66d3c444e5388e5be48f85896580f03b193224ad90a02f4a80431b5a1c4e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/546834590/large.jpg"
+  },
+  "brant-inat-58398852": {
+    "file": "brant-inat-58398852-29f217ea.webp",
+    "bytes": 57496,
+    "sha256": "29f217ead486f89c28b7f9722a4f8904125a267d60df8ca441576acf0e702cb6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58398852/large.jpeg"
+  },
+  "brant-inat-58685725": {
+    "file": "brant-inat-58685725-563c7458.webp",
+    "bytes": 85966,
+    "sha256": "563c74584187a8b2ac1860c82b99dcfc72769d88227b0ae7aa696a32a9b45eaa",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58685725/large.jpg"
+  },
+  "brant-inat-594222600": {
+    "file": "brant-inat-594222600-e69988be.webp",
+    "bytes": 125048,
+    "sha256": "e69988be5598225c463fe34e79d7731ebc3fd4329c3de69b742448cbd8358f95",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/594222600/large.jpg"
+  },
+  "brant-inat-595398851": {
+    "file": "brant-inat-595398851-c3d25269.webp",
+    "bytes": 77634,
+    "sha256": "c3d25269b657d0b0aed5f2234980c7aa3083a4107d14af2862c833c6405093ec",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/595398851/large.jpg"
+  },
+  "brant-inat-595610516": {
+    "file": "brant-inat-595610516-f7be09a0.webp",
+    "bytes": 77226,
+    "sha256": "f7be09a08102bd020c34e73371d10caa5d742d68a65d807197247730d1350d8c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/595610516/large.jpg"
+  },
+  "brant-inat-599830822": {
+    "file": "brant-inat-599830822-48d2c7eb.webp",
+    "bytes": 28692,
+    "sha256": "48d2c7eb12710400e3c40cd710a83436db21756c98067fbdfb94ab22d70a52e4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/599830822/large.jpg"
+  },
+  "brant-inat-615353816": {
+    "file": "brant-inat-615353816-c59fb5c7.webp",
+    "bytes": 86202,
+    "sha256": "c59fb5c756801374b9da4947a35cf1ff9947d2d68255c6658906fb5c9868d042",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/615353816/large.jpg"
+  },
+  "brant-inat-718306083": {
+    "file": "brant-inat-718306083-31f842e3.webp",
+    "bytes": 7962,
+    "sha256": "31f842e34edd3dd11f3e9eab730c14d7614f464b85e34b090ab4b1beef00524f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/718306083/large.jpg"
+  },
   "bufflehead-inat-110986343": {
     "file": "bufflehead-inat-110986343-68fc7140.webp",
     "bytes": 52026,
@@ -1036,6 +1336,600 @@
     "bytes": 39026,
     "sha256": "2fcef2759978e5d6ebeaaa2b3c9d86c467dae9f096ca863d75b149b8ab5f766b",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776688736/large.jpg"
+  },
+  "cackling-goose-fws-aleutian-cackling-geese": {
+    "file": "cackling-goose-fws-aleutian-cackling-geese-5538d771.webp",
+    "bytes": 24058,
+    "sha256": "5538d7717a1e42e368f9ce6be903a62075376f9bf51824fe177e483318eb2db4",
+    "original": "https://www.fws.gov/sites/default/files/2021-11/Aleutian%20Cackling%20Goose%20Dave%20Ledig.JPG"
+  },
+  "cackling-goose-fws-aleutian-cackling-geese-field": {
+    "file": "cackling-goose-fws-aleutian-cackling-geese-field-ce2e3094.webp",
+    "bytes": 73830,
+    "sha256": "ce2e30943bf3b7f275bb5f52762a5ecbebf5c2b483be14f4ee68e2506b43b43c",
+    "original": "https://www.fws.gov/sites/default/files/banner_images/2022-09/Image114.jpg"
+  },
+  "cackling-goose-fws-aleutian-cackling-goose-buldir-island": {
+    "file": "cackling-goose-fws-aleutian-cackling-goose-buldir-island-fac10cd6.webp",
+    "bytes": 72040,
+    "sha256": "fac10cd66d926691cbdf45e8056fc9740c1f5419889c2655951a8187942cde81",
+    "original": "https://www.fws.gov/sites/default/files/2021-11/_MG_7163.JPG"
+  },
+  "cackling-goose-fws-cackling-goose": {
+    "file": "cackling-goose-fws-cackling-goose-f0c0f61c.webp",
+    "bytes": 151786,
+    "sha256": "f0c0f61c1b13660caaa2e6d8dbd160d159e19f51ef8775bcdf562dc7b0ddc880",
+    "original": "https://www.fws.gov/sites/default/files/images/2015-06/31081.jpg"
+  },
+  "cackling-goose-inat-109574848": {
+    "file": "cackling-goose-inat-109574848-17592399.webp",
+    "bytes": 59226,
+    "sha256": "17592399b558a0ac90139783f465724a331e1edfcc1e2bf3b23e67efe1106915",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/109574848/large.jpeg"
+  },
+  "cackling-goose-inat-11505459": {
+    "file": "cackling-goose-inat-11505459-88c3a6a9.webp",
+    "bytes": 139838,
+    "sha256": "88c3a6a9eee9f8f0624127664b5f60b3ece8d61848b8669bc1f4aeb77ffc1fc6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11505459/large.jpeg"
+  },
+  "cackling-goose-inat-12134629": {
+    "file": "cackling-goose-inat-12134629-bff8d317.webp",
+    "bytes": 54866,
+    "sha256": "bff8d31768a3c667e4e0d16bbeaae6ee8b53d5a4f1174551c12c16f2984515ec",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12134629/large.jpeg"
+  },
+  "cackling-goose-inat-164573922": {
+    "file": "cackling-goose-inat-164573922-40f93d4c.webp",
+    "bytes": 66954,
+    "sha256": "40f93d4c7020c0a34104ea3adc45c4f925f0b9a19e09e453d7c04f58ae9391ba",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/164573922/large.jpeg"
+  },
+  "cackling-goose-inat-171381891": {
+    "file": "cackling-goose-inat-171381891-b6b87479.webp",
+    "bytes": 135860,
+    "sha256": "b6b874797b386049559d88c2a14ce400b938c2f890eb462039ae506ea8f4fc10",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/171381891/large.jpeg"
+  },
+  "cackling-goose-inat-175141633": {
+    "file": "cackling-goose-inat-175141633-5e90437b.webp",
+    "bytes": 86172,
+    "sha256": "5e90437b4f1cf4da99cbbe522cad69e31631eb7739623a0876a04e5c752dc539",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/175141633/large.jpeg"
+  },
+  "cackling-goose-inat-175141670": {
+    "file": "cackling-goose-inat-175141670-6240cf6b.webp",
+    "bytes": 74248,
+    "sha256": "6240cf6bbe9829395e234f37d70ecdb60b450cd4783e6f885c06510a9c3eaec5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/175141670/large.jpeg"
+  },
+  "cackling-goose-inat-21801591": {
+    "file": "cackling-goose-inat-21801591-7881f799.webp",
+    "bytes": 84632,
+    "sha256": "7881f79969917892c33cf05793eb8392d0b009df338fdd252a50fa4d9e22b6cd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/21801591/large.jpeg"
+  },
+  "cackling-goose-inat-243583559": {
+    "file": "cackling-goose-inat-243583559-7623e210.webp",
+    "bytes": 60996,
+    "sha256": "7623e210a40301b48202709ad9ad95c6cca313ab14445212e2725f1f3efd4f4e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243583559/large.jpg"
+  },
+  "cackling-goose-inat-243733384": {
+    "file": "cackling-goose-inat-243733384-10218d94.webp",
+    "bytes": 82902,
+    "sha256": "10218d9498aaa89a8fd5b18bd2be7fe0d73ba942e4e00c60f5c8f1ca84affeca",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243733384/large.jpg"
+  },
+  "cackling-goose-inat-250732274": {
+    "file": "cackling-goose-inat-250732274-eb284d2c.webp",
+    "bytes": 190782,
+    "sha256": "eb284d2c7d77d52fa6933ec8cee4a5fc8710662760de18ae172446cc987550ad",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250732274/large.jpg"
+  },
+  "cackling-goose-inat-250732281": {
+    "file": "cackling-goose-inat-250732281-ace0c6b7.webp",
+    "bytes": 210910,
+    "sha256": "ace0c6b7a9b0bc21cb031b36da7be5eb01c26c4e2b6cd36f5da0e3f70337373e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/250732281/large.jpg"
+  },
+  "cackling-goose-inat-255852163": {
+    "file": "cackling-goose-inat-255852163-34a09f3e.webp",
+    "bytes": 129630,
+    "sha256": "34a09f3e4830298676c0a838de01c7a228050c7d891d5a338033c83b0c7189a6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255852163/large.jpeg"
+  },
+  "cackling-goose-inat-264991675": {
+    "file": "cackling-goose-inat-264991675-89931886.webp",
+    "bytes": 72560,
+    "sha256": "89931886cccebdae86ab6bf291e9b0ba40bea72f619d812541dacbd635f63b08",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/264991675/large.jpg"
+  },
+  "cackling-goose-inat-2826633": {
+    "file": "cackling-goose-inat-2826633-b651922b.webp",
+    "bytes": 13250,
+    "sha256": "b651922bdaafa085d4bc9a82b92c367b3a794f2627965efea5926e85375bb602",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2826633/large.jpg"
+  },
+  "cackling-goose-inat-2877798": {
+    "file": "cackling-goose-inat-2877798-3a578877.webp",
+    "bytes": 15680,
+    "sha256": "3a5788778e523d5a8be3932495262964c3d1f67e62a6d2bcb83784c9310832bc",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2877798/large.jpg"
+  },
+  "cackling-goose-inat-29858907": {
+    "file": "cackling-goose-inat-29858907-743ec750.webp",
+    "bytes": 36066,
+    "sha256": "743ec750c8c2111ce3e0dcbd4d72f05ce1f9ea2588bbb49b50028ed3b130e572",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29858907/large.jpeg"
+  },
+  "cackling-goose-inat-326277161": {
+    "file": "cackling-goose-inat-326277161-8a2401c1.webp",
+    "bytes": 118568,
+    "sha256": "8a2401c1eca917fa5de6c7058ba21c0ccc2cd9238f99642b54b8c4f6f9ee8a06",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/326277161/large.jpg"
+  },
+  "cackling-goose-inat-336585113": {
+    "file": "cackling-goose-inat-336585113-a9d895a2.webp",
+    "bytes": 164336,
+    "sha256": "a9d895a22e438380453dfba5c711023e338728d5f13a89b1c27020937b28a75e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/336585113/large.jpg"
+  },
+  "cackling-goose-inat-438448196": {
+    "file": "cackling-goose-inat-438448196-11cf6157.webp",
+    "bytes": 52314,
+    "sha256": "11cf61577ee7a2c90300ff9841a07c850cb27b7b2645c0b281cd19787e10b4c8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438448196/large.jpeg"
+  },
+  "cackling-goose-inat-452863958": {
+    "file": "cackling-goose-inat-452863958-25ac4976.webp",
+    "bytes": 47196,
+    "sha256": "25ac4976ffaf6acd7687daefa28860b7c0809abeff7c8369ff87d8b0d166927e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/452863958/large.jpg"
+  },
+  "cackling-goose-inat-461489208": {
+    "file": "cackling-goose-inat-461489208-2a1286b2.webp",
+    "bytes": 189456,
+    "sha256": "2a1286b2543ce6ddb49623c34be77bad5dc58bdcfde4914a0c76988b4986c361",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/461489208/large.jpeg"
+  },
+  "cackling-goose-inat-472808339": {
+    "file": "cackling-goose-inat-472808339-4f867fb2.webp",
+    "bytes": 12786,
+    "sha256": "4f867fb2b3a6645a2e0c0db8762c1cd12306a51eabdb574b5d2676307aedf748",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/472808339/large.jpeg"
+  },
+  "cackling-goose-inat-476117464": {
+    "file": "cackling-goose-inat-476117464-4f4d7c7f.webp",
+    "bytes": 59628,
+    "sha256": "4f4d7c7f49051139e0f45b13bd7ce7be70d34e7c88c5fd4d52ff389f7602c6de",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/476117464/large.jpeg"
+  },
+  "cackling-goose-inat-5237635": {
+    "file": "cackling-goose-inat-5237635-38bbd6a7.webp",
+    "bytes": 86086,
+    "sha256": "38bbd6a727ccb61f7b7e7acfb713f447ddc96b00b1458bff5247a88f0cfb405c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5237635/large.jpeg"
+  },
+  "cackling-goose-inat-532010787": {
+    "file": "cackling-goose-inat-532010787-8c81f63f.webp",
+    "bytes": 45442,
+    "sha256": "8c81f63ffb58241e7de4855910e97d92b4143b7c68ceaab4df0a4cbb47c978a3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/532010787/large.jpg"
+  },
+  "cackling-goose-inat-532010862": {
+    "file": "cackling-goose-inat-532010862-d5f7a174.webp",
+    "bytes": 41320,
+    "sha256": "d5f7a17444bb6c88cca4db292c5756d8d7fcdadb1e8ff51d066a58bfb5b2a77b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/532010862/large.jpg"
+  },
+  "cackling-goose-inat-5736458": {
+    "file": "cackling-goose-inat-5736458-acbc0ada.webp",
+    "bytes": 52592,
+    "sha256": "acbc0ada836011993bb0c2a7385f9858bc2be3c9617878165ff82f3425eef884",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5736458/large.jpeg"
+  },
+  "cackling-goose-inat-5736650": {
+    "file": "cackling-goose-inat-5736650-da8e6b5f.webp",
+    "bytes": 69486,
+    "sha256": "da8e6b5f538b07b7647731274c44c294eb910a9ee1867622d7d46d4e8a7a41b0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5736650/large.jpeg"
+  },
+  "cackling-goose-inat-589801468": {
+    "file": "cackling-goose-inat-589801468-c00ca9f4.webp",
+    "bytes": 87192,
+    "sha256": "c00ca9f4ccade345d48b7913238d328844782a87f1ee2441423f5b7815cf0468",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/589801468/large.jpg"
+  },
+  "cackling-goose-inat-589801678": {
+    "file": "cackling-goose-inat-589801678-d7ac0c2d.webp",
+    "bytes": 99974,
+    "sha256": "d7ac0c2d363af0b15620a945a5043013e1ada3683bef6cd6e2003baced0fbb7c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/589801678/large.jpg"
+  },
+  "cackling-goose-inat-590247290": {
+    "file": "cackling-goose-inat-590247290-1c91cd49.webp",
+    "bytes": 46984,
+    "sha256": "1c91cd49b29c465c5c92eac482fb04e66c9ce14f60286bc2dd29ba70b64b6f54",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590247290/large.jpg"
+  },
+  "cackling-goose-inat-596430491": {
+    "file": "cackling-goose-inat-596430491-bddfe862.webp",
+    "bytes": 126056,
+    "sha256": "bddfe862ca62a4b6a0082ea156d58d7771cdaa3ec078d401a3bf9988b1b08879",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/596430491/large.jpg"
+  },
+  "cackling-goose-inat-600370193": {
+    "file": "cackling-goose-inat-600370193-380ea171.webp",
+    "bytes": 107284,
+    "sha256": "380ea17127cb67f32dd868f28b4ed099e1aae74f7064c37e167e35bd18feba81",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/600370193/large.jpg"
+  },
+  "cackling-goose-inat-600481906": {
+    "file": "cackling-goose-inat-600481906-f8b017ad.webp",
+    "bytes": 139946,
+    "sha256": "f8b017ad748b9b1719590909fad3d8a70ca90efdbcbd49268d76d43dc10c56fa",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/600481906/large.jpg"
+  },
+  "cackling-goose-inat-601576245": {
+    "file": "cackling-goose-inat-601576245-4e578f3a.webp",
+    "bytes": 108298,
+    "sha256": "4e578f3a51c7fc9071e5d8715f640f15f20816804db95b3cbe88ab0f8a0da236",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/601576245/large.jpg"
+  },
+  "cackling-goose-inat-605161849": {
+    "file": "cackling-goose-inat-605161849-6670c07b.webp",
+    "bytes": 61264,
+    "sha256": "6670c07b10b83e1d7081aada59136747b00d9b909d51869b539ef18986a22eeb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/605161849/large.jpg"
+  },
+  "cackling-goose-inat-608470240": {
+    "file": "cackling-goose-inat-608470240-e7386352.webp",
+    "bytes": 20458,
+    "sha256": "e73863523defb1b3f3d468b7e3bb4866b502431c78beac1c469d0f6ac4932da9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/608470240/large.jpg"
+  },
+  "cackling-goose-inat-632039492": {
+    "file": "cackling-goose-inat-632039492-bea5621e.webp",
+    "bytes": 133960,
+    "sha256": "bea5621e79a3f0f36017735e34599220369852dc6f48358943f8ee27a7f72a36",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/632039492/large.jpg"
+  },
+  "cackling-goose-inat-635896401": {
+    "file": "cackling-goose-inat-635896401-0bf8ec94.webp",
+    "bytes": 106112,
+    "sha256": "0bf8ec94226fb454c9323a8af6bebb91674ed167bed97894d6d347c23156ac05",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/635896401/large.jpg"
+  },
+  "cackling-goose-inat-635896453": {
+    "file": "cackling-goose-inat-635896453-6424e0f2.webp",
+    "bytes": 89304,
+    "sha256": "6424e0f20b41318ba05268a929af34e5902baf919ea8d7e12547c1b3ca620b67",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/635896453/large.jpg"
+  },
+  "cackling-goose-inat-63681400": {
+    "file": "cackling-goose-inat-63681400-f0dd708c.webp",
+    "bytes": 172490,
+    "sha256": "f0dd708c3005fd7f81de5e03bf347b5545a7ad4522260a15788898ce41d21ada",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63681400/large.jpg"
+  },
+  "canada-goose-fws-dusky-canada-geese": {
+    "file": "canada-goose-fws-dusky-canada-geese-06a87cd5.webp",
+    "bytes": 74474,
+    "sha256": "06a87cd5e1c50a607eff59fbb5b84b1ef689ba863f0c27d207df03961a84dc3c",
+    "original": "https://www.fws.gov/sites/default/files/images/2012-03/30921.jpg"
+  },
+  "canada-goose-fws-dusky-canada-goosejpg": {
+    "file": "canada-goose-fws-dusky-canada-goosejpg-66717d6f.webp",
+    "bytes": 54012,
+    "sha256": "66717d6f94a6801268195fcf584ac2dcbff53bde80cbc1be17dbe1d7ca8971c5",
+    "original": "https://www.fws.gov/sites/default/files/2021-12/Dusky%20Canada%20Goose%20George%20Gentry%20at%20William%20L.%20Finley%20NWR.jpg"
+  },
+  "canada-goose-fws-flock-dusky-canada-geese": {
+    "file": "canada-goose-fws-flock-dusky-canada-geese-f33c9f8f.webp",
+    "bytes": 58012,
+    "sha256": "f33c9f8f0ea973cde4eaf4cf00db4c9d06829a027f123a4c8614121123adee7d",
+    "original": "https://www.fws.gov/sites/default/files/images/2009-01/18688.jpg"
+  },
+  "canada-goose-fws-lesser-canada-geese-flight": {
+    "file": "canada-goose-fws-lesser-canada-geese-flight-2643ebb4.webp",
+    "bytes": 24220,
+    "sha256": "2643ebb4fab29ae98e4b2afd199ea1967e912655770891ad8a16c5d557a74423",
+    "original": "https://www.fws.gov/sites/default/files/images/2006-05/36.jpg"
+  },
+  "canada-goose-inat-113534189": {
+    "file": "canada-goose-inat-113534189-c335af7d.webp",
+    "bytes": 100810,
+    "sha256": "c335af7d53c694aff32ee351cf39c85f7c5d829af350693775bfc935c84747eb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113534189/large.jpeg"
+  },
+  "canada-goose-inat-126121588": {
+    "file": "canada-goose-inat-126121588-bb357880.webp",
+    "bytes": 34390,
+    "sha256": "bb35788003f67a17cac1c5dee1e2c5f39b0067d1c94a459c818f524718194884",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126121588/large.jpeg"
+  },
+  "canada-goose-inat-131617871": {
+    "file": "canada-goose-inat-131617871-b6249409.webp",
+    "bytes": 93710,
+    "sha256": "b62494092381a681d52a450e611b1f4f8fb3d73b882465a6d9c107e29686ec8f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/131617871/large.jpg"
+  },
+  "canada-goose-inat-139117844": {
+    "file": "canada-goose-inat-139117844-160c7b13.webp",
+    "bytes": 299442,
+    "sha256": "160c7b13b0a17d8fa4222e5198d5870a9eae8679c88b8062b68d7a9c7a3cb774",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/139117844/large.jpg"
+  },
+  "canada-goose-inat-169824622": {
+    "file": "canada-goose-inat-169824622-ed5573f7.webp",
+    "bytes": 41264,
+    "sha256": "ed5573f778878f340db57a688603735b86f3b2f69cae07126545f50df2620902",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/169824622/large.jpg"
+  },
+  "canada-goose-inat-172735625": {
+    "file": "canada-goose-inat-172735625-1f783642.webp",
+    "bytes": 171596,
+    "sha256": "1f783642e0f7c4bf4e59f9499767ddc5d8dfa6f1d0e7a5173949ec93f24363f2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/172735625/large.jpeg"
+  },
+  "canada-goose-inat-179977150": {
+    "file": "canada-goose-inat-179977150-e2c4ed49.webp",
+    "bytes": 85354,
+    "sha256": "e2c4ed49891b2292ef58b1fead9a1791a41cae7f87920991276ce3894f0b282c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/179977150/large.jpeg"
+  },
+  "canada-goose-inat-183043889": {
+    "file": "canada-goose-inat-183043889-c2273766.webp",
+    "bytes": 26314,
+    "sha256": "c22737660a2f2dca3a2ccf68af7a2ab4704a1e796da3967e984fcb2a3db73d4b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/183043889/large.jpeg"
+  },
+  "canada-goose-inat-201782455": {
+    "file": "canada-goose-inat-201782455-3e116da8.webp",
+    "bytes": 67964,
+    "sha256": "3e116da89f16cffd1a249f5e6db6f3d31b620315dea75fd032b10897ed3d0cf9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/201782455/large.jpeg"
+  },
+  "canada-goose-inat-202513296": {
+    "file": "canada-goose-inat-202513296-255c0f6b.webp",
+    "bytes": 181098,
+    "sha256": "255c0f6ba885568e9e6cb9b84abcf8d7165aef516cdfbada2e33f2a947eea28b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/202513296/large.jpeg"
+  },
+  "canada-goose-inat-242026449": {
+    "file": "canada-goose-inat-242026449-28f454ae.webp",
+    "bytes": 119158,
+    "sha256": "28f454ae81c9d2826154df6e1b4efabac2710073cf7a1864b428feae45d941d5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242026449/large.jpeg"
+  },
+  "canada-goose-inat-242026502": {
+    "file": "canada-goose-inat-242026502-166f9a28.webp",
+    "bytes": 4982,
+    "sha256": "166f9a28168b4444372ac40d60cbf3c6c654590142f917fa2bfdd61fd45c961d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242026502/large.jpeg"
+  },
+  "canada-goose-inat-248900070": {
+    "file": "canada-goose-inat-248900070-4910eaea.webp",
+    "bytes": 112740,
+    "sha256": "4910eaeabdd3eea3d67e9d966b04c58a0731da70f2566c1e91202e145fe69cde",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248900070/large.jpeg"
+  },
+  "canada-goose-inat-25830350": {
+    "file": "canada-goose-inat-25830350-5bd95dd9.webp",
+    "bytes": 46634,
+    "sha256": "5bd95dd94a88945aa4a9715ed91e62483c4d56200b7eed9d182c3e9549af5611",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/25830350/large.jpeg"
+  },
+  "canada-goose-inat-2829359": {
+    "file": "canada-goose-inat-2829359-f0714500.webp",
+    "bytes": 46584,
+    "sha256": "f071450097bff3715df99720d2acfa6679db270c6a20054c28eda033e7820ab6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2829359/large.jpg"
+  },
+  "canada-goose-inat-29921056": {
+    "file": "canada-goose-inat-29921056-77c35d73.webp",
+    "bytes": 136458,
+    "sha256": "77c35d739f0c568e225b6d0208a8ccfa03cf6a560cacaa4f481ba76244e08b69",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29921056/large.jpeg"
+  },
+  "canada-goose-inat-327343242": {
+    "file": "canada-goose-inat-327343242-2c46674d.webp",
+    "bytes": 87960,
+    "sha256": "2c46674d3fd19f9dff9271572feef07b9ff62553706c3efb8174dc880595021a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/327343242/large.jpeg"
+  },
+  "canada-goose-inat-339460890": {
+    "file": "canada-goose-inat-339460890-9209e179.webp",
+    "bytes": 135296,
+    "sha256": "9209e179b009a01ef92724fa7dbed4aa591ed8bdd37608746845f0ba64d346fe",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339460890/large.jpg"
+  },
+  "canada-goose-inat-355413854": {
+    "file": "canada-goose-inat-355413854-7a6f43aa.webp",
+    "bytes": 40230,
+    "sha256": "7a6f43aae897330ea2f75f6ddd608b39eb41c8012fbac944b9ce7729e64dcc20",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/355413854/large.jpg"
+  },
+  "canada-goose-inat-356116345": {
+    "file": "canada-goose-inat-356116345-60dbf567.webp",
+    "bytes": 191770,
+    "sha256": "60dbf567166c49b42b0b667c02d4076cf82c30f5c7e11200188f0cb46641e120",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/356116345/large.jpeg"
+  },
+  "canada-goose-inat-361042847": {
+    "file": "canada-goose-inat-361042847-a312af28.webp",
+    "bytes": 8620,
+    "sha256": "a312af28a63b45d4334a9052c4daae8f4ad8c15dd4b94bf145c07a24ee4c46ea",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/361042847/large.jpg"
+  },
+  "canada-goose-inat-374536963": {
+    "file": "canada-goose-inat-374536963-fd29c2cd.webp",
+    "bytes": 200876,
+    "sha256": "fd29c2cdd5472b0d23098229665ca2a5c4978cd862480d2640471e3139107163",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/374536963/large.jpg"
+  },
+  "canada-goose-inat-378011775": {
+    "file": "canada-goose-inat-378011775-1919e156.webp",
+    "bytes": 90640,
+    "sha256": "1919e156d081ab337bc4771752b9b7cef5df926c3da09dcaa9a3155735fcef1a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/378011775/large.jpeg"
+  },
+  "canada-goose-inat-396628871": {
+    "file": "canada-goose-inat-396628871-9360286d.webp",
+    "bytes": 113378,
+    "sha256": "9360286d83f269296acff522756e429dfef9935b6a8bf9f7558f4e26c788d777",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/396628871/large.jpeg"
+  },
+  "canada-goose-inat-412418919": {
+    "file": "canada-goose-inat-412418919-e9ce0e3a.webp",
+    "bytes": 48078,
+    "sha256": "e9ce0e3aa45efc5690cf07f2ed29c38ec8d49ed5a62cc49d3e154019b2a08536",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/412418919/large.jpeg"
+  },
+  "canada-goose-inat-477095205": {
+    "file": "canada-goose-inat-477095205-0c001163.webp",
+    "bytes": 98150,
+    "sha256": "0c001163962d185a40a7ece105f4cddc21481e481f2d04a3f3ad5fb054e55e93",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477095205/large.jpg"
+  },
+  "canada-goose-inat-487446528": {
+    "file": "canada-goose-inat-487446528-69c12ee5.webp",
+    "bytes": 204816,
+    "sha256": "69c12ee576293c912c5c5f9c1441351bb0f6a5530944ada73e6248b41474f771",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/487446528/large.jpeg"
+  },
+  "canada-goose-inat-510030587": {
+    "file": "canada-goose-inat-510030587-e0702064.webp",
+    "bytes": 233000,
+    "sha256": "e07020647ac8651cbd5e0dce0530a0efac3bf8938ae0974991b3338ef7e6262e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/510030587/large.jpg"
+  },
+  "canada-goose-inat-515434121": {
+    "file": "canada-goose-inat-515434121-073a6d6b.webp",
+    "bytes": 73562,
+    "sha256": "073a6d6bb8acda54a09c033a93cbebf6b1bac129621e2a80bdf441b9c2ca719f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/515434121/large.jpg"
+  },
+  "canada-goose-inat-58436096": {
+    "file": "canada-goose-inat-58436096-9d8ea67e.webp",
+    "bytes": 77164,
+    "sha256": "9d8ea67ed38db168e9130a603c7706d34da6eca67771daca44eff5dec886148a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58436096/large.jpeg"
+  },
+  "canada-goose-inat-588233682": {
+    "file": "canada-goose-inat-588233682-0f3998d5.webp",
+    "bytes": 113118,
+    "sha256": "0f3998d58c29870a10e1771fcd8b76e442ef96793a0f5e354089fc8591e4e067",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/588233682/large.jpg"
+  },
+  "canada-goose-inat-58887664": {
+    "file": "canada-goose-inat-58887664-5034a43e.webp",
+    "bytes": 127496,
+    "sha256": "5034a43e455e4b3576af96c9e264df3d9a5778c05c7f19216b0d0d33755a684f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58887664/large.jpg"
+  },
+  "canada-goose-inat-592860079": {
+    "file": "canada-goose-inat-592860079-57ace988.webp",
+    "bytes": 62370,
+    "sha256": "57ace988759a707c24bd1f0b1251756437a4b53741a5581fb253c34f014636f9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/592860079/large.jpg"
+  },
+  "canada-goose-inat-604037903": {
+    "file": "canada-goose-inat-604037903-08924d16.webp",
+    "bytes": 35856,
+    "sha256": "08924d16c8e9ba4349a5f1c1f83bc8d3fb934ff34306397a2eed925d98877c8b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604037903/large.jpg"
+  },
+  "canada-goose-inat-604037969": {
+    "file": "canada-goose-inat-604037969-b221a057.webp",
+    "bytes": 63218,
+    "sha256": "b221a0574cf28314438f79c7b30c91771858ccbdcd88d01b374bfcfca5936cf3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604037969/large.jpg"
+  },
+  "canada-goose-inat-604038066": {
+    "file": "canada-goose-inat-604038066-586cc0e6.webp",
+    "bytes": 78892,
+    "sha256": "586cc0e65280ce2c699c1dd4e866c36f2db2009eab3283b91621e5738ab1f1be",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604038066/large.jpg"
+  },
+  "canada-goose-inat-604038098": {
+    "file": "canada-goose-inat-604038098-476b4a8d.webp",
+    "bytes": 114410,
+    "sha256": "476b4a8d85ec80740582706dbef419cf3255cb1ba64e2d7fefbd89fa4f1d9436",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604038098/large.jpg"
+  },
+  "canada-goose-inat-605569299": {
+    "file": "canada-goose-inat-605569299-3e8e5690.webp",
+    "bytes": 144450,
+    "sha256": "3e8e56900e145590b412d790abfe5df445129ead8302dd4f7711cbbfb9fc5977",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/605569299/large.jpg"
+  },
+  "canada-goose-inat-606089342": {
+    "file": "canada-goose-inat-606089342-2f6dc26a.webp",
+    "bytes": 41368,
+    "sha256": "2f6dc26a7cc8eb28007ad2a1e1998554bbd42987382ebb47d1f5df0d36b81678",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/606089342/large.jpg"
+  },
+  "canada-goose-inat-61511068": {
+    "file": "canada-goose-inat-61511068-1d09680c.webp",
+    "bytes": 208748,
+    "sha256": "1d09680c2677753ff81ed47ad64277cede0d319cfc67afc494e68d55f0d2ed69",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/61511068/large.jpg"
+  },
+  "canada-goose-inat-640446161": {
+    "file": "canada-goose-inat-640446161-7a251a9b.webp",
+    "bytes": 72936,
+    "sha256": "7a251a9bc56eafac8c07e4bc6837b8c8f1bdf9ed7979700fdc4ad7999dabd2f6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/640446161/large.jpg"
+  },
+  "canada-goose-inat-640811944": {
+    "file": "canada-goose-inat-640811944-6279c6ae.webp",
+    "bytes": 69178,
+    "sha256": "6279c6ae441d355eb85a287b63fd83ee3f6da1213c1b7090b476ba52b63fe9cf",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/640811944/large.jpg"
+  },
+  "canada-goose-inat-6410209": {
+    "file": "canada-goose-inat-6410209-ce6281da.webp",
+    "bytes": 138086,
+    "sha256": "ce6281da89aa7a4836d1cb8c28ade5640ade9429face5ffc5d248d5ead43a44f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6410209/large.jpeg"
+  },
+  "canada-goose-inat-669148966": {
+    "file": "canada-goose-inat-669148966-4154e4af.webp",
+    "bytes": 127628,
+    "sha256": "4154e4af458a96f4828d2b53c9cb33d3261a8b244c347808c0f4845fd5204c32",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/669148966/large.jpg"
+  },
+  "canada-goose-inat-673500987": {
+    "file": "canada-goose-inat-673500987-bf456cbe.webp",
+    "bytes": 146694,
+    "sha256": "bf456cbe268618630b36fb1c2e5ebe2a57caab9c716eaf964bc34ce6bb8e6b84",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/673500987/large.jpg"
+  },
+  "canada-goose-inat-71533142": {
+    "file": "canada-goose-inat-71533142-6a5be863.webp",
+    "bytes": 36652,
+    "sha256": "6a5be86325d0f57ea4a8eb658d8ff97e6411c091b9ba5fdd44b559fa06b5028b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/71533142/large.jpeg"
+  },
+  "canada-goose-inat-76223579": {
+    "file": "canada-goose-inat-76223579-5c42cd1f.webp",
+    "bytes": 115228,
+    "sha256": "5c42cd1fbbb1094c1c8f12e452804920946b20a6a27870506f7f2269c53b6eff",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/76223579/large.jpg"
+  },
+  "canada-goose-inat-8026344": {
+    "file": "canada-goose-inat-8026344-4f51eff6.webp",
+    "bytes": 181202,
+    "sha256": "4f51eff60998d0ca53f7ba98cd40e09c5865d761c345689481c743d33c73b736",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8026344/large.jpeg"
+  },
+  "canada-goose-inat-99242834": {
+    "file": "canada-goose-inat-99242834-f1cfabb1.webp",
+    "bytes": 149272,
+    "sha256": "f1cfabb19f8b477e221a04f8d7dcabe6493f86baf830a13f25b338cc9c27f2e9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99242834/large.jpg"
   },
   "canvasback-fws-canvasback-brood": {
     "file": "canvasback-fws-canvasback-brood-e465a077.webp",
@@ -1769,6 +2663,150 @@
     "sha256": "93792e041dde40b2bf4ba05779450e7bda856541971cc4e0dc2a6055522d0c8c",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/733962760/large.jpg"
   },
+  "emperor-goose-fws-emperor-geese": {
+    "file": "emperor-goose-fws-emperor-geese-cfa80335.webp",
+    "bytes": 69868,
+    "sha256": "cfa80335644e57d44fe10896420b868d3004a8c4bd7521720daf12ee49a1f5fe",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-03-5/13110.jpg"
+  },
+  "emperor-goose-fws-emperor-goose": {
+    "file": "emperor-goose-fws-emperor-goose-b4266a60.webp",
+    "bytes": 82434,
+    "sha256": "b4266a603821ba043cad5f1a0dda00174ad57e61789f273d5d64c3aff593b522",
+    "original": "https://www.fws.gov/sites/default/files/images/2006-07/1821.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-0": {
+    "file": "emperor-goose-fws-emperor-goose-0-ac18e56b.webp",
+    "bytes": 77560,
+    "sha256": "ac18e56b8b1c199f4864f1dc6466885b1a4c0a4f498c44b4e85a10c5ee6589ef",
+    "original": "https://www.fws.gov/sites/default/files/images/2016-02/23486.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-1": {
+    "file": "emperor-goose-fws-emperor-goose-1-2736b049.webp",
+    "bytes": 65912,
+    "sha256": "2736b0496f0d162d372fc64567f4dcea1e86f128114638585eaa90e3afb4bba5",
+    "original": "https://www.fws.gov/sites/default/files/images/2016-12/26537.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-2": {
+    "file": "emperor-goose-fws-emperor-goose-2-c04c85c4.webp",
+    "bytes": 89068,
+    "sha256": "c04c85c4a3b4e72471960e4fdc7391daf70117c31a5205ea152e6ac6ea30dddc",
+    "original": "https://www.fws.gov/sites/default/files/images/2016-12/26538.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-and-chicks": {
+    "file": "emperor-goose-fws-emperor-goose-and-chicks-ab007204.webp",
+    "bytes": 113170,
+    "sha256": "ab0072048c6c415d20fb874d8d44886bd3569e8d73a56e465be6886e8da3a86b",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-03-2/3798.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-family-group": {
+    "file": "emperor-goose-fws-emperor-goose-family-group-ce9bf18a.webp",
+    "bytes": 71670,
+    "sha256": "ce9bf18a2a161e77aca0cde7879249571829ce408b0df3f3c464e7c07bbcaafb",
+    "original": "https://www.fws.gov/sites/default/files/images/2006-07/1908.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-flight-close-view": {
+    "file": "emperor-goose-fws-emperor-goose-flight-close-view-24c9cad6.webp",
+    "bytes": 21516,
+    "sha256": "24c9cad600c914e651dda41cd50174222204aeb018ac41616b4481f37853b5bf",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-03-1/271.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-goslings": {
+    "file": "emperor-goose-fws-emperor-goose-goslings-d5c88ff9.webp",
+    "bytes": 95158,
+    "sha256": "d5c88ff944dfdaa85bb687abeb16e3d951f2cafc1a03dc683439069d49c88098",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-03-2/4017.jpg"
+  },
+  "emperor-goose-fws-emperor-goose-nestingjpg": {
+    "file": "emperor-goose-fws-emperor-goose-nestingjpg-274ea846.webp",
+    "bytes": 107450,
+    "sha256": "274ea846fd6f47cdc522313dba9790e7b6ba936d7ce0c460a1c4afb17c750be3",
+    "original": "https://www.fws.gov/sites/default/files/banner_images/2020-10/Emperor%20Goose%20Nesting.jpg"
+  },
+  "emperor-goose-fws-emperors-izembek-katrina-liebichjpg": {
+    "file": "emperor-goose-fws-emperors-izembek-katrina-liebichjpg-91640818.webp",
+    "bytes": 59316,
+    "sha256": "91640818de2b47a6ec5d285bdf36d50998e11d6bb5825d1c2f93d6a8b39d5909",
+    "original": "https://www.fws.gov/sites/default/files/banner_images/2021-08/emperors%20izembek%20Katrina%20Liebich.jpg"
+  },
+  "emperor-goose-inat-108280499": {
+    "file": "emperor-goose-inat-108280499-87536e03.webp",
+    "bytes": 40740,
+    "sha256": "87536e03a6222784c426324de1cc142392cafecda6eea456e05902c6d5736ff5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108280499/large.jpeg"
+  },
+  "emperor-goose-inat-164148421": {
+    "file": "emperor-goose-inat-164148421-73cd6c2b.webp",
+    "bytes": 173768,
+    "sha256": "73cd6c2b073ff7ac0c790d8bbd7a2a6df7aad9de7d76a87c6c1f2d9af9223177",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/164148421/large.jpeg"
+  },
+  "emperor-goose-inat-166221805": {
+    "file": "emperor-goose-inat-166221805-76a55299.webp",
+    "bytes": 75848,
+    "sha256": "76a55299c5492ef5c0af5c8523cc16871a5b393471f64395357c78318dfb3097",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/166221805/large.jpeg"
+  },
+  "emperor-goose-inat-171989063": {
+    "file": "emperor-goose-inat-171989063-f8ab5988.webp",
+    "bytes": 152186,
+    "sha256": "f8ab59883ef1e2514a6f886dfbf21bc0b3e9c5ddc4ff0881b9ff93f5c6fabd9d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/171989063/large.jpg"
+  },
+  "emperor-goose-inat-258212283": {
+    "file": "emperor-goose-inat-258212283-98d9723e.webp",
+    "bytes": 49416,
+    "sha256": "98d9723e3b5ff6f07d26b6e2f2d0e68b58b0b2bf5a64d6ffdb226faf1c6fc734",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258212283/large.jpeg"
+  },
+  "emperor-goose-inat-258214520": {
+    "file": "emperor-goose-inat-258214520-d0910ef4.webp",
+    "bytes": 81230,
+    "sha256": "d0910ef40f7485fd2d384131c94ab2599fa38a13813b6df936707a5171108b6a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258214520/large.jpeg"
+  },
+  "emperor-goose-inat-2848072": {
+    "file": "emperor-goose-inat-2848072-073ad6f9.webp",
+    "bytes": 72192,
+    "sha256": "073ad6f90a043882412464401b8b10b1d644d380ed190067fc31e1582ccf6429",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2848072/large.jpg"
+  },
+  "emperor-goose-inat-514846257": {
+    "file": "emperor-goose-inat-514846257-9940d834.webp",
+    "bytes": 23296,
+    "sha256": "9940d834b39484fbcec414e36ce5ec64fe129c5457bc4e8ef944070d75f187cd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/514846257/large.jpg"
+  },
+  "emperor-goose-inat-56510220": {
+    "file": "emperor-goose-inat-56510220-8e767f9e.webp",
+    "bytes": 106202,
+    "sha256": "8e767f9e70078023a555993a845af09670d3bab734ad6689049c0b760689f947",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56510220/large.jpeg"
+  },
+  "emperor-goose-inat-63627662": {
+    "file": "emperor-goose-inat-63627662-a95b7098.webp",
+    "bytes": 96954,
+    "sha256": "a95b70982bbaa78d773d787b7b91d7b68c26cbe95d5bd48b95054e4fc1c5c1be",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/63627662/large.jpg"
+  },
+  "emperor-goose-inat-64766495": {
+    "file": "emperor-goose-inat-64766495-fde9407f.webp",
+    "bytes": 31950,
+    "sha256": "fde9407f8730ed5cbcdecd781af1cbade9cad26bb4f7bf1edc7d27c7e12f7057",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/64766495/large.jpg"
+  },
+  "emperor-goose-inat-678913719": {
+    "file": "emperor-goose-inat-678913719-8493b92a.webp",
+    "bytes": 119460,
+    "sha256": "8493b92a845420182705d4fd5af7d781591be9bcf573985d3ca69c6954934ce4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/678913719/large.jpg"
+  },
+  "emperor-goose-inat-99016875": {
+    "file": "emperor-goose-inat-99016875-bcab85d9.webp",
+    "bytes": 28508,
+    "sha256": "bcab85d91395b90c7f88cee44a2a4990f9c984a0ff9512c43ff15129b34a95b2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99016875/large.jpeg"
+  },
   "eurasian-wigeon-inat-127705456": {
     "file": "eurasian-wigeon-inat-127705456-27c06194.webp",
     "bytes": 5860,
@@ -2332,6 +3370,264 @@
     "bytes": 65174,
     "sha256": "843934300949f22bdfbd683a177b3bc1710c4bd353a4e0c3740bb72e76b47106",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/628549262/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-106878972": {
+    "file": "greater-white-fronted-goose-inat-106878972-deef88c2.webp",
+    "bytes": 60322,
+    "sha256": "deef88c2bbaf2bbd1ee3cc39deeede36c3e6fddb6c8fee98b3adc274eaf71520",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/106878972/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-110662838": {
+    "file": "greater-white-fronted-goose-inat-110662838-d5b3c90f.webp",
+    "bytes": 172884,
+    "sha256": "d5b3c90f79a28fb5e1905ee115e9710627c72fe22dcb54723ceacc51c5b1deb2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/110662838/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-112894453": {
+    "file": "greater-white-fronted-goose-inat-112894453-dd5b7de8.webp",
+    "bytes": 186548,
+    "sha256": "dd5b7de88b81593f7a7beaa165c863c6fe7cba4a5b3e92e0a61105f094beb1a0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112894453/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-113101120": {
+    "file": "greater-white-fronted-goose-inat-113101120-03d544a9.webp",
+    "bytes": 69364,
+    "sha256": "03d544a9f22c5c711e3fb053d046bbf6639d7f6d08f63c952a5ab6041c9039c6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/113101120/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-13038444": {
+    "file": "greater-white-fronted-goose-inat-13038444-94ac3b53.webp",
+    "bytes": 170452,
+    "sha256": "94ac3b53fff4e0b431347b28bee767bdf82ee317486537dda8aa3f2270ee43c5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13038444/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-13673847": {
+    "file": "greater-white-fronted-goose-inat-13673847-94745cd2.webp",
+    "bytes": 107748,
+    "sha256": "94745cd2f225659a61a200dfb7180ecda334d8c02347ec5905226b9224600e29",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13673847/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-13933777": {
+    "file": "greater-white-fronted-goose-inat-13933777-ed033751.webp",
+    "bytes": 61850,
+    "sha256": "ed03375152532c932b0430d55de8e5174f006498a3f773e4598fda4cb2f8b37c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13933777/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-156586778": {
+    "file": "greater-white-fronted-goose-inat-156586778-aef6ffb3.webp",
+    "bytes": 66424,
+    "sha256": "aef6ffb3a57d7197a42a655d50ced218e057ff784c7a9d75c64b62d95bef8884",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/156586778/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-162867092": {
+    "file": "greater-white-fronted-goose-inat-162867092-433b56ad.webp",
+    "bytes": 82678,
+    "sha256": "433b56ada48ae1c562660bb1d84992071221dc2b050e1b18235c173ba377156b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/162867092/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-173124919": {
+    "file": "greater-white-fronted-goose-inat-173124919-eba5eaea.webp",
+    "bytes": 173758,
+    "sha256": "eba5eaeae2b25d5401184bf3c25aac531a1ec816460bc62a516e831d6d68ce5d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/173124919/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-175300071": {
+    "file": "greater-white-fronted-goose-inat-175300071-561d960f.webp",
+    "bytes": 129260,
+    "sha256": "561d960fd50644ce9f05c9b4f1b0888eefc23ef0df926f09694c0e1686c5b27e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/175300071/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-247031765": {
+    "file": "greater-white-fronted-goose-inat-247031765-5166df99.webp",
+    "bytes": 58284,
+    "sha256": "5166df999171de31b8bf89eeb7140428f6faf78bc486d5149e27252574072749",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/247031765/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-257754955": {
+    "file": "greater-white-fronted-goose-inat-257754955-93892209.webp",
+    "bytes": 81540,
+    "sha256": "9389220900fd6d8c029317e2c912ef6dcd8c2940fcfc432001bdc6a94877eaea",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/257754955/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-2588894": {
+    "file": "greater-white-fronted-goose-inat-2588894-f2b5951b.webp",
+    "bytes": 128338,
+    "sha256": "f2b5951b83dd5c923e51f7cd142f874b56a5caedb62d4347421fc393014ee5e3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2588894/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-28690003": {
+    "file": "greater-white-fronted-goose-inat-28690003-2239bb60.webp",
+    "bytes": 30352,
+    "sha256": "2239bb6075c7352cbe329ada4c04634c80800a1a8085c8c04b6cdc1fce2e6615",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/28690003/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-29040259": {
+    "file": "greater-white-fronted-goose-inat-29040259-f948b950.webp",
+    "bytes": 63340,
+    "sha256": "f948b950532c9f6d820184316ad10cf635c3c979b921e399733525daf0926675",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/29040259/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-343549271": {
+    "file": "greater-white-fronted-goose-inat-343549271-07a0702a.webp",
+    "bytes": 94246,
+    "sha256": "07a0702a61896b5d877ca5483cdb084fc3d38b1519fb1dff402ba6ddab8819cf",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/343549271/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-39939798": {
+    "file": "greater-white-fronted-goose-inat-39939798-1e78d483.webp",
+    "bytes": 11850,
+    "sha256": "1e78d48373c29cc215a410d1524db0e42b97cb7a402dca168fc785c99b5b0e30",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/39939798/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-438762182": {
+    "file": "greater-white-fronted-goose-inat-438762182-5c3c948e.webp",
+    "bytes": 51484,
+    "sha256": "5c3c948ed2af2e0c1cab54c53dfe7cc3bc597c730eb69aa2fa03c7c0ddc5c8c1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438762182/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-439928011": {
+    "file": "greater-white-fronted-goose-inat-439928011-da024bcf.webp",
+    "bytes": 178270,
+    "sha256": "da024bcf832dff064b905ad64440fa7979c03307b20fc3614055dcdb4a99c146",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/439928011/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-441404005": {
+    "file": "greater-white-fronted-goose-inat-441404005-80f6ee82.webp",
+    "bytes": 38442,
+    "sha256": "80f6ee82df9b08559b74769580df523d7bd2bcff81573cb3cc044ada3da50676",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/441404005/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-451464363": {
+    "file": "greater-white-fronted-goose-inat-451464363-d5e46552.webp",
+    "bytes": 99936,
+    "sha256": "d5e46552bc8bbb9471e6705865a6ee6327dc325bac7a1759ceb1beddc4b59148",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451464363/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-460854002": {
+    "file": "greater-white-fronted-goose-inat-460854002-fc3e3fb5.webp",
+    "bytes": 224700,
+    "sha256": "fc3e3fb5201d5c399f53f9fc6771d194f82329016440aa4bb8331a89a3c70dd0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/460854002/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-463173488": {
+    "file": "greater-white-fronted-goose-inat-463173488-acb6baa8.webp",
+    "bytes": 14220,
+    "sha256": "acb6baa8808a19477c6ecea2aa195ed3122cf27d693f44ac039e63f06dfc9efc",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/463173488/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-464816059": {
+    "file": "greater-white-fronted-goose-inat-464816059-66edfff2.webp",
+    "bytes": 10246,
+    "sha256": "66edfff295d44dc16acfa4764b6d38e5d0b08bbe0ec0f7e11ee2bd60cb73de4d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/464816059/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-466317057": {
+    "file": "greater-white-fronted-goose-inat-466317057-27de0eb1.webp",
+    "bytes": 51264,
+    "sha256": "27de0eb1bffbdd44d1dc943382bee5a8ddc165328dc66d33a067b2cff52a3096",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/466317057/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-475551080": {
+    "file": "greater-white-fronted-goose-inat-475551080-14f1f93c.webp",
+    "bytes": 119612,
+    "sha256": "14f1f93cd0f8cdf3840b77740d889c85d28a5103ea9f49f7ca314cdb484722d0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/475551080/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-4924789": {
+    "file": "greater-white-fronted-goose-inat-4924789-ad18696f.webp",
+    "bytes": 9908,
+    "sha256": "ad18696f17405fba09c34f1a628a46113554954800afdedc420880c452328077",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4924789/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-53095065": {
+    "file": "greater-white-fronted-goose-inat-53095065-ef86ef03.webp",
+    "bytes": 106296,
+    "sha256": "ef86ef03993b3653595edefc85d9e6b7990943ec6cc719ecfee540c07183ee58",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/53095065/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-576213040": {
+    "file": "greater-white-fronted-goose-inat-576213040-656de282.webp",
+    "bytes": 99580,
+    "sha256": "656de282b2d5435c2ea8b67e940bf7d81ab38350898183158c2af3b2caaf1adf",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/576213040/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-5791945": {
+    "file": "greater-white-fronted-goose-inat-5791945-cf199e83.webp",
+    "bytes": 114464,
+    "sha256": "cf199e83ae0260b18a8e17993a970ae5a590b6be83c896245475919ff20e8420",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/5791945/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-57965753": {
+    "file": "greater-white-fronted-goose-inat-57965753-4b5470d8.webp",
+    "bytes": 57178,
+    "sha256": "4b5470d8a8724c641bdb275fc7c1381c7c045bf21cdb08e8bbed226b6f5a2bb1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57965753/large.jpeg"
+  },
+  "greater-white-fronted-goose-inat-58673197": {
+    "file": "greater-white-fronted-goose-inat-58673197-92678956.webp",
+    "bytes": 55180,
+    "sha256": "9267895621b29959685a6a2fbf74fc358278ae4d81f3f31b802e29de26cb5767",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58673197/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-590875065": {
+    "file": "greater-white-fronted-goose-inat-590875065-a56246a3.webp",
+    "bytes": 43740,
+    "sha256": "a56246a3e396d3f044f390e38903b3cf570fe72a3ac35b21701e861ef0750616",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590875065/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-590875071": {
+    "file": "greater-white-fronted-goose-inat-590875071-1a634008.webp",
+    "bytes": 25442,
+    "sha256": "1a634008a5e423ab285189a1188ea3df79e1fc103090bf28666c5972960b1f50",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590875071/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-61611740": {
+    "file": "greater-white-fronted-goose-inat-61611740-e4015ab6.webp",
+    "bytes": 164696,
+    "sha256": "e4015ab6fdd35de90923eb969a4cd30d3bfea30e77ff86bcc785356ef96f9a90",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/61611740/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-61611748": {
+    "file": "greater-white-fronted-goose-inat-61611748-35941179.webp",
+    "bytes": 177184,
+    "sha256": "35941179c2861e020564e0436c79777968c62ec1bb56efecee87beffdc909a8e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/61611748/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-627864637": {
+    "file": "greater-white-fronted-goose-inat-627864637-3e4c6ffa.webp",
+    "bytes": 40140,
+    "sha256": "3e4c6ffa54c27ef6271a65eb8d23346737c06fea583b3c0e00e444789576586f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/627864637/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-635401998": {
+    "file": "greater-white-fronted-goose-inat-635401998-3a9f845c.webp",
+    "bytes": 71354,
+    "sha256": "3a9f845ca65b2c8e5cab61b0b450624fa13e0daa1fc8602b313faeaafdfc9fe0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/635401998/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-678543413": {
+    "file": "greater-white-fronted-goose-inat-678543413-6c65f01e.webp",
+    "bytes": 151598,
+    "sha256": "6c65f01e6b85407cec82b533c252a0d7fe0f2d6f9356d566f435bf68e91c68ff",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/678543413/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-741971119": {
+    "file": "greater-white-fronted-goose-inat-741971119-64f8ac94.webp",
+    "bytes": 7954,
+    "sha256": "64f8ac940a2131724af6d7c9c59e15157237bc1852b84d672379cc7abf3df447",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/741971119/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-753174788": {
+    "file": "greater-white-fronted-goose-inat-753174788-a8580f5a.webp",
+    "bytes": 173550,
+    "sha256": "a8580f5a7a337287ef68563a08e6ecf990a42e75af0c1d27be568b161159fbe2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/753174788/large.jpg"
+  },
+  "greater-white-fronted-goose-inat-99116854": {
+    "file": "greater-white-fronted-goose-inat-99116854-9b5385a1.webp",
+    "bytes": 84078,
+    "sha256": "9b5385a17661b8af41ca8c7a8f1a86ae5bc3bea9f4393aaa99d2672c5d73f823",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99116854/large.jpg"
   },
   "green-winged-teal-inat-178966976": {
     "file": "green-winged-teal-inat-178966976-8a063245.webp",
@@ -4349,6 +5645,210 @@
     "sha256": "54981430081c2651e957f956480399d2250f0e31f1de9529e5d342156ae72910",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/767608957/large.jpg"
   },
+  "rosss-goose-inat-108954598": {
+    "file": "rosss-goose-inat-108954598-3cb4ab56.webp",
+    "bytes": 58462,
+    "sha256": "3cb4ab56407a2fb3892e837c84369327d235f8f985595fc044f0b5eb464cab14",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/108954598/large.jpg"
+  },
+  "rosss-goose-inat-128287960": {
+    "file": "rosss-goose-inat-128287960-f745d7fb.webp",
+    "bytes": 145616,
+    "sha256": "f745d7fbb7dc0960bb2c0443dd303050fd9beec5aee640825015b92437d2d7ce",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/128287960/large.jpeg"
+  },
+  "rosss-goose-inat-13036495": {
+    "file": "rosss-goose-inat-13036495-60be9348.webp",
+    "bytes": 31418,
+    "sha256": "60be93480efdbffa2099153b51480ac0f373c2a048bc7f474b0155ac9c6f540a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/13036495/large.jpeg"
+  },
+  "rosss-goose-inat-143237000": {
+    "file": "rosss-goose-inat-143237000-bd2e9b3b.webp",
+    "bytes": 100474,
+    "sha256": "bd2e9b3b128be4781fdd689e88262ac3962b9656deb4f29959b696dc8416f343",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/143237000/large.jpg"
+  },
+  "rosss-goose-inat-170376572": {
+    "file": "rosss-goose-inat-170376572-d6ce7591.webp",
+    "bytes": 52036,
+    "sha256": "d6ce7591adf1f057e3b464b9a187444616e28433294b8f4c9324a597667bb054",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/170376572/large.jpg"
+  },
+  "rosss-goose-inat-170380060": {
+    "file": "rosss-goose-inat-170380060-c0f53d78.webp",
+    "bytes": 9820,
+    "sha256": "c0f53d7878245a1e74fea15bfa8e8e0da3448858f2b07eae35451b55eef5b3aa",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/170380060/large.jpeg"
+  },
+  "rosss-goose-inat-179210632": {
+    "file": "rosss-goose-inat-179210632-9385c7c7.webp",
+    "bytes": 22484,
+    "sha256": "9385c7c706edb10f894e40860b7f7d3dc5c533d89517ab4533a595bfd52c61b2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/179210632/large.jpeg"
+  },
+  "rosss-goose-inat-183221293": {
+    "file": "rosss-goose-inat-183221293-f7121b89.webp",
+    "bytes": 31288,
+    "sha256": "f7121b893806d1d940a7e7590ab0fc56cc9a5cd620ad47524bae0c57adb44753",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/183221293/large.jpeg"
+  },
+  "rosss-goose-inat-184731907": {
+    "file": "rosss-goose-inat-184731907-5c7cc665.webp",
+    "bytes": 37954,
+    "sha256": "5c7cc665be9bfc21e02be756e12b87e27398f21c61f40ac42f758cbdfbd914b0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/184731907/large.jpeg"
+  },
+  "rosss-goose-inat-258097782": {
+    "file": "rosss-goose-inat-258097782-f7291afc.webp",
+    "bytes": 84926,
+    "sha256": "f7291afcef0d97972d2126b87cc36f6455cde61cc389654421d1c3edbb813fdd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258097782/large.jpg"
+  },
+  "rosss-goose-inat-258826966": {
+    "file": "rosss-goose-inat-258826966-053c5bab.webp",
+    "bytes": 58546,
+    "sha256": "053c5bab0dd202dbdf3cc1058f83c5ac7d516a010072b8a1b2d0d964e419c686",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258826966/large.jpeg"
+  },
+  "rosss-goose-inat-2716452": {
+    "file": "rosss-goose-inat-2716452-ee86ef4b.webp",
+    "bytes": 45288,
+    "sha256": "ee86ef4bacba599441cdeb7a5905f63a3199a90e1ce2e393ac370fea72e0b59c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2716452/large.jpg"
+  },
+  "rosss-goose-inat-334520893": {
+    "file": "rosss-goose-inat-334520893-1694556f.webp",
+    "bytes": 83768,
+    "sha256": "1694556fdda9db63d0e9ee1f9fa29a5be59b2cc03dfa369f9b0907a23e07b224",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334520893/large.jpeg"
+  },
+  "rosss-goose-inat-346429902": {
+    "file": "rosss-goose-inat-346429902-e8fe764c.webp",
+    "bytes": 14676,
+    "sha256": "e8fe764c23f078987d6f1ccc7be1330a6a6080b54e62b1a1ae0d3dfd7f697292",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/346429902/large.jpg"
+  },
+  "rosss-goose-inat-352667761": {
+    "file": "rosss-goose-inat-352667761-d4f31eb3.webp",
+    "bytes": 90824,
+    "sha256": "d4f31eb3c4d5ab4bf3d8f81d2912b0de0ea0bb4fff99f2674bfc4bfee3274f27",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/352667761/large.jpeg"
+  },
+  "rosss-goose-inat-359211651": {
+    "file": "rosss-goose-inat-359211651-87f59f81.webp",
+    "bytes": 10188,
+    "sha256": "87f59f81c6374e16099cd6f67918778a3e7cacbc511de71f922d392b11cdbf0d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/359211651/large.jpeg"
+  },
+  "rosss-goose-inat-362122233": {
+    "file": "rosss-goose-inat-362122233-1810207c.webp",
+    "bytes": 45944,
+    "sha256": "1810207ca5818aad35788f7b8a5048ce04ee15e3df7e2aaabd3744325825b87f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/362122233/large.jpeg"
+  },
+  "rosss-goose-inat-401092997": {
+    "file": "rosss-goose-inat-401092997-0e0127d9.webp",
+    "bytes": 100052,
+    "sha256": "0e0127d96cf9489b36646b8c25b7c9bd3509d5a037b618c7db247c6ba2977ca4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/401092997/large.jpg"
+  },
+  "rosss-goose-inat-438039778": {
+    "file": "rosss-goose-inat-438039778-fc7463cc.webp",
+    "bytes": 26118,
+    "sha256": "fc7463ccb537f28e31b7a7c165dcda709bc7e77b6be674ec222cf9bd0c78c27e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/438039778/large.jpeg"
+  },
+  "rosss-goose-inat-454536584": {
+    "file": "rosss-goose-inat-454536584-b52a6eb9.webp",
+    "bytes": 72772,
+    "sha256": "b52a6eb9bebc528bdfe61367c920de58df5326d7782550575733e909fc2c84b0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/454536584/large.jpeg"
+  },
+  "rosss-goose-inat-463946914": {
+    "file": "rosss-goose-inat-463946914-6ea0c03d.webp",
+    "bytes": 69000,
+    "sha256": "6ea0c03dc92bd404b11b19f2f0602460a221dd98e79952570646c93eba872948",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/463946914/large.jpeg"
+  },
+  "rosss-goose-inat-470368881": {
+    "file": "rosss-goose-inat-470368881-853cf8ab.webp",
+    "bytes": 254196,
+    "sha256": "853cf8ab1edfeece1ebbf5680776b6d317e2a1892aa07f10a7618aac67e9e931",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/470368881/large.jpeg"
+  },
+  "rosss-goose-inat-536162826": {
+    "file": "rosss-goose-inat-536162826-149768c7.webp",
+    "bytes": 54544,
+    "sha256": "149768c7b2523ff0d9398b9817ec8e3dd3eaac9c34904bda44e69130121ce524",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/536162826/large.jpg"
+  },
+  "rosss-goose-inat-576569178": {
+    "file": "rosss-goose-inat-576569178-b0ed8f6d.webp",
+    "bytes": 56030,
+    "sha256": "b0ed8f6df405cf966f179a6d6e175dca7393c4e1acbd2d71faf6b8ba38864380",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/576569178/large.jpg"
+  },
+  "rosss-goose-inat-585292659": {
+    "file": "rosss-goose-inat-585292659-ce97244c.webp",
+    "bytes": 43054,
+    "sha256": "ce97244c418f1c3c935dd9cde6937e75a6a769024a2687801a408c648b3ea471",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/585292659/large.jpg"
+  },
+  "rosss-goose-inat-588355531": {
+    "file": "rosss-goose-inat-588355531-5adc6d3c.webp",
+    "bytes": 103982,
+    "sha256": "5adc6d3cf5971b32309649a78593cb43b27c4740d13d78d096569585d2904863",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/588355531/large.jpg"
+  },
+  "rosss-goose-inat-590875062": {
+    "file": "rosss-goose-inat-590875062-a114fede.webp",
+    "bytes": 49600,
+    "sha256": "a114fedebb62e0af5896c4349b2fcc702e1564da880352482b5c0f137b474687",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590875062/large.jpg"
+  },
+  "rosss-goose-inat-59596915": {
+    "file": "rosss-goose-inat-59596915-9359e4d6.webp",
+    "bytes": 56700,
+    "sha256": "9359e4d6d290a36622df768709596442011c69df0a5f59a2956ccc9dc76df26d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59596915/large.jpg"
+  },
+  "rosss-goose-inat-59597315": {
+    "file": "rosss-goose-inat-59597315-91c8318d.webp",
+    "bytes": 20690,
+    "sha256": "91c8318d90b80815217c44f69df1b5340e60e679f58d133361d789e0a4fb3c73",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59597315/large.jpg"
+  },
+  "rosss-goose-inat-596887100": {
+    "file": "rosss-goose-inat-596887100-c5938891.webp",
+    "bytes": 67300,
+    "sha256": "c59388912e21bab774f68b9f3c411a16bfed19c2acc25783cb851952a9489582",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/596887100/large.jpg"
+  },
+  "rosss-goose-inat-606026445": {
+    "file": "rosss-goose-inat-606026445-fb618cfa.webp",
+    "bytes": 45774,
+    "sha256": "fb618cfa022ddfe3d60cb87c403457655187db7ae1045d59987592931db5b434",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/606026445/large.jpg"
+  },
+  "rosss-goose-inat-618977923": {
+    "file": "rosss-goose-inat-618977923-0b23760c.webp",
+    "bytes": 37366,
+    "sha256": "0b23760cf7bd58694ea91f88dfed6922252160820e1272c1a3db32ff7a80ccf9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/618977923/large.jpg"
+  },
+  "rosss-goose-inat-6410296": {
+    "file": "rosss-goose-inat-6410296-1b2444a5.webp",
+    "bytes": 59390,
+    "sha256": "1b2444a56f41bde7e1139e4bac8621e804d515ea0999b242bb32d2416642ae88",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6410296/large.jpeg"
+  },
+  "rosss-goose-inat-7700433": {
+    "file": "rosss-goose-inat-7700433-f5fb4a98.webp",
+    "bytes": 50240,
+    "sha256": "f5fb4a98eacc6bac33723809e3f955446120309ded9478b56c535c93a2d126d0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7700433/large.jpeg"
+  },
   "ruddy-duck-inat-117406889": {
     "file": "ruddy-duck-inat-117406889-a186ee97.webp",
     "bytes": 45842,
@@ -4510,6 +6010,252 @@
     "bytes": 78808,
     "sha256": "46c73cfd760c5124735cbd0060bfbc733c2423ee592e246ffb775ece2190bd3f",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/760622475/large.jpg"
+  },
+  "snow-goose-inat-107466835": {
+    "file": "snow-goose-inat-107466835-e90a773e.webp",
+    "bytes": 155826,
+    "sha256": "e90a773ecbb060a75d23250fa66b8839cf0a005ecce4e6e8a28831d3f1c29a71",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/107466835/large.jpg"
+  },
+  "snow-goose-inat-112313041": {
+    "file": "snow-goose-inat-112313041-9d210e0d.webp",
+    "bytes": 22220,
+    "sha256": "9d210e0d4ec52d375921bc7faaf5eb031d96cb055fc5453fd0bbf551f4eee9cc",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/112313041/large.jpg"
+  },
+  "snow-goose-inat-11485613": {
+    "file": "snow-goose-inat-11485613-d43462f2.webp",
+    "bytes": 169220,
+    "sha256": "d43462f21cc3511e0941f5d08cfa6add33edda7233cfae22fd7e8d8603e4547b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11485613/large.jpg"
+  },
+  "snow-goose-inat-11924124": {
+    "file": "snow-goose-inat-11924124-fac6eac0.webp",
+    "bytes": 9166,
+    "sha256": "fac6eac00331f5d9f06142848249109f898e371a82187ed62459561d84dd6620",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11924124/large.jpeg"
+  },
+  "snow-goose-inat-14674857": {
+    "file": "snow-goose-inat-14674857-fba7d5aa.webp",
+    "bytes": 145018,
+    "sha256": "fba7d5aad8ae6556e4b7402fb0079041d14f39ed4a526431c131224620240635",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/14674857/large.jpg"
+  },
+  "snow-goose-inat-174423836": {
+    "file": "snow-goose-inat-174423836-8f5745ac.webp",
+    "bytes": 61808,
+    "sha256": "8f5745ac03f128cdbaf34697cd60780ec1286ddb20849d431ffed2159c7675b1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/174423836/large.jpg"
+  },
+  "snow-goose-inat-178374021": {
+    "file": "snow-goose-inat-178374021-8e964b26.webp",
+    "bytes": 59424,
+    "sha256": "8e964b262775dec7df84f328c1e7c806281465d565307a774a67000a7ae995f2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/178374021/large.jpeg"
+  },
+  "snow-goose-inat-21563695": {
+    "file": "snow-goose-inat-21563695-8bfab7b3.webp",
+    "bytes": 86904,
+    "sha256": "8bfab7b310ce591725ea3184127bf69010dfad957c2ea582f96a60355947108a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/21563695/large.jpeg"
+  },
+  "snow-goose-inat-215872657": {
+    "file": "snow-goose-inat-215872657-c089aa8b.webp",
+    "bytes": 10852,
+    "sha256": "c089aa8bf27e4795cc51a9ce716da7a8cac8395ee8dc76a2d830a7bdad769a14",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/215872657/large.jpg"
+  },
+  "snow-goose-inat-21790": {
+    "file": "snow-goose-inat-21790-ddef282b.webp",
+    "bytes": 22942,
+    "sha256": "ddef282bb53ada157dd1f837fba2665efdb0406019a2af0752cc0b4c72e1c461",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/21790/large.jpg"
+  },
+  "snow-goose-inat-245905425": {
+    "file": "snow-goose-inat-245905425-5faab436.webp",
+    "bytes": 25816,
+    "sha256": "5faab4366634fbffca9236c000bc6f472c3c8b1d7b5d611391d5565e78632455",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/245905425/large.jpeg"
+  },
+  "snow-goose-inat-249685710": {
+    "file": "snow-goose-inat-249685710-9367fe4c.webp",
+    "bytes": 65266,
+    "sha256": "9367fe4c0821d0e9eeba0a71978ec0c73a60cd0165554d4d83506679836932db",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249685710/large.jpeg"
+  },
+  "snow-goose-inat-251045386": {
+    "file": "snow-goose-inat-251045386-f1ebcd0a.webp",
+    "bytes": 207282,
+    "sha256": "f1ebcd0a8cdea7dd5247db75484f11ff355f8878aa297a00bc19396140b571fa",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251045386/large.jpeg"
+  },
+  "snow-goose-inat-252157082": {
+    "file": "snow-goose-inat-252157082-dfc91523.webp",
+    "bytes": 153486,
+    "sha256": "dfc915238f2f12f823cbf2f46167b0d442bdf7558b8fabe58e4ae4f54743e2df",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/252157082/large.jpg"
+  },
+  "snow-goose-inat-258190179": {
+    "file": "snow-goose-inat-258190179-c4e91e3f.webp",
+    "bytes": 29348,
+    "sha256": "c4e91e3f896378870216d20a35c441d2ddc2cfe24c01b9c31069d741b06d027f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/258190179/large.jpg"
+  },
+  "snow-goose-inat-260953905": {
+    "file": "snow-goose-inat-260953905-4981d6f0.webp",
+    "bytes": 97582,
+    "sha256": "4981d6f0c6dd88d59038cb983849030b48fe42d50d4342145a08f96deb73c402",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/260953905/large.jpeg"
+  },
+  "snow-goose-inat-268483176": {
+    "file": "snow-goose-inat-268483176-e84a1421.webp",
+    "bytes": 63910,
+    "sha256": "e84a1421d05b9c8d0b3808f4f53c61a5d7bf734a9aea225f0867a838ec9656d5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483176/large.jpeg"
+  },
+  "snow-goose-inat-27301673": {
+    "file": "snow-goose-inat-27301673-144454c8.webp",
+    "bytes": 52792,
+    "sha256": "144454c860ab4d5dde94807b68d3d1fcb4e6d56ee08090dd2f0a59296b345e13",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27301673/large.jpeg"
+  },
+  "snow-goose-inat-32205328": {
+    "file": "snow-goose-inat-32205328-ddf5d5c5.webp",
+    "bytes": 65672,
+    "sha256": "ddf5d5c5047fb9290ee5ccf28fa74309bafd955d9d2085bddb061ef0b1fcf5b7",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32205328/large.jpg"
+  },
+  "snow-goose-inat-32205341": {
+    "file": "snow-goose-inat-32205341-b9eb22d4.webp",
+    "bytes": 47398,
+    "sha256": "b9eb22d460c1cd05c42af58f21d2319c8cb447b50b091ef75913105b3da09098",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/32205341/large.jpg"
+  },
+  "snow-goose-inat-327999290": {
+    "file": "snow-goose-inat-327999290-496b25b2.webp",
+    "bytes": 53902,
+    "sha256": "496b25b295b955669f6e13b65c7cba4ca2f84ea1589b033cd448308e3b0f0d0c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/327999290/large.jpg"
+  },
+  "snow-goose-inat-339115414": {
+    "file": "snow-goose-inat-339115414-5f39d446.webp",
+    "bytes": 115464,
+    "sha256": "5f39d446d05e37b46515c0036a2144b9bad8eaabf2b87415ccd5a0923c75b865",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/339115414/large.jpg"
+  },
+  "snow-goose-inat-345270906": {
+    "file": "snow-goose-inat-345270906-6156a0e9.webp",
+    "bytes": 119148,
+    "sha256": "6156a0e9b1f086daa32d3698c22756e13c26afc252392800ef5221a86870ab71",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/345270906/large.jpg"
+  },
+  "snow-goose-inat-451587744": {
+    "file": "snow-goose-inat-451587744-f33a8a79.webp",
+    "bytes": 63802,
+    "sha256": "f33a8a79d368b452f9438cde06803b736a133e6ea6f0a654cd8d92947ad7031f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/451587744/large.jpeg"
+  },
+  "snow-goose-inat-4534615": {
+    "file": "snow-goose-inat-4534615-b9b6112c.webp",
+    "bytes": 6270,
+    "sha256": "b9b6112c8ed89ce80a872628d9efadb497279cf1b7535e8cc0b829ff77a63a6b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4534615/large.jpg"
+  },
+  "snow-goose-inat-456024955": {
+    "file": "snow-goose-inat-456024955-09b419f9.webp",
+    "bytes": 86588,
+    "sha256": "09b419f9f1d705bb3a87da2119d36b19bf0ad79e09814c1ed0e3981896e941b7",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/456024955/large.jpeg"
+  },
+  "snow-goose-inat-463173498": {
+    "file": "snow-goose-inat-463173498-284ecf9a.webp",
+    "bytes": 5998,
+    "sha256": "284ecf9a5a11c04503d40c4ccd4e33d0056aa72a63254fd3e0c27dfe89eb5b21",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/463173498/large.jpg"
+  },
+  "snow-goose-inat-465089834": {
+    "file": "snow-goose-inat-465089834-9fe19555.webp",
+    "bytes": 35848,
+    "sha256": "9fe19555d94e37217043f497261418ec704341263d807b71d9eefe5fcad06326",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465089834/large.jpeg"
+  },
+  "snow-goose-inat-477095228": {
+    "file": "snow-goose-inat-477095228-1c2f44fc.webp",
+    "bytes": 83696,
+    "sha256": "1c2f44fc82a5cd4bee9ecf8aea9b952d4d0f4a301bef3b9e9827c6a60ac408f4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/477095228/large.jpg"
+  },
+  "snow-goose-inat-53901733": {
+    "file": "snow-goose-inat-53901733-697c0039.webp",
+    "bytes": 113442,
+    "sha256": "697c0039d236c596761038966533c27f2cb4761c8d6c6e714fd4060109507f85",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/53901733/large.jpg"
+  },
+  "snow-goose-inat-56654025": {
+    "file": "snow-goose-inat-56654025-f72d6d8e.webp",
+    "bytes": 101394,
+    "sha256": "f72d6d8ec872c32063f0dec09eb9c3741d8c192780a5d875b0df82085d932120",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/56654025/large.jpeg"
+  },
+  "snow-goose-inat-57785048": {
+    "file": "snow-goose-inat-57785048-6a1d6775.webp",
+    "bytes": 122816,
+    "sha256": "6a1d6775e65b72b72ba93fd836f68ec9af46d6e06ec1623997d985b07375572b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/57785048/large.jpg"
+  },
+  "snow-goose-inat-58081250": {
+    "file": "snow-goose-inat-58081250-8bd413ab.webp",
+    "bytes": 14726,
+    "sha256": "8bd413abe4a7712f4fc85992bdc89ffb16c224f70be720487fabcb0d905e836f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58081250/large.jpeg"
+  },
+  "snow-goose-inat-58242241": {
+    "file": "snow-goose-inat-58242241-3e4f83e7.webp",
+    "bytes": 36542,
+    "sha256": "3e4f83e7f6c44b8e02bd6b87a7cb78109e2d04c5bceab3ca8b41f0f44e9db00c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/58242241/large.jpeg"
+  },
+  "snow-goose-inat-590731487": {
+    "file": "snow-goose-inat-590731487-fd2aecfa.webp",
+    "bytes": 75508,
+    "sha256": "fd2aecfa41e549ba656ae593ccd285de510ea567744d499e7a9ae3495c001845",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590731487/large.jpg"
+  },
+  "snow-goose-inat-590874903": {
+    "file": "snow-goose-inat-590874903-84a156f4.webp",
+    "bytes": 53156,
+    "sha256": "84a156f4e672dc51df476e53a58c594a5d52551817dd5ee79f3970b86945c25d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/590874903/large.jpg"
+  },
+  "snow-goose-inat-59665305": {
+    "file": "snow-goose-inat-59665305-7155e0f2.webp",
+    "bytes": 10462,
+    "sha256": "7155e0f27e2670be65fa5783eb46daf75cb05966f777f57d3200729483404653",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59665305/large.jpg"
+  },
+  "snow-goose-inat-59698833": {
+    "file": "snow-goose-inat-59698833-1a116757.webp",
+    "bytes": 46670,
+    "sha256": "1a1167577ae1c4042bb877a4d4c5b5dedc461234940df67f13789a9b2e13872f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59698833/large.jpg"
+  },
+  "snow-goose-inat-639744656": {
+    "file": "snow-goose-inat-639744656-acede44a.webp",
+    "bytes": 74140,
+    "sha256": "acede44a544f99402ff66a50ec49cc824ca5bb95ec4e0391df2373ed65d858a4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/639744656/large.jpg"
+  },
+  "snow-goose-inat-642785742": {
+    "file": "snow-goose-inat-642785742-8e0fa80d.webp",
+    "bytes": 38686,
+    "sha256": "8e0fa80d894a27889de96e79622db7550b22e1c3b6869fc70f66118804cc2d12",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/642785742/large.jpg"
+  },
+  "snow-goose-inat-88315949": {
+    "file": "snow-goose-inat-88315949-6d486769.webp",
+    "bytes": 223212,
+    "sha256": "6d4867693665c2634f413b97b92d1152f894af986c1ec55cd2185bb55cd4a562",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/88315949/large.jpg"
   },
   "spectacled-eider-fws-spectacled-eider-0": {
     "file": "spectacled-eider-fws-spectacled-eider-0-54533d64.webp",

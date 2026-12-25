@@ -1,0 +1,14 @@
+{
+  "id": "geese-and-brant",
+  "name": "Geese & Brant",
+  "description": "Every goose that regularly occurs in the four North American flyways, with the kinds that matter most to hunters, such as the Dusky Canada Goose.",
+  "taxa": [
+    "canada-goose",
+    "cackling-goose",
+    "snow-goose",
+    "rosss-goose",
+    "greater-white-fronted-goose",
+    "brant",
+    "emperor-goose"
+  ]
+}

@@ -717,6 +717,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Follow-ups:**
     - Ross's Goose has one photo of a young bird and two of adults in flight, and Cackling Goose has two of young birds. Mastering a species takes three of each kind, so these two cannot be mastered yet.
     - A simulated player who starts at "I know them well" outgrows Learning Mode at once with only the goose pack turned on, and is pointed to ID Challenge Mode. Harder photos would help: distant flocks and birds in poor light.
+    - Six of the 12 Dusky photos show a red neck collar, which gives the bird away, because biologists in the Pacific Northwest put red collars only on Duskies. The app says so among the field marks. Photos of Duskies without a collar should replace some of them.
     - Richardson's Cackling Goose could become the next form, with 16 sightings that people agree on.
 
 - [ ] **DD-2.2** Swans & Cranes and Marsh Birds packs

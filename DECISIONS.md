@@ -739,7 +739,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:**
   - Each species lists its **forms**. They are not taxa, and have no rank or parent.
   - Once the player has named the species right, a second question asks for the form, such as "Which kind of Canada Goose?". Each part has points of its own, so naming the species already counts. After a wrong species, the form is not asked.
-  - "Another kind" is one of the answers if a species has forms that are not listed. A photo whose form is not known gets no question about it.
+  - "Another kind" is one of the answers if a species has forms that are not listed. With only one listed form, it says "Not a Dusky" instead. A photo whose form is not known gets no question about it.
   - The Geese & Brant pack has seven species and five forms: Dusky Canada Goose, Aleutian and small Cackling Goose, and Atlantic and Black Brant.
   - Learning Mode asks for forms once they suit the player's skill. ID Challenge Mode asks for them under "Everything".
 - **Changes:** Replaces the tree of taxa and the partial credit in `DESIGN.md` §3.1. Packs have format 6, and saved answers have format 5.

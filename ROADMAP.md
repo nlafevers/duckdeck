@@ -720,25 +720,38 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Six of the 12 Dusky photos show a red neck collar, which gives the bird away, because biologists in the Pacific Northwest put red collars only on Duskies. The app says so among the field marks. Photos of Duskies without a collar should replace some of them.
     - Richardson's Cackling Goose could become the next form, with 16 sightings that people agree on.
 
-- [-] **DD-2.2** Swans & Cranes and Marsh Birds packs
-  - **Detail:** sketch
+- [x] **DD-2.2** Swans & Cranes and Marsh Birds packs (Branch: milestone/dd-2.2-swan-crane-marsh-packs, PR: #25)
+  - **Detail:** ready
   - **Goal:** Players can turn on the two optional packs, each with its protected look-alikes.
+  - **Repos:** duckdeck
   - **Depends on:** DD-2.1
-  - **Decisions needed:** add a non-game waterbird pack (loons, grebes, cormorants) as look-alikes?
+  - **Scope:**
+    - Swans & Cranes: Tundra, Trumpeter, and Mute Swan; Sandhill and Whooping Crane; Great Blue Heron; American White Pelican (D-081)
+    - Marsh Birds: Sora; Virginia, King, Clapper, Ridgway's, Yellow, and Black Rail; Common and Purple Gallinule; Wilson's Snipe; American Woodcock; Short-billed and Long-billed Dowitcher (D-081)
+    - Photos, credits, and agreed labels for all of them (D-067), with rules for their age (D-080)
+    - Mastery for birds that mostly stand or wade (D-079)
+  - **Out of scope:** regulation status (DD-2.3); more shorebirds; loons, grebes, and cormorants
+  - **Decisions needed:** The maintainer has to accept D-079, D-080, and D-081, and to decide whether a pack of non-game waterbirds (loons, grebes, cormorants) becomes a milestone of its own before Hunt Challenge Mode (recommended: yes, because hunters mistake them for ducks and geese).
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Before the merge: start the deploy workflow on the milestone's branch, so that the new photos are uploaded and checked
+    - Demo: screenshots of the settings, the home screen, a rail, and a crane
   - **Done when:** both packs have easy, medium, and hard photos and include Trumpeter Swan, Whooping Crane, Black Rail, and Ridgway's Rail.
-  - **Plan:** (proposed; it follows the recommended answers under **Blocked**)
-    - [ ] **DD-2.2.1** Taxa, names, look-alikes, and flyway abundance for both packs, each with its sources
-    - [ ] **DD-2.2.2** Rules for the age and plumage tags of these birds, and for how common they are
-    - [ ] **DD-2.2.3** Photos for the Swans & Cranes pack, with tags, credits, agreed labels, and smaller copies
-    - [ ] **DD-2.2.4** The same for the Marsh Birds pack
-    - [ ] **DD-2.2.5** Both packs in the app: settings, home screen, look-alike groups, and downloads
-    - [ ] **DD-2.2.6** Tests, documentation, and a demo
+  - **Plan:**
+    - [x] **DD-2.2.1** Taxa, names, look-alikes, and flyway abundance for both packs, each with its sources (Commit: b03acf6)
+    - [x] **DD-2.2.2** Rules for the age and plumage tags of these birds, and for how common they are (Commit: 283d8ba)
+    - [x] **DD-2.2.3** Photos for the Swans & Cranes pack, with tags, credits, agreed labels, and smaller copies (Commit: 283d8ba)
+    - [x] **DD-2.2.4** The same for the Marsh Birds pack (Commit: 283d8ba)
+    - [x] **DD-2.2.5** Both packs in the app: settings, home screen, look-alike groups, and downloads (Commits: 83e9fbb, bf9e39a)
+    - [x] **DD-2.2.6** Tests, documentation, and a demo (Commit: 941b7b6)
   - **Notes:**
-    - Openly licensed iNaturalist sightings in North America, counted 2026-12-25: every candidate has at least 25 sightings, and at least 23 that two people besides the photographer agree on, except the Black Rail, which has 6.
-    - Regulation status stays out of this milestone; it comes with DD-2.3.
-  - **Blocked:** 2026-12-25 — unsettled decisions.
-    1. Which birds to include? Options: (a) 20 game birds and close look-alikes: Tundra, Trumpeter, and Mute Swan, Sandhill and Whooping Crane, Great Blue Heron, American White Pelican; Sora, Virginia, King, Clapper, Ridgway's, Yellow, and Black Rail, Common and Purple Gallinule, Wilson's Snipe, American Woodcock, Short-billed and Long-billed Dowitcher; (b) only the birds that `DESIGN.md` names; (c) also both yellowlegs and Pectoral Sandpiper. Recommendation: (a).
-    2. A pack of non-game waterbirds (loons, grebes, cormorants)? Options: (a) as its own milestone before Hunt Challenge Mode; (b) in this milestone; (c) no. Recommendation: (a), since hunters mistake them for ducks and geese, but two packs are enough for one review.
+    - Swans & Cranes has 267 photos and 307 cards (19 MB), and Marsh Birds has 360 photos and 416 cards (37 MB). 30 of the photos are public domain, from the Fish and Wildlife Service. All four packs together have 1,796 photos, which take 138 MB.
+    - The average card is 0.7 steps easier than the average card of the core pack in both packs. The zero of the scale is measured on the core pack alone, so it does not move (D-072).
+    - Names from every pack are recognized when typed. "Marsh Hen" fits three rails and "Mud Hen" fits the American Coot and the Common Gallinule, so the app asks which one.
+  - **Follow-ups:**
+    - The Black Rail has 10 photos, 7 of them of birds in the hand, and the Yellow Rail has 15. Hardly any others have an accepted license.
+    - Five species can be mastered: Trumpeter Swan, Sandhill Crane, Whooping Crane, Great Blue Heron, and Short-billed Dowitcher. The Tundra Swan needs one more photo of a young bird, the Mute Swan one more of an adult in flight, the Virginia Rail one more in flight, and the Purple Gallinule one more in flight. Most other rails lack photos in flight altogether.
+    - Many photos of rails, snipe, and woodcock have no known age, so they count toward no kind in the field journal.
 
 - [ ] **DD-2.3** Bag limits and state regulation data
   - **Detail:** sketch

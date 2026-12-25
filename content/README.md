@@ -204,7 +204,7 @@ In the Swans & Cranes and Marsh Birds packs, field marks show the age where they
 
 The date counts for rails from April 1 to May 15, for Wilson's Snipe from April 1 to May 31, and for dowitchers, yellowlegs, and the Pectoral Sandpiper from April 1 to June 30. Do not use it for the American Woodcock, which nests from late winter on and is full-grown within weeks, and not for gallinules, swans, cranes, herons, and pelicans. A bird with chicks is an adult at any time.
 
-In the Loons, Grebes & Cormorants pack, the marks are these (D-086):
+In the Loons, Grebes & Cormorants pack, the marks are these (D-086, D-088):
 
 | Birds                                   | Adult                                                                          | Young                                                |
 | :-------------------------------------- | :----------------------------------------------------------------------------- | :--------------------------------------------------- |
@@ -219,14 +219,16 @@ In the Loons, Grebes & Cormorants pack, the marks are these (D-086):
 | Pelagic Cormorant                       | Glossy, with a red face or white flank patches                                 | Plain dark brown                                     |
 | Red-faced Cormorant                     | Bright red face                                                                | Dark brown, without red                              |
 | Anhinga                                 | Black, with silvery plumes on the back                                         | Down, or on the nest                                 |
+| Common Murre and Razorbill              | Dark head and throat                                                           | Half-grown, with a parent                            |
+| Guillemots                              | All-dark body with a white wing patch                                          | Dark marks on the wing patch of a Black Guillemot    |
 
-For these birds, the date counts only for Western and Clark's Grebes, from April 1 to May 31. Other loons and grebes in winter plumage have no known age, and neither do cormorants with a mottled breast, because many breeding adults turn mottled too. An Anhinga with a buff neck is a hen or a young male, so its age is unknown as well. If the photographer's note and the marks disagree, the age is `unknown`.
+For these birds, the date counts only for Western and Clark's Grebes, from April 1 to May 31. Other loons and grebes, murres, Razorbills, and guillemots in winter plumage have no known age, and neither do cormorants with a mottled breast, because many breeding adults turn mottled too. An Anhinga with a buff neck is a hen or a young male, so its age is unknown as well. If the photographer's note and the marks disagree, the age is `unknown`.
 
 The sexes of geese and of all birds in these three packs look alike, or nearly so, so `sex` is always `unknown`. The Anhinga is the exception: only adult males have a black neck. Its sex stays `unknown` all the same, because the game does not ask for the sex of any bird in its group.
 
 | Tag                 | Values and meaning                                                                                                                                                                                                                                 |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in geese, swans, cranes, rails, loons, grebes, cormorants, and whistling-ducks.                                                       |
+| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in geese, swans, cranes, rails, loons, grebes, cormorants, murres, guillemots, and whistling-ducks.                                   |
 | `age`               | `adult`, `juvenile` (including birds in their first winter), `mixed`, or `unknown`                                                                                                                                                                 |
 | `plumage`           | `breeding` (the usual plumage from late fall to spring, for both sexes), `eclipse` (the dull plumage of males after breeding, including the Ruddy Duck's winter plumage), `juvenile`, `other` (between plumages, or several at once), or `unknown` |
 | `pose`              | `swimming`, `standing` (on land, ice, or a perch), `flying` (including takeoff and landing), or `other`                                                                                                                                            |

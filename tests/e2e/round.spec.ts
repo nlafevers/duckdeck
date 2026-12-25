@@ -109,7 +109,7 @@ test('a player plays a full round, and every answer is saved', async ({ page }) 
   for (let card = 1; card <= 10; card++) {
     await expect(page.getByText(`Card ${String(card)} of 10`)).toBeVisible();
     const right = await rightAnswer(page, answers);
-    await expect(page.getByText(/^Photo: .*(CC BY|CC0)/)).toBeVisible();
+    await expect(page.getByText(/^Photo: .*(CC BY|CC0|[Pp]ublic domain)/)).toBeVisible();
 
     // Miss every fifth card.
     if (card % 5 === 0) {

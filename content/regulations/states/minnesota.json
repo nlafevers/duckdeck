@@ -1,0 +1,209 @@
+{
+  "region": "us-mn",
+  "season": "2026-27",
+  "checked": "2026-12-25",
+  "sources": [
+    {
+      "id": "mndnr-regulations",
+      "title": "Minnesota hunting and trapping regulations 2026–27, updated September 14, 2026",
+      "publisher": "Minnesota Department of Natural Resources",
+      "url": "https://files.dnr.state.mn.us/rlp/regulations/hunting/full_regs.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 4,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "American Black Ducks",
+          "taxa": ["american-black-duck"],
+          "limit": 2,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "Later in the season, 2 are allowed.",
+          "limit": 1,
+          "sources": ["mndnr-regulations"]
+        },
+        {
+          "label": "Mottled Ducks",
+          "taxa": ["mottled-duck"],
+          "limit": 1,
+          "sources": ["fws-conditions"]
+        }
+      ],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "mergansers",
+      "name": "Mergansers",
+      "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"],
+      "limit": 5,
+      "note": "In addition to the ducks.",
+      "rules": [
+        {
+          "label": "Hooded Mergansers",
+          "taxa": ["hooded-merganser"],
+          "limit": 2,
+          "sources": ["mndnr-regulations"]
+        }
+      ],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots and gallinules",
+      "taxa": ["american-coot", "common-gallinule", "purple-gallinule"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["mndnr-regulations"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 2,
+      "permit": true,
+      "note": "Only in the Sandhill Crane Zone in the northwest, and with a state permit.",
+      "rules": [],
+      "sources": ["mndnr-regulations"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "No season for these rails is open in Minnesota.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "Minnesota lists swans among the birds that may not be taken.",
+      "sources": ["mndnr-regulations"]
+    }
+  ]
+}

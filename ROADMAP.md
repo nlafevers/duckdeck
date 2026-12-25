@@ -754,14 +754,35 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Six species can be mastered: Trumpeter Swan, Sandhill Crane, Whooping Crane, Great Blue Heron, Short-billed Dowitcher, and Lesser Yellowlegs. The Tundra Swan needs one more photo of a young bird, the Mute Swan one more of an adult in flight, the Virginia Rail one more in flight, the Purple Gallinule one more in flight, and the Pectoral Sandpiper one more in flight. The Greater Yellowlegs has no photo in flight that shows an adult for certain. Most other rails lack photos in flight altogether.
     - Many photos of rails, snipe, woodcock, and yellowlegs have no known age, so they count toward no kind in the field journal.
 
-- [ ] **DD-2.3** Bag limits and state regulation data
-  - **Detail:** sketch
+- [x] **DD-2.3** Bag limits and state regulation data (Branch: milestone/dd-2.3-bag-limits, PR: #26)
+  - **Detail:** ready
   - **Goal:** Players can pick a state, or enter their own limits, and confirm the bag limits for a hunt.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.13
-  - **Scope:** An editable table of bag limits that the player confirms before hunting (D-043): the daily total, limits per species, and limits on hens; stored limits for Maine, Arkansas, Texas, Louisiana, California, and Minnesota; regulation status per taxon × state × season with official source links (D-009); a yearly update procedure.
-  - **Out of scope:** hunting zones and season dates
-  - **Decisions needed:** who checks the limits each season; an official source for the Central and Pacific Flyway limits
+  - **Scope:**
+    - An editable table of bag limits that the player confirms before hunting (D-043): the daily total, limits per species, and limits on hens
+    - Stored limits for Maine, Arkansas, Texas, Louisiana, California, and Minnesota, for the birds of all four packs
+    - Regulation status per taxon × state × season with official source links (D-009), and the birds that no state opens
+    - A yearly update procedure
+  - **Out of scope:** hunting zones and season dates; early and other special seasons; judging a shot against the table (DD-2.4)
+  - **Decisions needed:** none. The maintainer decided who checks the limits (D-082), and which birds and limits are stored (D-083). Every state publishes its own limits, and the U.S. Fish and Wildlife Service publishes the federal ones for all four flyways each August.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the table for Maine, a changed limit, the confirmation, and a state without stored limits
   - **Done when:** validation rejects any stored limit or status without a source link; a browser test changes a limit and confirms the table; a state without stored limits can be used; the disclaimer appears with the table.
+  - **Plan:**
+    - [x] **DD-2.3.1** The format of the regulation files, and the checks on them: a source for every entry, official sites only, and every bird of the packs covered (Commit: 0a0ef17)
+    - [x] **DD-2.3.2** Limits and closed birds of the six states for 2026–27, and the birds that no state opens (Commit: 0a0ef17)
+    - [x] **DD-2.3.3** The table in the game: filled in from a state, empty for the others, changed, confirmed, and saved on the device (Commit: ac59fd0)
+    - [x] **DD-2.3.4** The screen for the table, with its sources and the disclaimer (Commit: ac59fd0)
+    - [x] **DD-2.3.5** Browser tests, the yearly update procedure, decisions, and documentation (Commits: ac59fd0, ecf527d)
+  - **Notes:**
+    - Players open the table from the settings. It says that Hunt Challenge Mode, which will use it, is still being built.
+    - The federal memorandum for 2026–27 confirms all of Maine's duck, coot, and goose limits. The limits of the other five states were compared with their own publications and with the federal limits for their flyway.
+    - Maine's own page and the federal table disagree on rails: the table shows no season for Sora and Virginia Rail, though a footnote gives their limit. The stored limit follows Maine.
+  - **Follow-ups:**
+    - DD-2.4: judge each shot against the table, and link to it from the start of a hunt. A hunt must refuse a table that is not confirmed.
+    - Add the other 43 states, those with the most hunters first.
 
 - [ ] **DD-2.6** Loons, grebes, and cormorants pack
   - **Detail:** sketch

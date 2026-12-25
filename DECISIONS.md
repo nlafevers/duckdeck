@@ -796,3 +796,36 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - Marsh Birds has 16: Sora; Virginia, King, Clapper, Ridgway's, Yellow, and Black Rail; Common and Purple Gallinule; Wilson's Snipe; American Woodcock; Short-billed and Long-billed Dowitcher; Greater and Lesser Yellowlegs; Pectoral Sandpiper.
 - **Alternatives considered:** Only the birds named in the design (leaves out the heron and the pelican, which people take for cranes, and the woodcock, which is hunted and taken for a snipe); the same without yellowlegs and the Pectoral Sandpiper (hunters take yellowlegs for snipe).
 - **Consequences:** Two new species groups, herons and pelicans. Loons, grebes, and cormorants are not in these packs. They get a pack of their own (DD-2.6).
+
+## D-082: Check the stored limits every September (2026-12-25)
+
+- **Status:** accepted
+- **Context:** Bag limits change every year, and wrong ones would teach players something illegal. The maintainer does not want a step that needs an expert.
+- **Decision:** Every September, each stored number is compared with the state's and the federal publications, following the steps in `content/README.md`. The result is a pull request that lists every change with its source, and the maintainer approves it. A stored season counts as over on September 1, and the app then says that its limits may be out of date. They can still be used.
+- **Alternatives considered:** The maintainer looks up all numbers (more work, and no safer); dropping a state's limits once the season is over (players would have to enter everything in the weeks before the update).
+- **Consequences:** Seven files to check each year for six states. More states mean more work each September.
+
+## D-083: Store the strictest limit for all birds in the packs (2026-12-25)
+
+- **Status:** accepted
+- **Context:** Many limits differ by zone or change during the season. Zones and season dates are not part of the game.
+- **Decision:**
+  - The limits cover all birds in the four packs, not only ducks.
+  - They are the limits of the regular season. Early and other special seasons do not count.
+  - Where zones or dates differ, the stored limit is the strictest one that applies while the season is open, and a note says what differs. For example, Maine has 2 Canada Geese, though its Coastal Zone allows 3, and Louisiana has 1 scaup, though 2 are allowed after the first 15 days.
+  - Days or zones without an open season do not make the limit 0. The Mottled Duck has 1 in Louisiana, with a note that the first 15 days are closed.
+- **Alternatives considered:** The limit that holds in most of the state (too high in some places); choosing a zone (much more data to check every year).
+- **Consequences:** Some hunters may take more than the table says. They can raise the number before they confirm it.
+
+## D-084: Derive the status of a bird from the limits (2026-12-25)
+
+- **Status:** accepted
+- **Context:** D-009 asks for a status for every bird, state, and season, and D-043 for a table of limits. Kept apart, they could contradict each other.
+- **Decision:**
+  - Every bird is in one bag of a state, or on a list of birds without a season, with a reason. Its status follows from that. Validation refuses a state that leaves a bird out.
+  - Birds that no state may open are in a federal file, so that they are also known for states without stored limits.
+  - Only pages of government agencies count as sources.
+  - A bird is closed when neither the state nor the federal conditions name a season for it. This is why Brant are closed in Arkansas and Louisiana, and the Emperor Goose everywhere.
+  - Mute Swans have no bag anywhere. In California, licensed hunters may take them under a separate law, so they are `restricted` there.
+- **Alternatives considered:** A separate record for each bird and state (more than 400 records that repeat the limits).
+- **Consequences:** A player whose state opens a season that DuckDeck lists as closed cannot turn it on in that state's table, but can enter their own limits under "Somewhere else".

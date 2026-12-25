@@ -69,7 +69,7 @@ The goal is to fill a legal bag in the fewest cards (D-042). The player builds t
 
 On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 for a shot to pay off. With a 6-duck limit and `c` = 1, that means being 87.5% sure.
 
-**Bag limits** come from a table that the player confirms before the hunt (D-043). Picking a state fills it in, and every number can be changed, so states without stored limits are playable too.
+**Bag limits** come from a table that the player confirms before the hunt (D-043). Picking a state fills it in, and every number can be changed, so states without stored limits are playable too. A limit is for a group of birds, for one species, or for its hens. Where zones or dates differ, the stored limit is the strictest one (D-083). DuckDeck keeps the table for each place on the device, and says when the stored limits come from a past season or have been checked again.
 
 ### 2.5 Motivation
 
@@ -135,7 +135,9 @@ A **taxon–region** record gives each taxon's abundance (common, uncommon, rare
 
 ### 3.4 Regulation status
 
-Regulation status is stored per **taxon × state × hunting season** (e.g. 2026–27), with a link to the official source for every entry (D-009). Statuses are broad: `huntable`, `restricted` (special bag limits or permits), `closed`, or `protected`. Example: Maine lists Barrow's Goldeneye with a closed season while Common Goldeneye is legal. The status table is updated every season as data, not code. Phase 1 stores no regulation data; Phase 2 adds it, together with bag limits, for the hunting challenge (§2.4).
+Regulation status is stored per **taxon × state × hunting season** (e.g. 2026–27), with a link to the official source for every entry (D-009). Statuses are broad: `huntable`, `restricted` (special bag limits or permits), `closed`, or `protected`. Example: Maine lists Barrow's Goldeneye with a closed season while Common Goldeneye is legal.
+
+The status follows from the bag limits, so the two cannot disagree (D-084). A state's file lists its bags, the limits within them, and the birds without a season, with the reasons. A federal file lists the birds that no state may open. Together they cover every bird of every pack. Six states have a file so far: Maine, Arkansas, Texas, Louisiana, California, and Minnesota. They are compared with the official sources every September (D-082), as data, not code.
 
 ### 3.5 Photos and cards
 

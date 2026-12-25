@@ -4,11 +4,13 @@ import { z } from 'zod';
 import type { ContentLibrary } from '../../src/content/integrity';
 import {
   curationSchema,
+  federalRegulationsSchema,
   fittedDifficultySchema,
   lookAlikeGroupSchema,
   packSchema,
   regionSetSchema,
   sourceSchema,
+  stateRegulationsSchema,
   taxonRegionSchema,
   taxonSchema,
 } from '../../src/content/schema';
@@ -62,17 +64,29 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     return records.flat();
   }
 
-  const [sources, taxa, lookAlikeGroups, packs, regionSets, taxonRegions, curations, fitted] =
-    await Promise.all([
-      readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
-      readFolder('taxa', z.array(taxonSchema)),
-      readRecords(path.join(dir, 'look-alike-groups.json'), z.array(lookAlikeGroupSchema)),
-      readFolder('packs', packSchema),
-      readFolder('region-sets', regionSetSchema),
-      readFolder('taxon-regions', z.array(taxonRegionSchema)),
-      readFolder('curation', curationSchema),
-      readRecords(path.join(dir, 'difficulty.json'), fittedDifficultySchema),
-    ]);
+  const [
+    sources,
+    taxa,
+    lookAlikeGroups,
+    packs,
+    regionSets,
+    taxonRegions,
+    curations,
+    fitted,
+    federal,
+    states,
+  ] = await Promise.all([
+    readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
+    readFolder('taxa', z.array(taxonSchema)),
+    readRecords(path.join(dir, 'look-alike-groups.json'), z.array(lookAlikeGroupSchema)),
+    readFolder('packs', packSchema),
+    readFolder('region-sets', regionSetSchema),
+    readFolder('taxon-regions', z.array(taxonRegionSchema)),
+    readFolder('curation', curationSchema),
+    readRecords(path.join(dir, 'difficulty.json'), fittedDifficultySchema),
+    readRecords(path.join(dir, 'regulations/federal.json'), federalRegulationsSchema),
+    readFolder('regulations/states', stateRegulationsSchema),
+  ]);
 
   return {
     library: {
@@ -84,6 +98,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
       taxonRegions: taxonRegions.flat(),
       curations,
       difficulty: fitted[0]?.difficulty ?? { bird: {}, view: {}, photo: {}, question: {} },
+      regulations: { federal: federal[0] ?? null, states },
     },
     problems,
   };

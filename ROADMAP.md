@@ -685,13 +685,27 @@ Acceptance criteria for Phase 1:
 
 Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trains the decisions hunters make: whether to fire, and what is in the area.
 
-- [ ] **DD-2.1** Geese & Brant pack
+- [-] **DD-2.1** Geese & Brant pack
   - **Detail:** sketch
   - **Goal:** Players can turn on a Geese & Brant pack that includes regulation-relevant subspecies.
   - **Depends on:** DD-1.13
   - **Scope:** Taxa (including Dusky Canada Goose and the Cackling and Brant forms), photos, and partial credit for a correct parent species.
   - **Decisions needed:** which subspecies and populations to include
   - **Done when:** the pack has easy, medium, and hard photos, and a subspecies card gives partial credit for the parent species.
+  - **Plan:** (proposed; it follows the recommended answers under **Blocked**)
+    - [ ] **DD-2.1.1** Decisions, and the design of questions about a form (a subspecies or population)
+    - [ ] **DD-2.1.2** Taxa, names, look-alikes, and flyway abundance for the geese, each with its sources
+    - [ ] **DD-2.1.3** Questions about a form: a second part after the species, scored on its own, in Learning Mode and ID Challenge Mode
+    - [ ] **DD-2.1.4** A second pack in the app: turning packs on and off, the selected packs on the home screen, and downloads per pack
+    - [ ] **DD-2.1.5** Photos of every goose, with tags, credits, and agreed labels, including the label of the form
+    - [ ] **DD-2.1.6** Tests, smaller photo copies uploaded, documentation, and a demo
+  - **Notes:**
+    - Photos that pass the label rule (D-067: two people besides the photographer) on iNaturalist in North America, counted 2026-12-25 as sightings with an accepted license: Atlantic (Pale-bellied) Brant 59, Black Brant 22, small Cackling Goose (_minima_) 18, Richardson's Cackling Goose 16, Aleutian Cackling Goose 13, Emperor Goose 10, Dusky Canada Goose 9 (3 photographers), Lesser Canada Goose 7, Giant Canada Goose 5, Western Canada Goose 4, Greater Snow Goose 3, Taverner's Cackling Goose 2, Vancouver Canada Goose 0, Tule Goose 0. The other species have hundreds or more openly licensed sightings before that rule.
+    - The Dusky Canada Goose is the one form whose own season is closed: in the permit zones of Oregon and Washington, by the [2026 Pacific Flyway frameworks](https://www.fws.gov/sites/default/files/documents/2026-08/general-decision-frameworks-pacific-flyway-aug-2026.pdf). They define it by breast color and a bill length of 40 to 50 mm, which a photo cannot measure.
+    - Regulation status stays out of this milestone; it comes with DD-2.3.
+  - **Blocked:** 2026-12-25 — unsettled decisions.
+    1. Which geese to include? Options: (a) seven species (Canada, Cackling, Snow, Ross's, Greater White-fronted, Brant, Emperor) and five forms (Dusky Canada; Aleutian and small Cackling; Atlantic and Black Brant); (b) the seven species and the Dusky Canada Goose only; (c) every form with any photos. Recommendation: (a), since other forms have too few agreed photos or no part in the rules found so far.
+    2. How to ask about a form? Options: (a) as a second question after the species, scored on its own; (b) as an answer of its own among the choices, with half the points for the parent species. Recommendation: (a), since a parent and its form are never offered for the same card (DD-1.5), so (b) could not ask players to tell a Dusky from other Canada Geese.
 
 - [ ] **DD-2.2** Swans & Cranes and Marsh Birds packs
   - **Detail:** sketch

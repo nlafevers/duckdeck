@@ -58,5 +58,40 @@
     "id": "light-geese",
     "name": "Snow and Ross’s Geese",
     "taxa": ["snow-goose", "rosss-goose"]
+  },
+  {
+    "id": "white-swans",
+    "name": "Swans",
+    "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"]
+  },
+  {
+    "id": "cranes-and-herons",
+    "name": "Cranes and Great Blue Heron",
+    "taxa": ["sandhill-crane", "whooping-crane", "great-blue-heron"]
+  },
+  {
+    "id": "small-rails",
+    "name": "Small Rails",
+    "taxa": ["sora", "virginia-rail", "yellow-rail", "black-rail"]
+  },
+  {
+    "id": "large-rails",
+    "name": "Large Rails",
+    "taxa": ["king-rail", "clapper-rail", "ridgways-rail"]
+  },
+  {
+    "id": "gallinules",
+    "name": "Gallinules and Coot",
+    "taxa": ["common-gallinule", "purple-gallinule", "american-coot"]
+  },
+  {
+    "id": "snipe-and-dowitchers",
+    "name": "Snipe, Woodcock, and Dowitchers",
+    "taxa": [
+      "wilsons-snipe",
+      "american-woodcock",
+      "short-billed-dowitcher",
+      "long-billed-dowitcher"
+    ]
   }
 ]

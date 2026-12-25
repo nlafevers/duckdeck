@@ -10,6 +10,8 @@ export const groupNames: Record<SpeciesGroup, string> = {
   goose: 'Geese',
   swan: 'Swans',
   crane: 'Cranes',
-  rail: 'Rails and coots',
-  shorebird: 'Shorebirds',
+  heron: 'Herons',
+  pelican: 'Pelicans',
+  rail: 'Rails, gallinules, and coots',
+  shorebird: 'Snipe, woodcock, and other shorebirds',
 };

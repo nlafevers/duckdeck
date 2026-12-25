@@ -1,0 +1,310 @@
+[
+  {
+    "taxon": "sora",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-sora", "fws-harvest-2025-26"],
+    "note": "Widespread and common; about 3,900 taken by hunters in 2025."
+  },
+  {
+    "taxon": "sora",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["audubon-sora", "fws-harvest-2025-26"],
+    "note": "Widespread and common; about 26,100 taken by hunters in 2025."
+  },
+  {
+    "taxon": "sora",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-sora"],
+    "note": "Widespread and common."
+  },
+  {
+    "taxon": "sora",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-sora"],
+    "note": "Widespread and common."
+  },
+  {
+    "taxon": "virginia-rail",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-virginia-rail"],
+    "note": "Widespread and fairly common."
+  },
+  {
+    "taxon": "virginia-rail",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["audubon-virginia-rail"],
+    "note": "Widespread and fairly common."
+  },
+  {
+    "taxon": "virginia-rail",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-virginia-rail"],
+    "note": "Widespread and fairly common."
+  },
+  {
+    "taxon": "virginia-rail",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-virginia-rail"],
+    "note": "Widespread and fairly common."
+  },
+  {
+    "taxon": "king-rail",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-king-rail", "fws-king-rail-plan"],
+    "note": "Locally common near the coast, mostly in Florida and the Mid-Atlantic."
+  },
+  {
+    "taxon": "king-rail",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-king-rail-plan"],
+    "note": "Most live in Louisiana and the Mississippi Alluvial Valley. Very few pairs are left in the Midwest."
+  },
+  {
+    "taxon": "king-rail",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-king-rail-plan"],
+    "note": "Mostly on the coast of Texas."
+  },
+  {
+    "taxon": "clapper-rail",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26", "audubon-clapper-rail"],
+    "note": "About 56,200 taken by hunters in 2025, the most of any rail in the flyway."
+  },
+  {
+    "taxon": "clapper-rail",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-clapper-rail", "fws-harvest-2025-26"],
+    "note": "Only in the salt marshes of the Gulf Coast."
+  },
+  {
+    "taxon": "clapper-rail",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-clapper-rail", "fws-harvest-2025-26"],
+    "note": "Only in the salt marshes of the Texas coast."
+  },
+  {
+    "taxon": "ridgways-rail",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["audubon-ridgways-rail"],
+    "note": "Roughly 15,000 birds in a few marshes of California, Arizona, and Nevada."
+  },
+  {
+    "taxon": "yellow-rail",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["cosewic-yellow-rail"],
+    "note": "Breeds in Maine and Canada, and winters along the coast from North Carolina south."
+  },
+  {
+    "taxon": "yellow-rail",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["cosewic-yellow-rail"],
+    "note": "Breeds in Minnesota, Wisconsin, and Michigan, and winters on the Gulf Coast."
+  },
+  {
+    "taxon": "yellow-rail",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["cosewic-yellow-rail"],
+    "note": "Breeds in North Dakota and Montana, and winters on the Texas coast."
+  },
+  {
+    "taxon": "yellow-rail",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["cosewic-yellow-rail"],
+    "note": "A small group breeds in southwestern Oregon and northern California."
+  },
+  {
+    "taxon": "black-rail",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["fws-eastern-black-rail"],
+    "note": "Few are left north of Florida."
+  },
+  {
+    "taxon": "black-rail",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["fws-eastern-black-rail"],
+    "note": "A small number in Louisiana."
+  },
+  {
+    "taxon": "black-rail",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["fws-eastern-black-rail"],
+    "note": "On the Texas coast, and in small parts of Colorado and Kansas."
+  },
+  {
+    "taxon": "black-rail",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["audubon-black-rail", "nysdec-black-rail"],
+    "note": "Resident in a few marshes of California."
+  },
+  {
+    "taxon": "common-gallinule",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-common-gallinule", "fws-harvest-2025-26"],
+    "note": "Widespread, and about 15,300 gallinules were taken by hunters in 2025."
+  },
+  {
+    "taxon": "common-gallinule",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["audubon-common-gallinule", "fws-harvest-2025-26"],
+    "note": "Widespread, and about 56,800 gallinules were taken by hunters in 2025."
+  },
+  {
+    "taxon": "common-gallinule",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-common-gallinule", "fws-harvest-2025-26"],
+    "note": "Mostly in Texas; hunters took hardly any in 2025."
+  },
+  {
+    "taxon": "common-gallinule",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-common-gallinule", "fws-harvest-2025-26"],
+    "note": "In California and the Southwest."
+  },
+  {
+    "taxon": "purple-gallinule",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-purple-gallinule", "alabama-purple-gallinule"],
+    "note": "In summer in the Southeast, and all year in southern Florida."
+  },
+  {
+    "taxon": "purple-gallinule",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-purple-gallinule", "alabama-purple-gallinule"],
+    "note": "In summer along the Gulf Coast."
+  },
+  {
+    "taxon": "purple-gallinule",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-purple-gallinule"],
+    "note": "In summer in eastern Texas."
+  },
+  {
+    "taxon": "wilsons-snipe",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 68,900 taken by hunters in 2025."
+  },
+  {
+    "taxon": "wilsons-snipe",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 88,000 taken by hunters in 2025."
+  },
+  {
+    "taxon": "wilsons-snipe",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 113,900 taken by hunters in 2025."
+  },
+  {
+    "taxon": "wilsons-snipe",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 17,200 taken by hunters in 2025, counting Alaska."
+  },
+  {
+    "taxon": "american-woodcock",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 137,100 taken by hunters in the Eastern Management Region in 2025."
+  },
+  {
+    "taxon": "american-woodcock",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-harvest-2025-26"],
+    "note": "About 238,100 taken by hunters in the Central Management Region in 2025, most of them in this flyway."
+  },
+  {
+    "taxon": "short-billed-dowitcher",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["cosewic-short-billed-dowitcher", "audubon-short-billed-dowitcher"],
+    "note": "Migrates along the coast, and winters from New Jersey to Florida."
+  },
+  {
+    "taxon": "short-billed-dowitcher",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["cosewic-short-billed-dowitcher"],
+    "note": "Migrates through the Mississippi Valley, and winters on the Gulf Coast."
+  },
+  {
+    "taxon": "short-billed-dowitcher",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["cosewic-short-billed-dowitcher", "audubon-short-billed-dowitcher"],
+    "note": "Migrates across the Great Plains, and winters on the Texas coast."
+  },
+  {
+    "taxon": "short-billed-dowitcher",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["cosewic-short-billed-dowitcher"],
+    "note": "Migrates along the coast, and winters in California."
+  },
+  {
+    "taxon": "long-billed-dowitcher",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-long-billed-dowitcher"],
+    "note": "Scarce in the Northeast; some migrants reach the coast."
+  },
+  {
+    "taxon": "long-billed-dowitcher",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["audubon-long-billed-dowitcher"],
+    "note": "A common migrant."
+  },
+  {
+    "taxon": "long-billed-dowitcher",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-long-billed-dowitcher"],
+    "note": "A common migrant."
+  },
+  {
+    "taxon": "long-billed-dowitcher",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-long-billed-dowitcher"],
+    "note": "A common migrant, which also winters here."
+  }
+]

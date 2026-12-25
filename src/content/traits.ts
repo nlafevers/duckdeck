@@ -24,6 +24,8 @@ const alikeGroups: readonly SpeciesGroup[] = [
   'goose',
   'swan',
   'crane',
+  'heron',
+  'pelican',
   'rail',
   'shorebird',
 ];

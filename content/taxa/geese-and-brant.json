@@ -129,7 +129,14 @@
     "hasEclipse": false,
     "bandingCode": "SNGO",
     "inaturalistTaxonId": 558426,
-    "lookAlikes": ["rosss-goose", "emperor-goose", "greater-white-fronted-goose"],
+    "lookAlikes": [
+      "rosss-goose",
+      "emperor-goose",
+      "greater-white-fronted-goose",
+      "tundra-swan",
+      "whooping-crane",
+      "american-white-pelican"
+    ],
     "confusion": {
       "breedingMale": "medium",
       "other": "medium"
@@ -145,7 +152,10 @@
       "usgs-snow-goose",
       "adfg-geese",
       "du-emperor-goose",
-      "birding-world-folk-names"
+      "birding-world-folk-names",
+      "usgs-tundra-swan",
+      "tpwd-whooper-similar",
+      "mdc-white-pelican"
     ]
   },
   {

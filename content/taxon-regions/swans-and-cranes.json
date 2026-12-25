@@ -1,0 +1,177 @@
+[
+  {
+    "taxon": "tundra-swan",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["fws-population-status-2026"],
+    "note": "About 95,000 birds of the Eastern Population in 2026, which winter along the Atlantic coast."
+  },
+  {
+    "taxon": "tundra-swan",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["wdnr-swans", "fws-population-status-2026"],
+    "note": "Migrants of the Eastern Population, with large gatherings on the Upper Mississippi River in fall."
+  },
+  {
+    "taxon": "tundra-swan",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-population-status-2026"],
+    "note": "Migrants of the Eastern and Western Populations."
+  },
+  {
+    "taxon": "tundra-swan",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-population-status-2026"],
+    "note": "About 76,000 birds of the Western Population in 2026."
+  },
+  {
+    "taxon": "trumpeter-swan",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["atlantic-trumpeter-plan"],
+    "note": "Mostly in Ontario and New York; fewer than 75 were counted each year in the U.S. part of the flyway when the plan was written."
+  },
+  {
+    "taxon": "trumpeter-swan",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["mndnr-trumpeter-swan", "wdnr-swans"],
+    "note": "About 52,000 birds in Minnesota alone in 2022."
+  },
+  {
+    "taxon": "trumpeter-swan",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["nwf-trumpeter-swan"],
+    "note": "More than 1,000 birds in Nebraska; far fewer elsewhere."
+  },
+  {
+    "taxon": "trumpeter-swan",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["pacific-trumpeter-plan"],
+    "note": "About 25,000 birds of the Pacific Coast Population in 2005, wintering mostly in British Columbia and Washington, and a few in the Rocky Mountains."
+  },
+  {
+    "taxon": "mute-swan",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["du-mute-swan"],
+    "note": "About 6,000 birds, introduced from Europe. Numerous only along the coast from Massachusetts to the Chesapeake Bay."
+  },
+  {
+    "taxon": "mute-swan",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["du-mute-swan"],
+    "note": "About 8,000 birds in Michigan in 2019, and some in other Great Lakes states. Introduced from Europe."
+  },
+  {
+    "taxon": "mute-swan",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["du-mute-swan"],
+    "note": "Small introduced flocks around Puget Sound, Vancouver Island, and San Francisco Bay."
+  },
+  {
+    "taxon": "sandhill-crane",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-sandhill-crane-2026", "du-sandhill-crane"],
+    "note": "Resident in Florida and Georgia, and a wintering area of the Eastern Population."
+  },
+  {
+    "taxon": "sandhill-crane",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["fws-sandhill-crane-2026"],
+    "note": "The Eastern Population breeds around the Great Lakes, and birds of the Mid-Continent Population pass through Minnesota."
+  },
+  {
+    "taxon": "sandhill-crane",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["fws-sandhill-crane-2026"],
+    "note": "More than 500,000 birds of the Mid-Continent Population were counted in Nebraska in spring 2026."
+  },
+  {
+    "taxon": "sandhill-crane",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-sandhill-crane-2026", "du-sandhill-crane"],
+    "note": "About 25,000 birds of the Rocky Mountain Population, those of the lower Colorado River, and birds that breed in Alaska."
+  },
+  {
+    "taxon": "whooping-crane",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["icf-eastern-whooping-crane"],
+    "note": "An introduced flock of about 64 birds that migrates between Wisconsin and the Southeast."
+  },
+  {
+    "taxon": "whooping-crane",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["fws-whooping-crane-2026"],
+    "note": "About 540 birds wintered around the Aransas refuge in Texas in 2025–26; they migrate through the flyway."
+  },
+  {
+    "taxon": "great-blue-heron",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-great-blue-heron"],
+    "note": "Common and widespread."
+  },
+  {
+    "taxon": "great-blue-heron",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["audubon-great-blue-heron"],
+    "note": "Common and widespread."
+  },
+  {
+    "taxon": "great-blue-heron",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-great-blue-heron"],
+    "note": "Common and widespread."
+  },
+  {
+    "taxon": "great-blue-heron",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-great-blue-heron"],
+    "note": "Common and widespread."
+  },
+  {
+    "taxon": "american-white-pelican",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fwc-white-pelican", "audubon-white-pelican"],
+    "note": "Mostly a winter visitor to Florida."
+  },
+  {
+    "taxon": "american-white-pelican",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["mdc-white-pelican", "fwc-white-pelican"],
+    "note": "Migrates through and winters on the Gulf Coast."
+  },
+  {
+    "taxon": "american-white-pelican",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-white-pelican"],
+    "note": "Breeds on the northern Plains and winters on the Texas coast."
+  },
+  {
+    "taxon": "american-white-pelican",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-white-pelican"],
+    "note": "Large numbers winter in California."
+  }
+]

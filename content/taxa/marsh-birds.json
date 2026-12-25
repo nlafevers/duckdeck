@@ -1,0 +1,334 @@
+[
+  {
+    "id": "sora",
+    "commonName": "Sora",
+    "otherNames": ["Sora Rail"],
+    "scientificName": "Porzana carolina",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "SORA",
+    "inaturalistTaxonId": 162,
+    "lookAlikes": ["virginia-rail", "yellow-rail", "black-rail"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Short, thick yellow bill",
+      "Black face and throat with a gray breast, on adults",
+      "Flicks its short tail and shows white under it",
+      "Young birds are buff-brown without the black face, but larger than a Yellow Rail and spotted, not streaked, above"
+    ],
+    "sources": ["usgs-sora", "aab-sora", "mdc-snipe-rail-hunting", "pu-rails-and-snipe"]
+  },
+  {
+    "id": "virginia-rail",
+    "commonName": "Virginia Rail",
+    "otherNames": ["Marsh Hen"],
+    "scientificName": "Rallus limicola",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "VIRA",
+    "inaturalistTaxonId": 243,
+    "lookAlikes": ["sora", "king-rail", "clapper-rail", "ridgways-rail"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Long, slightly curved reddish bill",
+      "Gray cheeks beside a cinnamon breast",
+      "Much smaller than a King or Clapper Rail",
+      "Young birds are blotched blackish below"
+    ],
+    "sources": [
+      "mdc-virginia-rail",
+      "aab-virginia-rail",
+      "mdc-snipe-rail-hunting",
+      "pu-rails-and-snipe",
+      "usgs-clapper-rail"
+    ]
+  },
+  {
+    "id": "king-rail",
+    "commonName": "King Rail",
+    "otherNames": ["Marsh Hen"],
+    "scientificName": "Rallus elegans",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "KIRA",
+    "inaturalistTaxonId": 367715,
+    "lookAlikes": ["clapper-rail", "ridgways-rail", "virginia-rail"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Large rail with a long bill and a rusty-brown head, neck, and breast",
+      "Bold black and white bars on the flanks",
+      "Rusty cheeks, where a Virginia Rail has gray ones",
+      "Lives mostly in freshwater marshes"
+    ],
+    "sources": [
+      "fws-king-rail-plan",
+      "usgs-clapper-rail",
+      "mdc-virginia-rail",
+      "aab-ridgways-rail",
+      "pu-rails-and-snipe"
+    ]
+  },
+  {
+    "id": "clapper-rail",
+    "commonName": "Clapper Rail",
+    "otherNames": ["Marsh Hen"],
+    "scientificName": "Rallus crepitans",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "CLRA",
+    "inaturalistTaxonId": 367477,
+    "lookAlikes": ["king-rail", "ridgways-rail", "virginia-rail"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Large rail with a long bill, grayer and paler than a King Rail",
+      "Grayish cheeks, and less distinct bars on the flanks",
+      "Lives in salt marshes of the Atlantic and Gulf coasts",
+      "Birds of the Gulf Coast are browner than those of the Atlantic"
+    ],
+    "sources": [
+      "usgs-clapper-rail",
+      "fws-king-rail-plan",
+      "aab-virginia-rail",
+      "aab-ridgways-rail",
+      "pu-rails-and-snipe"
+    ]
+  },
+  {
+    "id": "ridgways-rail",
+    "commonName": "Ridgway's Rail",
+    "otherNames": [],
+    "scientificName": "Rallus obsoletus",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "RIRA",
+    "inaturalistTaxonId": 367475,
+    "lookAlikes": ["clapper-rail", "king-rail", "virginia-rail"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Large rail with a long bill and a warm cinnamon breast",
+      "Lives only in the West: marshes of the California coast, the Salton Sea, and the lower Colorado River",
+      "Nearly the same as a Clapper Rail, but their ranges do not meet",
+      "Flank bars are less distinct than a King or Virginia Rail’s"
+    ],
+    "sources": ["aab-ridgways-rail", "audubon-ridgways-rail", "aab-virginia-rail"]
+  },
+  {
+    "id": "yellow-rail",
+    "commonName": "Yellow Rail",
+    "otherNames": [],
+    "scientificName": "Coturnicops noveboracensis",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "YERA",
+    "inaturalistTaxonId": 542,
+    "lookAlikes": ["sora"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Tiny, with a short bill and a yellowish-buff face and breast",
+      "Broad buff streaks on a blackish back",
+      "White patch on the rear of the wing, seen when it flushes",
+      "Smaller than a young Sora, which has white spots instead of buff streaks"
+    ],
+    "sources": ["usgs-yellow-rail", "usgs-sora", "aab-sora", "mdc-snipe-rail-hunting"]
+  },
+  {
+    "id": "black-rail",
+    "commonName": "Black Rail",
+    "otherNames": [],
+    "scientificName": "Laterallus jamaicensis",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "BLRA",
+    "inaturalistTaxonId": 316,
+    "lookAlikes": ["sora"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "The smallest rail, about the size of a sparrow",
+      "Slate gray to black, with a chestnut nape and white specks on the back",
+      "Short black bill, and red eyes on adults",
+      "Downy chicks of other rails are black too, but have no white specks"
+    ],
+    "sources": ["fws-eastern-black-rail", "nysdec-black-rail", "aab-sora", "audubon-black-rail"]
+  },
+  {
+    "id": "common-gallinule",
+    "commonName": "Common Gallinule",
+    "otherNames": ["Moorhen", "Common Moorhen", "Florida Gallinule", "Mud Hen"],
+    "scientificName": "Gallinula galeata",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "COGA",
+    "inaturalistTaxonId": 144479,
+    "lookAlikes": ["american-coot", "purple-gallinule"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Red bill with a yellow tip and a red shield on the forehead, on adults",
+      "White stripe along the side, which coots and Purple Gallinules lack",
+      "Dark gray body with a brownish back",
+      "Young birds are brownish gray with a dull bill, but have the white side stripe"
+    ],
+    "sources": [
+      "aab-common-gallinule",
+      "usgs-common-moorhen",
+      "usgs-purple-gallinule",
+      "pgc-rails",
+      "birding-world-folk-names"
+    ]
+  },
+  {
+    "id": "purple-gallinule",
+    "commonName": "Purple Gallinule",
+    "otherNames": [],
+    "scientificName": "Porphyrio martinica",
+    "group": "rail",
+    "hasEclipse": false,
+    "bandingCode": "PUGA",
+    "inaturalistTaxonId": 519,
+    "lookAlikes": ["common-gallinule"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "Glossy purple-blue head and breast with a green back, on adults",
+      "Red bill with a yellow tip under a pale blue shield",
+      "Bright yellow legs with very long toes",
+      "Young birds are buff-brown with a greenish back, and have no white side stripe"
+    ],
+    "sources": ["aab-common-gallinule", "usgs-purple-gallinule", "audubon-purple-gallinule"]
+  },
+  {
+    "id": "wilsons-snipe",
+    "commonName": "Wilson's Snipe",
+    "otherNames": ["Common Snipe"],
+    "scientificName": "Gallinago delicata",
+    "group": "shorebird",
+    "hasEclipse": false,
+    "bandingCode": "WISN",
+    "inaturalistTaxonId": 144496,
+    "lookAlikes": ["american-woodcock", "short-billed-dowitcher", "long-billed-dowitcher"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Very long, straight bill on a stocky, short-legged bird",
+      "Bold pale stripes along the back and the head",
+      "White belly with barred flanks",
+      "Flushes with a harsh call and flies off in a zigzag on pointed wings"
+    ],
+    "sources": [
+      "usgs-common-snipe",
+      "mdc-wilsons-snipe",
+      "aab-wilsons-snipe",
+      "mdc-snipe-rail-hunting"
+    ]
+  },
+  {
+    "id": "american-woodcock",
+    "commonName": "American Woodcock",
+    "otherNames": ["Timberdoodle", "Bogsucker"],
+    "scientificName": "Scolopax minor",
+    "group": "shorebird",
+    "hasEclipse": false,
+    "bandingCode": "AMWO",
+    "inaturalistTaxonId": 3936,
+    "lookAlikes": ["wilsons-snipe"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Plump, with a very long bill and large eyes set far back",
+      "Plain buff-orange belly without bars",
+      "Pale bars across the back of the head, where a snipe has stripes along it",
+      "Rounded wings that twitter when it flushes; lives in woods and thickets"
+    ],
+    "sources": [
+      "usgs-american-woodcock",
+      "mdc-wilsons-snipe",
+      "aab-wilsons-snipe",
+      "birding-world-folk-names",
+      "pu-woodcock-names"
+    ]
+  },
+  {
+    "id": "short-billed-dowitcher",
+    "commonName": "Short-billed Dowitcher",
+    "otherNames": ["Dowitcher"],
+    "scientificName": "Limnodromus griseus",
+    "group": "shorebird",
+    "hasEclipse": false,
+    "bandingCode": "SBDO",
+    "inaturalistTaxonId": 3869,
+    "lookAlikes": ["long-billed-dowitcher", "wilsons-snipe"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Long, straight bill, white wedge up the back in flight, and longer legs than a snipe",
+      "In breeding plumage, often white on the belly, or evenly pale orange",
+      "Back looks flat while it feeds",
+      "Bill length does not tell it from a Long-billed; the call does: a soft, quick “tu-tu-tu”"
+    ],
+    "sources": [
+      "aab-short-billed-dowitcher",
+      "audubon-short-billed-dowitcher",
+      "audubon-long-billed-dowitcher",
+      "aab-wilsons-snipe",
+      "usgs-common-snipe"
+    ]
+  },
+  {
+    "id": "long-billed-dowitcher",
+    "commonName": "Long-billed Dowitcher",
+    "otherNames": ["Dowitcher"],
+    "scientificName": "Limnodromus scolopaceus",
+    "group": "shorebird",
+    "hasEclipse": false,
+    "bandingCode": "LBDO",
+    "inaturalistTaxonId": 3873,
+    "lookAlikes": ["short-billed-dowitcher", "wilsons-snipe"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Long, straight bill, white wedge up the back in flight, and longer legs than a snipe",
+      "In breeding plumage, deep chestnut below, down to the belly",
+      "Back looks humped and the belly round while it feeds",
+      "Call is a single sharp, high “keek”; prefers fresh water"
+    ],
+    "sources": [
+      "aab-short-billed-dowitcher",
+      "audubon-long-billed-dowitcher",
+      "aab-wilsons-snipe",
+      "usgs-common-snipe"
+    ]
+  }
+]

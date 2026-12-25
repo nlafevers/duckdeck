@@ -35,6 +35,8 @@ export const speciesGroupSchema = z.enum([
   'goose',
   'swan',
   'crane',
+  'heron',
+  'pelican',
   'rail',
   'shorebird',
 ]);

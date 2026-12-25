@@ -364,7 +364,7 @@ describe('points and rewards', () => {
     );
     render(<App />);
     await userEvent.click(await screen.findByRole('button', { name: 'Field journal' }));
-    const rails = screen.getByRole('region', { name: 'Rails and coots' });
+    const rails = screen.getByRole('region', { name: 'Rails, gallinules, and coots' });
     expect(rails).toHaveTextContent('7 in a row · 1 of 9');
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
 

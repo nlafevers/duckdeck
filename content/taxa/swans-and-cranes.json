@@ -1,0 +1,167 @@
+[
+  {
+    "id": "tundra-swan",
+    "commonName": "Tundra Swan",
+    "otherNames": ["Whistling Swan"],
+    "scientificName": "Cygnus columbianus",
+    "group": "swan",
+    "hasEclipse": false,
+    "bandingCode": "TUSW",
+    "inaturalistTaxonId": 6917,
+    "lookAlikes": ["trumpeter-swan", "mute-swan", "snow-goose"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Black bill, usually with a small yellow spot in front of the eye",
+      "Rounded head; the eye looks separate from the bill",
+      "Smaller than a Trumpeter, with a high, bugling call",
+      "Young birds are pale silvery gray and start turning white by midwinter"
+    ],
+    "sources": ["sibley-swans", "wdnr-swans", "usgs-tundra-swan"]
+  },
+  {
+    "id": "trumpeter-swan",
+    "commonName": "Trumpeter Swan",
+    "otherNames": [],
+    "scientificName": "Cygnus buccinator",
+    "group": "swan",
+    "hasEclipse": false,
+    "bandingCode": "TRUS",
+    "inaturalistTaxonId": 6915,
+    "lookAlikes": ["tundra-swan", "mute-swan"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "All-black bill, broad and wedge-shaped, that runs straight into the forehead",
+      "Black skin joins the eye to the bill; hardly ever a yellow spot",
+      "Low call like a toy trumpet",
+      "Young birds are sooty gray, and still all gray in January"
+    ],
+    "sources": ["sibley-swans", "wdnr-swans", "usgs-tundra-swan"]
+  },
+  {
+    "id": "mute-swan",
+    "commonName": "Mute Swan",
+    "otherNames": [],
+    "scientificName": "Cygnus olor",
+    "group": "swan",
+    "hasEclipse": false,
+    "bandingCode": "MUSW",
+    "inaturalistTaxonId": 6921,
+    "lookAlikes": ["tundra-swan", "trumpeter-swan"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Orange bill with a black knob at its base",
+      "Often holds its neck in an S-curve with the bill pointing down, and its wings arched",
+      "Usually quiet, but the wings hum loudly in flight",
+      "Young birds are brownish gray or white, with a dark or pinkish bill and no knob"
+    ],
+    "sources": ["wdnr-swans", "du-mute-swan", "usgs-tundra-swan"]
+  },
+  {
+    "id": "sandhill-crane",
+    "commonName": "Sandhill Crane",
+    "otherNames": [],
+    "scientificName": "Antigone canadensis",
+    "group": "crane",
+    "hasEclipse": false,
+    "bandingCode": "SACR",
+    "inaturalistTaxonId": 508048,
+    "lookAlikes": ["whooping-crane", "great-blue-heron"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "Gray all over, often stained rusty brown",
+      "Red skin on the crown and a pale cheek, on adults",
+      "Flies with its neck stretched out and its long legs trailing",
+      "Young birds have a feathered, rusty crown and no red"
+    ],
+    "sources": ["du-sandhill-crane", "aab-sandhill-crane", "icf-similar-birds"]
+  },
+  {
+    "id": "whooping-crane",
+    "commonName": "Whooping Crane",
+    "otherNames": ["Whooper"],
+    "scientificName": "Grus americana",
+    "group": "crane",
+    "hasEclipse": false,
+    "bandingCode": "WHCR",
+    "inaturalistTaxonId": 34,
+    "lookAlikes": ["sandhill-crane", "american-white-pelican", "snow-goose"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "Tall and white, with black only on the wingtips",
+      "Red crown and a black \"mustache\", on adults",
+      "Flies with its neck stretched out and its legs trailing far past the tail",
+      "Young birds are mottled rusty brown and white, with a rusty head"
+    ],
+    "sources": [
+      "aab-whooping-crane",
+      "tpwd-whooper-identify",
+      "tpwd-whooper-similar",
+      "icf-similar-birds",
+      "birding-world-folk-names"
+    ]
+  },
+  {
+    "id": "great-blue-heron",
+    "commonName": "Great Blue Heron",
+    "otherNames": [],
+    "scientificName": "Ardea herodias",
+    "group": "heron",
+    "hasEclipse": false,
+    "bandingCode": "GBHE",
+    "inaturalistTaxonId": 4956,
+    "lookAlikes": ["sandhill-crane"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "Blue-gray, with a heavy yellow bill",
+      "White crown with a black stripe that ends in plumes, on adults; young birds have a dark cap",
+      "Flies with its neck folded back in an S and its wings curved",
+      "No red on the head"
+    ],
+    "sources": ["usgs-great-blue-heron", "aab-sandhill-crane", "icf-similar-birds"]
+  },
+  {
+    "id": "american-white-pelican",
+    "commonName": "American White Pelican",
+    "otherNames": ["White Pelican"],
+    "scientificName": "Pelecanus erythrorhynchos",
+    "group": "pelican",
+    "hasEclipse": false,
+    "bandingCode": "AWPE",
+    "inaturalistTaxonId": 4334,
+    "lookAlikes": ["whooping-crane", "snow-goose"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "Huge white bird with a long orange bill and a pouch",
+      "Black along the whole rear half of the outer wing, reaching toward the body",
+      "Flies with its head pulled back, and the short legs do not stick out behind the tail",
+      "Flocks often circle and soar"
+    ],
+    "sources": [
+      "usgs-white-pelican",
+      "mdc-white-pelican",
+      "tpwd-whooper-similar",
+      "usgs-tundra-swan"
+    ]
+  }
+]

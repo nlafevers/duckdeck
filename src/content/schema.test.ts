@@ -3,10 +3,10 @@ import {
   cardSchema,
   packManifestSchema,
   photoSchema,
-  regulationStatusSchema,
+  stateRegulationsSchema,
   taxonSchema,
 } from './schema';
-import { makeLibrary, makeTaxon } from './fixtures';
+import { makeLibrary, makeStateRegulations, makeTaxon } from './fixtures';
 
 const photo = {
   id: 'mallard-001',
@@ -79,14 +79,31 @@ describe('cardSchema', () => {
   });
 });
 
-describe('regulationStatusSchema', () => {
-  it('requires a link to the official source', () => {
-    const status = { taxon: 'mallard', region: 'us-me', season: '2026-27', status: 'huntable' };
-    expect(regulationStatusSchema.safeParse(status).success).toBe(false);
-    expect(
-      regulationStatusSchema.safeParse({ ...status, sourceUrl: 'https://example.gov/rules' })
-        .success,
-    ).toBe(true);
+describe('stateRegulationsSchema', () => {
+  const state = makeStateRegulations();
+  const bag = state.bags[0];
+
+  it('accepts limits with their sources', () => {
+    expect(stateRegulationsSchema.safeParse(state).success).toBe(true);
+  });
+
+  it.each([undefined, []])(
+    'rejects a bag, a limit, or a closed bird with sources %j',
+    (sources) => {
+      const closed = { taxa: ['mottled-duck'], status: 'closed', reason: 'No season.' };
+      const broken = [
+        { ...state, bags: [{ ...bag, sources }] },
+        { ...state, bags: [{ ...bag, rules: [{ ...bag?.rules[0], sources }] }] },
+        { ...state, noBag: [{ ...closed, sources }] },
+      ];
+      for (const entry of broken)
+        expect(stateRegulationsSchema.safeParse(entry).success).toBe(false);
+    },
+  );
+
+  it('rejects a source without a link', () => {
+    const sources = state.sources.map((source) => ({ ...source, url: undefined }));
+    expect(stateRegulationsSchema.safeParse({ ...state, sources }).success).toBe(false);
   });
 });
 

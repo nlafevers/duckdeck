@@ -1,0 +1,250 @@
+{
+  "region": "us-tx",
+  "season": "2026-27",
+  "checked": "2026-12-25",
+  "sources": [
+    {
+      "id": "tpwd-duck",
+      "title": "Duck seasons and bag limits, 2026–27",
+      "publisher": "Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/duck",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "tpwd-goose",
+      "title": "Goose seasons and bag limits, 2026–27",
+      "publisher": "Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/goose/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "tpwd-rails",
+      "title": "Rails, gallinules, and moorhens, 2026–27",
+      "publisher": "Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/king-and-clapper-rails/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "tpwd-snipe",
+      "title": "Wilson’s Snipe, 2026–27",
+      "publisher": "Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/wilsons-snipe-common-snipe-or-jacksnipe",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "tpwd-woodcock",
+      "title": "Woodcock, 2026–27",
+      "publisher": "Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/woodcock",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "tpwd-crane",
+      "title": "Sandhill Crane, 2026–27",
+      "publisher": "Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/regs/animals/sandhill-crane",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "tpwd-illegal",
+      "title": "Species illegal to hunt: migratory game birds",
+      "publisher": "Texas Parks and Wildlife Department",
+      "url": "https://tpwd.texas.gov/regulations/outdoor-annual/hunting/migratory-game-bird-regulations/illegal-species",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 5,
+          "sources": ["tpwd-duck"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["tpwd-duck"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["tpwd-duck"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["tpwd-duck"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["tpwd-duck"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["tpwd-duck"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 1,
+          "sources": ["tpwd-duck"]
+        },
+        {
+          "label": "Dusky ducks: Mottled, Mexican, and American Black Ducks together",
+          "taxa": ["mottled-duck", "mexican-duck", "american-black-duck"],
+          "note": "None in the first 5 days.",
+          "limit": 1,
+          "sources": ["tpwd-duck"]
+        }
+      ],
+      "sources": ["tpwd-duck"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["tpwd-duck"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "rules": [
+        {
+          "label": "White-fronted Geese",
+          "taxa": ["greater-white-fronted-goose"],
+          "note": "The Western Zone allows 5.",
+          "limit": 2,
+          "sources": ["tpwd-goose"]
+        }
+      ],
+      "sources": ["tpwd-goose", "fws-conditions"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["tpwd-goose"]
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["tpwd-rails"]
+    },
+    {
+      "id": "king-clapper-rails",
+      "name": "King and Clapper Rails",
+      "taxa": ["king-rail", "clapper-rail"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["tpwd-rails"]
+    },
+    {
+      "id": "gallinules",
+      "name": "Gallinules",
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["tpwd-rails"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["tpwd-snipe"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["tpwd-woodcock"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 2,
+      "permit": true,
+      "note": "Only in some zones, and with a federal permit. Zones A and B allow 3.",
+      "rules": [],
+      "sources": ["tpwd-crane"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "Texas lists swans as illegal to hunt.",
+      "sources": ["tpwd-illegal"]
+    }
+  ]
+}

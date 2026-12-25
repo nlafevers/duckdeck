@@ -5,6 +5,7 @@ import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
 import { listDifficulties } from '../../src/content/manifest-report';
+import { findStatus } from '../../src/content/regulations';
 import { otherForm } from '../../src/content/schema';
 import { createPlayer } from '../../src/engine/player';
 import { createChallenge, defaultChallenge, listBirdSets } from '../../src/game/challenge';
@@ -73,6 +74,29 @@ describe('repository content', () => {
       expect(parentsOf(state)).toEqual(['central-flyway', 'pacific-flyway']);
     },
   );
+
+  it('has bag limits for the first six states (D-043)', () => {
+    const states = library.regulations.states.map(({ region }) => region);
+    expect(states.sort()).toEqual(['us-ar', 'us-ca', 'us-la', 'us-me', 'us-mn', 'us-tx']);
+  });
+
+  it.each([
+    ['us-me', 'barrows-goldeneye', 'closed'],
+    ['us-me', 'common-goldeneye', 'huntable'],
+    ['us-me', 'common-eider', 'restricted'],
+    ['us-tx', 'sandhill-crane', 'restricted'],
+    ['us-ar', 'sandhill-crane', 'closed'],
+    ['us-tx', 'whooping-crane', 'protected'],
+    ['us-ca', 'trumpeter-swan', 'protected'],
+    ['us-ca', 'mallard', 'restricted'],
+  ])('knows that in %s, the %s is %s', (region, taxon, status) => {
+    const { federal, states } = library.regulations;
+    const state = states.find((entry) => entry.region === region);
+    if (!federal || !state) throw new Error(`There are no rules for ${region}`);
+    const found = findStatus(taxon, state, federal);
+    expect(found?.status).toBe(status);
+    expect(found?.sources.length).toBeGreaterThan(0);
+  });
 
   it('places every Canadian province and territory in at least one flyway', () => {
     const codes = 'ab bc mb nb nl ns nt nu on pe qc sk yt'.split(' ');

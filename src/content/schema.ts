@@ -180,23 +180,76 @@ export const taxonRegionSchema = z.strictObject({
 });
 export type TaxonRegion = z.infer<typeof taxonRegionSchema>;
 
-export const regulationStatusValueSchema = z.enum([
+/** Broad legal status of a taxon in a state and season, as training material only (D-009). */
+export const regulationStatusSchema = z.enum([
   'huntable',
+  /** Has a limit of its own, needs a permit, or falls under special rules. */
   'restricted',
+  /** Without a season. */
   'closed',
+  /** Protected by law, whatever the season. */
   'protected',
 ]);
+export type RegulationStatus = z.infer<typeof regulationStatusSchema>;
 
-/** Broad legal status, as training material only (D-009). No data is stored until Phase 2. */
-export const regulationStatusSchema = z.strictObject({
-  taxon: idSchema,
-  region: idSchema,
+const limitSchema = z.int().nonnegative();
+const regulationSourcesSchema = z.array(idSchema).min(1, 'needs a source');
+
+/** A limit within a bag, such as 2 hens among the Mallards. Several can apply to one bird. */
+export const limitRuleSchema = z.strictObject({
+  label: textSchema,
+  taxa: z.array(idSchema).min(1),
+  /** Counts only hens. */
+  hensOnly: z.literal(true).optional(),
+  /** The limit is for each species by itself, not for all of them together. */
+  eachSpecies: z.literal(true).optional(),
+  limit: limitSchema,
+  /** For example, where or when the state allows more. */
+  note: textSchema.optional(),
+  sources: regulationSourcesSchema,
+});
+export type LimitRule = z.infer<typeof limitRuleSchema>;
+
+/** Birds that share a daily limit, and the limits within it. */
+export const bagSchema = z.strictObject({
+  id: idSchema,
+  name: textSchema,
+  taxa: z.array(idSchema).min(1),
+  limit: limitSchema,
+  /** Whether hunting them needs a permit besides the usual license and stamps. */
+  permit: z.literal(true).optional(),
+  note: textSchema.optional(),
+  rules: z.array(limitRuleSchema),
+  sources: regulationSourcesSchema,
+});
+export type Bag = z.infer<typeof bagSchema>;
+
+/** Birds that belong in no bag, and why. */
+export const noBagSchema = z.strictObject({
+  taxa: z.array(idSchema).min(1),
+  status: regulationStatusSchema.exclude(['huntable']),
+  reason: textSchema,
+  sources: regulationSourcesSchema,
+});
+export type NoBag = z.infer<typeof noBagSchema>;
+
+/** Birds that may not be hunted in any state. */
+export const federalRegulationsSchema = z.strictObject({
   /** Hunting season, such as `2026-27`. */
   season: z.string().regex(/^\d{4}-\d{2}$/, 'must be a hunting season, such as "2026-27"'),
-  status: regulationStatusValueSchema,
-  sourceUrl: httpsUrlSchema,
+  /** When every entry was last compared with its sources. */
+  checked: dateSchema,
+  sources: z.array(sourceSchema).min(1),
+  noBag: z.array(noBagSchema),
 });
-export type RegulationStatus = z.infer<typeof regulationStatusSchema>;
+export type FederalRegulations = z.infer<typeof federalRegulationsSchema>;
+
+/** The daily limits of one state in one season (D-043). */
+export const stateRegulationsSchema = federalRegulationsSchema.extend({
+  region: idSchema,
+  bags: z.array(bagSchema).min(1),
+});
+export type StateRegulations = z.infer<typeof stateRegulationsSchema>;
 
 /** The only licenses DuckDeck accepts (D-005). Do not extend this list without a new decision. */
 export const photoLicenseSchema = z.enum([

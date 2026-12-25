@@ -26,6 +26,7 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       taxonRegions,
       curations: [],
       difficulty,
+      regulations: { federal: null, states: [] },
     }),
     ...findPhotoProblems(photos, taxa),
     ...photos

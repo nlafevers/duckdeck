@@ -1,0 +1,224 @@
+{
+  "region": "us-ca",
+  "season": "2026-27",
+  "checked": "2026-12-25",
+  "sources": [
+    {
+      "id": "cdfw-section-502",
+      "title": "Waterfowl, coot, and moorhen regulations for 2026–27 (Title 14, Section 502)",
+      "publisher": "California Fish and Game Commission",
+      "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=246730",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "cdfw-upland",
+      "title": "Upland game bird hunting, 2026–27",
+      "publisher": "California Department of Fish and Wildlife",
+      "url": "https://wildlife.ca.gov/Hunting/Upland-Game-Birds",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "cdfw-fully-protected",
+      "title": "Fully protected animals",
+      "publisher": "California Department of Fish and Wildlife",
+      "url": "https://wildlife.ca.gov/Conservation/Fully-Protected",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "cdfw-mute-swan",
+      "title": "New legislation adds invasive mute swan to list of nongame birds that may be taken",
+      "publisher": "California Department of Fish and Wildlife",
+      "url": "https://wildlife.ca.gov/News/Archive/new-legislation-adds-invasive-mute-swan-to-list-of-nongame-birds-that-may-be-taken",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 7,
+      "rules": [
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["cdfw-section-502"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["cdfw-section-502"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["cdfw-section-502"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["cdfw-section-502"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 2,
+          "sources": ["cdfw-section-502"]
+        }
+      ],
+      "sources": ["cdfw-section-502"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots and Common Gallinules",
+      "taxa": ["american-coot", "common-gallinule"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["cdfw-section-502"]
+    },
+    {
+      "id": "geese",
+      "name": "Geese",
+      "taxa": [
+        "canada-goose",
+        "cackling-goose",
+        "greater-white-fronted-goose",
+        "snow-goose",
+        "rosss-goose"
+      ],
+      "limit": 23,
+      "note": "For the Southern California Zone. Other zones allow 25 or 30.",
+      "rules": [
+        {
+          "label": "Snow and Ross’s Geese together",
+          "taxa": ["snow-goose", "rosss-goose"],
+          "limit": 20,
+          "sources": ["cdfw-section-502"]
+        },
+        {
+          "label": "Canada, Cackling, and White-fronted Geese together",
+          "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+          "note": "For the Southern California Zone. Other zones allow 5 or 10.",
+          "limit": 3,
+          "sources": ["cdfw-section-502"]
+        },
+        {
+          "label": "Canada Geese",
+          "taxa": ["canada-goose"],
+          "note": "For the North Coast. Other areas allow more. The state calls them Large Canada Geese.",
+          "limit": 1,
+          "sources": ["cdfw-section-502"]
+        }
+      ],
+      "sources": ["cdfw-section-502"]
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 2,
+      "rules": [],
+      "sources": ["cdfw-section-502"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["cdfw-upland"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "No rail season is open in California.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["purple-gallinule"],
+      "status": "closed",
+      "reason": "California’s season is only for coots and Common Gallinules.",
+      "sources": ["cdfw-section-502"]
+    },
+    {
+      "taxa": ["american-woodcock"],
+      "status": "closed",
+      "reason": "No woodcock season is open in California.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["sandhill-crane"],
+      "status": "closed",
+      "reason": "No crane season is open in California, and Greater Sandhill Cranes are fully protected.",
+      "sources": ["fws-conditions", "cdfw-fully-protected"]
+    },
+    {
+      "taxa": ["trumpeter-swan"],
+      "status": "protected",
+      "reason": "Fully protected in California.",
+      "sources": ["cdfw-fully-protected"]
+    },
+    {
+      "taxa": ["tundra-swan"],
+      "status": "closed",
+      "reason": "A native swan that may not be hunted in California.",
+      "sources": ["cdfw-mute-swan"]
+    },
+    {
+      "taxa": ["mute-swan"],
+      "status": "restricted",
+      "reason": "Not a game bird. Licensed hunters may take it under a separate law, so it belongs to no bag.",
+      "sources": ["cdfw-mute-swan"]
+    }
+  ]
+}

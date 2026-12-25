@@ -1,0 +1,77 @@
+{
+  "season": "2026-27",
+  "checked": "2026-12-25",
+  "sources": [
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "fws-protected-birds",
+      "title": "List of birds protected by the Migratory Bird Treaty Act (88 FR 49310)",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/federal_register_document/2023-15551.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "ecfr-muscovy",
+      "title": "50 CFR 21.174: Control order for Muscovy ducks",
+      "publisher": "Office of the Federal Register",
+      "url": "https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21/subpart-D/section-21.174",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["muscovy-duck"],
+      "status": "protected",
+      "reason": "A protected bird. Taking one where it lives wild, in South Texas, needs a federal permit.",
+      "sources": ["fws-protected-birds", "ecfr-muscovy"]
+    },
+    {
+      "taxa": ["spectacled-eider", "stellers-eider"],
+      "status": "protected",
+      "reason": "A protected bird. The season is closed in Alaska, the only state where it is regular.",
+      "sources": ["fws-protected-birds", "fws-conditions"]
+    },
+    {
+      "taxa": ["emperor-goose"],
+      "status": "closed",
+      "reason": "The season is closed in Alaska, the only state where it is regular.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["whooping-crane"],
+      "status": "protected",
+      "reason": "A protected bird. Crane seasons are only for Sandhill Cranes.",
+      "sources": ["fws-protected-birds", "fws-conditions"]
+    },
+    {
+      "taxa": ["ridgways-rail", "yellow-rail", "black-rail"],
+      "status": "protected",
+      "reason": "A protected bird. Rail seasons are only for Soras and Virginia, King, and Clapper Rails.",
+      "sources": ["fws-protected-birds", "fws-conditions"]
+    },
+    {
+      "taxa": [
+        "short-billed-dowitcher",
+        "long-billed-dowitcher",
+        "greater-yellowlegs",
+        "lesser-yellowlegs",
+        "pectoral-sandpiper"
+      ],
+      "status": "protected",
+      "reason": "A protected bird. Among shorebirds, only snipe and woodcock have seasons.",
+      "sources": ["fws-protected-birds", "fws-conditions"]
+    },
+    {
+      "taxa": ["great-blue-heron", "american-white-pelican"],
+      "status": "protected",
+      "reason": "A protected bird, not a game bird.",
+      "sources": ["fws-protected-birds"]
+    }
+  ]
+}

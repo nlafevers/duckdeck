@@ -3,17 +3,20 @@ import { toCards, toPhotos } from './curation';
 import type {
   Curation,
   DifficultyRecords,
+  FederalRegulations,
   LookAlikeGroup,
   Pack,
   Region,
   RegionKind,
   RegionSet,
   Source,
+  StateRegulations,
   Taxon,
   TaxonRegion,
 } from './schema';
 import { findDuplicates } from './duplicates';
 import { findLabelProblems } from './labels';
+import { findRegulationProblems } from './regulations';
 
 /** All authored content, from which packs are built. */
 export interface ContentLibrary {
@@ -25,6 +28,13 @@ export interface ContentLibrary {
   taxonRegions: TaxonRegion[];
   curations: Curation[];
   difficulty: DifficultyRecords;
+  regulations: Regulations;
+}
+
+export interface Regulations {
+  /** Null in a pack, and when the file cannot be read, which is a problem of its own. */
+  federal: FederalRegulations | null;
+  states: StateRegulations[];
 }
 
 const allowedParentKinds: Record<RegionKind, readonly RegionKind[]> = {
@@ -49,6 +59,7 @@ export function findIntegrityProblems(library: ContentLibrary): string[] {
     ...findPackProblems(library),
     ...findSourceProblems(library),
     ...findCurationProblems(library),
+    ...findRegulationProblems(library),
   ];
 }
 

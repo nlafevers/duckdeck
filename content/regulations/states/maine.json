@@ -1,0 +1,313 @@
+{
+  "region": "us-me",
+  "season": "2026-27",
+  "checked": "2026-12-25",
+  "sources": [
+    {
+      "id": "mdifw-migratory",
+      "title": "Migratory game bird hunting seasons and bag limits, 2026–27",
+      "publisher": "Maine Department of Inland Fisheries and Wildlife",
+      "url": "https://www.maine.gov/IFW/docs/26-MDIFW-10-Migratory-stand-alone-2026-27.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "fws-seasons",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-02: seasons in certain states, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-09/mgbh-memorandum-2026-seasons_0.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-25"
+    },
+    {
+      "id": "maine-wild-birds",
+      "title": "Maine Revised Statutes, Title 12, §11851: Hunting or trapping wild birds",
+      "publisher": "Maine Legislature",
+      "url": "https://legislature.maine.gov/statutes/12/title12sec11851.html",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Any one species",
+          "taxa": [
+            "black-bellied-whistling-duck",
+            "fulvous-whistling-duck",
+            "wood-duck",
+            "mallard",
+            "american-black-duck",
+            "mottled-duck",
+            "mexican-duck",
+            "gadwall",
+            "american-wigeon",
+            "eurasian-wigeon",
+            "northern-pintail",
+            "northern-shoveler",
+            "blue-winged-teal",
+            "cinnamon-teal",
+            "green-winged-teal",
+            "canvasback",
+            "redhead",
+            "ring-necked-duck",
+            "tufted-duck",
+            "greater-scaup",
+            "lesser-scaup",
+            "common-eider",
+            "king-eider",
+            "surf-scoter",
+            "white-winged-scoter",
+            "black-scoter",
+            "long-tailed-duck",
+            "bufflehead",
+            "common-goldeneye",
+            "ruddy-duck"
+          ],
+          "eachSpecies": true,
+          "limit": 4,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "American Black Ducks",
+          "taxa": ["american-black-duck"],
+          "limit": 2,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 1,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Mottled Ducks",
+          "taxa": ["mottled-duck"],
+          "limit": 1,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Fulvous Whistling-Ducks",
+          "taxa": ["fulvous-whistling-duck"],
+          "limit": 1,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Sea ducks: eiders, scoters, and Long-tailed Ducks together",
+          "taxa": [
+            "common-eider",
+            "king-eider",
+            "surf-scoter",
+            "white-winged-scoter",
+            "black-scoter",
+            "long-tailed-duck"
+          ],
+          "limit": 4,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Scoters, all kinds together",
+          "taxa": ["surf-scoter", "white-winged-scoter", "black-scoter"],
+          "limit": 3,
+          "sources": ["fws-seasons"]
+        },
+        {
+          "label": "Long-tailed Ducks",
+          "taxa": ["long-tailed-duck"],
+          "limit": 3,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Eiders, all kinds together",
+          "taxa": ["common-eider", "king-eider"],
+          "limit": 2,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        },
+        {
+          "label": "Hen eiders",
+          "taxa": ["common-eider", "king-eider"],
+          "hensOnly": true,
+          "limit": 1,
+          "sources": ["mdifw-migratory", "fws-seasons"]
+        }
+      ],
+      "sources": ["mdifw-migratory", "fws-seasons"]
+    },
+    {
+      "id": "mergansers",
+      "name": "Mergansers",
+      "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"],
+      "limit": 5,
+      "note": "In addition to the ducks.",
+      "rules": [],
+      "sources": ["mdifw-migratory", "fws-seasons"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 5,
+      "note": "In addition to the ducks.",
+      "rules": [],
+      "sources": ["mdifw-migratory", "fws-seasons"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+      "limit": 2,
+      "note": "The Coastal Zone allows 3.",
+      "rules": [],
+      "sources": ["mdifw-migratory", "fws-seasons"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["mdifw-migratory", "fws-seasons"]
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 1,
+      "rules": [],
+      "sources": ["mdifw-migratory", "fws-seasons"]
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["mdifw-migratory", "fws-seasons"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["mdifw-migratory"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["mdifw-migratory"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["harlequin-duck"],
+      "status": "closed",
+      "reason": "Maine has a closed season for it, like the whole Atlantic Flyway.",
+      "sources": ["mdifw-migratory", "fws-conditions"]
+    },
+    {
+      "taxa": ["barrows-goldeneye"],
+      "status": "closed",
+      "reason": "Maine has a closed season for it.",
+      "sources": ["mdifw-migratory"]
+    },
+    {
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "Maine has a closed season for gallinules.",
+      "sources": ["mdifw-migratory"]
+    },
+    {
+      "taxa": ["king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "No season for these rails is open in Maine.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in Maine.",
+      "sources": ["fws-conditions", "maine-wild-birds"]
+    },
+    {
+      "taxa": ["sandhill-crane"],
+      "status": "closed",
+      "reason": "No crane season is open in Maine.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

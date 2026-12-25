@@ -7,8 +7,10 @@ import type {
   Abundance,
   CuratedPhoto,
   DifficultyRecords,
+  FederalRegulations,
   PackManifest,
   SpeciesGroup,
+  StateRegulations,
   Taxon,
 } from './schema';
 
@@ -86,6 +88,69 @@ export function makeCuratedPhoto(
 
 export const noDifficulty: DifficultyRecords = { bird: {}, view: {}, photo: {}, question: {} };
 
+/** No state opens a season for the Mottled Duck. */
+export function makeFederalRegulations(): FederalRegulations {
+  return {
+    season: '2026-27',
+    checked: '2026-09-15',
+    sources: [
+      {
+        id: 'federal-rules',
+        title: 'Federal rules',
+        publisher: 'An agency',
+        url: 'https://www.fws.gov/rules',
+        accessed: '2026-09-15',
+      },
+    ],
+    noBag: [
+      {
+        taxa: ['mottled-duck'],
+        status: 'protected',
+        reason: 'A protected bird.',
+        sources: ['federal-rules'],
+      },
+    ],
+  };
+}
+
+/** A state that allows 4 Mallards a day, with 2 hens. */
+export function makeStateRegulations(overrides: Partial<StateRegulations> = {}): StateRegulations {
+  return {
+    region: 'us-xx',
+    season: '2026-27',
+    checked: '2026-09-15',
+    sources: [
+      {
+        id: 'state-rules',
+        title: 'State rules',
+        publisher: 'A state agency',
+        url: 'https://wildlife.example.gov/rules',
+        accessed: '2026-09-15',
+      },
+    ],
+    bags: [
+      {
+        id: 'ducks',
+        name: 'Ducks',
+        taxa: ['mallard'],
+        limit: 4,
+        rules: [
+          {
+            label: 'Hen Mallards',
+            taxa: ['mallard'],
+            hensOnly: true,
+            limit: 2,
+            sources: ['state-rules'],
+          },
+        ],
+        sources: ['state-rules'],
+      },
+    ],
+    noBag: [],
+    ...overrides,
+  };
+}
+
 export function makeLibrary(): ContentLibrary {
   return {
     sources: [
@@ -141,6 +206,7 @@ export function makeLibrary(): ContentLibrary {
       { taxon: 'mottled-duck', photos: [makeCuratedPhoto(2)] },
     ],
     difficulty: noDifficulty,
+    regulations: { federal: makeFederalRegulations(), states: [makeStateRegulations()] },
   };
 }
 

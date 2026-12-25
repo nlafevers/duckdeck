@@ -1,0 +1,1010 @@
+{
+  "taxon": "sora",
+  "photos": [
+    {
+      "id": "sora-inat-415904108",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/233987556",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/415904108/large.jpg",
+      "bytes": 1184527,
+      "author": "Spencer Hurt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Spencer Hurt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["buffy breast and face without black"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.421,
+            "y": 0.303,
+            "width": 0.186,
+            "height": 0.32
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-410830923",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/231321026",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/410830923/large.jpeg",
+      "bytes": 378467,
+      "author": "John Krampl",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Krampl, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["buffy breast and face without black"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.565,
+            "width": 0.248,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-101511902",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63269204",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101511902/large.jpg",
+      "bytes": 590016,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short yellow bill", "gray neck and breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-27976304",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18310279",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27976304/large.jpeg",
+      "bytes": 350935,
+      "author": "Thomas Koffel",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thomas Koffel, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black face", "short yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.336,
+            "width": 0.249,
+            "height": 0.29
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-449673054",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/251325213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449673054/large.jpeg",
+      "bytes": 174831,
+      "author": "Russ Namitz",
+      "license": "CC0-1.0",
+      "attribution": "Russ Namitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-133434438",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/81353563",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/133434438/large.jpeg",
+      "bytes": 147857,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.047,
+            "y": 0.019,
+            "width": 0.934,
+            "height": 0.359
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-51379088",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/32744131",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51379088/large.jpg",
+      "bytes": 216479,
+      "author": "Bob Nieman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Nieman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short yellow bill", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-640737902",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/351136271",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/640737902/large.jpg",
+      "bytes": 722589,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "gray neck and breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-596577473",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329146213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/596577473/large.jpg",
+      "bytes": 210467,
+      "author": "Peter Chen 2.0",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black face",
+          "short yellow bill",
+          "brown back with fine white streaks",
+          "white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-618281646",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339828983",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/618281646/large.jpg",
+      "bytes": 200001,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["buffy breast and face without black"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.285,
+            "width": 0.373,
+            "height": 0.467
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-166663612",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/99913337",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/166663612/large.jpeg",
+      "bytes": 609543,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["short yellow bill", "gray neck and breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.357,
+            "width": 0.373,
+            "height": 0.352
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-109810428",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67894188",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109810428/large.jpeg",
+      "bytes": 340936,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-228463825",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/134069278",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/228463825/large.jpeg",
+      "bytes": 224354,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-108934714",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67277252",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108934714/large.jpeg",
+      "bytes": 525424,
+      "author": "Daniel Benefiel",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Benefiel, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brown back with fine white streaks", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-113732390",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70011027",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113732390/large.jpeg",
+      "bytes": 293834,
+      "author": "Jeff Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jeff Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short yellow bill", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-200896387",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/118875569",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/200896387/large.jpg",
+      "bytes": 287733,
+      "author": "Kevin Krebs",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kevin Krebs, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-342842197",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194955679",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342842197/large.jpg",
+      "bytes": 569612,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "cocked tail, white below"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-346595574",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196872475",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346595574/large.jpg",
+      "bytes": 289931,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short yellow bill", "brown back with fine white streaks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-612515611",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/336997092",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/612515611/large.jpg",
+      "bytes": 225368,
+      "author": "zr217",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) zr217, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.121,
+            "width": 0.389,
+            "height": 0.584
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-321920620",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/184427961",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/321920620/large.jpeg",
+      "bytes": 494255,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.544,
+            "width": 0.389,
+            "height": 0.227
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-98729363",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61682863",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/98729363/large.jpeg",
+      "bytes": 131869,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "cocked tail, white below"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.234,
+            "y": 0.212,
+            "width": 0.435,
+            "height": 0.559
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-110155912",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68082934",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110155912/large.jpeg",
+      "bytes": 253224,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black face",
+          "short yellow bill",
+          "gray neck and breast",
+          "white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-346197100",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196673280",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346197100/large.jpg",
+      "bytes": 373157,
+      "author": "John Rosford",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Rosford, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "gray neck and breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-23205849",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/15465856",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23205849/large.jpeg",
+      "bytes": 279311,
+      "author": "kclarksdnhmorg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kclarksdnhmorg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["buffy breast and face without black"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-588671114",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325167747",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588671114/large.jpg",
+      "bytes": 390340,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-212323364",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/125215637",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/212323364/large.jpg",
+      "bytes": 71267,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black face", "short yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.243,
+            "y": 0.495,
+            "width": 0.485,
+            "height": 0.181
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-11167215",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8394406",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11167215/large.jpg",
+      "bytes": 334691,
+      "author": "W. Terry Hunefeld",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) W. Terry Hunefeld, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black face", "short yellow bill", "gray neck and breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sora-inat-764022122",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414969592",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/764022122/large.jpg",
+      "bytes": 130278,
+      "author": "Katrina Smith",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Katrina Smith, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black face", "short yellow bill", "gray neck and breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.374,
+            "y": 0.274,
+            "width": 0.42,
+            "height": 0.31
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

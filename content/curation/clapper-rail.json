@@ -1,0 +1,1001 @@
+{
+  "taxon": "clapper-rail",
+  "photos": [
+    {
+      "id": "clapper-rail-inat-463653212",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258425763",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463653212/large.jpg",
+      "bytes": 489232,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-145279406",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/88075948",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/145279406/large.jpg",
+      "bytes": 268759,
+      "author": "Caroline Quinn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Caroline Quinn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.315,
+            "width": 0.405,
+            "height": 0.415
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-465249245",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259207146",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465249245/large.jpg",
+      "bytes": 793878,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long orange bill", "white under the cocked tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-182919147",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108622043",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182919147/large.jpg",
+      "bytes": 329207,
+      "author": "Nathan May",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan May, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-84396278",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/53072970",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/84396278/large.jpeg",
+      "bytes": 155122,
+      "author": "Abby Darrah",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Abby Darrah, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-318258896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/182526315",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318258896/large.jpg",
+      "bytes": 382752,
+      "author": "Robin White",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robin White, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-1570862",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1251107",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1570862/large.JPG",
+      "bytes": 564987,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-378225135",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/214005329",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/378225135/large.jpg",
+      "bytes": 314967,
+      "author": "Robin White",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robin White, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["grayish body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.187,
+            "y": 0.379,
+            "width": 0.28,
+            "height": 0.349
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-20884131",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14102271",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20884131/large.jpeg",
+      "bytes": 260660,
+      "author": "Bobby McCabe",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bobby McCabe, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-154124401",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/93030393",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/154124401/large.jpg",
+      "bytes": 311618,
+      "author": "Caroline Quinn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Caroline Quinn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["grayish body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.295,
+            "width": 0.264,
+            "height": 0.497
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-30737712",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19925842",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30737712/large.jpeg",
+      "bytes": 207034,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-474832819",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264405484",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474832819/large.jpg",
+      "bytes": 1052175,
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-386866",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/311763",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/386866/large.JPG",
+      "bytes": 79453,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-556431945",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/308425482",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556431945/large.jpg",
+      "bytes": 294564,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white under the cocked tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-17617276",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12253892",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17617276/large.jpg",
+      "bytes": 208836,
+      "author": "Nick Newberry",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nick Newberry, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-172579715",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103152316",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172579715/large.jpeg",
+      "bytes": 910336,
+      "author": "Tom Kennedy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-454071891",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253579048",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454071891/large.jpeg",
+      "bytes": 333110,
+      "author": "Henggang Cui",
+      "license": "CC0-1.0",
+      "attribution": "Henggang Cui, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["bars on the flanks", "dark, gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-392994426",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/221892273",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392994426/large.jpeg",
+      "bytes": 368689,
+      "author": "Jody Shugart",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jody Shugart, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark, gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-33271262",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21503387",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33271262/large.jpg",
+      "bytes": 198553,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-770369057",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/418155080",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770369057/large.jpg",
+      "bytes": 185889,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-522990142",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/290709834",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/522990142/large.jpg",
+      "bytes": 625213,
+      "author": "Daniel Atha",
+      "license": "CC0-1.0",
+      "attribution": "Daniel Atha, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-152761386",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/92295925",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152761386/large.jpg",
+      "bytes": 173156,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-191693394",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/113465184",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/191693394/large.jpg",
+      "bytes": 183961,
+      "author": "nickajacket",
+      "license": "CC0-1.0",
+      "attribution": "nickajacket, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-354283895",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200771675",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354283895/large.jpg",
+      "bytes": 725092,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-392994427",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/221892273",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392994427/large.jpeg",
+      "bytes": 364029,
+      "author": "Jody Shugart",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jody Shugart, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark, gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-189940121",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112454470",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189940121/large.jpeg",
+      "bytes": 331354,
+      "author": "Jody Shugart",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jody Shugart, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.308,
+            "width": 0.295,
+            "height": 0.304
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-434169271",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/243482819",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434169271/large.jpg",
+      "bytes": 1183904,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-605791377",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333678695",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605791377/large.jpg",
+      "bytes": 844790,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-346407356",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196779713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346407356/large.jpg",
+      "bytes": 253108,
+      "author": "John Rosford",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Rosford, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clapper-rail-inat-84623067",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/53213445",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/84623067/large.jpeg",
+      "bytes": 180856,
+      "author": "Tia Offner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tia Offner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish body", "bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

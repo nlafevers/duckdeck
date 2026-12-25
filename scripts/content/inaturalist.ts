@@ -4,7 +4,7 @@ import { otherForm, type PhotoLicense, type Taxon } from '../../src/content/sche
 
 const apiUrl = 'https://api.inaturalist.org/v1/observations';
 const openDataPhotoUrl =
-  /^(https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/photos\/\d+\/)\w+(\.(?:jpg|jpeg|png))$/;
+  /^(https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/photos\/\d+\/)\w+(\.(?:jpg|JPG|jpeg|png))$/;
 
 /** The iNaturalist licenses DuckDeck accepts (D-005). Everything else is rejected. */
 const acceptedLicenses = new Map<string, PhotoLicense>([

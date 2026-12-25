@@ -29,6 +29,7 @@ A taxon is **regular** in a flyway if a cited source shows that it breeds, winte
 
 - Strays that reach a flyway only now and then are left out. Birds that reach North America mostly as strays to the Bering Sea islands of Alaska do not count as regular.
 - Only wild birds count. Domestic and feral birds, such as park Muscovy Ducks, do not.
+- The Swans & Cranes and Marsh Birds packs have the game birds and the birds most easily taken for them, also when those are not waterfowl, such as the Great Blue Heron and the American White Pelican (D-081).
 - Left out of the core pack under this rule: Garganey, Baikal Teal, Falcated Duck, Common Pochard, Smew, Stejneger's Scoter, and Masked Duck.
 
 ## Abundance
@@ -49,6 +50,8 @@ How the values were set:
 4. Taxa with no harvest figures of their own are rated from the sources cited in their records.
 
 Geese have their own scale: the share is of the flyway's goose harvest, not of all waterfowl, and it is an average over ten seasons, because goose harvests change more from year to year. The same percentages apply.
+
+For cranes, rails, gallinules, snipe, and woodcock, the harvest report gives figures too, but each is hunted in its own way, so they cannot be compared as shares. They only show where a bird is regular and which flyways have more of it. Swans, dowitchers, and birds that nobody hunts are rated from surveys and range descriptions. The record's note says what each value rests on.
 
 Harvest covers U.S. hunting only, and some regional sources describe a single state, so expect to refine these values. The optional `seasons` field is empty until it can be sourced.
 
@@ -102,7 +105,7 @@ A photo ID is the taxon ID, the source, and the source's own photo ID, for examp
 The [National Digital Library](https://www.fws.gov/search/images) fills gaps, such as hens on the nest. Add its photos by hand, because its rules for automatic visitors do not allow searching it with a script:
 
 - Use a photo only if its page says **Public Domain**. Others are "used by permission", which does not cover DuckDeck. Leave out photos by professional photographers who do not work for an agency, because the page may be wrong about them.
-- `source` is `usfws`, `sourceUrl` is the photo's page, `imageUrl` is the original file, and `license` is `public-domain`. Credit the photographer and the agency, for example `Tim Bowman/USFWS`. The photo ID uses the last part of the page's address, for example `canvasback-fws-canvasback-hen`.
+- `source` is `usfws`, `sourceUrl` is the photo's page, `imageUrl` is the original file, and `license` is `public-domain`. Credit the photographer and the agency, for example `Tim Bowman/USFWS`, or only `USFWS` if the page names nobody. The photo ID uses the last part of the page's address, for example `canvasback-fws-canvasback-hen`.
 - The agency named the bird, so the label is `agreed`. Check that the title, the caption, and the field marks fit together, because a few pages have the wrong caption.
 - If a photo shows a pair or a brood, choose the bird that the pack needs, crop the others out, and tag only that bird.
 
@@ -156,11 +159,28 @@ Do not use the date for the other geese either, because birds from last year can
 | Brant                       | White necklace, and no pale bars on the wings     | Pale bars on the wings                |
 | Emperor Goose               | White head and back of the neck                   | Dark head                             |
 
-The sexes of geese look alike, so `sex` is always `unknown`.
+In the Swans & Cranes and Marsh Birds packs, field marks show the age where they can (D-080):
+
+| Birds                                                                              | Adult                                                  | Young                                                             |
+| :--------------------------------------------------------------------------------- | :----------------------------------------------------- | :---------------------------------------------------------------- |
+| Swans                                                                              | All white, with a black bill, or orange on a Mute Swan | Gray or brownish feathers, or a pinkish bill                      |
+| Cranes                                                                             | Bare red crown                                         | Rusty head without red                                            |
+| Great Blue Heron                                                                   | White crown with a black stripe                        | Dark cap                                                          |
+| American White Pelican                                                             | White, with a bright orange or yellow bill             | Gray-brown wash on the wings and head                             |
+| Sora                                                                               | Black face                                             | Buffy face and breast without black                               |
+| Virginia Rail                                                                      | Gray cheeks and a clean, rusty breast                  | Dark blotches below                                               |
+| Black Rail                                                                         | Red eye                                                | Black down                                                        |
+| Gallinules                                                                         | Red shield, or purple body                             | Brownish or tan, without a shield                                 |
+| Dowitchers                                                                         | Orange breeding plumage                                | Fresh back feathers with orange edges and stripes, in late summer |
+| King, Clapper, and Ridgway's Rails, Yellow Rail, Wilson's Snipe, American Woodcock | None that a photo shows well                           | Chicks in down                                                    |
+
+The date counts for rails from April 1 to May 15, for Wilson's Snipe from April 1 to May 31, and for dowitchers from April 1 to June 30. Do not use it for the American Woodcock, which nests from late winter on and is full-grown within weeks, and not for gallinules, swans, cranes, herons, and pelicans. A bird with chicks is an adult at any time.
+
+The sexes of geese and of all birds in these two packs look alike, or nearly so, so `sex` is always `unknown`.
 
 | Tag                 | Values and meaning                                                                                                                                                                                                                                 |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in geese, coots, and whistling-ducks.                                                                                                 |
+| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in geese, swans, cranes, rails, and whistling-ducks.                                                                                  |
 | `age`               | `adult`, `juvenile` (including birds in their first winter), `mixed`, or `unknown`                                                                                                                                                                 |
 | `plumage`           | `breeding` (the usual plumage from late fall to spring, for both sexes), `eclipse` (the dull plumage of males after breeding, including the Ruddy Duck's winter plumage), `juvenile`, `other` (between plumages, or several at once), or `unknown` |
 | `pose`              | `swimming`, `standing` (on land, ice, or a perch), `flying` (including takeoff and landing), or `other`                                                                                                                                            |

@@ -1,0 +1,920 @@
+{
+  "taxon": "king-rail",
+  "photos": [
+    {
+      "id": "king-rail-inat-267655378",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/154882717",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/267655378/large.jpg",
+      "bytes": 714391,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty breast and neck", "dark feathers with rusty edges on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-672349100",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/368133404",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/672349100/large.jpg",
+      "bytes": 400934,
+      "author": "Martyn Drabik-Hamshare",
+      "license": "CC0-1.0",
+      "attribution": "Martyn Drabik-Hamshare, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty breast and neck", "white under the short tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-609588969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335546810",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/609588969/large.jpg",
+      "bytes": 289681,
+      "author": "Vesper Dandridge",
+      "license": "CC0-1.0",
+      "attribution": "Vesper Dandridge, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-471907229",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/262758291",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/471907229/large.jpg",
+      "bytes": 115193,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks",
+          "rusty breast and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-46344408",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29687592",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46344408/large.jpg",
+      "bytes": 316128,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark feathers with rusty edges on the back", "rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.286,
+            "y": 0.276,
+            "width": 0.428,
+            "height": 0.345
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-467725625",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260448874",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467725625/large.jpeg",
+      "bytes": 174056,
+      "author": "Adrienne van den Beemt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks",
+          "rusty breast and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-36856226",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/23821713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36856226/large.jpg",
+      "bytes": 289648,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks",
+          "white under the short tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-684037983",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374251928",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/684037983/large.jpg",
+      "bytes": 138316,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark feathers with rusty edges on the back", "rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.218,
+            "y": 0.308,
+            "width": 0.482,
+            "height": 0.561
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-5933052",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4880381",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5933052/large.jpg",
+      "bytes": 380892,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks",
+          "white under the short tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-36856213",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/23821713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36856213/large.jpg",
+      "bytes": 255935,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-52073682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/33169891",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52073682/large.jpg",
+      "bytes": 337944,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "white under the short tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.2,
+            "width": 0.498,
+            "height": 0.527
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-684037988",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374251928",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/684037988/large.jpg",
+      "bytes": 121206,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark feathers with rusty edges on the back", "rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-453892340",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253487962",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453892340/large.jpg",
+      "bytes": 242116,
+      "author": "Joshua Smith",
+      "license": "CC0-1.0",
+      "attribution": "Joshua Smith, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-18731588",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12899380",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18731588/large.jpg",
+      "bytes": 812530,
+      "author": "Irvin Louque",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Irvin Louque, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-18731591",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12899380",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18731591/large.jpg",
+      "bytes": 714230,
+      "author": "Irvin Louque",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Irvin Louque, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-471907228",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/262758291",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/471907228/large.jpg",
+      "bytes": 77486,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark feathers with rusty edges on the back", "rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-672349031",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/368133404",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/672349031/large.jpg",
+      "bytes": 439340,
+      "author": "Martyn Drabik-Hamshare",
+      "license": "CC0-1.0",
+      "attribution": "Martyn Drabik-Hamshare, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bold black and white bars on the flanks",
+          "white under the short tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-52073656",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/33169891",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52073656/large.jpg",
+      "bytes": 316777,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-512704405",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/285245231",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/512704405/large.jpg",
+      "bytes": 1065099,
+      "author": "loisfraser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) loisfraser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark feathers with rusty edges on the back", "rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-608772752",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335139677",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608772752/large.jpg",
+      "bytes": 516089,
+      "author": "Jackie Riley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jackie Riley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks",
+          "white under the short tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-11636226",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8683722",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11636226/large.jpg",
+      "bytes": 727567,
+      "author": "Irvin Louque",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Irvin Louque, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-609588975",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335546810",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/609588975/large.jpg",
+      "bytes": 249545,
+      "author": "Vesper Dandridge",
+      "license": "CC0-1.0",
+      "attribution": "Vesper Dandridge, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty breast and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.498,
+            "y": 0.396,
+            "width": 0.28,
+            "height": 0.477
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-540453318",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/299973749",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540453318/large.jpg",
+      "bytes": 1133868,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark feathers with rusty edges on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-362682766",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205142045",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/362682766/large.jpeg",
+      "bytes": 297314,
+      "author": "ecovore",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ecovore, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-467725682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260448874",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467725682/large.jpg",
+      "bytes": 326469,
+      "author": "Adrienne van den Beemt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "bold black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "king-rail-inat-603176734",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332371673",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/603176734/large.jpg",
+      "bytes": 282911,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark feathers with rusty edges on the back",
+          "white under the short tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

@@ -17,7 +17,7 @@ const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
   inaturalist: {
     sourceUrl: /^https:\/\/www\.inaturalist\.org\/observations\/\d+$/,
     imageUrl:
-      /^https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/photos\/\d+\/(medium|large|original)\.(jpg|jpeg|png)$/,
+      /^https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/photos\/\d+\/(medium|large|original)\.(jpg|JPG|jpeg|png)$/,
     licenses: ['CC0-1.0', 'CC-BY-4.0'],
   },
   usfws: {

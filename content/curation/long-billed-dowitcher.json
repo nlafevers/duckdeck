@@ -1,0 +1,736 @@
+{
+  "taxon": "long-billed-dowitcher",
+  "photos": [
+    {
+      "id": "long-billed-dowitcher-inat-5699929",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4716573",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5699929/large.jpeg",
+      "bytes": 210799,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray winter plumage", "very long bill", "plain gray breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-1163838",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/912410",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1163838/large.JPG",
+      "bytes": 587573,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts", "orange-red down to the belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-171371669",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102507983",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171371669/large.jpeg",
+      "bytes": 78516,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-4512020",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3852292",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4512020/large.jpeg",
+      "bytes": 389027,
+      "author": "Jody Shugart",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jody Shugart, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.409,
+            "width": 0.296,
+            "height": 0.251
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-94678057",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/59261872",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/94678057/large.jpg",
+      "bytes": 550102,
+      "author": "Richard Littauer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-73040184",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/46051187",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/73040184/large.jpg",
+      "bytes": 604812,
+      "author": "Blair Dudeck",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blair Dudeck, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts", "very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-334032342",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190530891",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334032342/large.jpeg",
+      "bytes": 213055,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray winter plumage", "very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-39235639",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25342409",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39235639/large.jpg",
+      "bytes": 64898,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-464754003",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258964505",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464754003/large.jpeg",
+      "bytes": 509585,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray winter plumage"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-27372799",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17919346",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27372799/large.jpeg",
+      "bytes": 735718,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts", "very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-161989461",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/97405684",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161989461/large.jpeg",
+      "bytes": 126432,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-5184387",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3852292",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5184387/large.jpeg",
+      "bytes": 369415,
+      "author": "Jody Shugart",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jody Shugart, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts", "orange-red down to the belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-2963207",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2641199",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2963207/large.jpg",
+      "bytes": 743669,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts", "orange-red down to the belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-161989575",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/97405684",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161989575/large.jpeg",
+      "bytes": 141616,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "plain gray breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-414303213",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/233144448",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/414303213/large.jpg",
+      "bytes": 577409,
+      "author": "Sunny Zhang 张迎新",
+      "license": "CC0-1.0",
+      "attribution": "Sunny Zhang 张迎新, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts", "very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-4882229",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4108145",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4882229/large.jpeg",
+      "bytes": 127173,
+      "author": "johnyochum",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) johnyochum, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-54952101",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/34881155",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54952101/large.jpg",
+      "bytes": 213136,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-red underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.391,
+            "width": 0.296,
+            "height": 0.204
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-72848264",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45931682",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72848264/large.jpg",
+      "bytes": 151123,
+      "author": "Jodhan Fine",
+      "license": "CC0-1.0",
+      "attribution": "Jodhan Fine, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-red underparts", "very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-162256134",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/97551752",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/162256134/large.jpeg",
+      "bytes": 581974,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-230533919",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135186504",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230533919/large.jpeg",
+      "bytes": 55039,
+      "author": "Steve Woodward",
+      "license": "CC0-1.0",
+      "attribution": "Steve Woodward, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.576,
+            "y": 0.332,
+            "width": 0.249,
+            "height": 0.256
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-776378294",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421120514",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776378294/large.jpg",
+      "bytes": 263842,
+      "author": "Gavin Skeen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Gavin Skeen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-388791145",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219645074",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388791145/large.jpeg",
+      "bytes": 125494,
+      "author": "Tristan Jobin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "white wedge up the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

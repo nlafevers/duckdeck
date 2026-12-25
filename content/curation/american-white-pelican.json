@@ -1,0 +1,1194 @@
+{
+  "taxon": "american-white-pelican",
+  "photos": [
+    {
+      "id": "american-white-pelican-inat-305380746",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/175704731",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/305380746/large.png",
+      "bytes": 1055080,
+      "author": "Fotojunkie8’s",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Fotojunkie8’s, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "yellow skin around the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-332128267",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/189571998",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/332128267/large.png",
+      "bytes": 1038078,
+      "author": "Fotojunkie8’s",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Fotojunkie8’s, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black flight feathers", "huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.168,
+            "width": 0.28,
+            "height": 0.373
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-28309266",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18508572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28309266/large.jpg",
+      "bytes": 127733,
+      "author": "Sam Eberhard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Eberhard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown wash on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-469109651",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261148810",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469109651/large.jpeg",
+      "bytes": 133630,
+      "author": "susanaber",
+      "license": "CC0-1.0",
+      "attribution": "susanaber, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-38737080",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25034181",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38737080/large.jpg",
+      "bytes": 590251,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black flight feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.332,
+            "width": 0.999,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-580410836",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/320970113",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580410836/large.jpg",
+      "bytes": 881918,
+      "author": "Craig K",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Craig K, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "yellow skin around the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-478701069",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/266429754",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/478701069/large.jpeg",
+      "bytes": 54610,
+      "author": "Xochitl Zambrano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Xochitl Zambrano, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers", "huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-374735249",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/212032656",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/374735249/large.jpeg",
+      "bytes": 150779,
+      "author": "djcooker",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) djcooker, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "horn-shaped plate on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.109,
+            "y": 0.311,
+            "width": 0.856,
+            "height": 0.416
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-746351406",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406248423",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/746351406/large.jpg",
+      "bytes": 260419,
+      "author": "tlaloc27",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tlaloc27, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-50133869",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31994030",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50133869/large.jpg",
+      "bytes": 177345,
+      "author": "Mirko Schoenitz",
+      "license": "CC0-1.0",
+      "attribution": "Mirko Schoenitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-466124033",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259640389",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466124033/large.jpg",
+      "bytes": 1283902,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "yellow skin around the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-48871245",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31237417",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48871245/large.jpeg",
+      "bytes": 117852,
+      "author": "mfeaver",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) mfeaver, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.545,
+            "width": 0.171,
+            "height": 0.239
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-34988685",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/22583444",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/34988685/large.jpeg",
+      "bytes": 64342,
+      "author": "Michelle W. （鍾偉瑋）",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michelle W. （鍾偉瑋）, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black flight feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-108539161",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67214752",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108539161/large.jpeg",
+      "bytes": 104758,
+      "author": "Clay Gibbons",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Clay Gibbons, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers", "head held back on the shoulders"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-461191503",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257129567",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461191503/large.jpeg",
+      "bytes": 433556,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.125,
+            "y": 0.262,
+            "width": 0.809,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-338132392",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192595016",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/338132392/large.jpeg",
+      "bytes": 567916,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.523,
+            "width": 0.513,
+            "height": 0.248
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-57059937",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36121935",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57059937/large.jpg",
+      "bytes": 381923,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.312,
+            "y": 0.325,
+            "width": 0.342,
+            "height": 0.234
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-4939771",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4148754",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4939771/large.jpg",
+      "bytes": 295743,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-56433904",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35764348",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56433904/large.jpg",
+      "bytes": 502041,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "yellow skin around the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-345425614",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196232172",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345425614/large.jpeg",
+      "bytes": 194575,
+      "author": "Shirley Zundell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "black flight feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-236967525",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/138621827",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/236967525/large.jpg",
+      "bytes": 797474,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "yellow skin around the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-61609578",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38735923",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61609578/large.jpg",
+      "bytes": 84762,
+      "author": "mefisher",
+      "license": "CC0-1.0",
+      "attribution": "mefisher, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers", "head held back on the shoulders"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-773336708",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419608826",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/773336708/large.jpg",
+      "bytes": 727117,
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Schofield, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-67213918",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/42334572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67213918/large.jpeg",
+      "bytes": 171396,
+      "author": "John Krampl",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Krampl, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black flight feathers",
+          "horn-shaped plate on the bill",
+          "head held back on the shoulders"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-10913363",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8226838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10913363/large.jpeg",
+      "bytes": 148542,
+      "author": "Robbie Hannawacker",
+      "license": "CC0-1.0",
+      "attribution": "Robbie Hannawacker, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers", "head held back on the shoulders"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-746351424",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406248423",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/746351424/large.jpg",
+      "bytes": 237450,
+      "author": "tlaloc27",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tlaloc27, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-343895784",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195473444",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343895784/large.jpeg",
+      "bytes": 63449,
+      "author": "Kim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers", "head held back on the shoulders"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-176696946",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105326574",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/176696946/large.jpeg",
+      "bytes": 302389,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-698372047",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/381659091",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/698372047/large.jpg",
+      "bytes": 524325,
+      "author": "Ayden Valkenburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ayden Valkenburg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black flight feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.483,
+            "y": 0.075,
+            "width": 0.311,
+            "height": 0.303
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-740166593",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/403149371",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/740166593/large.jpg",
+      "bytes": 312228,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["huge orange-yellow bill", "black flight feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-545720347",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/302802067",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/545720347/large.jpg",
+      "bytes": 60337,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers", "head held back on the shoulders"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-inat-105939790",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/65784290",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105939790/large.jpg",
+      "bytes": 399543,
+      "author": "Madeleine Claire",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Madeleine Claire, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black flight feathers", "huge orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-white-pelican-fws-american-white-pelicans-flight-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/american-white-pelicans-flight-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2021-11/DSC_0311.JPG",
+      "bytes": 4139242,
+      "author": "Katie Goodwin/USFWS",
+      "license": "public-domain",
+      "attribution": "Katie Goodwin/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black flight feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-white-pelican-fws-american-white-pelican-flight",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/american-white-pelican-flight",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2025-09/american-white-pelican.jpg",
+      "bytes": 4280231,
+      "author": "Mike Budd/USFWS",
+      "license": "public-domain",
+      "attribution": "Mike Budd/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "huge orange-yellow bill",
+          "black flight feathers",
+          "horn-shaped plate on the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "american-white-pelican-fws-turnbull-nwr-white-pelican-flying",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/turnbull-nwr-white-pelican-flying",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2023-11/2023-06-04-steve%20degenhardt-%20white%20pelican%206%20flying.jpg",
+      "bytes": 1269615,
+      "author": "Steve Degenhardt/USFWS",
+      "license": "public-domain",
+      "attribution": "Steve Degenhardt/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "huge orange-yellow bill",
+          "black flight feathers",
+          "horn-shaped plate on the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

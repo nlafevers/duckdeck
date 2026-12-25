@@ -1,0 +1,1284 @@
+{
+  "taxon": "american-woodcock",
+  "photos": [
+    {
+      "id": "american-woodcock-inat-677805652",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/370994139",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/677805652/large.jpg",
+      "bytes": 1078610,
+      "author": "River Ahlquist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) River Ahlquist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-677805653",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/370994139",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/677805653/large.jpg",
+      "bytes": 1166598,
+      "author": "River Ahlquist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) River Ahlquist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-519439368",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/288829982",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/519439368/large.jpg",
+      "bytes": 330727,
+      "author": "Ryan Sorrells",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ryan Sorrells, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "tufts of down left on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-658309041",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360755580",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/658309041/large.jpg",
+      "bytes": 439075,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-80508213",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/50692417",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/80508213/large.jpg",
+      "bytes": 235900,
+      "author": "Jason Hill",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Hill, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-658309040",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360755580",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/658309040/large.jpg",
+      "bytes": 274505,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-462623052",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257884353",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462623052/large.jpeg",
+      "bytes": 243895,
+      "author": "Judson Collins",
+      "license": "CC0-1.0",
+      "attribution": "Judson Collins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-707545332",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/386437544",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/707545332/large.jpg",
+      "bytes": 338707,
+      "author": "prairiewolf06",
+      "license": "CC0-1.0",
+      "attribution": "prairiewolf06, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-93437918",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58521435",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/93437918/large.jpg",
+      "bytes": 317659,
+      "author": "Caroline Quinn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Caroline Quinn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-332762342",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/189894030",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/332762342/large.jpeg",
+      "bytes": 589900,
+      "author": "Joseph Aubert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["plain orange-buff underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-172199359",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102949503",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172199359/large.jpg",
+      "bytes": 369118,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-586078527",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/323866375",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/586078527/large.jpg",
+      "bytes": 838602,
+      "author": "Kristof Zyskowski",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kristof Zyskowski, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-24677706",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16405627",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24677706/large.jpeg",
+      "bytes": 140965,
+      "author": "Liz Smith",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Liz Smith, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long bill", "plain orange-buff underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.421,
+            "y": 0.308,
+            "width": 0.217,
+            "height": 0.374
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-3032329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2694502",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3032329/large.JPG",
+      "bytes": 624767,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-183183461",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108762373",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183183461/large.jpeg",
+      "bytes": 57683,
+      "author": "Mical",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mical, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-499454940",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/278161491",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/499454940/large.jpg",
+      "bytes": 112810,
+      "author": "victoriaelizabe",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) victoriaelizabe, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long bill", "plain orange-buff underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.377,
+            "y": 0.513,
+            "width": 0.283,
+            "height": 0.181
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-96797720",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/60528212",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96797720/large.jpg",
+      "bytes": 86741,
+      "author": "Peter Waycik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Waycik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["plain orange-buff underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-483148568",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268767435",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/483148568/large.jpg",
+      "bytes": 463870,
+      "author": "Shelby Lyn Sanders",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shelby Lyn Sanders, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long bill", "black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.097,
+            "y": 0.567,
+            "width": 0.412,
+            "height": 0.254
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-56330951",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35702593",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56330951/large.jpg",
+      "bytes": 497691,
+      "author": "Katja Schulz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Katja Schulz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-188925065",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/111885360",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/188925065/large.jpg",
+      "bytes": 681326,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-179416772",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106760487",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179416772/large.jpeg",
+      "bytes": 973368,
+      "author": "Will Kuhn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Will Kuhn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-475105301",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264581764",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475105301/large.jpeg",
+      "bytes": 423684,
+      "author": "jeffcherry",
+      "license": "CC0-1.0",
+      "attribution": "jeffcherry, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-394202612",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/222532505",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/394202612/large.jpeg",
+      "bytes": 532199,
+      "author": "Derek Spencer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Derek Spencer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-364449821",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/206076225",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/364449821/large.jpg",
+      "bytes": 69503,
+      "author": "Bill Michalek",
+      "license": "CC0-1.0",
+      "attribution": "Bill Michalek, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["plain orange-buff underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-738392193",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402239605",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738392193/large.jpg",
+      "bytes": 299319,
+      "author": "fallriver22",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) fallriver22, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-10715161",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8081686",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10715161/large.jpeg",
+      "bytes": 247082,
+      "author": "Reuven Martin",
+      "license": "CC0-1.0",
+      "attribution": "Reuven Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-550895504",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/305536822",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/550895504/large.jpg",
+      "bytes": 187814,
+      "author": "scaup",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) scaup, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-172199348",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102949503",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172199348/large.jpg",
+      "bytes": 269937,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bars across the crown", "plain orange-buff underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-606201382",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333879384",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/606201382/large.jpg",
+      "bytes": 496938,
+      "author": "Bernadette Kavanaugh",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bernadette Kavanaugh, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-282140361",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/163143895",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/282140361/large.jpeg",
+      "bytes": 402377,
+      "author": "Steven Lamonde",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Steven Lamonde, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.265,
+            "width": 0.483,
+            "height": 0.369
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-686965911",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/375754051",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/686965911/large.jpg",
+      "bytes": 1159541,
+      "author": "sofi v",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sofi v, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-56671856",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35901293",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56671856/large.jpg",
+      "bytes": 170471,
+      "author": "Jessica",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jessica, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-27633370",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18073200",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27633370/large.jpg",
+      "bytes": 106748,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long bill", "plain orange-buff underparts"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-357468689",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202406708",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357468689/large.jpeg",
+      "bytes": 786230,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-181761803",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108006603",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181761803/large.jpeg",
+      "bytes": 140942,
+      "author": "carbenoid",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) carbenoid, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bars across the crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-inat-113257158",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69753238",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113257158/large.jpg",
+      "bytes": 213575,
+      "author": "Shiva Shenoy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shiva Shenoy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "american-woodcock-fws-american-woodcock-3",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/american-woodcock-3",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-10/_krp4239.jpg",
+      "bytes": 5352721,
+      "author": "Keith Ramos/USFWS",
+      "license": "public-domain",
+      "attribution": "Keith Ramos/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long bill",
+          "black bars across the crown",
+          "plain orange-buff underparts"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

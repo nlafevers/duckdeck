@@ -1,0 +1,1060 @@
+{
+  "taxon": "wilsons-snipe",
+  "photos": [
+    {
+      "id": "wilsons-snipe-inat-598162972",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329930522",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/598162972/large.jpg",
+      "bytes": 717893,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long, straight bill",
+          "pale stripes along the back",
+          "pointed wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-113283072",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69766982",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113283072/large.jpg",
+      "bytes": 219993,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale stripes along the back", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-171679984",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102670956",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171679984/large.jpeg",
+      "bytes": 320006,
+      "author": "Mary K. Hanson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary K. Hanson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale stripes along the back",
+          "very long, straight bill",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-584176112",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/322881790",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/584176112/large.jpg",
+      "bytes": 315672,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale stripes along the back", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-179214655",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106655877",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179214655/large.jpeg",
+      "bytes": 245910,
+      "author": "Doug Overman",
+      "license": "CC0-1.0",
+      "attribution": "Doug Overman, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-112523190",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69363285",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112523190/large.jpeg",
+      "bytes": 763574,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale stripes along the back", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.495,
+            "width": 0.187,
+            "height": 0.21
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-256269736",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148779335",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256269736/large.jpeg",
+      "bytes": 224721,
+      "author": "Sue Carnahan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sue Carnahan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale stripes along the back",
+          "very long, straight bill",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-748766763",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/407450559",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/748766763/large.jpg",
+      "bytes": 978253,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-29335682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19113166",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29335682/large.jpeg",
+      "bytes": 30301,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.218,
+            "y": 0.398,
+            "width": 0.389,
+            "height": 0.207
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-107127630",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66452175",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107127630/large.jpg",
+      "bytes": 221274,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pointed wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-106613838",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66170129",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106613838/large.jpg",
+      "bytes": 108902,
+      "author": "Nathanael Aff",
+      "license": "CC0-1.0",
+      "attribution": "Nathanael Aff, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-690390864",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/377536872",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/690390864/large.jpg",
+      "bytes": 98615,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-462047564",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257551979",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462047564/large.jpeg",
+      "bytes": 600129,
+      "author": "Wes Copas",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wes Copas, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale stripes along the back",
+          "very long, straight bill",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.332,
+            "width": 0.358,
+            "height": 0.326
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-177692160",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105847167",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177692160/large.jpg",
+      "bytes": 410537,
+      "author": "Laura Mae",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Mae, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.419,
+            "width": 0.233,
+            "height": 0.331
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-666247563",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/364936395",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/666247563/large.jpg",
+      "bytes": 214439,
+      "author": "Mirko Schoenitz",
+      "license": "CC0-1.0",
+      "attribution": "Mirko Schoenitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.409,
+            "y": 0.258,
+            "width": 0.28,
+            "height": 0.145
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-12219864",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9053175",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12219864/large.jpg",
+      "bytes": 267881,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale stripes along the back", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-346475009",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196791866",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346475009/large.jpg",
+      "bytes": 195054,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale stripes along the back",
+          "very long, straight bill",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-466151310",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259654278",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466151310/large.jpg",
+      "bytes": 158878,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale stripes along the back",
+          "very long, straight bill",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-255031280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148134409",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255031280/large.jpeg",
+      "bytes": 274604,
+      "author": "Anders Hastings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anders Hastings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale stripes along the back",
+          "very long, straight bill",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-107127628",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66452175",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107127628/large.jpg",
+      "bytes": 203499,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-445832723",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249408353",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/445832723/large.jpg",
+      "bytes": 253906,
+      "author": "Shiva Shenoy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shiva Shenoy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.312,
+            "y": 0.172,
+            "width": 0.419,
+            "height": 0.444
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-605383744",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333458894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605383744/large.jpg",
+      "bytes": 53766,
+      "author": "Amber M. King",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Amber M. King, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-248939487",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144972666",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248939487/large.jpeg",
+      "bytes": 130985,
+      "author": "Joseph D Kurtz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph D Kurtz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "dark bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-30522797",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19802578",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30522797/large.jpg",
+      "bytes": 480311,
+      "author": "Joshua Liverman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joshua Liverman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale stripes along the back", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-244852207",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142781669",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244852207/large.jpeg",
+      "bytes": 317210,
+      "author": "Anna Hess",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anna Hess, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale stripes along the back", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-6914027",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5596790",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6914027/large.jpeg",
+      "bytes": 290596,
+      "author": "Shirley Zundell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-75795189",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/47783438",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75795189/large.jpeg",
+      "bytes": 118374,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.332,
+            "width": 0.218,
+            "height": 0.209
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-767736160",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416838589",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767736160/large.jpg",
+      "bytes": 453411,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-337733132",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192397158",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337733132/large.jpg",
+      "bytes": 98989,
+      "author": "John Matthew Erickson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "very long, straight bill",
+          "pale stripes along the back",
+          "pointed wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "wilsons-snipe-inat-245172804",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142965454",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245172804/large.jpeg",
+      "bytes": 87761,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["very long, straight bill", "pale stripes along the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

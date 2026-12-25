@@ -1,0 +1,1019 @@
+{
+  "taxon": "virginia-rail",
+  "photos": [
+    {
+      "id": "virginia-rail-inat-214046135",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/126168943",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/214046135/large.jpeg",
+      "bytes": 296763,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark blotches on the breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-214046158",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/126168943",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/214046158/large.jpeg",
+      "bytes": 250988,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark blotches on the breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-466783381",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259974268",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466783381/large.jpeg",
+      "bytes": 582751,
+      "author": "gabbieb",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) gabbieb, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-56074917",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35554595",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56074917/large.jpg",
+      "bytes": 535698,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-254467858",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147840432",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/254467858/large.jpg",
+      "bytes": 798227,
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-470844128",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/262043977",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470844128/large.jpeg",
+      "bytes": 914606,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark blotches on the breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-529584801",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/294231754",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/529584801/large.jpg",
+      "bytes": 300214,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, curved reddish bill", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.452,
+            "y": 0.285,
+            "width": 0.342,
+            "height": 0.607
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-237823243",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/139086111",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237823243/large.jpeg",
+      "bytes": 190212,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.234,
+            "y": 0.332,
+            "width": 0.404,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-754606437",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/410317526",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/754606437/large.jpg",
+      "bytes": 285626,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-124355564",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/76003424",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/124355564/large.jpg",
+      "bytes": 219827,
+      "author": "Stan Rullman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Stan Rullman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-754732977",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/410378551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/754732977/large.jpg",
+      "bytes": 750059,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-703061952",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/384096042",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/703061952/large.jpg",
+      "bytes": 947505,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-3020584",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2686609",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3020584/large.jpg",
+      "bytes": 693373,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, curved reddish bill",
+          "gray cheeks",
+          "rusty breast",
+          "black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-143446394",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/87015506",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/143446394/large.jpg",
+      "bytes": 281576,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-608698847",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335103032",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608698847/large.jpg",
+      "bytes": 191491,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-385020264",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/217627393",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385020264/large.jpg",
+      "bytes": 768900,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.145,
+            "width": 0.436,
+            "height": 0.583
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-651719763",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/357329269",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/651719763/large.jpg",
+      "bytes": 386344,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.222,
+            "width": 0.451,
+            "height": 0.476
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-92892066",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58198877",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/92892066/large.jpeg",
+      "bytes": 216087,
+      "author": "Carter Dorscht",
+      "license": "CC0-1.0",
+      "attribution": "Carter Dorscht, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.336,
+            "width": 0.404,
+            "height": 0.373
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-362584117",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205089608",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/362584117/large.jpg",
+      "bytes": 358311,
+      "author": "InAweofGod'sCreation",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) InAweofGod'sCreation, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-81618033",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/51378698",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/81618033/large.jpg",
+      "bytes": 902187,
+      "author": "Forest Botial-Jarvis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, curved reddish bill",
+          "gray cheeks",
+          "rusty breast",
+          "black and white bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-187197977",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110925261",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187197977/large.jpg",
+      "bytes": 313506,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.332,
+            "width": 0.463,
+            "height": 0.56
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-187197986",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110925261",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187197986/large.jpg",
+      "bytes": 452128,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.312,
+            "y": 0.285,
+            "width": 0.388,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-649039009",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/355907359",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/649039009/large.jpg",
+      "bytes": 606862,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-113388500",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69823019",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113388500/large.jpeg",
+      "bytes": 190470,
+      "author": "Patrick Jackson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrick Jackson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-1614790",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1287428",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1614790/large.jpg",
+      "bytes": 512516,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-433754554",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/243262086",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433754554/large.jpg",
+      "bytes": 415720,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.265,
+            "y": 0.31,
+            "width": 0.451,
+            "height": 0.479
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-56074910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35554595",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56074910/large.jpg",
+      "bytes": 580453,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-inat-76431577",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/48179513",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/76431577/large.jpeg",
+      "bytes": 434786,
+      "author": "Matt D'Agrosa",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt D'Agrosa, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.502,
+            "width": 0.389,
+            "height": 0.311
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "virginia-rail-fws-virginia-rail2png",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/virginia-rail2png",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-11/Virginia%20Rail2.png",
+      "bytes": 16979616,
+      "author": "Roy Lowe/USFWS",
+      "license": "public-domain",
+      "attribution": "Roy Lowe/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, curved reddish bill", "gray cheeks", "rusty breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

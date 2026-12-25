@@ -24,6 +24,7 @@ const tagsOf: Record<Category, Partial<PhotoTags>> = {
   eclipse: { plumage: 'eclipse' },
   young: { sex: 'unknown', age: 'juvenile', plumage: 'juvenile' },
   'adult-water': { sex: 'unknown' },
+  'adult-ground': { sex: 'unknown', pose: 'standing' },
   'adult-flight': { sex: 'unknown', pose: 'flying' },
 };
 
@@ -68,10 +69,24 @@ describe('categorize', () => {
   });
 
   it('does not ask for drakes and hens when they look alike', () => {
-    const coot = { group: 'rail', hasEclipse: false } as const;
-    expect(categoriesOf(coot)).toEqual(['adult-water', 'adult-flight', 'young']);
-    expect(categorize({ ...adultDrake, sex: 'unknown' }, coot)).toBe('adult-water');
+    const goose = { group: 'goose', hasEclipse: false } as const;
+    expect(categoriesOf(goose)).toEqual(['adult-water', 'adult-flight', 'young']);
+    expect(categorize({ ...adultDrake, sex: 'unknown' }, goose)).toBe('adult-water');
+    expect(categorize({ ...adultDrake, sex: 'unknown', pose: 'standing' }, goose)).toBeNull();
   });
+
+  it.each(['crane', 'heron', 'pelican', 'rail', 'shorebird'] as const)(
+    'counts land and water as one for the %s group',
+    (group) => {
+      const taxon = { group, hasEclipse: false };
+      const adult = { ...adultDrake, sex: 'unknown' } as const;
+      expect(categoriesOf(taxon)).toEqual(['adult-ground', 'adult-flight', 'young']);
+      expect(categorize({ ...adult, pose: 'standing' }, taxon)).toBe('adult-ground');
+      expect(categorize({ ...adult, pose: 'swimming' }, taxon)).toBe('adult-ground');
+      expect(categorize({ ...adult, pose: 'flying' }, taxon)).toBe('adult-flight');
+      expect(categorize({ ...adult, pose: 'other' }, taxon)).toBeNull();
+    },
+  );
 
   it('does not ask for eclipse plumage where drakes look the same all year', () => {
     const scoter = { group: 'sea-duck', hasEclipse: false } as const;

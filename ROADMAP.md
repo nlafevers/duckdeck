@@ -784,7 +784,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - DD-2.4: judge each shot against the table, and link to it from the start of a hunt. A hunt must refuse a table that is not confirmed.
     - Add the other 43 states, those with the most hunters first.
 
-- [-] **DD-2.6** Loons, grebes, and cormorants pack (Branch: milestone/dd-2.6-loons-grebes-cormorants)
+- [x] **DD-2.6** Loons, grebes, and cormorants pack (Branch: milestone/dd-2.6-loons-grebes-cormorants, PR: #27)
   - **Detail:** ready
   - **Goal:** Players learn the waterbirds that hunters mistake for ducks and geese, before Hunt Challenge Mode uses them.
   - **Repos:** duckdeck
@@ -795,18 +795,26 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - The ducks and geese that they are taken for, as look-alikes on both sides
     - Their place in the federal list of birds that no state may open, because every bird of a pack needs a status (DD-2.3)
   - **Out of scope:** murres, guillemots, and other seabirds; the Arctic Loon, which reaches only western Alaska
-  - **Decisions needed:** which species and which name (recommended: the 18 species above, and Loons, Grebes & Cormorants); how to tell the age of these birds; which kinds of photos count toward mastery
+  - **Decisions needed:** the maintainer's confirmation of the species and the name (D-085), the rules for age (D-086), and the kinds of photos that count toward mastery (D-087)
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Before the merge: start the deploy workflow on the milestone's branch, so that the new photos are uploaded and checked
     - Demo: screenshots of the settings, the home screen, a loon, a grebe, and a cormorant
   - **Done when:** players can turn on the pack, and it has easy, medium, and hard photos of every bird.
   - **Plan:**
-    - [ ] **DD-2.6.1** Taxa, names, look-alikes, flyway abundance, and protected status, each with its sources
-    - [ ] **DD-2.6.2** Rules for the age and plumage tags of these birds, and for the kinds of photos that count toward mastery
-    - [ ] **DD-2.6.3** Photos with tags, credits, agreed labels, and smaller copies
-    - [ ] **DD-2.6.4** The pack in the app: settings, home screen, look-alike groups, and downloads
-    - [ ] **DD-2.6.5** Tests, documentation, and a demo
+    - [x] **DD-2.6.1** Taxa, names, look-alikes, flyway abundance, and protected status, each with its sources (Commit: 95b29c5)
+    - [x] **DD-2.6.2** Rules for the age and plumage tags of these birds, and for the kinds of photos that count toward mastery (Commits: d286f6d, 3181252)
+    - [x] **DD-2.6.3** Photos with tags, credits, agreed labels, and smaller copies (Commit: 95b29c5)
+    - [x] **DD-2.6.4** The pack in the app: settings, home screen, look-alike groups, and downloads (Commit: 9db0183)
+    - [x] **DD-2.6.5** Tests, documentation, and a demo (Commits: 9db0183, 3181252)
+  - **Notes:**
+    - The pack has 677 photos and 704 cards (42 MB), with 22 to 49 photos of each bird. 15 of the photos are public domain, from the Fish and Wildlife Service's library. All five packs together have 2,668 photos, which take 195 MB.
+    - The average card is about 0.2 steps harder than the average card of the core pack, because winter loons, small grebes, and cormorants are hard to tell apart. The zero of the scale is measured on the core pack alone, so it does not move (D-072).
+    - About 190 more photos were tagged, but too few people agree on their names on iNaturalist (D-067). They can be added when more people do.
+  - **Follow-ups:**
+    - Only the Common Loon and the Great Cormorant can be mastered. The Red-throated Loon and the Double-crested Cormorant each need one more photo of an adult in flight. There is no photo in flight of the Pied-billed, Eared, Red-necked, Western, Clark's, and Least Grebes, because hardly any have an accepted license.
+    - Photos of young birds are missing for the Pacific Loon, Western and Clark's Grebes, and Red-faced Cormorant.
+    - Not every bird has easy, medium, and hard photos. Twelve have no easy ones, because they are easily taken for another bird at any distance, and Clark's Grebe has no hard ones.
 
 - [ ] **DD-2.4** Hunt Challenge Mode
   - **Detail:** sketch

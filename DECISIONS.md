@@ -765,3 +765,34 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** New players start with Ducks & Coots, and turn on other packs in the settings. The home screen names the packs and flyways that are turned on. Players who have saved settings keep them. The field journal lists the birds of all packs.
 - **Alternatives considered:** Every pack on (first rounds get mixed, and grow more so with each new pack); asking in the first start (one more question before the first card).
 - **Consequences:** Some players may not notice that there is a goose pack. The settings are one tap from the home screen.
+
+## D-079: Count land and water as one for birds that mostly stand or wade (2026-12-25)
+
+- **Status:** proposed
+- **Context:** To master a species whose sexes look alike, a player has to know three photos each of adults on the water, adults in flight, and young birds (D-035). Cranes, herons, rails, and shorebirds hardly ever swim, so nobody could ever master them.
+- **Decision:** For cranes, herons, pelicans, rails (including gallinules and the American Coot), and shorebirds, photos of adults standing, wading, and swimming count toward one kind, "Adults on land or water". Whistling-ducks, geese, and swans keep "Adults on the water". Adults in flight and young birds stay as they are.
+- **Changes:** Adds a kind to the ones in D-035.
+- **Alternatives considered:** Counting standing birds for every species (a player could master ducks without knowing them on the water, where hunters see them); no kinds at all for these birds, only a number of photos (says nothing about flight or young birds).
+- **Consequences:** Trumpeter Swan, Sandhill Crane, Whooping Crane, Great Blue Heron, and Short-billed Dowitcher can be mastered with the photos so far. For most rails, photos in flight are missing, and the journal says so. Players who know adult coots keep what they have, and coots on land now count too.
+
+## D-080: Tell the age of swans, cranes, and marsh birds by published marks and by the date (2026-12-25)
+
+- **Status:** proposed
+- **Context:** D-067 allows a tag for age only if the source gives it or a published field mark shows it, and D-071 also allows the date for ducks. The two new packs need rules for birds that are neither ducks nor geese.
+- **Decision:**
+  - The marks in the table in `content/README.md` show the age, for example the red crown of an adult crane or the black face of an adult Sora.
+  - The date shows that a full-grown bird is an adult for rails from April 1 to May 15, for Wilson's Snipe from April 1 to May 31, and for dowitchers from April 1 to June 30. It does not count for the other birds.
+  - Otherwise the age is `unknown`, and the game does not ask for it.
+- **Changes:** Extends D-071 to more birds.
+- **Alternatives considered:** Leaving out the age for these birds (no species could be mastered, and there would be no questions about young birds); using the date for woodcock too (they nest from late winter on, and their young are full-grown within weeks).
+- **Consequences:** King, Clapper, Ridgway's, and Yellow Rails, snipe, and woodcock get an age only in spring, with chicks, or when the photographer gives it. If a rule turns out to be wrong, the ages that rest on it become `unknown`.
+
+## D-081: Fill the swan, crane, and marsh bird packs with game birds and close look-alikes (2026-12-25)
+
+- **Status:** proposed
+- **Context:** The design named only examples for the two optional packs.
+- **Decision:**
+  - Swans & Cranes has seven species: Tundra, Trumpeter, and Mute Swan; Sandhill and Whooping Crane; Great Blue Heron; American White Pelican.
+  - Marsh Birds has 13: Sora; Virginia, King, Clapper, Ridgway's, Yellow, and Black Rail; Common and Purple Gallinule; Wilson's Snipe; American Woodcock; Short-billed and Long-billed Dowitcher.
+- **Alternatives considered:** Only the birds named in the design (leaves out the heron and the pelican, which people take for cranes, and the woodcock, which is hunted and taken for a snipe); also both yellowlegs and the Pectoral Sandpiper (less like the game birds).
+- **Consequences:** Two new species groups, herons and pelicans. Loons, grebes, and cormorants are not in these packs.

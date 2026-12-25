@@ -819,7 +819,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-084: Derive the status of a bird from the limits (2026-12-25)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-009 asks for a status for every bird, state, and season, and D-043 for a table of limits. Kept apart, they could contradict each other.
 - **Decision:**
   - Every bird is in one bag of a state, or on a list of birds without a season, with a reason. Its status follows from that. Validation refuses a state that leaves a bird out.

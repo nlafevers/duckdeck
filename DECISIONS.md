@@ -748,7 +748,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-077: Trust the form of a bird when two people agree on it (2026-12-25)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-067 says how many people have to agree on a species. Fewer people name a form, and a form can be wrong even when the species is right.
 - **Decision:**
   - A photo may be tagged with a form only if at least two people besides the photographer name that form on iNaturalist and nobody names another, or if a wildlife agency published the photo with that form.
@@ -760,7 +760,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-078: Start new players with the core pack only (2026-12-25)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Until now, every pack was turned on for new players, and there was only one. With geese turned on, a player who came for ducks would get geese in the first round.
 - **Decision:** New players start with Ducks & Coots, and turn on other packs in the settings. The home screen names the packs and flyways that are turned on. Players who have saved settings keep them. The field journal lists the birds of all packs.
 - **Alternatives considered:** Every pack on (first rounds get mixed, and grow more so with each new pack); asking in the first start (one more question before the first card).

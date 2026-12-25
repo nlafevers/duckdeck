@@ -214,7 +214,7 @@ test('points and known birds are kept after a reload', async ({ page }) => {
   await expect(page.getByText('1-day streak')).toBeVisible();
   await expect(page.getByText(/^Sharp \(you know them now\): /)).toBeVisible();
   await page.getByRole('button', { name: 'Field journal' }).click();
-  await expect(page.getByText('0 of 46 species mastered')).toBeVisible();
+  await expect(page.getByText('0 of 66 species mastered')).toBeVisible();
 });
 
 test('a player who says they know ducks well types many names', async ({ page }) => {
@@ -311,3 +311,43 @@ test('a player turns on the geese, and a question asks about the kind of goose',
   expect(kinds).toBeGreaterThan(0);
   await expect(page.getByRole('heading', { name: 'Challenge complete' })).toBeVisible();
 });
+
+for (const { pack, id, group, birds } of [
+  {
+    pack: 'Swans & Cranes',
+    id: 'swans-and-cranes',
+    group: 'Swans',
+    birds: ['Tundra Swan', 'Trumpeter Swan', 'Mute Swan'],
+  },
+  {
+    pack: 'Marsh Birds',
+    id: 'marsh-birds',
+    group: 'Large Rails',
+    birds: ['King Rail', 'Clapper Rail', "Ridgway's Rail"],
+  },
+]) {
+  test(`a player turns on ${pack} and practices birds that look alike`, async ({ page }) => {
+    const answers = await loadAnswers(page, id);
+    await page.getByRole('button', { name: 'Settings' }).click();
+    await page.getByRole('checkbox', { name: pack }).check();
+    await page.getByRole('checkbox', { name: 'Ducks & Coots' }).uncheck();
+    await page.getByRole('button', { name: 'Done' }).click();
+    await expect(page.getByText(`${pack} · All flyways`)).toBeVisible();
+
+    await page.getByRole('button', { name: 'ID Challenge Mode' }).click();
+    await page.getByRole('radio', { name: group, exact: true }).check();
+    await page.getByRole('button', { name: 'Start challenge' }).click();
+    for (let card = 1; card <= 10; card++) {
+      await expect(page.getByText(`Card ${String(card)} of 10`)).toBeVisible();
+      const right = await rightAnswer(page, answers);
+      const choices = page.getByRole('group', { name: 'Choices' });
+      for (const name of birds) {
+        await expect(choices.getByRole('button', { name, exact: true })).toBeVisible();
+      }
+      await answerCorrectly(page, right);
+      await expect(page.getByRole('status')).toContainText(`Correct! The answer is ${right.name}`);
+      await page.getByRole('button', { name: /Next card|See results/ }).click();
+    }
+    await expect(page.getByRole('heading', { name: 'Challenge complete' })).toBeVisible();
+  });
+}

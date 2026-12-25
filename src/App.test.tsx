@@ -11,6 +11,11 @@ import { listAttempts, recordAttempt } from './storage/attempt-log';
 
 vi.mock('./storage/attempt-log', () => ({ listAttempts: vi.fn(), recordAttempt: vi.fn() }));
 
+vi.mock(import('./packs/site-packs'), async (load) => ({
+  ...(await load()),
+  sitePackIds: ['test-pack'],
+}));
+
 const manifest = makePlayableManifest();
 const names = new Map(manifest.taxa.map(({ id, commonName }) => [id, commonName]));
 
@@ -134,7 +139,7 @@ describe('playing a round', () => {
     // The bird that the player chose is beside the right one.
     expect(screen.getByRole('article', { name: `The answer: ${name}` })).toBeInTheDocument();
     const [saved] = vi.mocked(recordAttempt).mock.calls[0] ?? [];
-    if (saved?.formatVersion !== 4) throw new Error('The answer was not saved');
+    if (saved?.formatVersion !== 5) throw new Error('The answer was not saved');
     const given = saved.parts[0]?.given ?? '';
     const chosen = screen.getByRole('article', { name: `You said: ${names.get(given) ?? ''}` });
     const shown = manifest.photos.find(({ id }) => id === saved.comparedWith);
@@ -192,7 +197,7 @@ describe('playing a round', () => {
     expect(new Set(saved.map(({ round }) => round)).size).toBe(1);
     expect(saved.filter(namedSpecies)).toHaveLength(7);
     expect(
-      new Set(saved.map((attempt) => attempt.formatVersion === 4 && attempt.player)).size,
+      new Set(saved.map((attempt) => attempt.formatVersion === 5 && attempt.player)).size,
     ).toBe(1);
 
     await userEvent.click(screen.getByRole('button', { name: 'Play again' }));
@@ -240,7 +245,7 @@ describe('settings', () => {
     await userEvent.click(screen.getByRole('checkbox', { name: /look-alikes/ }));
     expect(screen.getByRole('status')).toHaveTextContent('5 species');
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
-    expect(screen.getByText('West')).toBeInTheDocument();
+    expect(screen.getByText('Test pack · West')).toBeInTheDocument();
 
     cleanup();
     await openSettings();
@@ -506,7 +511,7 @@ describe('ID Challenge Mode', () => {
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
     const points = savedAnswers()
-      .flatMap((attempt) => (attempt.formatVersion === 4 ? attempt.parts : []))
+      .flatMap((attempt) => (attempt.formatVersion === 5 ? attempt.parts : []))
       .reduce((sum, part) => sum + part.points, 0);
     expect(screen.getByRole('button', { name: 'ID Challenge Mode' })).toHaveTextContent(
       `${String(Math.round(points * 10) / 10)} points`,
@@ -631,20 +636,22 @@ describe('playing offline', () => {
     expect(pack.getByText('18 photos, 3.6 MB')).toBeInTheDocument();
     expect(pack.getByText('15 photos, 3.0 MB')).toBeInTheDocument();
 
-    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await userEvent.click(pack.getByRole('button', { name: 'Download Test pack, West' }));
     expect(await pack.findByText('15 photos, on this device')).toBeInTheDocument();
     expect(pack.getByText('18 photos, 3 left to download, 0.6 MB')).toBeInTheDocument();
     expect(cache.saved.size).toBe(15);
 
-    await userEvent.click(pack.getByRole('button', { name: 'Download East' }));
+    await userEvent.click(pack.getByRole('button', { name: 'Download Test pack, East' }));
     expect(await pack.findByText('18 photos, on this device')).toBeInTheDocument();
-    await userEvent.click(pack.getByRole('button', { name: 'Remove East' }));
+    await userEvent.click(pack.getByRole('button', { name: 'Remove Test pack, East' }));
     expect(await screen.findByText('On this device: 15 photos, 3.0 MB')).toBeInTheDocument();
 
     // The choice is remembered, so the photos can still be removed later.
     cleanup();
     render(<App />);
-    await userEvent.click((await openDownloads()).getByRole('button', { name: 'Remove West' }));
+    await userEvent.click(
+      (await openDownloads()).getByRole('button', { name: 'Remove Test pack, West' }),
+    );
     expect(await screen.findByText('On this device: 0 photos, 0 MB')).toBeInTheDocument();
     expect(cache.saved.size).toBe(0);
   });
@@ -666,12 +673,12 @@ describe('playing offline', () => {
     render(<App />);
     const pack = await openDownloads();
     vi.mocked(fetch).mockRejectedValue(new TypeError('Failed to fetch'));
-    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await userEvent.click(pack.getByRole('button', { name: 'Download Test pack, West' }));
     expect(await screen.findByRole('alert')).toHaveTextContent('Check your connection');
 
     vi.mocked(fetch).mockResolvedValue(new Response('photo'));
     vi.spyOn(cache, 'put').mockRejectedValue(new DOMException('Full', 'QuotaExceededError'));
-    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await userEvent.click(pack.getByRole('button', { name: 'Download Test pack, West' }));
     await waitFor(() => {
       expect(screen.getByRole('alert')).toHaveTextContent('out of space');
     });
@@ -686,7 +693,7 @@ describe('playing offline', () => {
     expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
 
     const pack = await openDownloads();
-    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await userEvent.click(pack.getByRole('button', { name: 'Download Test pack, West' }));
     await pack.findByText('15 photos, on this device');
     cleanup();
     render(<App />);
@@ -696,17 +703,17 @@ describe('playing offline', () => {
 
   it('draws only downloaded photos without a connection', async () => {
     render(<App />);
-    expect(await screen.findByText('All flyways')).toBeInTheDocument();
+    expect(await screen.findByText('Test pack · All flyways')).toBeInTheDocument();
     goOffline(true);
     expect(screen.getByText(/too few downloaded photos/)).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
 
     goOffline(false);
     const pack = await openDownloads();
-    await userEvent.click(pack.getByRole('button', { name: 'Download West' }));
+    await userEvent.click(pack.getByRole('button', { name: 'Download Test pack, West' }));
     await pack.findByText('15 photos, on this device');
     goOffline(true);
-    expect(pack.getByRole('button', { name: 'Download East' })).toBeDisabled();
+    expect(pack.getByRole('button', { name: 'Download Test pack, East' })).toBeDisabled();
     await userEvent.click(screen.getByRole('button', { name: 'Done' }));
     expect(screen.getByText(/Rounds use your downloaded photos/)).toBeInTheDocument();
 

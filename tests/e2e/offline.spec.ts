@@ -30,7 +30,7 @@ test('a downloaded pack can be played without a connection, and no other site is
   const answers = await loadAnswers(page);
   await page.getByRole('button', { name: 'Play offline' }).click();
   const pack = page.getByRole('region', { name: 'Ducks & Coots' });
-  await pack.getByRole('button', { name: 'Download Atlantic Flyway' }).click();
+  await pack.getByRole('button', { name: 'Download Ducks & Coots, Atlantic Flyway' }).click();
   // Hundreds of photos take a while, even here.
   await expect(pack.getByText(/\d+ photos, on this device/)).toBeVisible({ timeout: 20_000 });
 

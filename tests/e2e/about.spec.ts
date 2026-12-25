@@ -1,11 +1,18 @@
 import { expect, test } from '@playwright/test';
 import { licenseLinks } from '../../src/content/licenses';
 import { packManifestSchema } from '../../src/content/schema';
+import { sitePackIds } from '../../src/packs/site-packs';
 
-test('every photo of the installed pack is credited with its license', async ({ page }) => {
+test('every photo of the installed packs is credited with its license', async ({ page }) => {
   await page.goto('./');
-  const response = await page.request.get('packs/ducks-and-coots.json');
-  const { photos, taxa } = packManifestSchema.parse(await response.json());
+  const manifests = await Promise.all(
+    sitePackIds.map(async (id) => {
+      const response = await page.request.get(`packs/${id}.json`);
+      return packManifestSchema.parse(await response.json());
+    }),
+  );
+  const photos = manifests.flatMap((manifest) => manifest.photos);
+  const taxa = manifests.flatMap((manifest) => manifest.taxa);
   await page.getByRole('button', { name: 'Photo credits' }).click();
   await expect(page.getByText(`${String(photos.length)} photos by`)).toBeVisible();
 

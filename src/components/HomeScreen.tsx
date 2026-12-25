@@ -8,7 +8,7 @@ import { describeStreaks } from './describe-streaks';
 
 interface HomeScreenProps {
   status: 'loading' | 'ready' | 'failed';
-  /** What rounds draw from, such as "All flyways". */
+  /** What rounds draw from, such as "Ducks & Coots · All flyways". */
   selection: string;
   /** Whether the selection has enough birds for a round. */
   playable: boolean;

@@ -22,9 +22,19 @@ export function listFilterOptions(manifests: readonly PackManifest[]): FilterOpt
   return { flyways: [...flyways.values()], packs: manifests.map(({ pack }) => pack) };
 }
 
+/** Selects everything. */
+export function selectAll({ flyways, packs }: FilterOptions): Filters {
+  const listIds = (options: readonly { id: string }[]) => options.map(({ id }) => id);
+  return { flyways: listIds(flyways), packs: listIds(packs), distantLookAlikes: false };
+}
+
+/** The pack that new players start with. They turn on the others themselves (D-078). */
+export const corePack = 'ducks-and-coots';
+
 /**
  * Turns the saved choices into ones that work with the current options. Choices that no longer
- * exist are dropped. When none are left, or nothing was saved, everything is selected.
+ * exist are dropped. When none are left, everything is selected. New players get every flyway and
+ * the core pack.
  */
 export function resolveFilters(options: FilterOptions, saved: Filters | null): Filters {
   function resolve(available: readonly { id: string }[], chosen: readonly string[] = []) {
@@ -34,7 +44,7 @@ export function resolveFilters(options: FilterOptions, saved: Filters | null): F
   }
   return {
     flyways: resolve(options.flyways, saved?.flyways),
-    packs: resolve(options.packs, saved?.packs),
+    packs: resolve(options.packs, saved?.packs ?? [corePack]),
     distantLookAlikes: saved?.distantLookAlikes ?? false,
   };
 }

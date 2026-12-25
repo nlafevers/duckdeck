@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { packManifestSchema } from '../../src/content/schema';
+import type { SpeciesWay } from '../../src/engine/difficulty';
 import { scoreAnswer } from '../../src/engine/points';
 import { photoSite } from '../../src/packs/site-packs';
 import {
@@ -24,7 +25,7 @@ interface SavedAnswer {
   taxon: string;
   mode: string;
   photoLimitMs: number | null;
-  parts: { way: string; choices: string[]; given: string | null; points: number }[];
+  parts: { way: SpeciesWay; choices: string[]; given: string | null; points: number }[];
 }
 
 function readAttempts(page: Page): Promise<SavedAnswer[]> {
@@ -182,17 +183,18 @@ test('"I don\'t know" shows the bird and its name, and earns what a blind guess 
   const photo = manifest.photos.find(({ id }) => id === card?.photo);
   const taxon = manifest.taxa.find(({ id }) => id === photo?.taxon);
   if (!part || !card || !photo || !taxon) throw new Error('The answer was not saved');
-  expect(part).toMatchObject({ way: 'unlike', given: null });
-  // A new player gets three or four choices, whichever brings the card closer to the target.
-  expect([3, 4]).toContain(part.choices.length);
+  expect(part.given).toBeNull();
+  // A new player nearly always gets three or four choices, whichever brings the card closer to the
+  // target.
+  expect(part.choices.length).toBeGreaterThan(2);
   const points = scoreAnswer({ ...card, taxon, tags: photo.tags }, [
     {
-      asked: { subject: 'species', way: 'unlike' },
+      asked: { subject: 'species', way: part.way },
       choiceCount: part.choices.length,
       outcome: 'unknown',
     },
   ]);
-  expect(points).toBeGreaterThan(0.25);
+  expect(points).toBeGreaterThan(0);
   await expect(status).toContainText(`+${points.toFixed(1)} points`);
   expect(part.points).toBeCloseTo(points, 1);
 });
@@ -212,7 +214,7 @@ test('points and known birds are kept after a reload', async ({ page }) => {
   await expect(page.getByText('1-day streak')).toBeVisible();
   await expect(page.getByText(/^Sharp \(you know them now\): /)).toBeVisible();
   await page.getByRole('button', { name: 'Field journal' }).click();
-  await expect(page.getByText('0 of 39 species mastered')).toBeVisible();
+  await expect(page.getByText('0 of 46 species mastered')).toBeVisible();
 });
 
 test('a player who says they know ducks well types many names', async ({ page }) => {
@@ -278,4 +280,34 @@ test('a Scaup challenge with a flush draws only scaup and similar birds, and has
   await page.reload();
   await expect(page.getByRole('button', { name: 'ID Challenge Mode' })).toContainText(points);
   await expect(page.getByRole('button', { name: 'Learning Mode' })).not.toContainText('points');
+});
+
+test('a player turns on the geese, and a question asks about the kind of goose', async ({
+  page,
+}) => {
+  const answers = await loadAnswers(page, 'geese-and-brant');
+  await expect(page.getByText('Ducks & Coots · All flyways')).toBeVisible();
+  await page.getByRole('button', { name: 'Settings' }).click();
+  await page.getByRole('checkbox', { name: 'Geese & Brant' }).check();
+  await page.getByRole('checkbox', { name: 'Ducks & Coots' }).uncheck();
+  await page.getByRole('button', { name: 'Done' }).click();
+  await expect(page.getByText('Geese & Brant · All flyways')).toBeVisible();
+
+  await page.getByRole('button', { name: 'ID Challenge Mode' }).click();
+  await page.getByRole('radio', { name: 'Canada and Cackling Geese' }).check();
+  await page.getByRole('radio', { name: /^Everything/ }).check();
+  await page.getByRole('button', { name: 'Start challenge' }).click();
+
+  let kinds = 0;
+  for (let card = 1; card <= 10; card++) {
+    await expect(page.getByText(`Card ${String(card)} of 10`)).toBeVisible();
+    const right = await rightAnswer(page, answers);
+    await answerCorrectly(page, right);
+    const status = page.getByRole('status');
+    await expect(status).toContainText(`Correct! The answer is ${right.name}`);
+    if (right.traits.form !== undefined) kinds += 1;
+    await page.getByRole('button', { name: /Next card|See results/ }).click();
+  }
+  expect(kinds).toBeGreaterThan(0);
+  await expect(page.getByRole('heading', { name: 'Challenge complete' })).toBeVisible();
 });

@@ -727,11 +727,11 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Depends on:** DD-2.1
   - **Scope:**
     - Swans & Cranes: Tundra, Trumpeter, and Mute Swan; Sandhill and Whooping Crane; Great Blue Heron; American White Pelican (D-081)
-    - Marsh Birds: Sora; Virginia, King, Clapper, Ridgway's, Yellow, and Black Rail; Common and Purple Gallinule; Wilson's Snipe; American Woodcock; Short-billed and Long-billed Dowitcher (D-081)
+    - Marsh Birds: Sora; Virginia, King, Clapper, Ridgway's, Yellow, and Black Rail; Common and Purple Gallinule; Wilson's Snipe; American Woodcock; Short-billed and Long-billed Dowitcher; Greater and Lesser Yellowlegs; Pectoral Sandpiper (D-081)
     - Photos, credits, and agreed labels for all of them (D-067), with rules for their age (D-080)
     - Mastery for birds that mostly stand or wade (D-079)
-  - **Out of scope:** regulation status (DD-2.3); more shorebirds; loons, grebes, and cormorants
-  - **Decisions needed:** The maintainer accepted D-079 and D-080. Still open: D-081, and whether a pack of non-game waterbirds (loons, grebes, cormorants) becomes a milestone of its own before Hunt Challenge Mode (recommended: yes, because hunters mistake them for ducks and geese).
+  - **Out of scope:** regulation status (DD-2.3); other shorebirds; loons, grebes, and cormorants (DD-2.6)
+  - **Decisions needed:** none. The maintainer accepted D-079 to D-081, and gave loons, grebes, and cormorants a milestone of their own (DD-2.6).
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Before the merge: start the deploy workflow on the milestone's branch, so that the new photos are uploaded and checked
@@ -744,14 +744,15 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - [x] **DD-2.2.4** The same for the Marsh Birds pack (Commit: 283d8ba)
     - [x] **DD-2.2.5** Both packs in the app: settings, home screen, look-alike groups, and downloads (Commits: 83e9fbb, bf9e39a)
     - [x] **DD-2.2.6** Tests, documentation, and a demo (Commit: 941b7b6)
+    - [x] **DD-2.2.7** Greater and Lesser Yellowlegs and Pectoral Sandpiper, which the maintainer added (Commit: 34a22d4)
   - **Notes:**
-    - Swans & Cranes has 267 photos and 307 cards (19 MB), and Marsh Birds has 360 photos and 416 cards (37 MB). 30 of the photos are public domain, from the Fish and Wildlife Service. All four packs together have 1,796 photos, which take 138 MB.
-    - The average card is 0.7 steps easier than the average card of the core pack in both packs. The zero of the scale is measured on the core pack alone, so it does not move (D-072).
+    - Swans & Cranes has 267 photos and 307 cards (19 MB), and Marsh Birds has 555 photos and 633 cards (52 MB). 39 of the photos are public domain, from the Fish and Wildlife Service. All four packs together have 1,991 photos, which take 152 MB.
+    - The average card is easier than the average card of the core pack, by 0.6 steps in Swans & Cranes and 0.5 steps in Marsh Birds. The zero of the scale is measured on the core pack alone, so it does not move (D-072).
     - Names from every pack are recognized when typed. "Marsh Hen" fits three rails and "Mud Hen" fits the American Coot and the Common Gallinule, so the app asks which one.
   - **Follow-ups:**
     - The Black Rail has 10 photos, 7 of them of birds in the hand, and the Yellow Rail has 15. Hardly any others have an accepted license.
-    - Five species can be mastered: Trumpeter Swan, Sandhill Crane, Whooping Crane, Great Blue Heron, and Short-billed Dowitcher. The Tundra Swan needs one more photo of a young bird, the Mute Swan one more of an adult in flight, the Virginia Rail one more in flight, and the Purple Gallinule one more in flight. Most other rails lack photos in flight altogether.
-    - Many photos of rails, snipe, and woodcock have no known age, so they count toward no kind in the field journal.
+    - Six species can be mastered: Trumpeter Swan, Sandhill Crane, Whooping Crane, Great Blue Heron, Short-billed Dowitcher, and Lesser Yellowlegs. The Tundra Swan needs one more photo of a young bird, the Mute Swan one more of an adult in flight, the Virginia Rail one more in flight, the Purple Gallinule one more in flight, and the Pectoral Sandpiper one more in flight. The Greater Yellowlegs has no photo in flight that shows an adult for certain. Most other rails lack photos in flight altogether.
+    - Many photos of rails, snipe, woodcock, and yellowlegs have no known age, so they count toward no kind in the field journal.
 
 - [ ] **DD-2.3** Bag limits and state regulation data
   - **Detail:** sketch
@@ -761,6 +762,15 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Out of scope:** hunting zones and season dates
   - **Decisions needed:** who checks the limits each season; an official source for the Central and Pacific Flyway limits
   - **Done when:** validation rejects any stored limit or status without a source link; a browser test changes a limit and confirms the table; a state without stored limits can be used; the disclaimer appears with the table.
+
+- [ ] **DD-2.6** Loons, grebes, and cormorants pack
+  - **Detail:** sketch
+  - **Goal:** Players learn the waterbirds that hunters mistake for ducks and geese, before Hunt Challenge Mode uses them.
+  - **Depends on:** DD-2.2
+  - **Scope:** An optional pack of loons, grebes, and cormorants that are regular in the flyways (D-021), with photos, credits, agreed labels, and rules for their age.
+  - **Out of scope:** regulation status (DD-2.3)
+  - **Decisions needed:** which species; the pack's name; whether other birds taken for ducks and geese belong in it
+  - **Done when:** players can turn on the pack, and it has easy, medium, and hard photos of every bird.
 
 - [ ] **DD-2.4** Hunt Challenge Mode
   - **Detail:** sketch
@@ -779,7 +789,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
 
 Acceptance criteria for Phase 2:
 
-- All four packs are playable, and the hunting challenge works with the first six states' limits and with limits the player enters
+- All five packs are playable, and the hunting challenge works with the first six states' limits and with limits the player enters
 
 ---
 
@@ -834,6 +844,6 @@ Goal: players can contribute new cards safely.
 - No milestone may depend on a waterfowl expert. Older follow-ups that ask for one are settled in DD-1.12 from publications (D-067).
 - Regulation content is training material only and must always carry the disclaimer (D-009).
 - Never rate cards by hand to "fix" difficulty; fix tags, first guesses, or the engine (D-006, D-037).
-- Milestones are listed in the order to build them. DD-1.14 to DD-1.16 came later, so their numbers do not follow that order.
+- Milestones are listed in the order to build them. DD-1.14 to DD-1.16 and DD-2.6 came later, so their numbers do not follow that order.
 - Taxon IDs never change once published (D-014).
 - The attempt-log format is the Phase 3 upload format; change it only with a migration.

@@ -731,7 +731,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Photos, credits, and agreed labels for all of them (D-067), with rules for their age (D-080)
     - Mastery for birds that mostly stand or wade (D-079)
   - **Out of scope:** regulation status (DD-2.3); more shorebirds; loons, grebes, and cormorants
-  - **Decisions needed:** The maintainer has to accept D-079, D-080, and D-081, and to decide whether a pack of non-game waterbirds (loons, grebes, cormorants) becomes a milestone of its own before Hunt Challenge Mode (recommended: yes, because hunters mistake them for ducks and geese).
+  - **Decisions needed:** The maintainer accepted D-079 and D-080. Still open: D-081, and whether a pack of non-game waterbirds (loons, grebes, cormorants) becomes a milestone of its own before Hunt Challenge Mode (recommended: yes, because hunters mistake them for ducks and geese).
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Before the merge: start the deploy workflow on the milestone's branch, so that the new photos are uploaded and checked

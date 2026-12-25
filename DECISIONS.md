@@ -768,7 +768,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-079: Count land and water as one for birds that mostly stand or wade (2026-12-25)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** To master a species whose sexes look alike, a player has to know three photos each of adults on the water, adults in flight, and young birds (D-035). Cranes, herons, rails, and shorebirds hardly ever swim, so nobody could ever master them.
 - **Decision:** For cranes, herons, pelicans, rails (including gallinules and the American Coot), and shorebirds, photos of adults standing, wading, and swimming count toward one kind, "Adults on land or water". Whistling-ducks, geese, and swans keep "Adults on the water". Adults in flight and young birds stay as they are.
 - **Changes:** Adds a kind to the ones in D-035.
@@ -777,7 +777,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-080: Tell the age of swans, cranes, and marsh birds by published marks and by the date (2026-12-25)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-067 allows a tag for age only if the source gives it or a published field mark shows it, and D-071 also allows the date for ducks. The two new packs need rules for birds that are neither ducks nor geese.
 - **Decision:**
   - The marks in the table in `content/README.md` show the age, for example the red crown of an adult crane or the black face of an adult Sora.

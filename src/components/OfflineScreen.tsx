@@ -34,7 +34,8 @@ interface DownloadEntryProps {
 
 /** One flyway of a pack: its size, and the button to get or remove its photos. */
 function DownloadEntry({ download, downloads, stored, online }: DownloadEntryProps) {
-  const { id, flyway, photos } = download;
+  const { id, pack, flyway, photos } = download;
+  const name = `${pack.name}, ${flyway.name}`;
   const { chosen, running, start, cancel, remove } = downloads;
   const missing = findMissing(download, stored);
   const isChosen = chosen.includes(id);
@@ -61,7 +62,7 @@ function DownloadEntry({ download, downloads, stored, online }: DownloadEntryPro
           <progress
             value={running.done}
             max={Math.max(running.total, 1)}
-            aria-label={`Downloading ${flyway.name}`}
+            aria-label={`Downloading ${name}`}
           />
           <button type="button" className="button button--quiet" onClick={cancel}>
             Stop
@@ -73,7 +74,7 @@ function DownloadEntry({ download, downloads, stored, online }: DownloadEntryPro
             <button
               type="button"
               className="button"
-              aria-label={`Download ${flyway.name}`}
+              aria-label={`Download ${name}`}
               disabled={running !== null || !online}
               onClick={() => {
                 start(download);
@@ -86,7 +87,7 @@ function DownloadEntry({ download, downloads, stored, online }: DownloadEntryPro
             <button
               type="button"
               className="button button--quiet"
-              aria-label={`Remove ${flyway.name}`}
+              aria-label={`Remove ${name}`}
               disabled={running !== null}
               onClick={() => {
                 remove(download);

@@ -67,26 +67,26 @@ export function buildPackManifest(
   const curations = listReleased(library.curations).filter(({ taxon }) => inPack.has(taxon));
   const photos = curations.flatMap(toPhotos);
   const taxonRegions = library.taxonRegions.filter(({ taxon }) => inPack.has(taxon));
+  const ownTaxa = library.taxa.filter(({ id }) => inPack.has(id));
   const cited = new Set(
     [
-      ...library.taxa.filter(({ id }) => inPack.has(id)),
+      ...ownTaxa,
+      ...ownTaxa.flatMap(({ forms }) => forms?.listed ?? []),
       ...library.regionSets,
       ...taxonRegions,
     ].flatMap(({ sources }) => sources),
   );
 
   const result = packManifestSchema.safeParse({
-    schemaVersion: 5,
+    schemaVersion: 6,
     version,
     pack,
     sources: library.sources.filter(({ id }) => cited.has(id)),
     regionSets: library.regionSets,
-    taxa: library.taxa
-      .filter(({ id }) => inPack.has(id))
-      .map((taxon) => ({
-        ...taxon,
-        lookAlikes: taxon.lookAlikes.filter((id) => inPack.has(id)),
-      })),
+    taxa: ownTaxa.map((taxon) => ({
+      ...taxon,
+      lookAlikes: taxon.lookAlikes.filter((id) => inPack.has(id)),
+    })),
     taxonRegions,
     photos,
     cards: toCards(curations),

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { makeCuratedPhoto, makeTaxon } from './fixtures';
-import { findLabelProblems, isHardToName, judgeLabel } from './labels';
+import { makeCuratedPhoto, makeForm, makeForms, makeTaxon } from './fixtures';
+import { findLabelProblems, isFormAgreed, isHardToName, judgeLabel } from './labels';
 import type { CuratedPhoto } from './schema';
 
 const mallard = makeTaxon('mallard');
@@ -34,6 +34,32 @@ describe('judgeLabel', () => {
   it('accepts what a wildlife agency published, and keeps what an expert verified', () => {
     expect(judgeLabel(photoWith(0, 0, { source: 'usfws' }), mallard)).toBe('agreed');
     expect(judgeLabel(photoWith(0, 1, { labelStatus: 'verified' }), mallard)).toBe('verified');
+  });
+});
+
+describe('isFormAgreed', () => {
+  const withForm = (agreeing: number, disagreeing = 0) =>
+    photoWith(9, 0, {
+      tags: { ...tags, form: 'island' },
+      formIdentifications: { agreeing, disagreeing, checked: '2026-01-01' },
+    });
+
+  it('needs two people who name the form, and nobody who names another one', () => {
+    expect(isFormAgreed(withForm(1))).toBe(false);
+    expect(isFormAgreed(withForm(2))).toBe(true);
+    expect(isFormAgreed(withForm(9, 1))).toBe(false);
+  });
+
+  it('accepts what a wildlife agency published', () => {
+    expect(isFormAgreed({ ...withForm(0), source: 'usfws' })).toBe(true);
+  });
+
+  it('is needed for every photo that is tagged with a form', () => {
+    const taxon = { ...mallard, ...makeForms(makeForm('island')) };
+    const find = (photo: CuratedPhoto) =>
+      findLabelProblems([{ taxon: 'mallard', photos: [photo] }], [taxon]);
+    expect(find(withForm(2))).toEqual([]);
+    expect(find(withForm(1))).toEqual(['Photo inat-1: too few people agree on the form island']);
   });
 });
 

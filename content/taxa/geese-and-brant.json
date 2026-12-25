@@ -1,0 +1,277 @@
+[
+  {
+    "id": "canada-goose",
+    "commonName": "Canada Goose",
+    "otherNames": [
+      "Honker",
+      "Dusky Canada Goose",
+      "Dusky Goose",
+      "Giant Canada Goose",
+      "Lesser Canada Goose"
+    ],
+    "scientificName": "Branta canadensis",
+    "forms": {
+      "listed": [
+        {
+          "id": "canada-goose-dusky",
+          "commonName": "Dusky Canada Goose",
+          "shortName": "Dusky",
+          "scientificName": "Branta canadensis occidentalis",
+          "inaturalistTaxonId": 236949,
+          "fieldMarks": [
+            "Dark, chocolate brown breast, with little contrast to the black neck",
+            "Medium-sized: larger than any Cackling Goose, with broad wings",
+            "Winters mostly in the Willamette and Lower Columbia valleys of Oregon and Washington",
+            "In the Pacific Northwest, a red neck collar marks a Dusky; biologists put them on no other geese there",
+            "Wildlife agencies tell it by its breast color and a bill 40 to 50 mm long, so a photo cannot settle every bird"
+          ],
+          "sources": ["wdfw-goose-guide", "wdfw-dusky", "sibley-cackling", "du-canada-goose"]
+        }
+      ],
+      "hasOthers": true
+    },
+    "group": "goose",
+    "hasEclipse": false,
+    "bandingCode": "CANG",
+    "inaturalistTaxonId": 7089,
+    "lookAlikes": ["cackling-goose", "brant", "greater-white-fronted-goose"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Black head and neck with a white strap under the chin and up the cheeks",
+      "Long neck, and a long bill on a sloping forehead, compared with a Cackling Goose",
+      "Brown back and paler breast, set off sharply from the black neck in most birds",
+      "White U above the black tail in flight; deep, honking call"
+    ],
+    "sources": [
+      "du-canada-goose",
+      "aab-cackling-goose",
+      "mdc-white-fronted-goose",
+      "birding-world-folk-names",
+      "wdfw-dusky"
+    ]
+  },
+  {
+    "id": "cackling-goose",
+    "commonName": "Cackling Goose",
+    "otherNames": ["Cackler", "Aleutian Goose", "Richardson's Goose", "Taverner's Goose"],
+    "scientificName": "Branta hutchinsii",
+    "forms": {
+      "listed": [
+        {
+          "id": "cackling-goose-aleutian",
+          "commonName": "Aleutian Cackling Goose",
+          "shortName": "Aleutian",
+          "scientificName": "Branta hutchinsii leucopareia",
+          "inaturalistTaxonId": 179299,
+          "fieldMarks": [
+            "Broad white ring all the way around the bottom of the neck, often with a dark edge below it",
+            "Grayish-brown breast, paler than on most of the smallest Cackling Geese",
+            "Squarish head with a short bill, and usually a black stripe down the middle of the throat",
+            "Winters along the Pacific Coast, mostly in California"
+          ],
+          "sources": [
+            "wdfw-goose-guide",
+            "sibley-cackling",
+            "du-cackling-goose",
+            "fws-population-status-2026"
+          ]
+        },
+        {
+          "id": "cackling-goose-minima",
+          "commonName": "Small Cackling Goose",
+          "shortName": "Small (minima)",
+          "scientificName": "Branta hutchinsii minima",
+          "inaturalistTaxonId": 117761,
+          "fieldMarks": [
+            "The smallest of all: about one and a half times the size of a Mallard",
+            "Very short, stubby bill and a round, puffy-looking head on a short neck",
+            "Dark brown breast, sometimes with a purplish shine",
+            "Can have a white neck ring too, from a few feathers to a full ring",
+            "Winters mostly in the Willamette and Lower Columbia valleys of Oregon and Washington"
+          ],
+          "sources": ["wdfw-goose-guide", "sibley-cackling", "fws-population-status-2026"]
+        }
+      ],
+      "hasOthers": true
+    },
+    "group": "goose",
+    "hasEclipse": false,
+    "bandingCode": "CACG",
+    "inaturalistTaxonId": 59220,
+    "lookAlikes": ["canada-goose", "brant"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Looks like a small Canada Goose, down to about the size of a Mallard",
+      "Short, stubby bill on a steep forehead, and a short neck",
+      "White strap under the chin, which a Brant does not have",
+      "High-pitched, cackling call and quick wingbeats"
+    ],
+    "sources": [
+      "du-cackling-goose",
+      "aab-cackling-goose",
+      "sibley-cackling",
+      "du-calling-geese",
+      "wdfw-goose-guide"
+    ]
+  },
+  {
+    "id": "snow-goose",
+    "commonName": "Snow Goose",
+    "otherNames": ["Blue Goose", "Wavy", "Greater Snow Goose", "Lesser Snow Goose"],
+    "scientificName": "Anser caerulescens",
+    "group": "goose",
+    "hasEclipse": false,
+    "bandingCode": "SNGO",
+    "inaturalistTaxonId": 558426,
+    "lookAlikes": ["rosss-goose", "emperor-goose", "greater-white-fronted-goose"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "White with black wingtips, or the blue form: dark gray-brown with a white head",
+      "Long pink bill with a black \"grin\" line along its edge",
+      "Pink legs on adults; young birds are dusky gray, with a dark bill and legs",
+      "Longer neck and larger bill than a Ross’s Goose"
+    ],
+    "sources": [
+      "mdc-snow-goose",
+      "usgs-snow-goose",
+      "adfg-geese",
+      "du-emperor-goose",
+      "birding-world-folk-names"
+    ]
+  },
+  {
+    "id": "rosss-goose",
+    "commonName": "Ross's Goose",
+    "otherNames": [],
+    "scientificName": "Anser rossii",
+    "group": "goose",
+    "hasEclipse": false,
+    "bandingCode": "ROGO",
+    "inaturalistTaxonId": 558427,
+    "lookAlikes": ["snow-goose"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Like a small Snow Goose, not much larger than a Mallard",
+      "Short, stubby pink bill without the black \"grin\" line",
+      "Round head on a short neck",
+      "White with black wingtips; the dark form is very rare"
+    ],
+    "sources": ["du-ross-goose", "mdc-snow-goose", "usgs-snow-goose"]
+  },
+  {
+    "id": "greater-white-fronted-goose",
+    "commonName": "Greater White-fronted Goose",
+    "otherNames": ["Specklebelly", "Speck", "Whitefront", "Tule Goose"],
+    "scientificName": "Anser albifrons",
+    "group": "goose",
+    "hasEclipse": false,
+    "bandingCode": "GWFG",
+    "inaturalistTaxonId": 7019,
+    "lookAlikes": ["snow-goose", "canada-goose"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "White band around the base of a pink or orange bill, on adults",
+      "Irregular black bars across the belly, on adults",
+      "Orange legs on a gray-brown goose",
+      "Young birds have no white face and no bars yet; the call sounds like laughter"
+    ],
+    "sources": [
+      "du-white-fronted-goose",
+      "mdc-white-fronted-goose",
+      "adfg-geese",
+      "usgs-snow-goose",
+      "birding-world-folk-names",
+      "du-calling-geese"
+    ]
+  },
+  {
+    "id": "brant",
+    "commonName": "Brant",
+    "otherNames": ["Sea Goose", "Atlantic Brant", "Black Brant", "Pacific Brant"],
+    "scientificName": "Branta bernicla",
+    "forms": {
+      "listed": [
+        {
+          "id": "brant-atlantic",
+          "commonName": "Atlantic Brant",
+          "shortName": "Atlantic (pale-bellied)",
+          "scientificName": "Branta bernicla hrota",
+          "inaturalistTaxonId": 339341,
+          "fieldMarks": [
+            "Light gray belly, clearly paler than the black breast",
+            "Narrower, less conspicuous necklace than on a Black Brant",
+            "Winters on the Atlantic coast from Massachusetts to North Carolina"
+          ],
+          "sources": ["du-brant", "fws-population-status-2026"]
+        },
+        {
+          "id": "brant-black",
+          "commonName": "Black Brant",
+          "shortName": "Black",
+          "scientificName": "Branta bernicla nigricans",
+          "inaturalistTaxonId": 204996,
+          "fieldMarks": [
+            "Dark gray belly, not much paler than the black breast",
+            "Broad, conspicuous necklace",
+            "Winters on the Pacific coast, from Alaska to Baja California"
+          ],
+          "sources": ["du-brant", "fws-population-status-2026"]
+        }
+      ],
+      "hasOthers": false
+    },
+    "group": "goose",
+    "hasEclipse": false,
+    "bandingCode": "BRAN",
+    "inaturalistTaxonId": 7087,
+    "lookAlikes": ["canada-goose", "cackling-goose"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "Small and dark, with a black head, neck, and breast",
+      "White marks on the side of the neck like a necklace, missing on young birds in fall",
+      "No white on the face or chin",
+      "Bright white around the tail; stays along the coast"
+    ],
+    "sources": ["du-brant", "adfg-geese", "aab-cackling-goose", "du-calling-geese"]
+  },
+  {
+    "id": "emperor-goose",
+    "commonName": "Emperor Goose",
+    "otherNames": ["Beach Goose"],
+    "scientificName": "Anser canagicus",
+    "group": "goose",
+    "hasEclipse": false,
+    "bandingCode": "EMGO",
+    "inaturalistTaxonId": 558425,
+    "lookAlikes": ["snow-goose"],
+    "confusion": {
+      "breedingMale": "low",
+      "other": "low"
+    },
+    "fieldMarks": [
+      "White head and back of the neck with a black throat, sometimes stained rusty",
+      "Blue-gray body with fine black and white scaling",
+      "Pink bill, orange legs, and an all-white tail",
+      "Young birds are gray all over; lives on the coast of Alaska"
+    ],
+    "sources": ["du-emperor-goose", "adfg-geese"]
+  }
+]

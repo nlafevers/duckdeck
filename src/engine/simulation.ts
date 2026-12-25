@@ -1,6 +1,6 @@
 import { makeTaxon } from '../content/fixtures';
 import type { Confusion, PhotoTags, SpeciesGroup, Taxon } from '../content/schema';
-import { readTraits, type Subject } from '../content/traits';
+import { listTraitValues, readTraits } from '../content/traits';
 import { drawNormal, shuffle, type Random } from '../game/random';
 import type { Answer, AnsweredPart } from './answer';
 import { chanceOfKnowing, luckyGuess } from './chance';
@@ -228,18 +228,13 @@ function answerPart(
   now: number,
 ): AnsweredPart {
   const isSpecies = asked.subject === 'species';
-  const answers: Record<Exclude<Subject, 'species'>, readonly string[]> = {
-    sex: ['drake', 'hen'],
-    age: ['adult', 'young'],
-    eclipse: ['yes', 'no'],
-  };
   const truth =
     asked.subject === 'species' ? card.taxon.id : readTraits(card.tags, card.taxon)[asked.subject];
   if (truth === undefined) throw new Error('The tags do not settle the answer');
   const options =
     asked.subject === 'species'
       ? wrongAnswers(world, card.taxon, asked.way)
-      : answers[asked.subject].filter((answer) => answer !== truth);
+      : listTraitValues(asked.subject, card.taxon).filter((answer) => answer !== truth);
   const isLookAlikes = asked.way === 'look-alikes';
   const wrong = (isLookAlikes || !isSpecies ? options : shuffle(options, random)).slice(
     0,

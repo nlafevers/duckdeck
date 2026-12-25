@@ -48,5 +48,15 @@
     "id": "mergansers",
     "name": "Mergansers",
     "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"]
+  },
+  {
+    "id": "white-cheeked-geese",
+    "name": "Canada and Cackling Geese",
+    "taxa": ["canada-goose", "cackling-goose"]
+  },
+  {
+    "id": "light-geese",
+    "name": "Snow and Ross’s Geese",
+    "taxa": ["snow-goose", "rosss-goose"]
   }
 ]

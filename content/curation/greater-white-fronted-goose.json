@@ -1,0 +1,1603 @@
+{
+  "taxon": "greater-white-fronted-goose",
+  "photos": [
+    {
+      "id": "greater-white-fronted-goose-inat-173124919",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103441787",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173124919/large.jpeg",
+      "bytes": 295919,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "no white around the bill yet",
+          "plain belly",
+          "orange legs",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.168,
+            "y": 0.307,
+            "width": 0.707,
+            "height": 0.595
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-590875065",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326266404",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590875065/large.jpg",
+      "bytes": 468042,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "no white around the bill yet",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-2588894",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2333197",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2588894/large.jpg",
+      "bytes": 231033,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "no white around the bill yet",
+          "plain belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-439928011",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/246426762",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/439928011/large.jpeg",
+      "bytes": 488621,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["no white around the bill yet", "plain belly", "orange legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-590875071",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326266406",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590875071/large.jpg",
+      "bytes": 394072,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "no white around the bill yet",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-753174788",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/409608736",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/753174788/large.jpg",
+      "bytes": 1226337,
+      "author": "blueheronpronouns",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) blueheronpronouns, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["no white around the bill yet", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-113101120",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69672139",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113101120/large.jpeg",
+      "bytes": 547574,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-466317057",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259736515",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466317057/large.jpg",
+      "bytes": 182500,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.026,
+            "y": 0.377,
+            "width": 0.958,
+            "height": 0.284
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-460854002",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256964200",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460854002/large.jpeg",
+      "bytes": 461554,
+      "author": "graham_coop",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) graham_coop, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange legs", "black bars on the belly", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-112894453",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69560761",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112894453/large.jpeg",
+      "bytes": 857472,
+      "author": "Todd Boland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Todd Boland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "gray-brown body",
+          "white band around the bill",
+          "black bars on the belly"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.091,
+            "y": 0.297,
+            "width": 0.725,
+            "height": 0.367
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-106878972",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66315774",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106878972/large.jpeg",
+      "bytes": 153544,
+      "author": "Steve Woodward",
+      "license": "CC0-1.0",
+      "attribution": "Steve Woodward, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-13933777",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10108413",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13933777/large.jpeg",
+      "bytes": 145922,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-39939798",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25764904",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/39939798/large.jpg",
+      "bytes": 839151,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black bars on the belly",
+          "pink or orange bill",
+          "white band above the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-99116854",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61905509",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99116854/large.jpg",
+      "bytes": 584174,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pink or orange bill", "gray-brown body", "white band above the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-475551080",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264810099",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475551080/large.jpeg",
+      "bytes": 261986,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-61611740",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38736503",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61611740/large.jpg",
+      "bytes": 378306,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-464816059",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258996198",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464816059/large.jpeg",
+      "bytes": 39348,
+      "author": "Steve Woodward",
+      "license": "CC0-1.0",
+      "attribution": "Steve Woodward, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black bars on the belly", "gray-brown body", "pink or orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.082,
+            "width": 0.552,
+            "height": 0.867
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-110662838",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68357505",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110662838/large.jpeg",
+      "bytes": 281175,
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.065,
+            "y": 0.279,
+            "width": 0.847,
+            "height": 0.431
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-627864637",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/344582642",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/627864637/large.jpg",
+      "bytes": 453441,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pink or orange bill", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.363,
+            "y": 0.198,
+            "width": 0.31,
+            "height": 0.486
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-4924789",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4138197",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4924789/large.jpg",
+      "bytes": 182337,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange legs", "pink or orange bill", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-29040259",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18942909",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29040259/large.jpeg",
+      "bytes": 563392,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.168,
+            "y": 0.42,
+            "width": 0.277,
+            "height": 0.245
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-441404005",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/247178547",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/441404005/large.jpeg",
+      "bytes": 377507,
+      "author": "Shearwaters",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shearwaters, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange legs", "white band above the tail", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-576213040",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/318799973",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576213040/large.jpg",
+      "bytes": 283343,
+      "author": "graham_coop",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) graham_coop, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-175300071",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104598257",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175300071/large.jpeg",
+      "bytes": 216463,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.047,
+            "y": 0.07,
+            "width": 0.491,
+            "height": 0.848
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-438762182",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245840543",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438762182/large.jpeg",
+      "bytes": 209561,
+      "author": "Laura Maskell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Maskell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pink or orange bill", "gray-brown body", "white band above the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-58673197",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37052279",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58673197/large.jpg",
+      "bytes": 427693,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-247031765",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143983726",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247031765/large.jpg",
+      "bytes": 185713,
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0-1.0",
+      "attribution": "Dan Fitzgerald (Fitz), no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill",
+          "white band above the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.337,
+            "y": 0.189,
+            "width": 0.315,
+            "height": 0.553
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-28690003",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18736713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28690003/large.jpeg",
+      "bytes": 434890,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.098,
+            "y": 0.401,
+            "width": 0.433,
+            "height": 0.283
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-343549271",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195304283",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343549271/large.jpg",
+      "bytes": 711377,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pink or orange bill",
+          "white band around the bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.117,
+            "y": 0.284,
+            "width": 0.789,
+            "height": 0.221
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-156586778",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/94398080",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/156586778/large.jpg",
+      "bytes": 557254,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-678543413",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/371387613",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/678543413/large.jpg",
+      "bytes": 280335,
+      "author": "Kim Selbee",
+      "license": "CC0-1.0",
+      "attribution": "Kim Selbee, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "orange legs",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-635401998",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/348403213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/635401998/large.jpg",
+      "bytes": 588416,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange legs", "pink or orange bill", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.182,
+            "width": 0.29,
+            "height": 0.422
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-13673847",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9957801",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13673847/large.jpg",
+      "bytes": 325771,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white band around the bill", "orange legs", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-463173488",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258177784",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463173488/large.jpg",
+      "bytes": 372491,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange legs", "white band above the tail", "pink or orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-57965753",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36652291",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57965753/large.jpeg",
+      "bytes": 443880,
+      "author": "Matt Schenck",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Schenck, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.246,
+            "y": 0.336,
+            "width": 0.344,
+            "height": 0.382
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-53095065",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/33782749",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53095065/large.jpg",
+      "bytes": 797307,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pink or orange bill", "orange legs", "gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-257754955",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149570598",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257754955/large.jpg",
+      "bytes": 660225,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.218,
+            "width": 0.984,
+            "height": 0.575
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-162867092",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/97884433",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/162867092/large.jpeg",
+      "bytes": 222196,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange legs", "white band above the tail", "black bars on the belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-451464363",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/252220510",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451464363/large.jpg",
+      "bytes": 719100,
+      "author": "Martin Tremblay",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Martin Tremblay, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-5791945",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4759844",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5791945/large.jpg",
+      "bytes": 425082,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "pink or orange bill",
+          "gray-brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.448,
+            "width": 0.64,
+            "height": 0.375
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-13038444",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9554562",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13038444/large.jpeg",
+      "bytes": 616770,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-61611748",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38736503",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61611748/large.jpg",
+      "bytes": 394163,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white band around the bill",
+          "black bars on the belly",
+          "orange legs",
+          "pink or orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-white-fronted-goose-inat-741971119",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/404071124",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/741971119/large.jpg",
+      "bytes": 25813,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange legs", "white band above the tail", "pink or orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

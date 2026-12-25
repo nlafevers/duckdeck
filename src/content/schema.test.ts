@@ -94,7 +94,7 @@ describe('packManifestSchema', () => {
   it('accepts a manifest with photos and cards', () => {
     const { packs, sources, taxa, regionSets, taxonRegions } = makeLibrary();
     const manifest = {
-      schemaVersion: 5,
+      schemaVersion: 6,
       version: '0.1.0',
       pack: packs[0],
       sources,

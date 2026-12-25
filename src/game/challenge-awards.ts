@@ -79,7 +79,7 @@ export function listSpecialStreaks(
   const streaks = new Map<SpecialKind, { last: boolean[]; cards: number }>();
 
   for (const answer of listStreakAnswers(attempts, now)) {
-    if (answer.formatVersion !== 4 || answer.mode !== 'id-challenge') continue;
+    if (answer.formatVersion < 4 || answer.mode !== 'id-challenge') continue;
     const taxon = taxa.get(answer.taxon);
     const photo = photos.get(answer.photo);
     const kind = taxon && photo && kindOf(photo.tags, taxon);

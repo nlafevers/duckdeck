@@ -1,0 +1,1433 @@
+{
+  "taxon": "snow-goose",
+  "photos": [
+    {
+      "id": "snow-goose-inat-465089834",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259128525",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465089834/large.jpeg",
+      "bytes": 86646,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky gray back", "dark bill", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-590731487",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326192488",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590731487/large.jpg",
+      "bytes": 515027,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky gray back", "dark bill", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-339115414",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193083910",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339115414/large.jpg",
+      "bytes": 306858,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky gray back", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-327999290",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/187544289",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327999290/large.jpg",
+      "bytes": 667328,
+      "author": "Marcel_Pepin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky gray back", "dark bill", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-477095228",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265598497",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/477095228/large.jpg",
+      "bytes": 220219,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky gray back", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-590874903",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326266368",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590874903/large.jpg",
+      "bytes": 496024,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky gray back", "dark bill", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-268483176",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/155327649",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268483176/large.jpeg",
+      "bytes": 292944,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark gray-brown body", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.518,
+            "y": 0.048,
+            "width": 0.264,
+            "height": 0.655
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-58242241",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36806201",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58242241/large.jpeg",
+      "bytes": 284216,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky gray back", "dark bill", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.202,
+            "width": 0.451,
+            "height": 0.786
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-178374021",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106206251",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178374021/large.jpeg",
+      "bytes": 218627,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "pink bill", "black \"grin\" line"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.298,
+            "y": 0.342,
+            "width": 0.678,
+            "height": 0.409
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-14674857",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10539241",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14674857/large.jpg",
+      "bytes": 457674,
+      "author": "Kent P. McFarland",
+      "license": "CC0-1.0",
+      "attribution": "Kent P. McFarland, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "pink bill", "pink legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-32205341",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20873057",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32205341/large.jpg",
+      "bytes": 185273,
+      "author": "Laura Mae",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Mae, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-258190179",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149802572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258190179/large.jpg",
+      "bytes": 409384,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-215872657",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/127173859",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/215872657/large.jpg",
+      "bytes": 351695,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 12,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-260953905",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151258129",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260953905/large.jpeg",
+      "bytes": 360964,
+      "author": "Don Wellmann",
+      "license": "CC0-1.0",
+      "attribution": "Don Wellmann, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "pink bill",
+          "black \"grin\" line",
+          "pink legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-59698833",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37635140",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59698833/large.jpg",
+      "bytes": 484306,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "black wingtips",
+          "rust-stained face",
+          "black \"grin\" line"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-174423836",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104120582",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174423836/large.jpg",
+      "bytes": 177202,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "pink bill", "black \"grin\" line", "pink legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.337,
+            "y": 0.237,
+            "width": 0.375,
+            "height": 0.7
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-59665305",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37615543",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59665305/large.jpg",
+      "bytes": 253127,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips", "rust-stained face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-56654025",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35890541",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56654025/large.jpeg",
+      "bytes": 678276,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-21563695",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14485618",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21563695/large.jpeg",
+      "bytes": 154626,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "white head", "dark gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-642785742",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/352184223",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642785742/large.jpg",
+      "bytes": 135628,
+      "author": "louisiv826",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) louisiv826, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips", "pink bill", "black \"grin\" line"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.246,
+            "y": 0.297,
+            "width": 0.375,
+            "height": 0.347
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-58081250",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36716282",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58081250/large.jpeg",
+      "bytes": 225637,
+      "author": "Jeffrey Harris",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jeffrey Harris, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-11485613",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8592931",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11485613/large.jpg",
+      "bytes": 429061,
+      "author": "W. Terry Hunefeld",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) W. Terry Hunefeld, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "pink bill", "pink legs"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.052,
+            "y": 0.143,
+            "width": 0.523,
+            "height": 0.638
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-451587744",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/252283974",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/451587744/large.jpeg",
+      "bytes": 650262,
+      "author": "Guerric Haché",
+      "license": "CC0-1.0",
+      "attribution": "Guerric Haché, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-456024955",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254578175",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/456024955/large.jpeg",
+      "bytes": 697249,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head", "dark gray-brown body", "rust-stained face"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.065,
+            "y": 0.428,
+            "width": 0.31,
+            "height": 0.233
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-11924124",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8868597",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11924124/large.jpeg",
+      "bytes": 27431,
+      "author": "Shirley Zundell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-345270906",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196156352",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345270906/large.jpg",
+      "bytes": 339319,
+      "author": "Nathan May",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan May, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "pink bill", "black \"grin\" line"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.176,
+            "y": 0.355,
+            "width": 0.751,
+            "height": 0.638
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-53901733",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/34263960",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53901733/large.jpg",
+      "bytes": 328670,
+      "author": "Jared Shorma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head", "dark gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.142,
+            "y": 0.244,
+            "width": 0.508,
+            "height": 0.536
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-245905425",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143392188",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/245905425/large.jpeg",
+      "bytes": 68576,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-88315949",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/55463138",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88315949/large.jpg",
+      "bytes": 1346717,
+      "author": "Benoit Renaud",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Benoit Renaud, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-107466835",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66636418",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/107466835/large.jpg",
+      "bytes": 575264,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "pink bill", "black \"grin\" line"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-252157082",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146641388",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252157082/large.jpg",
+      "bytes": 234231,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "pink bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-639744656",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/350624727",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/639744656/large.jpg",
+      "bytes": 240515,
+      "author": "Ann McKenzie",
+      "license": "CC0-1.0",
+      "attribution": "Ann McKenzie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["dark gray-brown body", "rust-stained face", "pink bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.293,
+            "y": 0.271,
+            "width": 0.315,
+            "height": 0.653
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-251045386",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146071740",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251045386/large.jpeg",
+      "bytes": 458852,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head", "dark gray-brown body", "pink bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.177,
+            "y": 0.25,
+            "width": 0.295,
+            "height": 0.396
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-27301673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17881918",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27301673/large.jpeg",
+      "bytes": 639544,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "pink bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-463173498",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258177788",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463173498/large.jpg",
+      "bytes": 259795,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.013,
+            "y": 0.354,
+            "width": 0.81,
+            "height": 0.338
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-112313041",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69240994",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112313041/large.jpg",
+      "bytes": 359977,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rust-stained face", "black \"grin\" line", "pink bill", "white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-249685710",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145373714",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249685710/large.jpeg",
+      "bytes": 232127,
+      "author": "John Matthew Erickson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black wingtips", "pink bill", "black \"grin\" line"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.272,
+            "y": 0.348,
+            "width": 0.458,
+            "height": 0.265
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-21790",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10448",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21790/large.jpg",
+      "bytes": 166754,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.013,
+            "y": 0.062,
+            "width": 0.958,
+            "height": 0.72
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-32205328",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20873057",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32205328/large.jpg",
+      "bytes": 215623,
+      "author": "Laura Mae",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Mae, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white head", "dark gray-brown body", "pink bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.231,
+            "width": 0.362,
+            "height": 0.527
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-57785048",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36546852",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57785048/large.jpg",
+      "bytes": 205226,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["white head", "dark gray-brown body", "pink bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.142,
+            "y": 0.334,
+            "width": 0.63,
+            "height": 0.345
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "snow-goose-inat-4534615",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3868123",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4534615/large.jpg",
+      "bytes": 226753,
+      "author": "Irvin Louque",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ilouque, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "black wingtips", "dark gray-brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.078,
+            "y": 0.184,
+            "width": 0.764,
+            "height": 0.527
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

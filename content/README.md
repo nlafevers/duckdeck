@@ -5,7 +5,7 @@ Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describ
 | Path                     | Contents                                                                            |
 | :----------------------- | :---------------------------------------------------------------------------------- |
 | `sources.json`           | Publications and pages that other files cite by ID                                  |
-| `taxa/`                  | Taxa: names, group, codes, look-alikes, confusion baselines, and field-mark notes   |
+| `taxa/`                  | Taxa: names, group, codes, forms, look-alikes, confusion baselines, and field marks |
 | `look-alike-groups.json` | Groups of similar birds to choose from in ID Challenge Mode                         |
 | `packs/`                 | One file per pack, listing its taxa                                                 |
 | `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them |
@@ -35,11 +35,11 @@ A taxon is **regular** in a flyway if a cited source shows that it breeds, winte
 
 Abundance describes a whole flyway in the seasons when the taxon is present. It sets how often a taxon is drawn (D-028), so it is a practical estimate, not a population figure.
 
-| Value      | Meaning                                                                                                  | Share of the flyway's duck harvest |
-| :--------- | :------------------------------------------------------------------------------------------------------- | :--------------------------------- |
-| `common`   | Expected in suitable habitat across much of the flyway                                                   | 1% or more                         |
-| `uncommon` | Regular in small numbers, or numerous in only a limited part of the flyway                               | 0.1% to 1%                         |
-| `rare`     | A few birds each year, or roughly 25,000 or fewer in the whole flyway or confined to a remote part of it | Less than 0.1%                     |
+| Value      | Meaning                                                                                                  | Share of the flyway's harvest |
+| :--------- | :------------------------------------------------------------------------------------------------------- | :---------------------------- |
+| `common`   | Expected in suitable habitat across much of the flyway                                                   | 1% or more                    |
+| `uncommon` | Regular in small numbers, or numerous in only a limited part of the flyway                               | 0.1% to 1%                    |
+| `rare`     | A few birds each year, or roughly 25,000 or fewer in the whole flyway or confined to a remote part of it | Less than 0.1%                |
 
 How the values were set:
 
@@ -47,6 +47,8 @@ How the values were set:
 2. Sea ducks and mergansers are hunted lightly, so 0.5% is enough for `common`.
 3. The report combines some species (for example the three scoters), and hunters' choices are not a bird count. Where a regional source gives a clearer picture, it replaces the harvest value, and the record's note says what it shows.
 4. Taxa with no harvest figures of their own are rated from the sources cited in their records.
+
+Geese have their own scale: the share is of the flyway's goose harvest, not of all waterfowl, and it is an average over ten seasons, because goose harvests change more from year to year. The same percentages apply.
 
 Harvest covers U.S. hunting only, and some regional sources describe a single state, so expect to refine these values. The optional `seasons` field is empty until it can be sourced.
 
@@ -57,6 +59,7 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 - **Banding codes** follow the [Institute for Bird Populations alpha code list](https://www.birdpop.org/pages/birdSpeciesCodes.php).
 - **iNaturalist taxon IDs** come from the active species in the [iNaturalist open data](https://github.com/inaturalist/inaturalist-open-data) taxa file.
 - **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.
+- **Forms** are subspecies or populations that the game asks about in a second question (D-076). List a form only if hunters or agencies treat it differently and there are at least 10 photos whose form is agreed on. `shortName` is the answer that players see, and `hasOthers` adds "Another kind". The iNaturalist taxon ID of the form is used to count who agrees on it.
 - **Look-alikes** must be listed on both taxa.
 - **Eclipse**: `hasEclipse` says whether drakes change to a dull plumage much like a hen's after breeding. It is `false` where publications say that they look about the same all year (D-068). The game then never asks about eclipse plumage, and mastering the species does not need it.
 - **Sources** are the publications that the names, look-alikes, and eclipse plumage come from. Leave out what no publication supports.
@@ -81,7 +84,7 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 2. Look at each photo at full size. Skip photos with watermarks or date stamps, birds in cages, a prominent second species, or a bird too small or blurred to identify.
 3. Add the accepted photos to `content/curation/<taxon ID>.json`. Copy the credit fields from the candidate file without changing them, and add tags and crops.
 4. Run `npm run content:sizes`. It looks up the size of each new image, so that players see how much a download takes.
-5. Run `npm run content:labels`. It counts how many people agree on the species, and sets the label status.
+5. Run `npm run content:labels`. It counts how many people agree on the species, and on the form if one is tagged, and sets the label status.
 6. Run `npm run content:photos`. It makes a smaller WebP copy of each new photo in `content/.cache/photos/`, and records the copies in `content/photo-files.json`. Commit the record, never the copies.
 7. Run `npm run content:validate`.
 8. Build a pack that contains the taxon and read the report. It lists what the pack has of each species, and what is missing:
@@ -115,6 +118,8 @@ The label status says who stands behind the species in a photo (D-067):
 
 `npm run content:labels` counts the people again for every iNaturalist photo, writes the counts and the status that follows from them, and prints what changed. Validation refuses a photo that claims more agreement than it has, and packs refuse `unverified` photos.
 
+The label status covers the species only. A tagged form needs agreement of its own (D-077): two people besides the photographer name it on iNaturalist and nobody names another, or an agency published the photo with it. The counts are in `formIdentifications`, and the command says which forms to remove. Validation refuses a form without that agreement.
+
 When an answer file or a player's report casts doubt on a photo, hold it back at once, and put another photo of the same bird in its place. It can return when more people agree on its name.
 
 ### Held-Back Photos
@@ -137,12 +142,25 @@ The date can also show that a bird is an adult (D-071). Last year's young are no
 | Wood Duck, Mallard, American Black Duck, Mexican Duck, and Hooded Merganser, which nest early                                                | April 1 | May 15  |
 | Eiders, scoters, Harlequin Duck, Long-tailed Duck, Bufflehead, Barrow's Goldeneye, and Red-breasted Merganser, which nest late and far north | April 1 | June 30 |
 | Other ducks                                                                                                                                  | April 1 | May 31  |
+| Canada Goose                                                                                                                                 | April 1 | May 31  |
+| Cackling Goose, which nests far north                                                                                                        | April 1 | June 30 |
 
-Do not use the date for whistling-ducks, Muscovy Duck, Mottled Duck, and American Coot, which can nest in winter. A hen with ducklings is an adult at any time.
+Do not use the date for whistling-ducks, Muscovy Duck, Mottled Duck, and American Coot, which can nest in winter. A hen with ducklings is an adult at any time, and so is a goose with goslings.
+
+Do not use the date for the other geese either, because birds from last year can still look young in spring. Their field marks show the age:
+
+| Goose                       | Adult                                             | Young                                 |
+| :-------------------------- | :------------------------------------------------ | :------------------------------------ |
+| Snow Goose and Ross's Goose | All white, or a white head on the blue color form | Dusky gray on the head, neck, or back |
+| Greater White-fronted Goose | White around the bill, or black bars on the belly | Neither                               |
+| Brant                       | White necklace, and no pale bars on the wings     | Pale bars on the wings                |
+| Emperor Goose               | White head and back of the neck                   | Dark head                             |
+
+The sexes of geese look alike, so `sex` is always `unknown`.
 
 | Tag                 | Values and meaning                                                                                                                                                                                                                                 |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in coots and whistling-ducks.                                                                                                         |
+| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in geese, coots, and whistling-ducks.                                                                                                 |
 | `age`               | `adult`, `juvenile` (including birds in their first winter), `mixed`, or `unknown`                                                                                                                                                                 |
 | `plumage`           | `breeding` (the usual plumage from late fall to spring, for both sexes), `eclipse` (the dull plumage of males after breeding, including the Ruddy Duck's winter plumage), `juvenile`, `other` (between plumages, or several at once), or `unknown` |
 | `pose`              | `swimming`, `standing` (on land, ice, or a perch), `flying` (including takeoff and landing), or `other`                                                                                                                                            |
@@ -150,6 +168,7 @@ Do not use the date for whistling-ducks, Muscovy Duck, Mottled Duck, and America
 | `light`             | `good` (colors are clear), `flat` (overcast or dull), `backlit` (light from behind the bird), or `low` (dawn, dusk, or deep shade)                                                                                                                 |
 | `distance`          | `close` (the bird fills about a third of the photo's width or more), `medium`, or `far` (less than about a sixth)                                                                                                                                  |
 | `visibleFieldMarks` | Short notes on the marks that can be seen in this photo                                                                                                                                                                                            |
+| `form`              | The ID of a form that the taxon lists, or `other` when the bird is known to be none of them. Leave it out when nobody is sure                                                                                                                      |
 
 ### Crops
 

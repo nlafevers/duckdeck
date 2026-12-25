@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { makeDeck, makeTaxon } from '../content/fixtures';
+import { makeDeck, makeForm, makeForms, makeTaxon } from '../content/fixtures';
 import type { PhotoTags, Taxon } from '../content/schema';
+import type { Trait } from '../content/traits';
 import type { Asked, SpeciesWay } from '../engine/difficulty';
 import { toEngineCard, type Deck } from './deck';
 import {
@@ -28,7 +29,7 @@ const deck: Deck = { ...makeDeck(), taxa: species.map((taxon) => ({ taxon, weigh
 interface AskOptions {
   way?: SpeciesWay;
   choiceCount?: number;
-  others?: ('sex' | 'age' | 'eclipse')[];
+  others?: Trait[];
   from?: Deck;
   taxon?: Taxon;
   tags?: Partial<PhotoTags>;
@@ -130,6 +131,38 @@ describe('createQuestion', () => {
       { expected: 'adult', choices: ['adult', 'young'] },
       { expected: 'yes', choices: ['yes', 'no'] },
     ]);
+  });
+});
+
+describe('a question about the form', () => {
+  const island = { ...mallard, ...makeForms(makeForm('island'), makeForm('coastal')) };
+  const question = ask({ taxon: island, others: ['form', 'sex'], tags: { form: 'island' } });
+  const respond = (species: Taxon | null, traits: Response['traits']) =>
+    gradeResponse(question, { species, traits, typed: null, hints: [] });
+
+  it('offers the listed forms, and one choice for all the others', () => {
+    expect(question.parts[1]).toMatchObject({
+      expected: 'island',
+      choices: ['island', 'coastal', 'other'],
+    });
+  });
+
+  it('gives credit for the species when only the form is wrong', () => {
+    const answered = respond(island, { form: 'coastal', sex: 'drake' });
+    expect(isPartlyRight(answered)).toBe(true);
+    expect(answered.parts.map(({ outcome }) => outcome)).toEqual(['right', 'wrong', 'right']);
+    const perfect = respond(island, { form: 'island', sex: 'drake' });
+    expect(isCorrect(perfect)).toBe(true);
+    expect(sumPoints(perfect.parts)).toBeGreaterThan(sumPoints(answered.parts));
+    expect(answered.parts[0]?.points).toBe(perfect.parts[0]?.points);
+  });
+
+  it('is asked only after the right species', () => {
+    const subjects = (species: Taxon | null) =>
+      respond(species, { sex: 'drake' }).parts.map(({ asked }) => asked.subject);
+    expect(subjects(teal)).toEqual(['species', 'sex']);
+    expect(subjects(null)).toEqual(['species', 'sex']);
+    expect(subjects(island)).toEqual(['species', 'form', 'sex']);
   });
 });
 

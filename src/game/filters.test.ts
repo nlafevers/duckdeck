@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { makePlayableManifest } from '../content/fixtures';
-import { listFilterOptions, resolveFilters } from './filters';
+import { listFilterOptions, resolveFilters, selectAll } from './filters';
 
 const options = listFilterOptions([makePlayableManifest()]);
 
@@ -18,6 +18,15 @@ describe('resolveFilters', () => {
       packs: ['test-pack'],
       distantLookAlikes: false,
     });
+  });
+
+  it('starts new players with the core pack only', () => {
+    const [pack] = options.packs;
+    if (!pack) throw new Error('There is no pack');
+    const core = { ...pack, id: 'ducks-and-coots' };
+    const both = { ...options, packs: [core, { ...pack, id: 'geese' }] };
+    expect(resolveFilters(both, null).packs).toEqual(['ducks-and-coots']);
+    expect(selectAll(both).packs).toEqual(['ducks-and-coots', 'geese']);
   });
 
   it('keeps saved choices, and drops ones that no longer exist', () => {

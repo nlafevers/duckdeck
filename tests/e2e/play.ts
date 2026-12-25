@@ -1,6 +1,6 @@
 import { expect, type Page } from '@playwright/test';
-import { traitTexts } from '../../src/components/trait-texts';
-import { packManifestSchema } from '../../src/content/schema';
+import { describeTrait } from '../../src/components/trait-texts';
+import { packManifestSchema, type Taxon } from '../../src/content/schema';
 import { readTraits, traits, type Traits } from '../../src/content/traits';
 
 /** Stands in for every photo, so the tests do not depend on the photo site. */
@@ -10,18 +10,23 @@ export const photoStandIn = `<svg xmlns="http://www.w3.org/2000/svg" width="1024
 
 export interface Answer {
   name: string;
+  taxon: Taxon;
   traits: Traits;
 }
 
-/** The answer to each photo in the pack that the site serves, by image URL. */
-export async function loadAnswers(page: Page): Promise<Map<string, Answer>> {
-  const response = await page.request.get('packs/ducks-and-coots.json');
+/** The answer to each photo in a pack that the site serves, by image URL. */
+export async function loadAnswers(
+  page: Page,
+  pack = 'ducks-and-coots',
+): Promise<Map<string, Answer>> {
+  const response = await page.request.get(`packs/${pack}.json`);
   const { photos, taxa } = packManifestSchema.parse(await response.json());
   const byId = new Map(taxa.map((taxon) => [taxon.id, taxon]));
   return new Map(
     photos.flatMap(({ imageUrl, taxon: id, tags }) => {
       const taxon = byId.get(id);
-      return taxon ? [[imageUrl, { name: taxon.commonName, traits: readTraits(tags, taxon) }]] : [];
+      if (!taxon) return [];
+      return [[imageUrl, { name: taxon.commonName, taxon, traits: readTraits(tags, taxon) }]];
     }),
   );
 }
@@ -36,9 +41,9 @@ export async function rightAnswer(page: Page, answers: Map<string, Answer>): Pro
 }
 
 /** Answers whatever the card asks about the bird besides its species. */
-export async function answerTraits(page: Page, { traits: right }: Answer): Promise<void> {
+export async function answerTraits(page: Page, { taxon, traits: right }: Answer): Promise<void> {
   for (const trait of traits) {
-    const { question, options } = traitTexts[trait];
+    const { question, options } = describeTrait(trait, taxon);
     const row = page.getByRole('group', { name: question });
     if (!(await row.isVisible())) continue;
     const label = options.find(({ value }) => value === right[trait])?.label ?? '';

@@ -13,7 +13,7 @@ import { guessBird, guessQuestion, guessView, lookOf } from './first-guesses';
 export interface EngineCard {
   id: string;
   photo: string;
-  taxon: Pick<Taxon, 'id' | 'group' | 'hasEclipse' | 'confusion' | 'lookAlikes'>;
+  taxon: Pick<Taxon, 'id' | 'group' | 'hasEclipse' | 'forms' | 'confusion' | 'lookAlikes'>;
   tags: PhotoTags;
   /** Null shows the whole photo. */
   crop: Crop | null;
@@ -33,7 +33,7 @@ export interface Limits {
 /** One subject that a question asks about, and how. */
 export interface Asked {
   subject: Subject;
-  /** `both` offers the two possible answers about the sex, age, or eclipse plumage. */
+  /** `both` offers every possible answer about the form, sex, age, or eclipse plumage. */
   way: SpeciesWay | 'both';
   /** Left out when the player can take as long as they like. */
   limits?: Limits;

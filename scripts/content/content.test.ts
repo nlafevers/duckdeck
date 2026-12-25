@@ -5,10 +5,12 @@ import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
 import { listDifficulties } from '../../src/content/manifest-report';
+import { otherForm } from '../../src/content/schema';
 import { createPlayer } from '../../src/engine/player';
 import { createChallenge, defaultChallenge, listBirdSets } from '../../src/game/challenge';
 import { buildDeck } from '../../src/game/deck';
-import { listFilterOptions, resolveFilters } from '../../src/game/filters';
+import { listFilterOptions, selectAll } from '../../src/game/filters';
+import { seededRandom } from '../../src/game/random';
 import { createRound } from '../../src/game/round';
 import { contentDir, loadContent } from './load';
 import { validateContent } from './validate';
@@ -153,8 +155,63 @@ describe('core pack', () => {
   });
 });
 
+const geese = buildPackManifest(library, 'geese-and-brant', '0.1.0');
+
+describe('Geese & Brant pack', () => {
+  const { pack, photos, taxa } = geese;
+
+  it('has at least 20 photos of every goose', () => {
+    const counts = pack.taxa.map((id) => photos.filter(({ taxon }) => taxon === id).length);
+    expect(Math.min(...counts)).toBeGreaterThanOrEqual(20);
+  });
+
+  it('has at least 10 photos of every form that it asks about', () => {
+    const forms = taxa.flatMap((taxon) => taxon.forms?.listed ?? []);
+    expect(forms).toHaveLength(5);
+    for (const { id } of forms) {
+      expect(photos.filter(({ tags }) => tags.form === id).length, id).toBeGreaterThanOrEqual(10);
+    }
+  });
+
+  it('has photos of other forms too, wherever that is one of the answers', () => {
+    for (const { id, forms } of taxa) {
+      if (!forms?.hasOthers) continue;
+      const others = photos.filter(({ taxon, tags }) => taxon === id && tags.form === otherForm);
+      expect(others.length, id).toBeGreaterThanOrEqual(5);
+    }
+  });
+
+  it('has easy, medium, and hard cards', () => {
+    const steps = listDifficulties(geese).map(({ difficulty }) => difficulty);
+    expect(Math.min(...steps)).toBeLessThan(-1);
+    expect(Math.max(...steps)).toBeGreaterThan(1.5);
+  });
+
+  it.each([
+    ['pacific-flyway', 10],
+    ['atlantic-flyway', 10],
+  ])('fills a round on its own in the %s', (flyway, count) => {
+    const filters = { flyways: [flyway], packs: [pack.id], distantLookAlikes: false };
+    expect(createRound(buildDeck([geese], filters)).questions).toHaveLength(count);
+  });
+
+  it('asks players about the forms, but never about the sex of a goose', () => {
+    const deck = buildDeck([geese], selectAll(listFilterOptions([geese])));
+    const subjects = new Set(
+      Array.from({ length: 10 }, (_, seed) =>
+        createRound(deck, { player: createPlayer('average'), random: seededRandom(seed) }),
+      ).flatMap(({ questions }) =>
+        questions.flatMap(({ parts }) => parts.map(({ asked }) => asked.subject)),
+      ),
+    );
+    expect(subjects).toContain('form');
+    expect(subjects).not.toContain('sex');
+    expect(subjects).not.toContain('eclipse');
+  });
+});
+
 describe('ID challenges with the core pack', () => {
-  const deck = buildDeck([core], resolveFilters(listFilterOptions([core]), null));
+  const deck = buildDeck([core], selectAll(listFilterOptions([core])));
   const sets = listBirdSets(deck, library.lookAlikeGroups);
 
   function setOf(id: string) {
@@ -164,7 +221,9 @@ describe('ID challenges with the core pack', () => {
   }
 
   it('can draw from every look-alike group, all birds, and the rare ones', () => {
-    const groups = library.lookAlikeGroups.map(({ id }) => id);
+    const groups = library.lookAlikeGroups
+      .filter(({ taxa }) => taxa.some((id) => core.pack.taxa.includes(id)))
+      .map(({ id }) => id);
     expect(sets.map(({ id }) => id)).toEqual(['all', 'rare', ...groups]);
   });
 
@@ -199,7 +258,7 @@ describe('the core pack with only the Pacific Flyway selected', () => {
   const absent = corePack().taxa.filter((id) => !pacific.has(id));
 
   function drawQuestions(distantLookAlikes: boolean) {
-    const everything = resolveFilters(listFilterOptions([core]), null);
+    const everything = selectAll(listFilterOptions([core]));
     const filters = { ...everything, flyways: ['pacific-flyway'], distantLookAlikes };
     const deck = buildDeck([core], filters);
     const player = createPlayer('average');

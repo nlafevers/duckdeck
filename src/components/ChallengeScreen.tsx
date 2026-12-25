@@ -28,7 +28,10 @@ interface ChallengeScreenProps {
 const namingOptions: { value: Naming; label: string }[] = [
   { value: 'species', label: 'The species' },
   { value: 'sex', label: 'The species, and drake or hen' },
-  { value: 'everything', label: 'Everything: species, sex, age, and eclipse plumage' },
+  {
+    value: 'everything',
+    label: 'Everything: species, kind of goose, sex, age, and eclipse plumage',
+  },
 ];
 
 const answerOptions: { value: AnswerWay; label: string }[] = [

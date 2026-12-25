@@ -22,6 +22,7 @@ import { buildDeck } from './game/deck';
 import {
   listFilterOptions,
   resolveFilters,
+  selectAll,
   type FilterOptions,
   type Filters,
 } from './game/filters';
@@ -73,11 +74,12 @@ const noAttempts: Attempt[] = [];
 const noPhotos: ReadonlySet<string> = new Set();
 
 function describeSelection(options: FilterOptions, filters: Filters): string {
-  if (filters.flyways.length === options.flyways.length) return 'All flyways';
-  return options.flyways
-    .filter(({ id }) => filters.flyways.includes(id))
-    .map(({ name }) => name)
-    .join(', ');
+  const listNames = (all: readonly { id: string; name: string }[], chosen: readonly string[]) =>
+    all.filter(({ id }) => chosen.includes(id)).map(({ name }) => name);
+  const packs = listNames(options.packs, filters.packs);
+  const isEverywhere = filters.flyways.length === options.flyways.length;
+  const flyways = isEverywhere ? ['All flyways'] : listNames(options.flyways, filters.flyways);
+  return `${packs.join(', ')} · ${flyways.join(', ')}`;
 }
 
 function describeRewards(
@@ -167,7 +169,7 @@ export function App() {
 
   /** Also from outside the player's flyways, because typed names can be any bird. */
   const everyPhoto = useMemo(
-    () => buildDeck(manifests, resolveFilters(options, null)).photos,
+    () => buildDeck(manifests, selectAll(options)).photos,
     [manifests, options],
   );
   const usableForComparison = usablePhotos

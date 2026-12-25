@@ -49,9 +49,9 @@ There is one mode for learning and there are three challenges (D-041, D-053). Al
 
 ### 2.3 Questions and answers
 
-A question asks for one or more **subjects**: species, species group, sex, age, plumage, whether to harvest, and number. Not every mode asks for every subject, and number is only for the survey. A subject can also be given: "This is a Mallard. Drake or hen?"
+A question asks for one or more **subjects**: species, species group, form (§3.1), sex, age, plumage, whether to harvest, and number. Not every mode asks for every subject, and number is only for the survey. A subject can also be given: "This is a Mallard. Drake or hen?"
 
-A species is answered by picking from three to six choices, by picking the right photo, or by typing the name. The choices can be unlike birds, birds of the same group, or look-alikes. "I don't know" is always possible, for every part of a question (D-052).
+A species is answered by picking from three to six choices, by picking the right photo, or by typing the name. The choices can be unlike birds, birds of the same group, or look-alikes. "I don't know" is always possible, for every part of a question (D-052). The form of a species is asked only after the player has named the species right, and has points of its own (D-076).
 
 **Typed names** are judged by the bird the player meant (D-044). Capitals and hyphens do not matter, hunters' names such as "greenhead" count, and common misspellings are right, with a note that shows the correct spelling. The app asks which bird was meant when a name fits several (D-051). Suggested names are an option: a name appears only once the letters fit a single bird in the whole collection.
 
@@ -88,7 +88,7 @@ A round of difficult identifications that the player puts together (D-054):
 | Choice        | Options                                                                                           |
 | :------------ | :------------------------------------------------------------------------------------------------ |
 | Birds         | All, rare birds, or one look-alike group such as scaup, each with the birds they are mistaken for |
-| What to name  | The species; the species and sex; or everything, down to age and eclipse plumage                  |
+| What to name  | The species; the species and sex; or everything, down to form, age, and eclipse plumage           |
 | How to answer | Choosing among look-alikes, or typing. Small sets always show all of their birds                  |
 | Time (D-055)  | 10, 20, or 30 seconds to answer; a photo that shows for 2, 3, 5, or 10 seconds; or no limits      |
 
@@ -105,22 +105,24 @@ The mode has rewards of its own (D-057):
 
 ### 3.1 Taxa
 
-A **taxon** is anything a card can name as the answer: a species, a subspecies, or a population that matters for regulations (e.g. Dusky Canada Goose). Taxa form a tree, so answering with the parent species of a correct subspecies can earn partial credit.
+A **taxon** is a species. A few species have **forms**: subspecies or populations that matter to hunters, such as the Dusky Canada Goose (D-076). A form belongs to its species and is never an answer beside it. Once the player has named the species, a second question asks for the form.
 
-Fields: stable ID (D-014), common and scientific names, the names that hunters use, rank (`species`, `subspecies`, `population`), parent, species group (dabbler, diver, sea duck, merganser, stiff-tail, whistling-duck, goose, swan, crane, rail, and so on), 4-letter banding code where one exists, look-alike taxa, field-mark notes used by teaching feedback, whether drakes have a separate eclipse plumage (D-068), and the publications that all of this comes from.
+Fields: stable ID (D-014), common and scientific names, the names that hunters use, forms, species group (dabbler, diver, sea duck, merganser, stiff-tail, whistling-duck, goose, swan, crane, rail, and so on), 4-letter banding code where one exists, look-alike taxa, field-mark notes used by teaching feedback, whether drakes have a separate eclipse plumage (D-068), and the publications that all of this comes from.
+
+Each form has an ID, names, field marks, and sources of its own. A species also says whether it has forms that are not listed. If so, "Another kind" is one of the answers.
 
 ### 3.2 Packs
 
 Packs are groups of taxa the player turns on or off, alongside the region filters (D-007). Each pack contains the protected or restricted look-alikes that hunters must be able to rule out.
 
-| Pack                          | Game taxa                                                                                                                 | Look-alikes that must be included (examples)                                                                                                                                                |
-| :---------------------------- | :------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Ducks & coots** (core)      | Dabblers, divers, sea ducks, mergansers, stiff-tails, whistling-ducks, American Coot                                      | Steller's and Spectacled Eiders; Barrow's vs. Common Goldeneye; Harlequin Duck; Mottled and Mexican Ducks vs. hen Mallard and American Black Duck; Fulvous vs. Black-bellied Whistling-Duck |
-| **Geese & brant**             | Canada and Cackling Geese (with regulation-relevant subspecies), Snow (both morphs), Ross's, Greater White-fronted, Brant | Dusky Canada Goose; Emperor Goose                                                                                                                                                           |
-| **Swans & cranes** (optional) | Tundra Swan, Sandhill Crane                                                                                               | Trumpeter Swan; Whooping Crane                                                                                                                                                              |
-| **Marsh birds** (optional)    | Sora; Virginia, King, and Clapper Rails; Wilson's Snipe; Common and Purple Gallinules                                     | Black Rail; Ridgway's Rail; dowitchers and other shorebirds                                                                                                                                 |
+| Pack                          | Game taxa                                                                                                                                                                         | Look-alikes that must be included (examples)                                                                                                                                                |
+| :---------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Ducks & coots** (core)      | Dabblers, divers, sea ducks, mergansers, stiff-tails, whistling-ducks, American Coot                                                                                              | Steller's and Spectacled Eiders; Barrow's vs. Common Goldeneye; Harlequin Duck; Mottled and Mexican Ducks vs. hen Mallard and American Black Duck; Fulvous vs. Black-bellied Whistling-Duck |
+| **Geese & brant**             | Canada, Cackling, Snow (both color forms), Ross's, and Greater White-fronted Geese; Brant. Forms: Dusky Canada Goose, Aleutian and small Cackling Geese, Atlantic and Black Brant | Emperor Goose                                                                                                                                                                               |
+| **Swans & cranes** (optional) | Tundra Swan, Sandhill Crane                                                                                                                                                       | Trumpeter Swan; Whooping Crane                                                                                                                                                              |
+| **Marsh birds** (optional)    | Sora; Virginia, King, and Clapper Rails; Wilson's Snipe; Common and Purple Gallinules                                                                                             | Black Rail; Ridgway's Rail; dowitchers and other shorebirds                                                                                                                                 |
 
-Phase 1 ships the core pack. Phase 2 adds the others.
+Phase 1 ships the core pack. Phase 2 adds the others. New players start with the core pack only, and turn on the others in the settings (D-078).
 
 ### 3.3 Regions
 
@@ -204,7 +206,7 @@ Memory by bird decides which birds come back for review, when new ones are added
 
 ### 4.4 Label quality
 
-A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged and held back until its label is settled. Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067). The app tells players so.
+A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged and held back until its label is settled. Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067). Forms need agreement of their own (D-077). The app tells players so.
 
 ### 4.5 How estimates learn
 

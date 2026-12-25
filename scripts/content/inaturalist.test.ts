@@ -1,6 +1,11 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
-import { buildObservationsUrl, countIdentifications, selectCandidates } from './inaturalist';
+import {
+  buildObservationsUrl,
+  countFormIdentifications,
+  countIdentifications,
+  selectCandidates,
+} from './inaturalist';
 
 const query = { taxon: 'mallard', inaturalistTaxonId: 6930 };
 
@@ -162,6 +167,65 @@ describe('countIdentifications', () => {
     });
     expect(count(identify('ann', mallard), identify('bo', duck, { disagreement: true }))).toEqual({
       agreeing: 1,
+      disagreeing: 1,
+    });
+  });
+});
+
+describe('countFormIdentifications', () => {
+  const species = 59220;
+  const lineage = [1, 3, species];
+  const cackling = { id: species, ancestor_ids: lineage };
+  const aleutian = { id: 179299, ancestor_ids: [...lineage, 179299] };
+  const minima = { id: 117761, ancestor_ids: [...lineage, 117761] };
+  const richardsons = { id: 117760, ancestor_ids: [...lineage, 117760] };
+  const cross = { id: 9, ancestor_ids: [...lineage, 9], rank: 'infrahybrid' };
+  const listedForm = { shortName: '', scientificName: '', fieldMarks: [], sources: [] };
+  const taxon = {
+    inaturalistTaxonId: species,
+    forms: {
+      listed: [
+        { ...listedForm, id: 'aleutian', commonName: 'Aleutian', inaturalistTaxonId: 179299 },
+        { ...listedForm, id: 'minima', commonName: 'Small', inaturalistTaxonId: 117761 },
+      ],
+      hasOthers: true,
+    },
+  };
+
+  function count(form: string, ...names: { taxon: typeof cackling; disagreement?: boolean }[]) {
+    const identifications = names.map((name, index) => ({
+      current: true,
+      user: { login: `person-${String(index)}` },
+      ...name,
+    }));
+    return countFormIdentifications({ user: { login: 'pats' }, identifications }, taxon, form);
+  }
+
+  it('counts people who name the form, and people who name another one', () => {
+    expect(count('aleutian', { taxon: aleutian }, { taxon: aleutian }, { taxon: minima })).toEqual({
+      agreeing: 2,
+      disagreeing: 1,
+    });
+  });
+
+  it('takes a form that is not listed as one of the others', () => {
+    expect(count('other', { taxon: richardsons }, { taxon: aleutian })).toEqual({
+      agreeing: 1,
+      disagreeing: 1,
+    });
+  });
+
+  it('counts a cross between two forms as disagreeing', () => {
+    expect(count('other', { taxon: cross })).toEqual({ agreeing: 0, disagreeing: 1 });
+  });
+
+  it('counts someone who names only the species when they say that the form is wrong', () => {
+    expect(count('minima', { taxon: cackling }, { taxon: minima })).toEqual({
+      agreeing: 1,
+      disagreeing: 0,
+    });
+    expect(count('minima', { taxon: cackling, disagreement: true })).toEqual({
+      agreeing: 0,
       disagreeing: 1,
     });
   });

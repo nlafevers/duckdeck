@@ -23,6 +23,16 @@ export function countPeopleNeeded(photo: CuratedPhoto, taxon: Taxon): number | n
   return isHardToName(photo, taxon) ? peopleNeededForHardPhotos : peopleNeeded;
 }
 
+/**
+ * Whether the form that a photo is tagged with can be trusted. Few people name forms, so two are
+ * enough, however hard the photo is (D-077).
+ */
+export function isFormAgreed({ source, formIdentifications }: CuratedPhoto): boolean {
+  if (source === 'usfws' || source === 'us-government') return true;
+  const { agreeing, disagreeing } = formIdentifications ?? { agreeing: 0, disagreeing: 0 };
+  return disagreeing === 0 && agreeing >= peopleNeeded;
+}
+
 /** The label status that the recorded identifications support. `verified` always stays. */
 export function judgeLabel(photo: CuratedPhoto, taxon: Taxon): CuratedPhoto['labelStatus'] {
   if (photo.labelStatus === 'verified') return 'verified';
@@ -43,6 +53,9 @@ export function findLabelProblems(
     if (!taxon) return [];
     return photos.flatMap((photo) => {
       const label = `Photo ${photo.id}`;
+      if (photo.tags.form !== undefined && !isFormAgreed(photo)) {
+        return [`${label}: too few people agree on the form ${photo.tags.form}`];
+      }
       if (photo.labelStatus === 'agreed' && judgeLabel(photo, taxon) !== 'agreed') {
         return [`${label}: too few people agree on the species`];
       }

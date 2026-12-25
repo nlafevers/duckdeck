@@ -720,12 +720,25 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Six of the 12 Dusky photos show a red neck collar, which gives the bird away, because biologists in the Pacific Northwest put red collars only on Duskies. The app says so among the field marks. Photos of Duskies without a collar should replace some of them.
     - Richardson's Cackling Goose could become the next form, with 16 sightings that people agree on.
 
-- [ ] **DD-2.2** Swans & Cranes and Marsh Birds packs
+- [-] **DD-2.2** Swans & Cranes and Marsh Birds packs
   - **Detail:** sketch
   - **Goal:** Players can turn on the two optional packs, each with its protected look-alikes.
   - **Depends on:** DD-2.1
   - **Decisions needed:** add a non-game waterbird pack (loons, grebes, cormorants) as look-alikes?
   - **Done when:** both packs have easy, medium, and hard photos and include Trumpeter Swan, Whooping Crane, Black Rail, and Ridgway's Rail.
+  - **Plan:** (proposed; it follows the recommended answers under **Blocked**)
+    - [ ] **DD-2.2.1** Taxa, names, look-alikes, and flyway abundance for both packs, each with its sources
+    - [ ] **DD-2.2.2** Rules for the age and plumage tags of these birds, and for how common they are
+    - [ ] **DD-2.2.3** Photos for the Swans & Cranes pack, with tags, credits, agreed labels, and smaller copies
+    - [ ] **DD-2.2.4** The same for the Marsh Birds pack
+    - [ ] **DD-2.2.5** Both packs in the app: settings, home screen, look-alike groups, and downloads
+    - [ ] **DD-2.2.6** Tests, documentation, and a demo
+  - **Notes:**
+    - Openly licensed iNaturalist sightings in North America, counted 2026-12-25: every candidate has at least 25 sightings, and at least 23 that two people besides the photographer agree on, except the Black Rail, which has 6.
+    - Regulation status stays out of this milestone; it comes with DD-2.3.
+  - **Blocked:** 2026-12-25 — unsettled decisions.
+    1. Which birds to include? Options: (a) 20 game birds and close look-alikes: Tundra, Trumpeter, and Mute Swan, Sandhill and Whooping Crane, Great Blue Heron, American White Pelican; Sora, Virginia, King, Clapper, Ridgway's, Yellow, and Black Rail, Common and Purple Gallinule, Wilson's Snipe, American Woodcock, Short-billed and Long-billed Dowitcher; (b) only the birds that `DESIGN.md` names; (c) also both yellowlegs and Pectoral Sandpiper. Recommendation: (a).
+    2. A pack of non-game waterbirds (loons, grebes, cormorants)? Options: (a) as its own milestone before Hunt Challenge Mode; (b) in this milestone; (c) no. Recommendation: (a), since hunters mistake them for ducks and geese, but two packs are enough for one review.
 
 - [ ] **DD-2.3** Bag limits and state regulation data
   - **Detail:** sketch

@@ -790,16 +790,16 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Repos:** duckdeck
   - **Depends on:** DD-2.2
   - **Scope:**
-    - An optional pack, Loons, Grebes & Cormorants, with the birds that are regular in the flyways (D-021): Common, Red-throated, Pacific, and Yellow-billed Loon; Pied-billed, Horned, Eared, Red-necked, Western, Clark's, and Least Grebe; Double-crested, Neotropic, Great, Brandt's, Pelagic, and Red-faced Cormorant; and the Anhinga
+    - An optional pack, Loons, Grebes & Cormorants, with the birds that are regular in the flyways (D-021): Common, Red-throated, Pacific, and Yellow-billed Loon; Pied-billed, Horned, Eared, Red-necked, Western, Clark's, and Least Grebe; Double-crested, Neotropic, Great, Brandt's, Pelagic, and Red-faced Cormorant; the Anhinga; and the Common Murre, Razorbill, Black Guillemot, and Pigeon Guillemot of the coasts
     - Photos, credits, and agreed labels for all of them (D-067), with rules for their age
     - The ducks and geese that they are taken for, as look-alikes on both sides
     - Their place in the federal list of birds that no state may open, because every bird of a pack needs a status (DD-2.3)
-  - **Out of scope:** murres, guillemots, and other seabirds; the Arctic Loon, which reaches only western Alaska
-  - **Decisions needed:** the maintainer's confirmation of the species and the name (D-085), the rules for age (D-086), and the kinds of photos that count toward mastery (D-087)
+  - **Out of scope:** other seabirds, such as puffins and the Thick-billed Murre; the Arctic Loon, which reaches only western Alaska
+  - **Decisions needed:** the maintainer's confirmation of the age and mastery rules for murres, Razorbills, and guillemots (D-088). D-085, D-086, and D-087 are accepted.
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Before the merge: start the deploy workflow on the milestone's branch, so that the new photos are uploaded and checked
-    - Demo: screenshots of the settings, the home screen, a loon, a grebe, and a cormorant
+    - Demo: screenshots of the settings, the home screen, a loon, a grebe, a cormorant, and a guillemot
   - **Done when:** players can turn on the pack, and it has easy, medium, and hard photos of every bird.
   - **Plan:**
     - [x] **DD-2.6.1** Taxa, names, look-alikes, flyway abundance, and protected status, each with its sources (Commit: 95b29c5)
@@ -807,14 +807,15 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - [x] **DD-2.6.3** Photos with tags, credits, agreed labels, and smaller copies (Commit: 95b29c5)
     - [x] **DD-2.6.4** The pack in the app: settings, home screen, look-alike groups, and downloads (Commit: 9db0183)
     - [x] **DD-2.6.5** Tests, documentation, and a demo (Commits: 9db0183, 3181252)
+    - [x] **DD-2.6.6** Common Murre, Razorbill, Black Guillemot, and Pigeon Guillemot, with photos, sources, and rules (Commits: f1e8013, be3bf97)
   - **Notes:**
-    - The pack has 677 photos and 704 cards (42 MB), with 22 to 49 photos of each bird. 15 of the photos are public domain, from the Fish and Wildlife Service's library. All five packs together have 2,668 photos, which take 195 MB.
-    - The average card is about 0.2 steps harder than the average card of the core pack, because winter loons, small grebes, and cormorants are hard to tell apart. The zero of the scale is measured on the core pack alone, so it does not move (D-072).
-    - About 190 more photos were tagged, but too few people agree on their names on iNaturalist (D-067). They can be added when more people do.
+    - The pack has 800 photos and 836 cards (51 MB), with 20 to 49 photos of each bird. 15 of the photos are public domain, from the Fish and Wildlife Service's library. All five packs together have 2,791 photos, which take 203 MB.
+    - The average card is about 0.1 steps harder than the average card of the core pack, because winter loons, small grebes, and cormorants are hard to tell apart. The zero of the scale is measured on the core pack alone, so it does not move (D-072).
+    - About 270 more photos were tagged, but too few people agree on their names on iNaturalist (D-067). They can be added when more people do.
   - **Follow-ups:**
-    - Only the Common Loon and the Great Cormorant can be mastered. The Red-throated Loon and the Double-crested Cormorant each need one more photo of an adult in flight. There is no photo in flight of the Pied-billed, Eared, Red-necked, Western, Clark's, and Least Grebes, because hardly any have an accepted license.
-    - Photos of young birds are missing for the Pacific Loon, Western and Clark's Grebes, and Red-faced Cormorant.
-    - Not every bird has easy, medium, and hard photos. Twelve have no easy ones, because they are easily taken for another bird at any distance, and Clark's Grebe has no hard ones.
+    - Only the Common Loon and the Great Cormorant can be mastered. The Red-throated Loon and the Double-crested Cormorant each need one more photo of an adult in flight, and so does the Black Guillemot. There is no photo in flight of the Pied-billed, Eared, Red-necked, Western, Clark's, and Least Grebes, because hardly any have an accepted license.
+    - Photos of young birds are missing for the Pacific Loon, Western and Clark's Grebes, Red-faced Cormorant, Common Murre, Razorbill, and Pigeon Guillemot.
+    - Not every bird has easy, medium, and hard photos. Sixteen have no easy ones, because they are easily taken for another bird at any distance, and Clark's Grebe has no hard ones.
 
 - [ ] **DD-2.4** Hunt Challenge Mode
   - **Detail:** sketch

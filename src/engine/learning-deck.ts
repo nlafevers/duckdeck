@@ -1,4 +1,5 @@
 import type { Taxon } from '../content/schema';
+import { listTraitValues } from '../content/traits';
 import {
   knownSubjects,
   rateDifficulty,
@@ -21,7 +22,7 @@ export interface LearningCard {
   card: EngineCard;
   /** Every way to ask for the species. */
   species: PossiblePart[];
-  /** Questions about the sex, age, and eclipse plumage, as far as the tags settle them. */
+  /** Questions about the form, sex, age, and eclipse plumage, as far as the tags settle them. */
   traits: PossiblePart[];
 }
 
@@ -119,7 +120,9 @@ export function buildLearningDeck(
         ),
         traits: knownSubjects(card)
           .filter((subject) => subject !== 'species')
-          .map((subject) => rate(card, { subject, way: 'both' }, 2)),
+          .map((subject) =>
+            rate(card, { subject, way: 'both' }, listTraitValues(subject, taxon).length),
+          ),
       })),
     };
   });

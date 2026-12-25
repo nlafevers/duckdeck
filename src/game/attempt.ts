@@ -39,6 +39,9 @@ const attemptV1Schema = z.strictObject({
   answer: idSchema,
 });
 
+/** What questions asked about besides the species, before there were forms. */
+const earlierTraits = ['sex', 'age', 'eclipse'] as const;
+
 const traitsSchema = z.strictObject({
   sex: z.enum(['drake', 'hen']).optional(),
   age: z.enum(['adult', 'young']).optional(),
@@ -69,7 +72,7 @@ const attemptV2Schema = z.strictObject({
 });
 
 const attemptPartSchema = z.strictObject({
-  subject: z.enum(['species', ...traits]),
+  subject: z.enum(['species', ...earlierTraits]),
   way: z.enum(['unlike', 'same-group', 'look-alikes', 'typed', 'typed-with-suggestions', 'both']),
   /** The answers offered, in the order shown. Empty when the player types. */
   choices: z.array(z.string()),
@@ -108,14 +111,23 @@ const attemptV3Schema = z.strictObject({
 export const modes = ['learning', 'id-challenge'] as const;
 export type Mode = (typeof modes)[number];
 
-const attemptV4Schema = z.strictObject({
-  formatVersion: z.literal(4),
+const modeFields = {
   ...detailedFields,
   mode: z.enum(modes),
   /** The birds that a challenge drew from, which the player knew. Null in learning mode. */
   birdSet: idSchema.nullable(),
   /** The photo of another bird that was shown beside this one after a miss. */
   comparedWith: idSchema.nullable(),
+};
+
+/** Written from DD-1.9 until DD-2.1. */
+const attemptV4Schema = z.strictObject({ formatVersion: z.literal(4), ...modeFields });
+
+/** Questions can also ask about the form of a species (D-076). */
+const attemptV5Schema = z.strictObject({
+  formatVersion: z.literal(5),
+  ...modeFields,
+  parts: z.array(attemptPartSchema.extend({ subject: z.enum(['species', ...traits]) })).min(1),
 });
 
 export const attemptSchema = z.discriminatedUnion('formatVersion', [
@@ -123,6 +135,7 @@ export const attemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV2Schema,
   attemptV3Schema,
   attemptV4Schema,
+  attemptV5Schema,
 ]);
 export type Attempt = z.infer<typeof attemptSchema>;
 type EarlierAttempt = Extract<Attempt, { formatVersion: 1 | 2 }>;
@@ -137,6 +150,7 @@ export const sharedAttemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV2Schema,
   attemptV3Schema.omit(unshared).strip(),
   attemptV4Schema.omit(unshared).strip(),
+  attemptV5Schema.omit(unshared).strip(),
 ]);
 export type SharedAttempt = z.infer<typeof sharedAttemptSchema>;
 
@@ -146,7 +160,7 @@ function isEarlier(attempt: Attempt | SharedAttempt): attempt is EarlierAttempt 
 
 /** The mode that an answer comes from. There was only one before DD-1.9. */
 export function modeOf(attempt: Attempt | SharedAttempt): Mode {
-  return attempt.formatVersion === 4 ? attempt.mode : 'learning';
+  return isEarlier(attempt) ? 'learning' : attempt.mode;
 }
 
 /** The points for each part. Answers from before DD-1.15 have none (D-048). */
@@ -171,7 +185,7 @@ export function createAttempt(
   const { card, source, taxon } = question;
   const { answerMs, photoMs } = limitsOf(question);
   return {
-    formatVersion: 4,
+    formatVersion: 5,
     id: crypto.randomUUID(),
     player,
     round,
@@ -217,7 +231,7 @@ export function toAnswer(attempt: Attempt | SharedAttempt, taxa: KnownTaxa): Ans
   return {
     card: attempt.card,
     mode: modeOf(attempt) === 'learning' ? 'learning' : 'challenge',
-    comparedWith: attempt.formatVersion === 4 ? attempt.comparedWith : null,
+    comparedWith: 'comparedWith' in attempt ? attempt.comparedWith : null,
     answeredAt: Date.parse(attempt.answeredAt),
     parts: isEarlier(attempt)
       ? listEarlierParts(attempt, taxa)
@@ -248,7 +262,7 @@ function listEarlierParts(attempt: EarlierAttempt, taxa: KnownTaxa): Answer['par
     right: answer === taxon,
   } as const;
   if (attempt.formatVersion === 1) return [species];
-  const others = traits.flatMap((trait) => {
+  const others = earlierTraits.flatMap((trait) => {
     const given = attempt.answerTraits[trait];
     // Players who did not know the species were not asked for more.
     if (given === undefined) return [];

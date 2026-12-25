@@ -1,9 +1,9 @@
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import * as prettier from 'prettier';
-import { countPeopleNeeded, judgeLabel } from '../../src/content/labels';
+import { countPeopleNeeded, isFormAgreed, judgeLabel } from '../../src/content/labels';
 import type { CuratedPhoto } from '../../src/content/schema';
-import { countIdentifications, fetchObservations } from './inaturalist';
+import { countFormIdentifications, countIdentifications, fetchObservations } from './inaturalist';
 import { contentDir, loadContent } from './load';
 
 /*
@@ -39,6 +39,13 @@ for (const { taxon: taxonId, photos } of curations) {
         : { agreeing: 0, disagreeing: 0 }),
       checked,
     };
+    const { form } = photo.tags;
+    const formIdentifications = form !== undefined && {
+      ...(observation
+        ? countFormIdentifications(observation, taxon, form)
+        : { agreeing: 0, disagreeing: 0 }),
+      checked,
+    };
     const labelStatus = judgeLabel({ ...photo, identifications }, taxon);
     const { agreeing, disagreeing } = identifications;
     const needed = String(countPeopleNeeded(photo, taxon));
@@ -49,11 +56,22 @@ for (const { taxon: taxonId, photos } of curations) {
     } else if (labelStatus !== photo.labelStatus) {
       notes.push(`${photo.id}: is now ${labelStatus} (${count})`);
     }
-    return { ...photo, labelStatus, identifications };
+    const judgedPhoto: CuratedPhoto = {
+      ...photo,
+      labelStatus,
+      identifications,
+      ...(formIdentifications && { formIdentifications }),
+    };
+    if (formIdentifications && !isFormAgreed(judgedPhoto)) {
+      const { agreeing, disagreeing } = formIdentifications;
+      const count = `${String(agreeing)} agree, ${String(disagreeing)} disagree`;
+      notes.push(`${photo.id}: remove the form ${form} (${count})`);
+    }
+    return judgedPhoto;
   });
   const file = path.join(contentDir, 'curation', `${taxonId}.json`);
   const options = await prettier.resolveConfig(file);
-  const json = JSON.stringify({ taxon: taxonId, photos: judged });
+  const json = JSON.stringify({ taxon: taxonId, photos: judged }, null, 2);
   await writeFile(file, await prettier.format(json, { ...options, filepath: file }));
 }
 

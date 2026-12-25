@@ -1,5 +1,11 @@
 import { describe, expect, it } from 'vitest';
-import { makeAttempt, makeAttemptV2, makeAttemptV3, makeTaxon } from '../content/fixtures';
+import {
+  makeAttempt,
+  makeAttemptV2,
+  makeAttemptV3,
+  makeAttemptV4,
+  makeTaxon,
+} from '../content/fixtures';
 import { mergeAnswerFiles, nameAnswerFile, readAnswerFile, writeAnswerFile } from './answer-file';
 import { createTesterCode } from './tester-code';
 
@@ -12,6 +18,7 @@ describe('the answer file', () => {
     const attempts = [
       makeAttemptV2(),
       makeAttemptV3({ player, typed: 'My name is Pat' }),
+      makeAttemptV4({ player, typed: 'My name is Pat' }),
       makeAttempt({ player, typed: 'My name is Pat' }),
     ];
     const text = writeAnswerFile(attempts, { tester, startingLevel: 'average' });

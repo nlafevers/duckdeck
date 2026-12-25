@@ -20,14 +20,17 @@ export function lookOf({ sex, plumage }: PhotoTags): Look {
   return plumage === 'unknown' ? 'unclear' : 'breeding';
 }
 
-/** For telling each thing about a bird that looks like this. */
+/**
+ * For telling each thing about a bird that looks like this. Forms of a species differ less than
+ * species do, so telling them apart starts out as hard as telling close look-alikes.
+ */
 const looks: Record<Look, Record<Subject, number>> = {
-  breeding: { species: 0, sex: 0, age: 0, eclipse: 0 },
-  hen: { species: 0.8, sex: 0.6, age: 1, eclipse: 1.3 },
-  eclipse: { species: 1.3, sex: 1.9, age: 1.3, eclipse: 1.7 },
-  young: { species: 1.3, sex: 1.7, age: 1.7, eclipse: 1.7 },
-  dull: { species: 1.3, sex: 1.3, age: 1.3, eclipse: 1.3 },
-  unclear: { species: 0.6, sex: 0.6, age: 1, eclipse: 1.3 },
+  breeding: { species: 0, form: 1.3, sex: 0, age: 0, eclipse: 0 },
+  hen: { species: 0.8, form: 1.3, sex: 0.6, age: 1, eclipse: 1.3 },
+  eclipse: { species: 1.3, form: 1.9, sex: 1.9, age: 1.3, eclipse: 1.7 },
+  young: { species: 1.3, form: 2.3, sex: 1.7, age: 1.7, eclipse: 1.7 },
+  dull: { species: 1.3, form: 1.9, sex: 1.3, age: 1.3, eclipse: 1.3 },
+  unclear: { species: 0.6, form: 1.6, sex: 0.6, age: 1, eclipse: 1.3 },
 };
 
 /** How easily the species is taken for another one. */

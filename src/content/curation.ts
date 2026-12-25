@@ -10,13 +10,17 @@ export function listReleased(curations: readonly Curation[]): Curation[] {
 
 export function toPhotos({ taxon, photos }: Curation): Photo[] {
   return photos.map((curated) => {
-    const photo: Photo & Partial<Pick<CuratedPhoto, 'crops' | 'heldBack' | 'identifications'>> = {
+    const photo: Photo &
+      Partial<
+        Pick<CuratedPhoto, 'crops' | 'heldBack' | 'identifications' | 'formIdentifications'>
+      > = {
       ...curated,
       taxon,
     };
     delete photo.crops;
     delete photo.heldBack;
     delete photo.identifications;
+    delete photo.formIdentifications;
     return photo;
   });
 }

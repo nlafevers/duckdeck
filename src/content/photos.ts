@@ -1,4 +1,5 @@
 import { findDuplicates } from './duplicates';
+import { listTraitValues } from './traits';
 import type { Card, Photo, PhotoLicense, PhotoSource, Taxon } from './schema';
 
 interface SourceRule {
@@ -28,7 +29,7 @@ const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
 };
 
 export function findPhotoProblems(photos: readonly Photo[], taxa: readonly Taxon[]): string[] {
-  const taxonIds = new Set(taxa.map((taxon) => taxon.id));
+  const byId = new Map(taxa.map((taxon) => [taxon.id, taxon]));
   const problems = [
     ...findDuplicates(photos.map((photo) => photo.id)).map(
       (id) => `Duplicate photo ID: ${String(id)}`,
@@ -40,7 +41,11 @@ export function findPhotoProblems(photos: readonly Photo[], taxa: readonly Taxon
 
   for (const photo of photos) {
     const label = `Photo ${photo.id}`;
-    if (!taxonIds.has(photo.taxon)) problems.push(`${label}: taxon ${photo.taxon} does not exist`);
+    const taxon = byId.get(photo.taxon);
+    const { form } = photo.tags;
+    if (!taxon) problems.push(`${label}: taxon ${photo.taxon} does not exist`);
+    else if (form !== undefined && !listTraitValues('form', taxon).includes(form))
+      problems.push(`${label}: form ${form} is not one of ${photo.taxon}`);
 
     const rule = sourceRules[photo.source];
     if (!rule) {

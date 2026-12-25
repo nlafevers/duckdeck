@@ -69,6 +69,7 @@ export interface LearningRoundOptions {
 
 /** What else a question can ask, besides the species. */
 const extraSubjects: readonly (readonly Subject[])[] = [
+  ['form'],
   ['age'],
   ['sex'],
   ['sex', 'age', 'eclipse'],

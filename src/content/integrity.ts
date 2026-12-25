@@ -59,19 +59,22 @@ function findDuplicateProblems({
   packs,
   regionSets,
 }: ContentLibrary): string[] {
+  const forms = taxa.flatMap((taxon) => taxon.forms?.listed ?? []);
   const collections: [string, (string | number)[]][] = [
     ['source ID', sources.map((source) => source.id)],
-    ['taxon ID', taxa.map((taxon) => taxon.id)],
+    ['taxon ID', [...taxa, ...forms].map(({ id }) => id)],
     ['look-alike group ID', lookAlikeGroups.map((group) => group.id)],
     ['pack ID', packs.map((pack) => pack.id)],
     ['region set ID', regionSets.map((set) => set.id)],
     ['region ID', regionSets.flatMap((set) => set.regions.map((region) => region.id))],
-    ['common name', taxa.map((taxon) => taxon.commonName)],
-    ['scientific name', taxa.map((taxon) => taxon.scientificName)],
+    ['common name', [...taxa, ...forms].map(({ commonName }) => commonName)],
+    ['scientific name', [...taxa, ...forms].map(({ scientificName }) => scientificName)],
     ['banding code', taxa.map((taxon) => taxon.bandingCode).filter((value) => value !== null)],
     [
       'iNaturalist taxon ID',
-      taxa.map((taxon) => taxon.inaturalistTaxonId).filter((value) => value !== null),
+      [...taxa, ...forms]
+        .map(({ inaturalistTaxonId }) => inaturalistTaxonId)
+        .filter((value) => value !== null),
     ],
   ];
   return collections.flatMap(([label, values]) =>
@@ -86,15 +89,9 @@ function findTaxonProblems(taxa: readonly Taxon[]): string[] {
   for (const taxon of taxa) {
     const label = `Taxon ${taxon.id}`;
 
-    if (taxon.rank === 'species') {
-      if (taxon.parent !== null) problems.push(`${label}: a species cannot have a parent`);
-    } else if (taxon.parent === null) {
-      problems.push(`${label}: a ${taxon.rank} needs a parent species`);
-    } else {
-      const parent = byId.get(taxon.parent);
-      if (!parent) problems.push(`${label}: parent ${taxon.parent} does not exist`);
-      else if (parent.rank !== 'species')
-        problems.push(`${label}: parent ${taxon.parent} is not a species`);
+    for (const { id, scientificName } of taxon.forms?.listed ?? []) {
+      if (!scientificName.startsWith(`${taxon.scientificName} `))
+        problems.push(`${label}: form ${id} has the scientific name of another species`);
     }
 
     for (const duplicate of findDuplicates(taxon.otherNames)) {
@@ -201,7 +198,9 @@ function findPackProblems(library: ContentLibrary): string[] {
 function findSourceProblems({ sources, taxa, regionSets, taxonRegions }: ContentLibrary): string[] {
   const sourceIds = new Set(sources.map((source) => source.id));
   const citations: [string, string[]][] = [
-    ...taxa.map((taxon): [string, string[]] => [`Taxon ${taxon.id}`, taxon.sources]),
+    ...taxa
+      .flatMap((taxon) => [taxon, ...(taxon.forms?.listed ?? [])])
+      .map(({ id, sources: cited }): [string, string[]] => [`Taxon ${id}`, cited]),
     ...regionSets.map((set): [string, string[]] => [`Region set ${set.id}`, set.sources]),
     ...taxonRegions.map((record): [string, string[]] => [
       `Abundance of ${record.taxon} in ${record.region}`,

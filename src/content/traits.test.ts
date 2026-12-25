@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { makeCuratedPhoto } from './fixtures';
+import { makeCuratedPhoto, makeForm, makeForms } from './fixtures';
 import type { PhotoTags } from './schema';
-import { readTraits, type Traits } from './traits';
+import { listTraitValues, readTraits, type Traits } from './traits';
 
 /** An adult drake in breeding plumage. */
 const { tags } = makeCuratedPhoto(1);
@@ -32,5 +32,27 @@ describe('readTraits', () => {
   it('tells nothing about eclipse plumage where drakes look the same all year', () => {
     const scoter = { group: 'sea-duck', hasEclipse: false } as const;
     expect(readTraits(tags, scoter)).toEqual({ sex: 'drake', age: 'adult' });
+  });
+
+  it('tells the form when it is tagged', () => {
+    const goose = { group: 'goose', hasEclipse: false, ...makeForms(makeForm('island')) } as const;
+    expect(readTraits({ ...tags, form: 'island' }, goose)).toEqual({
+      form: 'island',
+      age: 'adult',
+    });
+    expect(readTraits(tags, goose)).toEqual({ age: 'adult' });
+  });
+});
+
+describe('listTraitValues', () => {
+  it('lists the forms of a species, and one value for all the others', () => {
+    const { forms } = makeForms(makeForm('island'), makeForm('coastal'));
+    expect(listTraitValues('form', { forms })).toEqual(['island', 'coastal', 'other']);
+    expect(
+      listTraitValues('form', {
+        forms: { listed: forms?.listed ?? [], hasOthers: false },
+      }),
+    ).toEqual(['island', 'coastal']);
+    expect(listTraitValues('form', {})).toEqual([]);
   });
 });

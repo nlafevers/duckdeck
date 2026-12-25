@@ -25,9 +25,6 @@ export const sourceSchema = z.strictObject({
 });
 export type Source = z.infer<typeof sourceSchema>;
 
-export const taxonRankSchema = z.enum(['species', 'subspecies', 'population']);
-export type TaxonRank = z.infer<typeof taxonRankSchema>;
-
 export const speciesGroupSchema = z.enum([
   'whistling-duck',
   'dabbler',
@@ -47,18 +44,47 @@ export type SpeciesGroup = z.infer<typeof speciesGroupSchema>;
 export const confusionSchema = z.enum(['low', 'medium', 'high']);
 export type Confusion = z.infer<typeof confusionSchema>;
 
-/** Anything a card can name as the answer (DESIGN.md §3.1). */
+/**
+ * A subspecies or population that the game asks about once the species is named, such as the Dusky
+ * Canada Goose (D-076). Its ID is unique among the taxa too.
+ */
+export const formSchema = z.strictObject({
+  id: idSchema,
+  commonName: textSchema,
+  /** What the choices say next to the name of the species, such as "Dusky". */
+  shortName: textSchema,
+  scientificName: z
+    .string()
+    .regex(/^[A-Z][a-z]+( [a-z]+){2}$/, 'must be a three-part scientific name'),
+  inaturalistTaxonId: z.int().positive(),
+  /** What tells it from the other forms of its species, in the project's own words. */
+  fieldMarks: z.array(textSchema).min(1),
+  sources: z.array(idSchema).min(1),
+});
+export type Form = z.infer<typeof formSchema>;
+
+/** The answer for a bird that is known to be none of the listed forms. */
+export const otherForm = 'other';
+
+export const formsSchema = z
+  .strictObject({
+    listed: z.array(formSchema).min(1),
+    /** Whether the species has forms that are not listed, which makes "other" a choice. */
+    hasOthers: z.boolean(),
+  })
+  .refine(({ listed, hasOthers }) => hasOthers || listed.length > 1, {
+    error: 'must leave a choice',
+  });
+
+/** A species. Cards name one as the answer (DESIGN.md §3.1). */
 export const taxonSchema = z.strictObject({
   id: idSchema,
   commonName: textSchema,
   /** Names that hunters use, as typed answers. Several species can share one, such as "Bluebill". */
   otherNames: z.array(textSchema),
-  scientificName: z
-    .string()
-    .regex(/^[A-Z][a-z]+( [a-z]+){1,2}$/, 'must be a two- or three-part scientific name'),
-  rank: taxonRankSchema,
-  /** The species a subspecies or population belongs to; null for a species. */
-  parent: idSchema.nullable(),
+  scientificName: z.string().regex(/^[A-Z][a-z]+ [a-z]+$/, 'must be a two-part scientific name'),
+  /** Forms that the game asks about; left out for species without any. */
+  forms: formsSchema.optional(),
   group: speciesGroupSchema,
   /**
    * Whether drakes change to a dull plumage much like a hen's after breeding. In some ducks they
@@ -70,7 +96,7 @@ export const taxonSchema = z.strictObject({
     .string()
     .regex(/^[A-Z]{4}$/, 'must be a 4-letter banding code')
     .nullable(),
-  /** iNaturalist taxon ID, or null for populations that iNaturalist does not list. */
+  /** iNaturalist taxon ID, or null for a species that iNaturalist does not list. */
   inaturalistTaxonId: z.int().positive().nullable(),
   lookAlikes: z.array(idSchema),
   confusion: z.strictObject({
@@ -200,6 +226,8 @@ export const photoTagsSchema = z.strictObject({
   light: z.enum(['good', 'flat', 'backlit', 'low']),
   distance: z.enum(['close', 'medium', 'far']),
   visibleFieldMarks: z.array(textSchema),
+  /** The ID of a form, or "other". Left out when the form is not known. */
+  form: idSchema.optional(),
 });
 export type PhotoTags = z.infer<typeof photoTagsSchema>;
 
@@ -255,18 +283,21 @@ export const cardSchema = z.strictObject({
 });
 export type Card = z.infer<typeof cardSchema>;
 
+/** What people besides the photographer say on iNaturalist. A command keeps it up to date. */
+export const identificationsSchema = z.strictObject({
+  agreeing: z.int().nonnegative(),
+  disagreeing: z.int().nonnegative(),
+  checked: dateSchema,
+});
+
 /** A photo accepted during curation, with the crops that become its cards. */
 export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
   /** Left out of the packs, so that it is new to every beta tester later on (D-066). */
   heldBack: z.literal(true).optional(),
-  /** What people besides the photographer say on iNaturalist. A command keeps it up to date. */
-  identifications: z
-    .strictObject({
-      agreeing: z.int().nonnegative(),
-      disagreeing: z.int().nonnegative(),
-      checked: dateSchema,
-    })
-    .optional(),
+  /** About the species. */
+  identifications: identificationsSchema.optional(),
+  /** About the form, when it is tagged. */
+  formIdentifications: identificationsSchema.optional(),
   crops: z.array(z.strictObject({ id: idSchema, crop: cropSchema.nullable() })).min(1),
 });
 export type CuratedPhoto = z.infer<typeof curatedPhotoSchema>;
@@ -306,7 +337,7 @@ export type FittedDifficulty = z.infer<typeof fittedDifficultySchema>;
 
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({
-  schemaVersion: z.literal(5),
+  schemaVersion: z.literal(6),
   /** The part after "+" is a mark of the content. The site build adds it (D-074). */
   version: z
     .string()

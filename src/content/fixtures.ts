@@ -1,6 +1,6 @@
 import type { Attempt } from '../game/attempt';
 import { buildDeck, type Deck } from '../game/deck';
-import { listFilterOptions, resolveFilters } from '../game/filters';
+import { listFilterOptions, selectAll } from '../game/filters';
 import { toCards, toPhotos } from './curation';
 import type { ContentLibrary } from './integrity';
 import type {
@@ -20,8 +20,6 @@ export function makeTaxon(id: string, overrides: Partial<Taxon> = {}): Taxon {
     commonName: id,
     otherNames: [],
     scientificName: `Anas ${id.replaceAll('-', '')}`,
-    rank: 'species',
-    parent: null,
     group: 'dabbler',
     hasEclipse: true,
     bandingCode: null,
@@ -32,6 +30,27 @@ export function makeTaxon(id: string, overrides: Partial<Taxon> = {}): Taxon {
     sources: ['survey'],
     ...overrides,
   };
+}
+
+type Form = NonNullable<Taxon['forms']>['listed'][number];
+
+/** A form of a Mallard, by default. */
+export function makeForm(id: string, overrides: Partial<Form> = {}): Form {
+  return {
+    id,
+    commonName: id,
+    shortName: id,
+    scientificName: `Anas mallard ${id.replaceAll('-', '')}`,
+    inaturalistTaxonId: 1,
+    fieldMarks: [`A field mark of ${id}.`],
+    sources: ['survey'],
+    ...overrides,
+  };
+}
+
+/** Gives a species forms, besides others that are not listed. */
+export function makeForms(...listed: Form[]): Pick<Taxon, 'forms'> {
+  return { forms: { listed, hasOthers: true } };
 }
 
 export function makeCuratedPhoto(
@@ -183,7 +202,7 @@ export function makePlayableManifest(): PackManifest {
     makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
   );
   return {
-    schemaVersion: 5,
+    schemaVersion: 6,
     version: '0.1.0',
     pack: {
       id: 'test-pack',
@@ -208,8 +227,9 @@ export function makePlayableManifest(): PackManifest {
 type AttemptV2 = Extract<Attempt, { formatVersion: 2 }>;
 type AttemptV3 = Extract<Attempt, { formatVersion: 3 }>;
 type AttemptV4 = Extract<Attempt, { formatVersion: 4 }>;
+type AttemptV5 = Extract<Attempt, { formatVersion: 5 }>;
 
-interface AttemptOptions extends Partial<AttemptV4> {
+interface AttemptOptions extends Partial<AttemptV5> {
   /** The taxon ID that the player answered, or null for "I don't know". Right by default. */
   given?: string | null;
 }
@@ -219,9 +239,9 @@ export function makeAttempt({
   taxon = 'mallard',
   given = taxon,
   ...overrides
-}: AttemptOptions = {}): AttemptV4 {
+}: AttemptOptions = {}): AttemptV5 {
   return {
-    formatVersion: 4,
+    formatVersion: 5,
     id: crypto.randomUUID(),
     player: '00000000-0000-4000-8000-000000000000',
     round: crypto.randomUUID(),
@@ -255,13 +275,18 @@ export function makeAttempt({
   };
 }
 
+/** The same answer as saved from DD-1.9 until DD-2.1, when no question asked about a form. */
+export function makeAttemptV4(options: AttemptOptions = {}): AttemptV4 {
+  return { ...(makeAttempt(options) as Omit<AttemptV4, 'formatVersion'>), formatVersion: 4 };
+}
+
 /** The same answer as DD-1.15 saved it. */
 export function makeAttemptV3(options: AttemptOptions = {}): AttemptV3 {
-  const attempt: Partial<AttemptV4> = makeAttempt(options);
+  const attempt: Partial<AttemptV5> = makeAttempt(options);
   delete attempt.birdSet;
   delete attempt.comparedWith;
   return {
-    ...(attempt as Omit<AttemptV4, 'birdSet' | 'comparedWith'>),
+    ...(attempt as unknown as Omit<AttemptV4, 'birdSet' | 'comparedWith'>),
     formatVersion: 3,
     mode: 'learning',
   };
@@ -295,5 +320,5 @@ export function makeAttemptV2(overrides: Partial<AttemptV2> = {}): AttemptV2 {
 
 /** Every flyway and pack selected, as when the player has not chosen any. */
 export function makeDeck(manifest: PackManifest = makePlayableManifest()): Deck {
-  return buildDeck([manifest], resolveFilters(listFilterOptions([manifest]), null));
+  return buildDeck([manifest], selectAll(listFilterOptions([manifest])));
 }

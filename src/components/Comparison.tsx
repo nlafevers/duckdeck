@@ -45,7 +45,7 @@ function Bird({
       ) : (
         <p className="photo photo--none">No photo to show</p>
       )}
-      <FieldMarks taxon={taxon} />
+      <FieldMarks marks={taxon.fieldMarks} />
     </article>
   );
 }

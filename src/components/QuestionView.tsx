@@ -9,6 +9,7 @@ import {
   isPartlyRight,
   knowsSpecies,
   limitsOf,
+  listAskedParts,
   sumPoints,
   type AnsweredQuestion,
   type Question,
@@ -19,7 +20,7 @@ import { Countdown } from './Countdown';
 import { describePoints } from './describe-points';
 import { FieldMarks } from './FieldMarks';
 import { PhotoCredit } from './PhotoCredit';
-import { describeBird, traitTexts } from './trait-texts';
+import { describeBird, traitTopics } from './trait-texts';
 import { TraitQuestions } from './TraitQuestions';
 import { TypedAnswer, type TypedSpecies } from './TypedAnswer';
 
@@ -65,7 +66,7 @@ function describeResult(answered: AnsweredQuestion, ranOut: boolean): string {
 function describeResponse(answered: AnsweredQuestion): string | null {
   const { species, traits } = answered.response;
   if (isCorrect(answered)) return null;
-  return describeBird(species?.commonName ?? null, traits);
+  return describeBird(species?.commonName ?? null, traits, answered.question.taxon);
 }
 
 function describeNote({ taxon, typed, note }: Naming): string | null {
@@ -87,7 +88,6 @@ export function QuestionView({
 }: QuestionViewProps) {
   const { card, source, taxon, choices, parts } = question;
   const { photo } = source;
-  const asked = allTraits.filter((trait) => parts.some((part) => part.asked.subject === trait));
   const expected = Object.fromEntries(
     parts.map((part) => [part.asked.subject, part.expected]),
   ) as Traits;
@@ -100,6 +100,15 @@ export function QuestionView({
   const [answered, setAnswered] = useState<AnsweredQuestion | null>(null);
   const [ranOut, setRanOut] = useState(false);
   const { answerMs, photoMs } = limitsOf(question);
+  const listAskedTraits = (species: Taxon | null) =>
+    allTraits.filter((trait) =>
+      listAskedParts(question, species).some((part) => part.asked.subject === trait),
+    );
+  /** Without the form, because asking about it tells which species the bird can be. */
+  const announced = listAskedTraits(null);
+  const asksForm = expected.form !== undefined;
+  /** What the player still has to answer once they named the species. */
+  const asked = naming ? listAskedTraits(naming.taxon) : announced;
   /** Whether a flush is over. */
   const [isGone, setIsGone] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -126,7 +135,7 @@ export function QuestionView({
   function respond(given: Naming, traits: Traits | null) {
     if (shownAt === null || answered) return;
     setNaming(given);
-    if (!traits && asked.length > 0) return;
+    if (!traits && listAskedTraits(given.taxon).length > 0) return;
     const { taxon: species, typed, hints } = given;
     const graded = gradeResponse(
       question,
@@ -144,6 +153,13 @@ export function QuestionView({
   const note = naming && describeNote(naming);
   const isMissed = answered !== null && !isCorrect(answered);
   const isTaught = isMissed && findComparison !== null;
+  /** The forms that the player mixed up, of which one may not be listed. */
+  const missedForms = (taxon.forms?.listed ?? []).filter(({ id }) =>
+    answered?.parts.some(
+      ({ asked: { subject }, outcome, expected: right, given }) =>
+        subject === 'form' && outcome !== 'right' && (id === right || id === given),
+    ),
+  );
   /** The bird to compare with: the one that the player took this one for. */
   const chosen = isTaught && naming?.taxon?.id !== taxon.id ? naming?.taxon : null;
 
@@ -152,9 +168,9 @@ export function QuestionView({
       <h1 className="question__title" ref={headingRef} tabIndex={-1}>
         {isAskingTraits ? 'What else can you tell?' : 'What species is this?'}
       </h1>
-      {asked.length > 0 && isNaming && (
+      {announced.length > 0 && isNaming && (
         <p className="question__next">
-          Then: {asked.map((trait) => traitTexts[trait].topic).join(', ')}
+          Then: {announced.map((trait) => traitTopics[trait]).join(', ')}
         </p>
       )}
 
@@ -189,19 +205,28 @@ export function QuestionView({
       {isAskingTraits && (
         <>
           <p className="question__species">
-            Your answer: <strong>{naming.taxon?.commonName ?? 'I don’t know'}</strong>{' '}
-            <button
-              type="button"
-              className="link-button"
-              onClick={() => {
-                setNaming(null);
-                setChosenTraits({});
-              }}
-            >
-              Change
-            </button>
+            Your answer: <strong>{naming.taxon?.commonName ?? 'I don’t know'}</strong>
+            {/* The question about the form gives the species away, so the answer is final. */}
+            {asksForm ? (
+              naming.taxon?.id === taxon.id && ', and that is right.'
+            ) : (
+              <>
+                {' '}
+                <button
+                  type="button"
+                  className="link-button"
+                  onClick={() => {
+                    setNaming(null);
+                    setChosenTraits({});
+                  }}
+                >
+                  Change
+                </button>
+              </>
+            )}
           </p>
           <TraitQuestions
+            taxon={taxon}
             asked={asked}
             chosen={chosenTraits}
             onChoose={setChosenTraits}
@@ -256,7 +281,7 @@ export function QuestionView({
           <>
             <p>
               <strong>{describeResult(answered, ranOut)}</strong> The answer is{' '}
-              {describeBird(taxon.commonName, expected)}.{said && ` You said ${said}.`}{' '}
+              {describeBird(taxon.commonName, expected, taxon)}.{said && ` You said ${said}.`}{' '}
               {points > 0 && <span className="feedback__points">+{describePoints(points)}</span>}
             </p>
             {note && <p>{note}</p>}
@@ -278,8 +303,18 @@ export function QuestionView({
       )}
       {isTaught && !chosen && (
         <section className="comparison__bird" aria-label="Field marks">
-          <h2>Field marks: {taxon.commonName}</h2>
-          <FieldMarks taxon={taxon} />
+          {missedForms.length === 0 && (
+            <>
+              <h2>Field marks: {taxon.commonName}</h2>
+              <FieldMarks marks={taxon.fieldMarks} />
+            </>
+          )}
+          {missedForms.map((form) => (
+            <div key={form.id}>
+              <h2>Field marks: {form.commonName}</h2>
+              <FieldMarks marks={form.fieldMarks} />
+            </div>
+          ))}
         </section>
       )}
       {answered && (

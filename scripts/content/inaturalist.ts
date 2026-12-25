@@ -1,6 +1,6 @@
 import { setTimeout as wait } from 'node:timers/promises';
 import { z } from 'zod';
-import type { PhotoLicense } from '../../src/content/schema';
+import { otherForm, type PhotoLicense, type Taxon } from '../../src/content/schema';
 
 const apiUrl = 'https://api.inaturalist.org/v1/observations';
 const openDataPhotoUrl =
@@ -40,7 +40,11 @@ const responseSchema = z.object({
           z.object({
             current: z.boolean(),
             user: z.object({ login: z.string() }),
-            taxon: z.object({ id: z.int(), ancestor_ids: z.array(z.int()).default([]) }),
+            taxon: z.object({
+              id: z.int(),
+              ancestor_ids: z.array(z.int()).default([]),
+              rank: z.string().optional(),
+            }),
             disagreement: z.boolean().nullish(),
           }),
         )
@@ -77,6 +81,31 @@ export function countIdentifications(
     agreeing: others.filter(names).length,
     disagreeing: others.filter((id) => !names(id) && !isBroader(id, others.find(names))).length,
   };
+}
+
+/**
+ * How many people besides the observer name the form that a photo is tagged with, and how many name
+ * another form or a cross between two (D-077). Someone who only names the species does neither,
+ * unless they say that the form is wrong.
+ */
+export function countFormIdentifications(
+  { user, identifications }: Pick<Observation, 'user' | 'identifications'>,
+  { forms, inaturalistTaxonId }: Pick<Taxon, 'forms' | 'inaturalistTaxonId'>,
+  form: string,
+): { agreeing: number; disagreeing: number } {
+  const others = identifications.filter((id) => id.current && id.user.login !== user.login);
+  const named = others.flatMap(({ taxon, disagreement }) => {
+    if (taxon.id === inaturalistTaxonId || !taxon.ancestor_ids.includes(inaturalistTaxonId ?? 0)) {
+      return disagreement ? [null] : [];
+    }
+    if (taxon.rank === 'infrahybrid') return [null];
+    const listed = forms?.listed.find(
+      ({ inaturalistTaxonId: id }) => taxon.id === id || taxon.ancestor_ids.includes(id),
+    );
+    return [listed?.id ?? otherForm];
+  });
+  const agreeing = named.filter((name) => name === form).length;
+  return { agreeing, disagreeing: named.length - agreeing };
 }
 
 /** Whether someone only named a larger group that the species belongs to. */

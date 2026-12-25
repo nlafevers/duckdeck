@@ -1,5 +1,5 @@
 import type { Taxon } from '../content/schema';
-import { readTraits, traits, type Traits } from '../content/traits';
+import { listTraitValues, readTraits, type Traits } from '../content/traits';
 import {
   noCorrections,
   type Asked,
@@ -104,17 +104,10 @@ export function buildQuestion(
     const { subject } = part;
     return subject === 'species'
       ? { asked: part, choices: choices.map(({ id }) => id), expected: taxon.id }
-      : { asked: part, choices: traitValues[subject], expected: known[subject] ?? '' };
+      : { asked: part, choices: listTraitValues(subject, taxon), expected: known[subject] ?? '' };
   });
   return { card, source, taxon, choices, parts, corrections };
 }
-
-/** The possible answers about each trait, in the order shown. */
-const traitValues = {
-  sex: ['drake', 'hen'],
-  age: ['adult', 'young'],
-  eclipse: ['yes', 'no'],
-} as const satisfies Record<(typeof traits)[number], readonly string[]>;
 
 /**
  * Wrong answers come from where the way of asking says, and then from the next best place when the
@@ -151,13 +144,24 @@ function toTenths(points: number): number {
   return Math.round(points * 10) / 10;
 }
 
+/**
+ * The parts that a player who gave this answer about the species is asked. Only someone who named
+ * the species can say which form of it a bird is (D-076).
+ */
+export function listAskedParts(
+  { parts, taxon }: Pick<Question, 'parts' | 'taxon'>,
+  species: NamedTaxon | null,
+): QuestionPart[] {
+  return parts.filter(({ asked }) => asked.subject !== 'form' || species?.id === taxon.id);
+}
+
 /** Judges every part of an answer on its own, and gives points for it (D-040). */
 export function gradeResponse(
   question: Question,
   response: Response,
   comparedWith: DeckPhoto | null = null,
 ): AnsweredQuestion {
-  const parts = question.parts.map((part): GradedPart => {
+  const parts = listAskedParts(question, response.species).map((part): GradedPart => {
     const { asked, choices, expected } = part;
     const { subject } = asked;
     const given = (subject === 'species' ? response.species?.id : response.traits[subject]) ?? null;

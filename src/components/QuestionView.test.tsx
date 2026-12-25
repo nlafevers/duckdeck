@@ -2,7 +2,7 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { act } from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { makeDeck } from '../content/fixtures';
+import { makeDeck, makeForm, makeForms } from '../content/fixtures';
 import type { Trait } from '../content/traits';
 import type { Limits, SpeciesWay } from '../engine/difficulty';
 import { toEngineCard, type DeckPhoto } from '../game/deck';
@@ -18,6 +18,8 @@ const [entry] = deck.taxa;
 interface ShowOptions {
   way?: SpeciesWay;
   others?: Trait[];
+  /** Makes the bird one of two forms of its species. */
+  form?: 'island' | 'coastal';
   streak?: number;
   limits?: Limits;
   /** The photo to show of the bird that the player named. */
@@ -30,6 +32,7 @@ interface ShowOptions {
 function show({
   way = 'typed',
   others = [],
+  form,
   streak = 0,
   limits = { answerMs: null, photoMs: null },
   comparedWith = null,
@@ -37,10 +40,15 @@ function show({
 }: ShowOptions = {}) {
   const card = source?.cards[0];
   if (!card || !entry) throw new Error('The deck is empty');
-  const { taxon } = entry;
+  const forms = makeForms(
+    makeForm('island', { commonName: 'Island Mallard', shortName: 'Island' }),
+    makeForm('coastal', { commonName: 'Coastal Mallard', shortName: 'Coastal' }),
+  );
+  const taxon = form ? { ...entry.taxon, ...forms } : entry.taxon;
+  const photo = form ? { ...source.photo, tags: { ...source.photo.tags, form } } : source.photo;
   const choiceCount = way === 'unlike' ? 4 : 0;
   const estimate = { difficulty: 0, chance: 0.8 };
-  const deckCard = { card: toEngineCard(card, source.photo, taxon), source, taxon };
+  const deckCard = { card: toEngineCard(card, photo, taxon), source, taxon };
   const planned = {
     parts: [
       { asked: { subject: 'species', way, limits } as const, choiceCount, ...estimate },
@@ -51,10 +59,11 @@ function show({
       })),
     ],
   };
+  const taxa = deck.taxa.map((other) => (other === entry ? { ...other, taxon } : other));
   const onAnswer = vi.fn();
   render(
     <QuestionView
-      question={createQuestion(planned, deckCard, deck, seededRandom(1))}
+      question={createQuestion(planned, deckCard, { ...deck, taxa }, seededRandom(1))}
       names={collection}
       streak={streak}
       isLast={false}
@@ -249,6 +258,54 @@ describe('a question about traits', () => {
       responding('mallard', { traits: { sex: 'drake' } }),
       expect.any(Number),
     );
+  });
+});
+
+describe('a question about the form', () => {
+  const ask = () => show({ way: 'unlike', others: ['form', 'age'], form: 'island' });
+  const kind = () => screen.queryByRole('group', { name: 'Which kind of Mallard?' });
+
+  it('comes after the right species, which cannot change any more', async () => {
+    const onAnswer = ask();
+    // Saying that the kind is next would narrow down the species.
+    expect(screen.getByText('Then: age')).toBeInTheDocument();
+    await pick('Mallard');
+    expect(kind()).toBeInTheDocument();
+    expect(screen.getByText(/, and that is right\./)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Change' })).not.toBeInTheDocument();
+    await pick('Island');
+    await pick('Adult');
+    expect(onAnswer).toHaveBeenCalledExactlyOnceWith(
+      responding('mallard', { traits: { form: 'island', age: 'adult' } }),
+      expect.any(Number),
+    );
+    expect(status()).toHaveTextContent('Correct! The answer is Mallard (Island, adult).');
+  });
+
+  it('gives credit for the species, and shows what tells the forms apart', async () => {
+    ask();
+    await pick('Mallard');
+    await pick('Coastal');
+    await pick('Adult');
+    expect(status()).toHaveTextContent(
+      'Partly right. The answer is Mallard (Island, adult). You said Mallard (Coastal, adult). +',
+    );
+    const marks = within(screen.getByRole('region', { name: 'Field marks' }));
+    expect(marks.getByText('A field mark of island.')).toBeInTheDocument();
+    expect(marks.getByText('A field mark of coastal.')).toBeInTheDocument();
+  });
+
+  it('is left out after another species', async () => {
+    const onAnswer = ask();
+    const [wrong] = within(screen.getByRole('group', { name: 'Choices' }))
+      .getAllByRole('button')
+      .filter(({ textContent }) => textContent !== 'Mallard');
+    if (!wrong) throw new Error('There is no wrong answer');
+    await userEvent.click(wrong);
+    expect(kind()).not.toBeInTheDocument();
+    await pick('Adult');
+    expect(onAnswer).toHaveBeenCalledOnce();
+    expect(status()).toHaveTextContent('The answer is Mallard (Island, adult).');
   });
 });
 

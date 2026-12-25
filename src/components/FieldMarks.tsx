@@ -1,10 +1,8 @@
-import type { Taxon } from '../content/schema';
-
 /** What to look for on a bird. */
-export function FieldMarks({ taxon }: { taxon: Taxon }) {
+export function FieldMarks({ marks }: { marks: readonly string[] }) {
   return (
     <ul className="field-marks">
-      {taxon.fieldMarks.map((mark) => (
+      {marks.map((mark) => (
         <li key={mark}>{mark}</li>
       ))}
     </ul>

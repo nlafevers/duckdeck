@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { makeLibrary, makeTaxon } from './fixtures';
+import { makeForm, makeForms, makeLibrary } from './fixtures';
 import { findIntegrityProblems, type ContentLibrary } from './integrity';
 
 /** Applies one deliberate mistake to a valid library and returns the problems found. */
@@ -61,20 +61,37 @@ describe('findIntegrityProblems', () => {
     expect(problems).toEqual(['Duplicate source ID: survey']);
   });
 
-  it('accepts a subspecies of an existing species', () => {
+  it('accepts forms of a species', () => {
     const problems = problemsAfter((library) => {
-      library.taxa.push(makeTaxon('mallard-island', { rank: 'subspecies', parent: 'mallard' }));
-      at(library.packs, 0).taxa.push('mallard-island');
-      library.taxonRegions.push({ ...at(library.taxonRegions, 0), taxon: 'mallard-island' });
+      Object.assign(at(library.taxa, 0), makeForms(makeForm('mallard-island')));
     });
     expect(problems).toEqual([]);
   });
 
-  it('reports a missing parent', () => {
+  it('reports a form that shares its ID, its name, or its iNaturalist ID with another', () => {
     const problems = problemsAfter((library) => {
-      Object.assign(at(library.taxa, 0), { rank: 'subspecies', parent: 'phantom-duck' });
+      const taxon = at(library.taxa, 0);
+      Object.assign(
+        taxon,
+        makeForms(
+          makeForm('mallard-island', { commonName: 'Island Mallard', inaturalistTaxonId: 5 }),
+          makeForm('mallard-island', { commonName: 'Island Mallard', inaturalistTaxonId: 5 }),
+        ),
+      );
     });
-    expect(problems).toEqual(['Taxon mallard: parent phantom-duck does not exist']);
+    expect(problems.join('\n')).toContain('mallard-island');
+    expect(problems.join('\n')).toContain('Island Mallard');
+    expect(problems.join('\n')).toContain('5');
+  });
+
+  it('reports a source of a form that does not exist', () => {
+    const problems = problemsAfter((library) => {
+      Object.assign(
+        at(library.taxa, 0),
+        makeForms(makeForm('mallard-island', { sources: ['phantom-book'] })),
+      );
+    });
+    expect(problems.join('\n')).toContain('phantom-book');
   });
 
   it('reports a pack taxon that occurs in no flyway', () => {

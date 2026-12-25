@@ -662,7 +662,7 @@
     "group": "sea-duck",
     "bandingCode": "WWSC",
     "inaturalistTaxonId": 144222,
-    "lookAlikes": ["surf-scoter", "black-scoter"],
+    "lookAlikes": ["surf-scoter", "black-scoter", "black-guillemot", "pigeon-guillemot"],
     "confusion": {
       "breedingMale": "medium",
       "other": "medium"
@@ -674,7 +674,12 @@
       "Hen is dark brown with two smudgy pale spots on the face"
     ],
     "hasEclipse": false,
-    "sources": ["du-white-winged-scoter", "aab-surf-scoter"]
+    "sources": [
+      "du-white-winged-scoter",
+      "aab-surf-scoter",
+      "usgs-black-guillemot",
+      "aab-pigeon-guillemot"
+    ]
   },
   {
     "id": "black-scoter",

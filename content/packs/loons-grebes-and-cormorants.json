@@ -1,7 +1,7 @@
 {
   "id": "loons-grebes-and-cormorants",
   "name": "Loons, Grebes & Cormorants",
-  "description": "The loons, grebes, cormorants, and Anhinga of the four North American flyways. All of them are protected, and hunters meet them on the same water as ducks.",
+  "description": "The loons, grebes, cormorants, and Anhinga of the four North American flyways, plus the murres, Razorbill, and guillemots of the coasts. All of them are protected, and hunters meet them on the same water as ducks.",
   "taxa": [
     "common-loon",
     "red-throated-loon",
@@ -20,6 +20,10 @@
     "brandts-cormorant",
     "pelagic-cormorant",
     "red-faced-cormorant",
-    "anhinga"
+    "anhinga",
+    "common-murre",
+    "razorbill",
+    "black-guillemot",
+    "pigeon-guillemot"
   ]
 }

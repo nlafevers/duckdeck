@@ -1,0 +1,1295 @@
+{
+  "taxon": "pigeon-guillemot",
+  "photos": [
+    {
+      "id": "pigeon-guillemot-inat-156143464",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/94148533",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/156143464/large.jpeg",
+      "bytes": 811597,
+      "author": "Dan Horowitz",
+      "license": "CC0-1.0",
+      "attribution": "Dan Horowitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.415,
+            "width": 0.407,
+            "height": 0.315
+          }
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-391352073",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/221014569",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/391352073/large.jpeg",
+      "bytes": 293955,
+      "author": "Daniel Z",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Z, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-48429476",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30973517",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48429476/large.jpg",
+      "bytes": 665969,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-171040213",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102335386",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171040213/large.jpg",
+      "bytes": 796285,
+      "author": "Herb Hwang",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Herb Hwang, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-45383037",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29089018",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45383037/large.jpeg",
+      "bytes": 370807,
+      "author": "Subir B. Shakya",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-8381582",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6590782",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8381582/large.jpeg",
+      "bytes": 215954,
+      "author": "Jeffrey Lee (he/him/his)",
+      "license": "CC0-1.0",
+      "attribution": "Jeffrey Lee (he/him/his), no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-129987701",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/79367270",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/129987701/large.jpg",
+      "bytes": 773832,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-682762635",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/373587615",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682762635/large.jpg",
+      "bytes": 853975,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-401869904",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226586919",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/401869904/large.jpeg",
+      "bytes": 83964,
+      "author": "David Rankin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Rankin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-195065043",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115580095",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/195065043/large.jpg",
+      "bytes": 313546,
+      "author": "Pål A. Olsvik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "red feet", "dusky underwing"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-146950585",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/89016704",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146950585/large.jpeg",
+      "bytes": 397552,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-285237",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/285237/large.jpg",
+      "bytes": 516874,
+      "author": "Pierre Tellier",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pierre Tellier, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-333645053",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190343027",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333645053/large.jpg",
+      "bytes": 329296,
+      "author": "Joey Bom",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joey Bom, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-403976577",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227699995",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403976577/large.jpeg",
+      "bytes": 554823,
+      "author": "Charlotte Kirchner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-682977827",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/373703642",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682977827/large.jpg",
+      "bytes": 508935,
+      "author": "willingarden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) willingarden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-220038031",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/129478303",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220038031/large.jpeg",
+      "bytes": 529623,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-605185760",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333354323",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605185760/large.jpg",
+      "bytes": 617959,
+      "author": "Bob Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-194165279",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115019873",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194165279/large.jpg",
+      "bytes": 233588,
+      "author": "Matthew Flansburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matthew Flansburg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-514846441",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286386560",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/514846441/large.jpg",
+      "bytes": 101439,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-685167408",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374831871",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/685167408/large.jpg",
+      "bytes": 115128,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-2323318",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1903681",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2323318/large.JPG",
+      "bytes": 282545,
+      "author": "Elin Pierce",
+      "license": "CC0-1.0",
+      "attribution": "Elin Pierce, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-306061879",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/176068927",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/306061879/large.jpg",
+      "bytes": 304169,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-708770095",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/387078701",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/708770095/large.jpg",
+      "bytes": 29011,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-286347071",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/165422000",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286347071/large.jpg",
+      "bytes": 357164,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-286347123",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/165422000",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286347123/large.jpg",
+      "bytes": 339322,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-25640363",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16962085",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25640363/large.jpg",
+      "bytes": 104689,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-177498252",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105746852",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177498252/large.jpeg",
+      "bytes": 127746,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-264968609",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153415169",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264968609/large.jpg",
+      "bytes": 213521,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-353356655",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200295407",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353356655/large.jpeg",
+      "bytes": 70028,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-261623968",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151613942",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/261623968/large.jpeg",
+      "bytes": 254907,
+      "author": "Elizabeth",
+      "license": "CC0-1.0",
+      "attribution": "Elizabeth, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-2912244",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2606920",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2912244/large.jpg",
+      "bytes": 444418,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark bar across the white wing patch",
+          "dark body",
+          "red feet",
+          "dusky underwing"
+        ]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-1715",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1475",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1715/large.jpg",
+      "bytes": 440338,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-701008502",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/383038841",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/701008502/large.jpg",
+      "bytes": 142820,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-1003197",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/796916",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1003197/large.JPG",
+      "bytes": 52232,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-203898854",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120547344",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203898854/large.jpeg",
+      "bytes": 428627,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-220575127",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/129770164",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220575127/large.jpeg",
+      "bytes": 672886,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-682815980",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/373617944",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/682815980/large.jpg",
+      "bytes": 139870,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bar across the white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-194178085",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115027525",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194178085/large.jpg",
+      "bytes": 233998,
+      "author": "Matthew Flansburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matthew Flansburg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-41002130",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/26408011",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41002130/large.jpeg",
+      "bytes": 421295,
+      "author": "Brett/Tele",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brett/Tele, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "dark body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-277547374",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/160610987",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277547374/large.jpg",
+      "bytes": 380250,
+      "author": "jcollatz",
+      "license": "CC0-1.0",
+      "attribution": "jcollatz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

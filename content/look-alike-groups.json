@@ -123,5 +123,10 @@
     "id": "coastal-cormorants",
     "name": "Cormorants of the Coasts",
     "taxa": ["great-cormorant", "brandts-cormorant", "pelagic-cormorant", "red-faced-cormorant"]
+  },
+  {
+    "id": "auks",
+    "name": "Murres, Razorbill, and Guillemots",
+    "taxa": ["common-murre", "razorbill", "black-guillemot", "pigeon-guillemot"]
   }
 ]

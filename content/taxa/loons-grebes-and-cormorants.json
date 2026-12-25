@@ -442,5 +442,114 @@
       "fwc-anhinga",
       "texas-atlas-anhinga"
     ]
+  },
+  {
+    "id": "common-murre",
+    "commonName": "Common Murre",
+    "otherNames": [],
+    "scientificName": "Uria aalge",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "COMU",
+    "inaturalistTaxonId": 4519,
+    "lookAlikes": ["razorbill", "black-guillemot", "pigeon-guillemot"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Slim, with a long, thin, pointed bill",
+      "In breeding plumage, an all-dark head and throat above a white breast",
+      "In winter, a white throat and cheek with a dark line behind the eye",
+      "Some birds on the Atlantic have a white ring and line around the eye"
+    ],
+    "sources": [
+      "aab-common-murre",
+      "audubon-common-murre",
+      "usgs-common-murre",
+      "fws-seabird-brochure"
+    ]
+  },
+  {
+    "id": "razorbill",
+    "commonName": "Razorbill",
+    "otherNames": [],
+    "scientificName": "Alca torda",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "RAZO",
+    "inaturalistTaxonId": 4501,
+    "lookAlikes": ["common-murre"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Thick, blunt, black bill, with a white line across it on adults",
+      "White line from the bill to the eye in breeding plumage",
+      "In winter, a white throat and cheek",
+      "Long, pointed tail, often held up when swimming"
+    ],
+    "sources": [
+      "aab-razorbill",
+      "audubon-razorbill",
+      "usgs-razorbill",
+      "fws-seabird-brochure",
+      "maine-razorbill"
+    ]
+  },
+  {
+    "id": "black-guillemot",
+    "commonName": "Black Guillemot",
+    "otherNames": [],
+    "scientificName": "Cepphus grylle",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "BLGU",
+    "inaturalistTaxonId": 4418,
+    "lookAlikes": ["pigeon-guillemot", "common-murre", "white-winged-scoter"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "In breeding plumage, all black with a large, pure white patch on the wing",
+      "Bright red feet",
+      "White underwings in flight",
+      "In winter, mostly pale gray and white, still with the white wing patch"
+    ],
+    "sources": [
+      "aab-black-guillemot",
+      "audubon-black-guillemot",
+      "usgs-black-guillemot",
+      "fws-seabird-brochure"
+    ]
+  },
+  {
+    "id": "pigeon-guillemot",
+    "commonName": "Pigeon Guillemot",
+    "otherNames": [],
+    "scientificName": "Cepphus columba",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "PIGU",
+    "inaturalistTaxonId": 4415,
+    "lookAlikes": ["black-guillemot", "common-murre", "white-winged-scoter"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "In breeding plumage, all dark with a white patch on the wing",
+      "A dark bar cuts into the white wing patch, unlike on a Black Guillemot",
+      "Dusky underwings in flight",
+      "Bright red-orange feet"
+    ],
+    "sources": [
+      "aab-pigeon-guillemot",
+      "audubon-pigeon-guillemot",
+      "usgs-black-guillemot",
+      "fws-pacific-northwest-seabirds"
+    ]
   }
 ]

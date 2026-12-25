@@ -322,6 +322,48 @@
     "note": "Lives only on the southern coast of Alaska and its islands."
   },
   {
+    "taxon": "common-murre",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["fws-seabird-brochure", "audubon-common-murre"],
+    "note": "A few nest in Maine, and some reach New England waters in winter."
+  },
+  {
+    "taxon": "common-murre",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-pacific-northwest-seabirds", "audubon-common-murre"],
+    "note": "Oregon’s most abundant nesting seabird, and widespread on the coast from Alaska to California."
+  },
+  {
+    "taxon": "razorbill",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["maine-razorbill", "fws-seabird-brochure", "audubon-razorbill"],
+    "note": "A few hundred pairs nest on islands in Maine. Winters at sea, mostly from New England north."
+  },
+  {
+    "taxon": "black-guillemot",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-seabird-brochure", "audubon-black-guillemot"],
+    "note": "Lives along the coast of Maine all year. A few winter south to Massachusetts."
+  },
+  {
+    "taxon": "black-guillemot",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["audubon-black-guillemot"],
+    "note": "Lives only in northwestern Alaska in this flyway."
+  },
+  {
+    "taxon": "pigeon-guillemot",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pigeon-guillemot", "fws-pacific-northwest-seabirds"],
+    "note": "Lives near rocky shores from Alaska to California."
+  },
+  {
     "taxon": "anhinga",
     "region": "atlantic-flyway",
     "abundance": "uncommon",

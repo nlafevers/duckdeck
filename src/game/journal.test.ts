@@ -68,7 +68,7 @@ describe('categorize', () => {
     }
   });
 
-  it.each(['goose', 'loon', 'grebe'] as const)(
+  it.each(['goose', 'loon', 'grebe', 'auk'] as const)(
     'asks for adults on the water, but not for the sex, in the %s group',
     (group) => {
       const taxon = { group, hasEclipse: false };

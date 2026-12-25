@@ -92,7 +92,11 @@
         "brandts-cormorant",
         "pelagic-cormorant",
         "red-faced-cormorant",
-        "anhinga"
+        "anhinga",
+        "common-murre",
+        "razorbill",
+        "black-guillemot",
+        "pigeon-guillemot"
       ],
       "status": "protected",
       "reason": "A protected bird. It is not a game bird, so no state may open a hunting season for it.",

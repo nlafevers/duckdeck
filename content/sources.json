@@ -1650,5 +1650,96 @@
     "publisher": "U.S. Fish and Wildlife Service",
     "url": "https://www.fws.gov/sites/default/files/documents/Seabird_ID_Brochure.pdf",
     "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-common-murre",
+    "title": "Common Murre: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Common_Murre/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-common-murre",
+    "title": "Common Murre",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/common-murre",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-razorbill",
+    "title": "Razorbill: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Razorbill/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-razorbill",
+    "title": "Razorbill",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/razorbill",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-black-guillemot",
+    "title": "Black Guillemot: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Black_Guillemot/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-black-guillemot",
+    "title": "Black Guillemot",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/black-guillemot",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-pigeon-guillemot",
+    "title": "Pigeon Guillemot: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Pigeon_Guillemot/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-pigeon-guillemot",
+    "title": "Pigeon Guillemot",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/pigeon-guillemot",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-common-murre",
+    "title": "Common Murre: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h0300id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-razorbill",
+    "title": "Razorbill: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h0320id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-black-guillemot",
+    "title": "Black Guillemot: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h0270id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "maine-razorbill",
+    "title": "Razorbill: Species of Greatest Conservation Need",
+    "publisher": "Maine Department of Inland Fisheries and Wildlife",
+    "url": "https://www.maine.gov/ifw/wildlife/reports/pdfs/SGCN_Reports/SGCN/Razorbill__Alca%20torda.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fws-pacific-northwest-seabirds",
+    "title": "Seabirds of the Pacific Northwest",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/story/seabirds-pacific-northwest",
+    "accessed": "2026-12-25"
   }
 ]

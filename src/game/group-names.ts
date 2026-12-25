@@ -17,4 +17,5 @@ export const groupNames: Record<SpeciesGroup, string> = {
   loon: 'Loons',
   grebe: 'Grebes',
   cormorant: 'Cormorants and Anhinga',
+  auk: 'Murres, Razorbill, and guillemots',
 };

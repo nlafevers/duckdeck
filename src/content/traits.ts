@@ -31,6 +31,7 @@ const alikeGroups: readonly SpeciesGroup[] = [
   'loon',
   'grebe',
   'cormorant',
+  'auk',
 ];
 
 /** What has to be known about a taxon to tell which traits its photos settle. */

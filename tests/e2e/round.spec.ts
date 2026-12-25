@@ -214,7 +214,7 @@ test('points and known birds are kept after a reload', async ({ page }) => {
   await expect(page.getByText('1-day streak')).toBeVisible();
   await expect(page.getByText(/^Sharp \(you know them now\): /)).toBeVisible();
   await page.getByRole('button', { name: 'Field journal' }).click();
-  await expect(page.getByText('0 of 87 species mastered')).toBeVisible();
+  await expect(page.getByText('0 of 91 species mastered')).toBeVisible();
 });
 
 test('a player who says they know ducks well types many names', async ({ page }) => {

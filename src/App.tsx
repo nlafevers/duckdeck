@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AboutScreen } from './components/AboutScreen';
+import { BagLimitsScreen } from './components/BagLimitsScreen';
 import { ChallengeScreen } from './components/ChallengeScreen';
 import { CreditsScreen } from './components/CreditsScreen';
 import { HomeScreen } from './components/HomeScreen';
@@ -15,6 +16,7 @@ import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest } from './content/schema';
 import { createPlayer, type StartingLevel } from './engine/player';
 import { createAttempt, modeOf, type Attempt, type Mode } from './game/attempt';
+import { emptyTable, fillTable, type BagLimits } from './game/bag-limits';
 import { createChallenge, listBirdSets } from './game/challenge';
 import { listSpecialStreaks, type SpecialStreak } from './game/challenge-awards';
 import { findComparison } from './game/comparison';
@@ -36,9 +38,11 @@ import { collection, lookAlikeGroups } from './packs/collection';
 import { canStorePhotos } from './offline/photo-store';
 import { useDownloads } from './offline/use-downloads';
 import { useOnline } from './offline/use-online';
+import { federalRegulations, stateRegulations, states } from './packs/regulations';
 import { usePacks } from './packs/use-packs';
 import { loadPlayerId } from './storage/player-id';
 import { loadAwards, saveAwards } from './storage/saved-awards';
+import { loadBagLimits, saveBagLimits, type SavedBagLimits } from './storage/saved-bag-limits';
 import { loadChallenge, saveChallenge } from './storage/saved-challenge';
 import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
@@ -48,6 +52,7 @@ import { useAttempts } from './storage/use-attempts';
 type Screen =
   | { name: 'home' }
   | { name: 'settings' }
+  | { name: 'bag-limits' }
   | { name: 'journal' }
   | { name: 'downloads' }
   | { name: 'about' }
@@ -71,6 +76,9 @@ interface RoundContext {
 
 const noManifests: PackManifest[] = [];
 const noAttempts: Attempt[] = [];
+const neverLegal: ReadonlySet<string> = new Set(
+  federalRegulations.noBag.flatMap(({ taxa }) => taxa),
+);
 const noPhotos: ReadonlySet<string> = new Set();
 
 function describeSelection(options: FilterOptions, filters: Filters): string {
@@ -131,6 +139,8 @@ export function App() {
   const [savedFilters, setSavedFilters] = useState(loadFilters);
   const [preferences, setPreferences] = useState(loadPreferences);
   const [savedChallenge, setSavedChallenge] = useState(loadChallenge);
+  const [bagLimits, setBagLimits] = useState(loadBagLimits);
+  const [limitsUnsaved, setLimitsUnsaved] = useState(false);
   const [settingsUnsaved, setSettingsUnsaved] = useState(false);
   const [answersUnsaved, setAnswersUnsaved] = useState(false);
   const [testerCode, setTesterCode] = useState(loadTesterCode);
@@ -190,6 +200,22 @@ export function App() {
   function changePreferences(updated: Preferences) {
     setPreferences(updated);
     setSettingsUnsaved(!savePreferences(updated));
+  }
+
+  function changeBagLimits(updated: SavedBagLimits) {
+    setBagLimits(updated);
+    setLimitsUnsaved(!saveBagLimits(updated));
+  }
+
+  function changeTable(table: BagLimits) {
+    const others = bagLimits.tables.filter(({ region }) => region !== table.region);
+    changeBagLimits({ region: table.region, tables: [...others, table] });
+  }
+
+  /** Fills in the stored limits of a state. Tables of other places start empty. */
+  function startTable(region: string) {
+    const stored = stateRegulations.find((state) => state.region === region);
+    changeTable(stored ? fillTable(stored) : emptyTable(region, collection, neverLegal));
   }
 
   function goHome() {
@@ -315,12 +341,40 @@ export function App() {
             setSettingsUnsaved(!saveFilters(changed));
           }}
           onPreferencesChange={changePreferences}
+          onBagLimits={() => {
+            setScreen({ name: 'bag-limits' });
+          }}
           onShare={() => {
             setScreen({ name: 'share' });
           }}
           onDone={goHome}
         />
       );
+
+    case 'bag-limits': {
+      const { region, tables } = bagLimits;
+      return (
+        <BagLimitsScreen
+          states={states}
+          stored={stateRegulations.find((state) => state.region === region) ?? null}
+          federal={federalRegulations}
+          birds={collection}
+          table={tables.find((table) => table.region === region) ?? null}
+          saveFailed={limitsUnsaved}
+          onChooseRegion={(chosen) => {
+            // Changes that the player made for this place earlier are still there.
+            if (tables.some((table) => table.region === chosen))
+              changeBagLimits({ region: chosen, tables });
+            else startTable(chosen);
+          }}
+          onChange={changeTable}
+          onStartOver={() => {
+            if (region !== null) startTable(region);
+          }}
+          onDone={openSettings}
+        />
+      );
+    }
 
     case 'journal':
       return (

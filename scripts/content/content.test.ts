@@ -210,6 +210,49 @@ describe('Geese & Brant pack', () => {
   });
 });
 
+describe.each([
+  { id: 'swans-and-cranes', count: 7, look: ['trumpeter-swan', 'whooping-crane'] },
+  { id: 'marsh-birds', count: 16, look: ['black-rail', 'ridgways-rail'] },
+])('$id pack', ({ id, count, look }) => {
+  const manifest = buildPackManifest(library, id, '0.1.0');
+  const { pack, photos } = manifest;
+
+  it('has all its birds, with the protected look-alikes', () => {
+    expect(pack.taxa).toHaveLength(count);
+    expect(pack.taxa).toEqual(expect.arrayContaining(look));
+  });
+
+  it('has at least 10 photos of every bird', () => {
+    for (const taxon of pack.taxa) {
+      expect(photos.filter((photo) => photo.taxon === taxon).length, taxon).toBeGreaterThanOrEqual(
+        10,
+      );
+    }
+  });
+
+  it('has easy, medium, and hard cards', () => {
+    const steps = listDifficulties(manifest).map(({ difficulty }) => difficulty);
+    expect(Math.min(...steps)).toBeLessThan(-1);
+    expect(Math.max(...steps)).toBeGreaterThan(1.5);
+  });
+
+  it.each(flywayIds)('fills a round on its own in the %s', (flyway) => {
+    const filters = { flyways: [flyway], packs: [pack.id], distantLookAlikes: false };
+    expect(createRound(buildDeck([manifest], filters)).questions).toHaveLength(10);
+  });
+
+  it('never asks for the sex of a bird', () => {
+    const deck = buildDeck([manifest], selectAll(listFilterOptions([manifest])));
+    const subjects = Array.from({ length: 10 }, (_, seed) =>
+      createRound(deck, { player: createPlayer('average'), random: seededRandom(seed) }),
+    ).flatMap(({ questions }) =>
+      questions.flatMap(({ parts }) => parts.map(({ asked }) => asked.subject)),
+    );
+    expect(subjects).not.toContain('sex');
+    expect(subjects).not.toContain('eclipse');
+  });
+});
+
 describe('ID challenges with the core pack', () => {
   const deck = buildDeck([core], selectAll(listFilterOptions([core])));
   const sets = listBirdSets(deck, library.lookAlikeGroups);

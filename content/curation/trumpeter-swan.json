@@ -1,0 +1,1245 @@
+{
+  "taxon": "trumpeter-swan",
+  "photos": [
+    {
+      "id": "trumpeter-swan-inat-608169105",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334846224",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608169105/large.jpg",
+      "bytes": 232350,
+      "author": "Andrew Lai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Lai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["grayish young bird", "white adults with small young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.125,
+            "y": 0.379,
+            "width": 0.653,
+            "height": 0.209
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-59645080",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37604902",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59645080/large.jpeg",
+      "bytes": 241971,
+      "author": "Brittany Killingbeck",
+      "license": "CC0-1.0",
+      "attribution": "Brittany Killingbeck, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "grayish young bird",
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-30722587",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19918297",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30722587/large.jpeg",
+      "bytes": 169727,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird", "pink on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-308620108",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/177446576",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/308620108/large.jpeg",
+      "bytes": 160551,
+      "author": "mfeaver",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) mfeaver, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, straight black bill", "grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.109,
+            "y": 0.323,
+            "width": 0.685,
+            "height": 0.449
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-1447490",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1149219",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1447490/large.jpg",
+      "bytes": 204441,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-109790016",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67887311",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109790016/large.jpeg",
+      "bytes": 199535,
+      "author": "Patrick Jackson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrick Jackson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-59645098",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37604902",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59645098/large.jpeg",
+      "bytes": 240614,
+      "author": "Brittany Killingbeck",
+      "license": "CC0-1.0",
+      "attribution": "Brittany Killingbeck, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-1447492",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1149219",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1447492/large.jpg",
+      "bytes": 145121,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird", "long, straight black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-250317111",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145697913",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250317111/large.jpg",
+      "bytes": 545142,
+      "author": "Shaun Coleman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shaun Coleman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-250318511",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145697913",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250318511/large.jpg",
+      "bytes": 556434,
+      "author": "Shaun Coleman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shaun Coleman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-178984299",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106536267",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178984299/large.jpeg",
+      "bytes": 228033,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill", "all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-582315460",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/321956101",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/582315460/large.jpg",
+      "bytes": 513462,
+      "author": "Emily Langdon-Lassagne",
+      "license": "CC0-1.0",
+      "attribution": "Emily Langdon-Lassagne, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-514614377",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286265950",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/514614377/large.jpg",
+      "bytes": 399747,
+      "author": "Drew Baxter",
+      "license": "CC0-1.0",
+      "attribution": "Drew Baxter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile",
+          "rust-stained head and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-70523089",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/44479713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/70523089/large.jpeg",
+      "bytes": 487654,
+      "author": "Martyn Drabik-Hamshare",
+      "license": "CC0-1.0",
+      "attribution": "Martyn Drabik-Hamshare, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, straight black bill", "all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.377,
+            "width": 0.389,
+            "height": 0.208
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-128114477",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/78297879",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/128114477/large.jpg",
+      "bytes": 100467,
+      "author": "Dan Riley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Riley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-256252710",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148770038",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256252710/large.jpeg",
+      "bytes": 109522,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill", "V-shaped forehead edge"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-206969016",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/122253359",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/206969016/large.jpeg",
+      "bytes": 560909,
+      "author": "Liren Varghese",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Liren Varghese, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rust-stained head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.419,
+            "width": 0.701,
+            "height": 0.269
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-58567605",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36992314",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58567605/large.jpg",
+      "bytes": 333096,
+      "author": "Yifei He 何一非",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Yifei He 何一非, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-507586882",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/282521209",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/507586882/large.jpg",
+      "bytes": 947452,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "grayish young bird",
+          "rust-stained head and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-278270116",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/161009287",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/278270116/large.jpeg",
+      "bytes": 535769,
+      "author": "Natalia Ganson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Natalia Ganson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile",
+          "rust-stained head and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-484959902",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269687694",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484959902/large.jpg",
+      "bytes": 298996,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill", "rust-stained head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-776545271",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421186352",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776545271/large.jpg",
+      "bytes": 231185,
+      "author": "Thomas Boe",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thomas Boe, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile",
+          "V-shaped forehead edge"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-460580211",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256832637",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460580211/large.jpg",
+      "bytes": 719427,
+      "author": "Shaun Coleman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shaun Coleman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird", "pink on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-218061108",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128383018",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/218061108/large.jpeg",
+      "bytes": 359458,
+      "author": "Lisa Wiencek Gerbec",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Wiencek Gerbec, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird", "rust-stained head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-165406028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/99247074",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165406028/large.jpeg",
+      "bytes": 142206,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-683821538",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374140796",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/683821538/large.jpg",
+      "bytes": 815950,
+      "author": "adam1420",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) adam1420, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, straight black bill", "white adults with small young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.036,
+            "y": 0.349,
+            "width": 0.927,
+            "height": 0.29
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-12559137",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9269906",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12559137/large.jpeg",
+      "bytes": 133586,
+      "author": "Patrick Jackson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrick Jackson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill", "grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-255331405",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148288202",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255331405/large.jpg",
+      "bytes": 334627,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-159739527",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/96172870",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/159739527/large.jpg",
+      "bytes": 243757,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill", "rust-stained head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-632252573",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/346817268",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632252573/large.jpg",
+      "bytes": 65411,
+      "author": "robinlanark",
+      "license": "CC0-1.0",
+      "attribution": "robinlanark, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "bill as long as the head, with a sloping profile"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-766857905",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416397942",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766857905/large.jpg",
+      "bytes": 213860,
+      "author": "Allan Harris",
+      "license": "CC0-1.0",
+      "attribution": "Allan Harris, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-6203050",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5058183",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6203050/large.jpg",
+      "bytes": 659575,
+      "author": "Connie Taylor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Connie Taylor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["grayish young bird", "pink on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-494395932",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/275092975",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/494395932/large.jpeg",
+      "bytes": 278460,
+      "author": "Carter Dorscht",
+      "license": "CC0-1.0",
+      "attribution": "Carter Dorscht, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.031,
+            "y": 0.378,
+            "width": 0.872,
+            "height": 0.248
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-266434683",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/154214221",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/266434683/large.jpg",
+      "bytes": 521235,
+      "author": "David Bird",
+      "license": "CC0-1.0",
+      "attribution": "David Bird, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill", "all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-inat-218829920",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128811996",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/218829920/large.jpg",
+      "bytes": 271365,
+      "author": "Bob",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, straight black bill", "grayish young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "trumpeter-swan-fws-trumpeter-swans-flight-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/trumpeter-swans-flight-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-10/1k2a4225.jpg",
+      "bytes": 3858788,
+      "author": "Lisa Hupp/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa Hupp/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, straight black bill",
+          "all white wings and long neck",
+          "rust-stained head and neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

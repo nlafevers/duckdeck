@@ -1,0 +1,521 @@
+{
+  "taxon": "yellow-rail",
+  "photos": [
+    {
+      "id": "yellow-rail-inat-56085713",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35561617",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56085713/large.jpg",
+      "bytes": 361483,
+      "author": "Eamon Corbett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eamon Corbett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-447484732",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/250189787",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/447484732/large.jpg",
+      "bytes": 230468,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-748882737",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/407508461",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/748882737/large.jpg",
+      "bytes": 818070,
+      "author": "Patrick Comins",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrick Comins, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "fine white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-447484715",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/250189787",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/447484715/large.jpg",
+      "bytes": 204722,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "fine white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-56085725",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35561617",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56085725/large.jpg",
+      "bytes": 357795,
+      "author": "Eamon Corbett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eamon Corbett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "dark patch through the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-586314364",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/323975371",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/586314364/large.jpg",
+      "bytes": 390017,
+      "author": "Nathan May",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan May, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow stripes on a dark back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.146,
+            "y": 0.385,
+            "width": 0.339,
+            "height": 0.182
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-586296912",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/323975371",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/586296912/large.jpg",
+      "bytes": 283485,
+      "author": "Nathan May",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan May, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "fine white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-179721333",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106919735",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179721333/large.jpeg",
+      "bytes": 600053,
+      "author": "Steven Lamonde",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Steven Lamonde, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "fine white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-55399632",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35153592",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55399632/large.jpg",
+      "bytes": 488382,
+      "author": "Eamon Corbett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eamon Corbett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.398,
+            "width": 0.279,
+            "height": 0.186
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-55399614",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35153587",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55399614/large.jpg",
+      "bytes": 235937,
+      "author": "Eamon Corbett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eamon Corbett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.398,
+            "width": 0.311,
+            "height": 0.228
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-459704271",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256401662",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459704271/large.jpg",
+      "bytes": 1187434,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.309,
+            "y": 0.367,
+            "width": 0.381,
+            "height": 0.309
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-341724221",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194409815",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341724221/large.jpeg",
+      "bytes": 463069,
+      "author": "Joseph Aubert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-341724232",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194409815",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341724232/large.jpeg",
+      "bytes": 631273,
+      "author": "Joseph Aubert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-452604076",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/252812193",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/452604076/large.jpeg",
+      "bytes": 622470,
+      "author": "JD Flores",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) JD Flores, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-rail-inat-29139197",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19002498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29139197/large.jpeg",
+      "bytes": 399305,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow stripes on a dark back", "white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

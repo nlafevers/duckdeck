@@ -600,5 +600,537 @@
     "publisher": "Cornell Lab of Ornithology",
     "url": "https://www.allaboutbirds.org/guide/Cackling_Goose/species-compare",
     "accessed": "2026-12-25"
+  },
+  {
+    "id": "sibley-swans",
+    "title": "Distinguishing Trumpeter and Tundra Swans",
+    "publisher": "Sibley Guides",
+    "url": "https://sibleyguides.com/distinguishing-trumpeter-and-tundra-swans/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "wdnr-swans",
+    "title": "Swans in Wisconsin",
+    "publisher": "Wisconsin Department of Natural Resources",
+    "url": "https://dnr.wisconsin.gov/topic/wildlifehabitat/swans.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-tundra-swan",
+    "title": "Tundra Swan: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h1800id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-mute-swan",
+    "title": "Mute Swan",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/mute-swan",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mndnr-trumpeter-swan",
+    "title": "Trumpeter Swan Restoration Project",
+    "publisher": "Minnesota Department of Natural Resources",
+    "url": "https://dnr.state.mn.us/eco/nongame/projects/trumpeterswan/index.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "pacific-trumpeter-plan",
+    "title": "Pacific Flyway Management Plan for the Pacific Coast Population of Trumpeter Swans",
+    "publisher": "Pacific Flyway Council",
+    "url": "https://www.pacificflyway.gov/Documents/Pcts_plan.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "atlantic-trumpeter-plan",
+    "title": "Atlantic Flyway Management Plan for Interior Population Trumpeter Swans",
+    "publisher": "Atlantic Flyway Council",
+    "url": "https://www.trumpeterswansociety.org/file_download/inline/51863f54-12ea-44a0-9b56-390d6f9df336",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nwf-trumpeter-swan",
+    "title": "Return of the Swans",
+    "publisher": "National Wildlife Federation",
+    "url": "https://www.nwf.org/Magazines/National-Wildlife/2021/Dec-Jan/Conservation/Return-of-the-Swans",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fws-sandhill-crane-2026",
+    "title": "Status and Harvests of Sandhill Cranes, 2026",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/sites/default/files/documents/2026-09/status-and-harvests-of-sandhill-cranes-2026.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "du-sandhill-crane",
+    "title": "Sandhill Crane",
+    "publisher": "Ducks Unlimited",
+    "url": "https://www.ducks.org/hunting/waterfowl-id/sandhill-crane",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-sandhill-crane",
+    "title": "Sandhill Crane: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://blog.allaboutbirds.org/guide/Sandhill_Crane/species-compare",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-whooping-crane",
+    "title": "Whooping Crane: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Whooping_Crane/species-compare",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "tpwd-whooper-identify",
+    "title": "Whooper Watch: How to Identify a Whooping Crane",
+    "publisher": "Texas Parks and Wildlife Department",
+    "url": "https://tpwd.texas.gov/huntwild/wild/wildlife_diversity/texas_nature_trackers/whooper-watch/identify.phtml/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "tpwd-whooper-similar",
+    "title": "Whooper Watch: Similar Species",
+    "publisher": "Texas Parks and Wildlife Department",
+    "url": "https://tpwd.texas.gov/huntwild/wild/wildlife_diversity/texas_nature_trackers/whooper-watch/similar.phtml/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "icf-similar-birds",
+    "title": "Birds Similar to Cranes",
+    "publisher": "International Crane Foundation",
+    "url": "https://savingcranes.org/birds-similar-to-cranes/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fws-whooping-crane-2026",
+    "title": "Service Estimates 540 Whooping Cranes Wintered on Texas Coast in 2025–2026",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/press-release/2026-06/service-estimates-540-whooping-cranes-wintered-texas-coast-2025-2026",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "icf-eastern-whooping-crane",
+    "title": "Whooping Crane Eastern Population Update, February 2026",
+    "publisher": "International Crane Foundation",
+    "url": "https://savingcranes.org/news/resources/whooping-crane-eastern-population-update-february-2026/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-great-blue-heron",
+    "title": "Great Blue Heron: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h1940id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-great-blue-heron",
+    "title": "Great Blue Heron",
+    "publisher": "National Audubon Society",
+    "url": "https://audubon.org/field-guide/bird/great-blue-heron",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-white-pelican",
+    "title": "American White Pelican: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h1250id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-white-pelican",
+    "title": "American White Pelican",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/american-white-pelican",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-white-pelican",
+    "title": "American White Pelican",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/birds/american-white-pelican",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fwc-white-pelican",
+    "title": "American White Pelican",
+    "publisher": "Florida Fish and Wildlife Conservation Commission",
+    "url": "https://myfwc.com/wildlifehabitats/profiles/birds/shorebirdsseabirds/american-white-pelican/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-sora",
+    "title": "Sora: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h2140id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-sora",
+    "title": "Sora: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://blog.allaboutbirds.org/guide/Sora/species-compare",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-sora",
+    "title": "Sora",
+    "publisher": "National Audubon Society",
+    "url": "https://audubon.org/field-guide/bird/sora",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "pu-rails-and-snipe",
+    "title": "North America's Huntable Rails and Snipes",
+    "publisher": "Project Upland",
+    "url": "https://projectupland.com/migratory-bird-species/north-americas-huntable-rails-and-snipes/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-snipe-rail-hunting",
+    "title": "Hunting Snipe and Rail",
+    "publisher": "Missouri Conservationist, July 2019",
+    "url": "https://mdc.mo.gov/magazines/conservationist/2019-07/hunting-snipe-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-virginia-rail",
+    "title": "Virginia Rail",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/virginia-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-virginia-rail",
+    "title": "Virginia Rail: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Virginia_Rail/species-compare/34567771",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-virginia-rail",
+    "title": "Virginia Rail",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/birds/virginia-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fws-king-rail-plan",
+    "title": "King Rail Conservation Plan",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I49-PURL-LPS108314/pdf/GOVPUB-I49-PURL-LPS108314.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-king-rail",
+    "title": "King Rail",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/birds/king-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-clapper-rail",
+    "title": "Clapper Rail: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h2110id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-clapper-rail",
+    "title": "Clapper Rail",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/birds/clapper-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-ridgways-rail",
+    "title": "Ridgway's Rail: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Ridgways_Rail/species-compare",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-ridgways-rail",
+    "title": "Ridgway's Rail",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/ridgways-rail?nid=30167&site=ca",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-yellow-rail",
+    "title": "Yellow Rail: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h2150id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "cosewic-yellow-rail",
+    "title": "Yellow Rail: Assessment and Status Report, 2023",
+    "publisher": "Committee on the Status of Endangered Wildlife in Canada",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/yellow-rail-2023.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-yellow-rail",
+    "title": "Yellow Rail",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/birds/yellow-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fws-eastern-black-rail",
+    "title": "Eastern Black Rail",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://fws.gov/species/eastern-black-rail-laterallus-jamaicensis-jamaicensis",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nysdec-black-rail",
+    "title": "Black Rail",
+    "publisher": "New York State Department of Environmental Conservation",
+    "url": "https://dec.ny.gov/nature/animals-fish-plants/black-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-black-rail",
+    "title": "Black Rail",
+    "publisher": "National Audubon Society",
+    "url": "https://audubon.org/field-guide/bird/black-rail",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-common-gallinule",
+    "title": "Common Gallinule: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://allaboutbirds.org/guide/Common_Gallinule/species-compare",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-common-moorhen",
+    "title": "Common Moorhen: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h2190id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "pgc-rails",
+    "title": "Rails, Moorhens, and Coots",
+    "publisher": "Pennsylvania Game Commission",
+    "url": "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/rails-moorhens-coots",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-common-gallinule",
+    "title": "Common Gallinule",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/bird-guide-api/1639",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-purple-gallinule",
+    "title": "Purple Gallinule: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h2180id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-purple-gallinule",
+    "title": "Purple Gallinule",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/birds/purple-gallinule",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "alabama-purple-gallinule",
+    "title": "Purple Gallinule",
+    "publisher": "Alabama Department of Conservation and Natural Resources",
+    "url": "https://outdooralabama.com/cranes-rails-and-allies/purple-gallinule",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-common-snipe",
+    "title": "Common Snipe: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h2300id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-wilsons-snipe",
+    "title": "Wilson's Snipe",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/wilsons-snipe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-wilsons-snipe",
+    "title": "Wilson's Snipe: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Wilsons_Snipe/species-compare",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-american-woodcock",
+    "title": "American Woodcock: Identification Tips",
+    "publisher": "U.S. Geological Survey, Patuxent Wildlife Research Center",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h2280id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "pu-woodcock-names",
+    "title": "The Many Nicknames of the American Woodcock",
+    "publisher": "Project Upland",
+    "url": "https://projectupland.com/bird-hunting-articles/timberdoodle/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-short-billed-dowitcher",
+    "title": "Short-billed Dowitcher: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Short-billed_Dowitcher/species-compare/70997571",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-short-billed-dowitcher",
+    "title": "Short-billed Dowitcher",
+    "publisher": "National Audubon Society",
+    "url": "https://audubon.org/field-guide/bird/short-billed-dowitcher",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "cosewic-short-billed-dowitcher",
+    "title": "Short-billed Dowitcher: Assessment and Status Report, 2024",
+    "publisher": "Committee on the Status of Endangered Wildlife in Canada",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/short-billed-dowitcher-2024.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-long-billed-dowitcher",
+    "title": "Long-billed Dowitcher",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/birds/long-billed-dowitcher",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-greater-yellowlegs",
+    "title": "Greater Yellowlegs: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Greater_Yellowlegs/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-greater-yellowlegs-similar",
+    "title": "Greater Yellowlegs: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Greater_Yellowlegs/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Lesser_Yellowlegs/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Pectoral_Sandpiper/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-greater-yellowlegs",
+    "title": "Greater Yellowlegs",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/greater-yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/lesser-yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/pectoral-sandpiper",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-greater-yellowlegs",
+    "title": "Greater Yellowlegs: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/Idtips/h2540id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h2390id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-greater-yellowlegs",
+    "title": "Greater Yellowlegs",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/greater-yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/pectoral-sandpiper",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "birdweb-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs",
+    "publisher": "BirdWeb, Birds Connect Seattle",
+    "url": "https://birdweb.org/birdweb/bird/lesser_yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "birdweb-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper",
+    "publisher": "BirdWeb, Birds Connect Seattle",
+    "url": "https://www.birdweb.org/BIRDWEB/bird/pectoral_sandpiper",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "cosewic-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs: Assessment and Status Report, 2020",
+    "publisher": "Committee on the Status of Endangered Wildlife in Canada",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/lesser-yellowlegs-2020.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "bird-observer-greater-yellowlegs",
+    "title": "Greater Yellowlegs: Photographic Identification Guide",
+    "publisher": "Bird Observer",
+    "url": "https://www.birdobserver.org/Better-Birding/New-England-Shorebird-Guide/Greater-Yellowlegs-photographic-identification-guide",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "bird-observer-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs: Photographic Identification Guide",
+    "publisher": "Bird Observer",
+    "url": "https://birdobserver.org/Better-Birding/New-England-Shorebird-Guide/Lesser-Yellowlegs-photographic-identification-guide",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "kdwp-snipe",
+    "title": "Snipe",
+    "publisher": "Kansas Department of Wildlife and Parks",
+    "url": "https://www.ksoutdoors.gov/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/snipe",
+    "accessed": "2026-12-25"
   }
 ]

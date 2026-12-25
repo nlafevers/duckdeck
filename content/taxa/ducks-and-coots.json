@@ -893,7 +893,7 @@
     "group": "rail",
     "bandingCode": "AMCO",
     "inaturalistTaxonId": 473,
-    "lookAlikes": ["surf-scoter", "black-scoter"],
+    "lookAlikes": ["surf-scoter", "black-scoter", "common-gallinule"],
     "confusion": {
       "breedingMale": "low",
       "other": "low"
@@ -905,6 +905,11 @@
       "Runs along the water to take off, showing a white back edge on the inner wing"
     ],
     "hasEclipse": false,
-    "sources": ["alabama-american-coot", "du-american-coot", "aab-black-scoter"]
+    "sources": [
+      "alabama-american-coot",
+      "du-american-coot",
+      "aab-black-scoter",
+      "aab-common-gallinule"
+    ]
   }
 ]

@@ -1,0 +1,1414 @@
+{
+  "taxon": "sandhill-crane",
+  "photos": [
+    {
+      "id": "sandhill-crane-inat-195509378",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115839282",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/195509378/large.jpeg",
+      "bytes": 634870,
+      "author": "Eric Schmidt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Schmidt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rust-stained body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-652906540",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/357942136",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/652906540/large.jpg",
+      "bytes": 309236,
+      "author": "murl10",
+      "license": "CC0-1.0",
+      "attribution": "murl10, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty young bird", "neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.654,
+            "y": 0.295,
+            "width": 0.264,
+            "height": 0.372
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-174651493",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104246984",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174651493/large.jpeg",
+      "bytes": 126193,
+      "author": "Bob Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head without red"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-673109997",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/368533082",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/673109997/large.jpg",
+      "bytes": 390723,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-673110007",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/368533082",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/673110007/large.jpg",
+      "bytes": 411879,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-331486465",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/189260273",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/331486465/large.jpeg",
+      "bytes": 271931,
+      "author": "Clay Gibbons",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Clay Gibbons, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head without red"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-189132822",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/111995908",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189132822/large.jpeg",
+      "bytes": 267715,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-512858926",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/285327517",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/512858926/large.jpg",
+      "bytes": 621392,
+      "author": "Randolph Valentine",
+      "license": "CC0-1.0",
+      "attribution": "Randolph Valentine, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-108933221",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67425135",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108933221/large.jpeg",
+      "bytes": 240445,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head without red", "drooping feathers over the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-395089363",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/223005213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/395089363/large.jpg",
+      "bytes": 293705,
+      "author": "Eric Klug",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Klug, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-189132852",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/111995908",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189132852/large.jpeg",
+      "bytes": 262689,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-481864359",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268096886",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/481864359/large.jpg",
+      "bytes": 458472,
+      "author": "Karen Guin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Karen Guin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-403449155",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227422677",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403449155/large.jpg",
+      "bytes": 726336,
+      "author": "Marcel_Pepin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-681642542",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/373005026",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/681642542/large.jpg",
+      "bytes": 990694,
+      "author": "Craig K",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Craig K, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-403449152",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227422677",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403449152/large.jpg",
+      "bytes": 620327,
+      "author": "Marcel_Pepin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-395089269",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/223005213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/395089269/large.jpg",
+      "bytes": 350138,
+      "author": "Eric Klug",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Klug, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-62357512",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39315474",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62357512/large.jpeg",
+      "bytes": 243833,
+      "author": "Patrick Hanly",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrick Hanly, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rust-stained body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-487698965",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/271142807",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/487698965/large.jpeg",
+      "bytes": 455876,
+      "author": "John Krampl",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Krampl, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rust-stained body", "drooping feathers over the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-109302782",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67623207",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109302782/large.jpg",
+      "bytes": 191008,
+      "author": "Court Harding",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Court Harding, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "white cheek"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-572080301",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/316629277",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/572080301/large.jpg",
+      "bytes": 149129,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-132483230",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80811792",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/132483230/large.jpeg",
+      "bytes": 274861,
+      "author": "John Krampl",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Krampl, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rust-stained body", "drooping feathers over the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-581450115",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/321501103",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/581450115/large.jpg",
+      "bytes": 963264,
+      "author": "Peter Abrahamsen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Abrahamsen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "drooping feathers over the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-29931155",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19454507",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29931155/large.jpg",
+      "bytes": 26497,
+      "author": "Anna Stalcup",
+      "license": "CC0-1.0",
+      "attribution": "Anna Stalcup, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.031,
+            "y": 0.288,
+            "width": 0.95,
+            "height": 0.707
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-270844232",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/156618125",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270844232/large.jpg",
+      "bytes": 127205,
+      "author": "Dustin Snider",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dustin Snider, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-97401024",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/60898381",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/97401024/large.jpeg",
+      "bytes": 80555,
+      "author": "Glenn Berry",
+      "license": "CC0-1.0",
+      "attribution": "Glenn Berry, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-365368235",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/206610288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/365368235/large.jpg",
+      "bytes": 417806,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rust-stained body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-770804838",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/418370275",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770804838/large.jpg",
+      "bytes": 292042,
+      "author": "Michelle W. （鍾偉瑋）",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michelle W. （鍾偉瑋）, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "drooping feathers over the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-708235746",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/386797732",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/708235746/large.jpg",
+      "bytes": 1098003,
+      "author": "sofi v",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sofi v, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rust-stained body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-362201890",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/204885299",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/362201890/large.jpg",
+      "bytes": 156597,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "drooping feathers over the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-639551382",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/350514925",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/639551382/large.jpg",
+      "bytes": 169352,
+      "author": "Aleya Stotesbery",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aleya Stotesbery, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-446883420",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249940159",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446883420/large.jpg",
+      "bytes": 671911,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rust-stained body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-54839691",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/34814821",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/54839691/large.jpg",
+      "bytes": 158833,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-167345719",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/100277969",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/167345719/large.jpg",
+      "bytes": 155655,
+      "author": "John Rosford",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Rosford, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-181708594",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107979025",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181708594/large.jpeg",
+      "bytes": 254904,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-181708603",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107979025",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181708603/large.jpeg",
+      "bytes": 235044,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-13639646",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9938334",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13639646/large.jpg",
+      "bytes": 52980,
+      "author": "Kim Gauen",
+      "license": "CC0-1.0",
+      "attribution": "Kim Gauen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-inat-13639413",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9938334",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13639413/large.jpeg",
+      "bytes": 49132,
+      "author": "Kim Gauen",
+      "license": "CC0-1.0",
+      "attribution": "Kim Gauen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.098,
+            "width": 0.482,
+            "height": 0.864
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "sandhill-crane-fws-sandhill-crane-flight-2jpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/sandhill-crane-flight-2jpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2023-10/Sandhill%20crane%20in%20flight-2.jpg",
+      "bytes": 5510298,
+      "author": "Mary Carlson/USFWS",
+      "license": "public-domain",
+      "attribution": "Mary Carlson/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "sandhill-crane-fws-sandhill-cranes-flight-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/sandhill-cranes-flight-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2023-08/IMG_0068.JPG",
+      "bytes": 6800651,
+      "author": "Chris/USFWS",
+      "license": "public-domain",
+      "attribution": "Chris/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.36,
+            "width": 0.42,
+            "height": 0.26
+          }
+        }
+      ]
+    },
+    {
+      "id": "sandhill-crane-fws-sandhill-crane-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/sandhill-crane-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2010-09/11259.jpg",
+      "bytes": 884005,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "sandhill-crane-fws-sherburne-nwr-sandhill-crane",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/sherburne-nwr-sandhill-crane",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/SHC-Ellingson-10132020-_279.jpg",
+      "bytes": 915609,
+      "author": "Bruce Ellingson/USFWS",
+      "license": "public-domain",
+      "attribution": "Bruce Ellingson/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "sandhill-crane-fws-sandhillcranesspaethusfwssherburnejpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/sandhillcranesspaethusfwssherburnejpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2021-12/SandhillCranes_SpaethUSFWS_Sherburne.jpg",
+      "bytes": 12674051,
+      "author": "Kris Spaeth/USFWS",
+      "license": "public-domain",
+      "attribution": "Kris Spaeth/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "sandhill-crane-fws-mississippi-sandhill-cranes-flight",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/mississippi-sandhill-cranes-flight",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2009-03/14006.jpg",
+      "bytes": 1615971,
+      "author": "Robert/USFWS",
+      "license": "public-domain",
+      "attribution": "Robert/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "sandhill-crane-fws-greater-sandhill-crane-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-sandhill-crane-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2022-04/greater-sandhill-crane.jpg",
+      "bytes": 12655744,
+      "author": "Tom Koerner/USFWS",
+      "license": "public-domain",
+      "attribution": "Tom Koerner/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red crown", "rust-stained body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

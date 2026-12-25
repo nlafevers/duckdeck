@@ -1,0 +1,1206 @@
+{
+  "taxon": "purple-gallinule",
+  "photos": [
+    {
+      "id": "purple-gallinule-inat-712811799",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/389164253",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/712811799/large.jpg",
+      "bytes": 486432,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "green-blue wash on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-89466559",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/56155682",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89466559/large.jpg",
+      "bytes": 117787,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-46734432",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29928745",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46734432/large.jpg",
+      "bytes": 433896,
+      "author": "Aitor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aitor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black, downy chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-727060150",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396464805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727060150/large.jpg",
+      "bytes": 386287,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "black, downy chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-443454329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/248211432",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443454329/large.jpeg",
+      "bytes": 108826,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-328341029",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/187714498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328341029/large.jpeg",
+      "bytes": 273884,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "green-blue wash on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-409965507",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/230834447",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409965507/large.jpeg",
+      "bytes": 208435,
+      "author": "Mike Tilley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Tilley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "black, downy chicks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.576,
+            "y": 0.472,
+            "width": 0.389,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-727060238",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396464825",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727060238/large.jpg",
+      "bytes": 408608,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-727060027",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396464791",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727060027/large.jpg",
+      "bytes": 371704,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-713395534",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/389464251",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/713395534/large.jpg",
+      "bytes": 171999,
+      "author": "Brandon Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brandon Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "green-blue wash on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-51592245",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/32873093",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51592245/large.jpg",
+      "bytes": 363056,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-727060143",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396464805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727060143/large.jpg",
+      "bytes": 388261,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "black, downy chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-171689078",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102675885",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171689078/large.jpg",
+      "bytes": 1020591,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black, downy chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-226947187",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/133253991",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226947187/large.jpeg",
+      "bytes": 266584,
+      "author": "Charlie Farrell",
+      "license": "CC0-1.0",
+      "attribution": "Charlie Farrell, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "green-blue wash on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-443454311",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/248211432",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443454311/large.jpeg",
+      "bytes": 119219,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-300599268",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/173101851",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300599268/large.jpeg",
+      "bytes": 258363,
+      "author": "Mike Tilley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Tilley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-547677140",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/303839578",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/547677140/large.jpg",
+      "bytes": 220381,
+      "author": "cello caruso-turiello",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "green-blue wash on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-727060235",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396464825",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727060235/large.jpg",
+      "bytes": 370832,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tan body", "green-blue wash on the wings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-61328003",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38576004",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/61328003/large.jpeg",
+      "bytes": 554543,
+      "author": "Richard Stovall",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Richard Stovall, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs",
+          "white under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-118398135",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72601248",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118398135/large.jpeg",
+      "bytes": 412648,
+      "author": "Ricard Busquets Reverte",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ricard Busquets Reverte, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-232723634",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/136368229",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/232723634/large.jpeg",
+      "bytes": 378595,
+      "author": "Josiah Londerée",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-471896387",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/262754522",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/471896387/large.jpg",
+      "bytes": 1058109,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-738307098",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402195440",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738307098/large.jpg",
+      "bytes": 195788,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs",
+          "white under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-109298438",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67620006",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109298438/large.jpg",
+      "bytes": 503806,
+      "author": "Court Harding",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Court Harding, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black, downy chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-89337713",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/56078962",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89337713/large.jpg",
+      "bytes": 366868,
+      "author": "Tuoichen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tuoichen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.265,
+            "y": 0.256,
+            "width": 0.295,
+            "height": 0.471
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-44508532",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28546703",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44508532/large.jpg",
+      "bytes": 388361,
+      "author": "Aitor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aitor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-60459766",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38077964",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60459766/large.jpeg",
+      "bytes": 257217,
+      "author": "sudomir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sudomir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs",
+          "white under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-43542125",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/27955311",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/43542125/large.jpeg",
+      "bytes": 945792,
+      "author": "Dr. Andrew G. Cannizzaro",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dr. Andrew G. Cannizzaro, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-223497",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167116",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223497/large.jpg",
+      "bytes": 162067,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "white under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-260066391",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150784411",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260066391/large.jpeg",
+      "bytes": 260217,
+      "author": "Claire Herzog",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Claire Herzog, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "white under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-476470922",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265278384",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476470922/large.jpeg",
+      "bytes": 581677,
+      "author": "Mcski",
+      "license": "CC0-1.0",
+      "attribution": "Mcski, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-109297381",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67620006",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109297381/large.jpg",
+      "bytes": 607669,
+      "author": "Court Harding",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Court Harding, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "black, downy chicks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-81278792",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/51167587",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/81278792/large.jpg",
+      "bytes": 545623,
+      "author": "Tuoichen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tuoichen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs",
+          "white under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-inat-738307141",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402195440",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738307141/large.jpg",
+      "bytes": 142735,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "purple head and breast",
+          "pale blue shield on the forehead",
+          "yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "purple-gallinule-fws-purple-gallinules-chick",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/purple-gallinules-chick",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/Purple%20Gallinules-Mary%20Lou%20Dickson.jpg",
+      "bytes": 1416423,
+      "author": "Mary Lou Dickson/USFWS",
+      "license": "public-domain",
+      "attribution": "Mary Lou Dickson/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["purple head and breast", "yellow legs", "black, downy chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

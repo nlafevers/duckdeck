@@ -157,13 +157,14 @@ describe('a typed question', () => {
   it('suggests a name only when the player wants that, and the letters fit one bird', async () => {
     const onAnswer = show({ way: 'typed-with-suggestions' });
     const suggestion = () => screen.queryByRole('group', { name: 'Suggested name' });
-    await userEvent.type(nameBox(), 'm');
+    // A Marsh Hen fits these letters too.
+    await userEvent.type(nameBox(), 'ma');
     expect(suggestion()).not.toBeInTheDocument();
-    await userEvent.type(nameBox(), 'a');
+    await userEvent.type(nameBox(), 'l');
     expect(suggestion()).toHaveTextContent('Mallard');
     await userEvent.keyboard('{Enter}');
     expect(onAnswer).toHaveBeenCalledExactlyOnceWith(
-      responding('mallard', { typed: 'ma', hints: ['suggestion'] }),
+      responding('mallard', { typed: 'mal', hints: ['suggestion'] }),
       expect.any(Number),
     );
   });

@@ -1,0 +1,1369 @@
+{
+  "taxon": "mute-swan",
+  "photos": [
+    {
+      "id": "mute-swan-inat-108619500",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67257031",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108619500/large.jpeg",
+      "bytes": 121090,
+      "author": "Tyler Ekholm",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tyler Ekholm, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown feathers", "dark or grayish-pink bill without a knob"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-40167418",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25900554",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40167418/large.jpeg",
+      "bytes": 226386,
+      "author": "Paul Roots",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Roots, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill", "downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-290090804",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167438202",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290090804/large.jpeg",
+      "bytes": 179676,
+      "author": "Mike Tilley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Tilley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-36862",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20849",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36862/large.jpg",
+      "bytes": 195511,
+      "author": "Kyle Van Houtan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kyle Van Houtan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill", "downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-470324785",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261758304",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470324785/large.jpeg",
+      "bytes": 373850,
+      "author": "Skyler Principe",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Skyler Principe, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "gray-brown feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-40167378",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25900554",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/40167378/large.jpeg",
+      "bytes": 228071,
+      "author": "Paul Roots",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Roots, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy young", "dark or grayish-pink bill without a knob"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-209201380",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/123486278",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/209201380/large.jpg",
+      "bytes": 281534,
+      "author": "Dutza K.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dutza K., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill", "downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-178461621",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106253634",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178461621/large.jpg",
+      "bytes": 241040,
+      "author": "Max Miley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Max Miley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown feathers", "dark or grayish-pink bill without a knob"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-59463192",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37502661",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59463192/large.jpeg",
+      "bytes": 192630,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown feathers", "dark or grayish-pink bill without a knob"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-397854708",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/224475658",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/397854708/large.jpeg",
+      "bytes": 588053,
+      "author": "Tiffany",
+      "license": "CC0-1.0",
+      "attribution": "Tiffany, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-290090969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167438202",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290090969/large.jpeg",
+      "bytes": 169079,
+      "author": "Mike Tilley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Tilley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-113067778",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69654073",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113067778/large.jpeg",
+      "bytes": 196920,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wings, long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-255414586",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148331596",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255414586/large.jpeg",
+      "bytes": 706369,
+      "author": "adam1420",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) adam1420, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-408186559",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/229924814",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408186559/large.jpeg",
+      "bytes": 342865,
+      "author": "Kevin Achtmeyer",
+      "license": "CC0-1.0",
+      "attribution": "Kevin Achtmeyer, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-446817382",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249902022",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446817382/large.jpeg",
+      "bytes": 781950,
+      "author": "Anna Hess",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anna Hess, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-120705188",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73895492",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/120705188/large.jpg",
+      "bytes": 251345,
+      "author": "Elliot Greiner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elliot Greiner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck held in a curve"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.357,
+            "width": 0.638,
+            "height": 0.227
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-248722401",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144860172",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248722401/large.jpeg",
+      "bytes": 152780,
+      "author": "Shaun Coleman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shaun Coleman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange bill", "neck held in a curve"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.315,
+            "width": 0.217,
+            "height": 0.311
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-32490824",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21033277",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32490824/large.jpeg",
+      "bytes": 419814,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange bill",
+          "black knob at the base of the bill",
+          "pointed tail held up"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-18887536",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12986964",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18887536/large.jpg",
+      "bytes": 274652,
+      "author": "Marcus Rosten",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcus Rosten, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill", "downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-3075671",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2727315",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3075671/large.jpg",
+      "bytes": 633699,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange bill",
+          "black knob at the base of the bill",
+          "pointed tail held up"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-183795419",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109090029",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183795419/large.jpeg",
+      "bytes": 488135,
+      "author": "Subir B. Shakya",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange bill",
+          "black knob at the base of the bill",
+          "pointed tail held up"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-113067789",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69654073",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/113067789/large.jpeg",
+      "bytes": 204754,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wings, long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-339717602",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193388022",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339717602/large.jpg",
+      "bytes": 180429,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-190197331",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112601220",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/190197331/large.jpg",
+      "bytes": 302607,
+      "author": "Allison Zon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Allison Zon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-182948927",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108636367",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182948927/large.jpg",
+      "bytes": 646308,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange bill",
+          "black knob at the base of the bill",
+          "white body",
+          "wings raised over the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-727644397",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396773303",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/727644397/large.jpg",
+      "bytes": 164980,
+      "author": "Fiwi/Finn L.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Fiwi/Finn L., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-742177885",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/404165373",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/742177885/large.jpg",
+      "bytes": 1122733,
+      "author": "joy4birds",
+      "license": "CC0-1.0",
+      "attribution": "joy4birds, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-14037972",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10169375",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14037972/large.jpg",
+      "bytes": 569808,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown feathers", "dark or grayish-pink bill without a knob"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-282929531",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/163574391",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/282929531/large.jpeg",
+      "bytes": 193651,
+      "author": "David Robert",
+      "license": "CC0-1.0",
+      "attribution": "David Robert, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "wings raised over the back", "downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-201783200",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119371345",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201783200/large.jpeg",
+      "bytes": 576781,
+      "author": "Mila C.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mila C., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["black knob at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-455909997",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254520060",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455909997/large.jpg",
+      "bytes": 357304,
+      "author": "nebrooks",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) nebrooks, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-59084279",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37287477",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59084279/large.jpeg",
+      "bytes": 706076,
+      "author": "Natasha Haggard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Natasha Haggard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange bill",
+          "black knob at the base of the bill",
+          "wings raised over the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-2757621",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2465059",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2757621/large.JPG",
+      "bytes": 436447,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black knob at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-18747534",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12907865",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18747534/large.jpg",
+      "bytes": 387652,
+      "author": "Navin Sasikumar",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Navin Sasikumar, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "black knob at the base of the bill", "downy young"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-132765179",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80975259",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/132765179/large.jpg",
+      "bytes": 260621,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wings, long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-58725440",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37081227",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58725440/large.jpg",
+      "bytes": 104259,
+      "author": "Peter Waycik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Waycik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown feathers", "dark or grayish-pink bill without a knob"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-341618667",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194356930",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341618667/large.jpg",
+      "bytes": 286904,
+      "author": "Chris Stahl",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris Stahl, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange bill",
+          "black knob at the base of the bill",
+          "neck held in a curve"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-102652882",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63910572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102652882/large.jpeg",
+      "bytes": 296945,
+      "author": "Tyler Ekholm",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tyler Ekholm, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wings, long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-178716118",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106392818",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178716118/large.jpeg",
+      "bytes": 419694,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["white wings, long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-102653060",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63910572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102653060/large.jpeg",
+      "bytes": 331570,
+      "author": "Tyler Ekholm",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tyler Ekholm, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white wings, long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "mute-swan-inat-185903208",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110224041",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185903208/large.jpeg",
+      "bytes": 290344,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wings, long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.016,
+            "y": 0.355,
+            "width": 0.809,
+            "height": 0.373
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

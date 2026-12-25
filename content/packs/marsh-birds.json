@@ -1,0 +1,23 @@
+{
+  "id": "marsh-birds",
+  "name": "Marsh Birds",
+  "description": "Rails, gallinules, snipe, and woodcock of the four North American flyways, with their protected look-alikes.",
+  "taxa": [
+    "sora",
+    "virginia-rail",
+    "king-rail",
+    "clapper-rail",
+    "ridgways-rail",
+    "yellow-rail",
+    "black-rail",
+    "common-gallinule",
+    "purple-gallinule",
+    "wilsons-snipe",
+    "american-woodcock",
+    "short-billed-dowitcher",
+    "long-billed-dowitcher",
+    "greater-yellowlegs",
+    "lesser-yellowlegs",
+    "pectoral-sandpiper"
+  ]
+}

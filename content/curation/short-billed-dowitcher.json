@@ -1,0 +1,850 @@
+{
+  "taxon": "short-billed-dowitcher",
+  "photos": [
+    {
+      "id": "short-billed-dowitcher-inat-28298407",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18501717",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28298407/large.jpeg",
+      "bytes": 195180,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-46341750",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29686038",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46341750/large.jpg",
+      "bytes": 127428,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.171,
+            "y": 0.3,
+            "width": 0.654,
+            "height": 0.315
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-318029744",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/182406516",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318029744/large.jpg",
+      "bytes": 344063,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray winter plumage"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-262318581",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151983728",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/262318581/large.jpeg",
+      "bytes": 230499,
+      "author": "Rachel Stringham",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray winter plumage", "yellow-green legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-152753165",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/92271172",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152753165/large.jpg",
+      "bytes": 287692,
+      "author": "Caroline Quinn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Caroline Quinn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "spots on the breast and flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-553445008",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/306873027",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/553445008/large.jpg",
+      "bytes": 541219,
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ryan F. Mandelbaum, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["barred tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-24739178",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16441605",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24739178/large.jpeg",
+      "bytes": 268457,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-striped back feathers of a young bird", "yellow-green legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-130840170",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/79862586",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130840170/large.jpeg",
+      "bytes": 486593,
+      "author": "djcooker",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) djcooker, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-57833455",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36576590",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57833455/large.jpg",
+      "bytes": 272683,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-3025737",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2690180",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3025737/large.JPG",
+      "bytes": 321556,
+      "author": "Nick Block",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nick Block, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-striped back feathers of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-24623830",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16375968",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24623830/large.jpg",
+      "bytes": 810079,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "white belly", "spots on the breast and flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-270945284",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/156364028",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270945284/large.jpeg",
+      "bytes": 594190,
+      "author": "Joseph Aubert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange breast",
+          "spots on the breast and flanks",
+          "yellow-green legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-38533056",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/24909646",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38533056/large.jpg",
+      "bytes": 634995,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-49017387",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31325154",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49017387/large.jpeg",
+      "bytes": 423470,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "spots on the breast and flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-57646003",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36466171",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57646003/large.jpg",
+      "bytes": 259779,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "spots on the breast and flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-27251471",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17851610",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27251471/large.jpeg",
+      "bytes": 535257,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "spots on the breast and flanks", "white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-175980448",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104953146",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175980448/large.jpeg",
+      "bytes": 556580,
+      "author": "Tom Kennedy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-91864515",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/57584026",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91864515/large.jpg",
+      "bytes": 217571,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-striped back feathers of a young bird", "yellow-green legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-146024157",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/88498278",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146024157/large.jpg",
+      "bytes": 309912,
+      "author": "Madeleine Claire",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Madeleine Claire, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "spots on the breast and flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-178020872",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106021485",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178020872/large.jpeg",
+      "bytes": 521479,
+      "author": "Tom Kennedy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-134503166",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/81977717",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/134503166/large.jpg",
+      "bytes": 590220,
+      "author": "Forest Botial-Jarvis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "spots on the breast and flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-218524600",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128646932",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/218524600/large.jpg",
+      "bytes": 246666,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "spots on the breast and flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-70192812",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/44272165",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/70192812/large.jpg",
+      "bytes": 156547,
+      "author": "Peter Chen 2.0",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "white wedge up the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-38710743",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25019153",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38710743/large.jpg",
+      "bytes": 126673,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-158750069",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/95613003",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/158750069/large.jpg",
+      "bytes": 854801,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-striped back feathers of a young bird", "yellow-green legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "short-billed-dowitcher-inat-178076671",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106051484",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178076671/large.jpeg",
+      "bytes": 606887,
+      "author": "Tom Kennedy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange breast", "very long, straight bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

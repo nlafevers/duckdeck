@@ -1,0 +1,1097 @@
+{
+  "taxon": "common-gallinule",
+  "photos": [
+    {
+      "id": "common-gallinule-inat-50272235",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/32075985",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50272235/large.jpeg",
+      "bytes": 211747,
+      "author": "Suanne Pyle",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Suanne Pyle, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.273,
+            "y": 0.185,
+            "width": 0.399,
+            "height": 0.163
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-205402594",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121386597",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205402594/large.jpg",
+      "bytes": 244934,
+      "author": "Donald Davesne",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-559464141",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/310015033",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/559464141/large.jpg",
+      "bytes": 290426,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-549080393",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/304202794",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/549080393/large.jpg",
+      "bytes": 432744,
+      "author": "liam1294",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) liam1294, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brown and gray body without a red shield"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-514880138",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286417038",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/514880138/large.jpg",
+      "bytes": 504995,
+      "author": "jubileej",
+      "license": "CC0-1.0",
+      "attribution": "jubileej, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-418386586",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/235270122",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/418386586/large.jpeg",
+      "bytes": 656135,
+      "author": "natalie",
+      "license": "CC0-1.0",
+      "attribution": "natalie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brown and gray body without a red shield"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-731131521",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/398557248",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/731131521/large.jpg",
+      "bytes": 522437,
+      "author": "Alberto Sánchez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "red shield on the forehead",
+          "white line along the flank",
+          "brown and gray body without a red shield"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-241855372",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141209092",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/241855372/large.jpeg",
+      "bytes": 205021,
+      "author": "ChrisMcV",
+      "license": "CC0-1.0",
+      "attribution": "ChrisMcV, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-703016730",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/384075555",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/703016730/large.jpg",
+      "bytes": 1045566,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "black down with a red bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-293996472",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/169567894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/293996472/large.jpeg",
+      "bytes": 341119,
+      "author": "Josiah Londerée",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black down with a red bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-735904769",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/400974639",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/735904769/large.jpg",
+      "bytes": 303048,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white sides under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-697499681",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/381210502",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/697499681/large.jpg",
+      "bytes": 129270,
+      "author": "tlaloc27",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tlaloc27, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-715159872",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/390377651",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/715159872/large.jpg",
+      "bytes": 141060,
+      "author": "Nonbinary-Naturalist",
+      "license": "CC0-1.0",
+      "attribution": "Nonbinary-Naturalist, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brown and gray body without a red shield"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-741774754",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/403964170",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/741774754/large.jpg",
+      "bytes": 144408,
+      "author": "Brent Cox",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brent Cox, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank",
+          "white sides under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-416106700",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/234093025",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/416106700/large.jpeg",
+      "bytes": 193255,
+      "author": "marmottled",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) marmottled, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-89126249",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/55951777",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89126249/large.jpg",
+      "bytes": 289115,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "brown and gray body without a red shield",
+          "white line along the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-731131518",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/398557240",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/731131518/large.jpg",
+      "bytes": 621837,
+      "author": "Alberto Sánchez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brown and gray body without a red shield"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-485208558",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269835167",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485208558/large.jpeg",
+      "bytes": 131761,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-281764160",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/162935594",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/281764160/large.jpeg",
+      "bytes": 205477,
+      "author": "Julio Cesar Ruiz García",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Julio Cesar Ruiz García, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "red shield on the forehead",
+          "white line along the flank",
+          "yellow-green legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-637920382",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/349680983",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/637920382/large.jpg",
+      "bytes": 324687,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-68948035",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/43456525",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/68948035/large.jpeg",
+      "bytes": 243526,
+      "author": "Kelsey Low",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kelsey Low, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-205402570",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121386596",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205402570/large.jpg",
+      "bytes": 285308,
+      "author": "Donald Davesne",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "red shield on the forehead",
+          "white line along the flank",
+          "yellow-green legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-387661842",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219039289",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/387661842/large.jpeg",
+      "bytes": 421992,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white sides under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-126125051",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/77127379",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/126125051/large.jpg",
+      "bytes": 665593,
+      "author": "Nathan Cole",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan Cole, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-240427181",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/140454699",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/240427181/large.jpg",
+      "bytes": 785007,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-187704813",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/111207346",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187704813/large.jpeg",
+      "bytes": 466149,
+      "author": "Marian Read",
+      "license": "CC0-1.0",
+      "attribution": "Marian Read, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "red shield on the forehead",
+          "white line along the flank",
+          "black down with a red bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 9,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-104465731",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/64929833",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/104465731/large.jpg",
+      "bytes": 307134,
+      "author": "Aitor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aitor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-479030262",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/266608909",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/479030262/large.jpeg",
+      "bytes": 254178,
+      "author": "margohj",
+      "license": "CC0-1.0",
+      "attribution": "margohj, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-691681847",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/378204207",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/691681847/large.jpg",
+      "bytes": 237641,
+      "author": "Dan Schofield",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Schofield, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "red shield on the forehead",
+          "white line along the flank",
+          "white sides under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-613307107",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337383968",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613307107/large.jpg",
+      "bytes": 494605,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "red shield on the forehead",
+          "white line along the flank",
+          "white sides under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.312,
+            "y": 0.262,
+            "width": 0.357,
+            "height": 0.326
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-inat-613443852",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337449112",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613443852/large.jpg",
+      "bytes": 395860,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-gallinule-fws-common-gallinule-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/common-gallinule-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2011-11/29219.jpg",
+      "bytes": 3436477,
+      "author": "Keenan/USFWS",
+      "license": "public-domain",
+      "attribution": "Keenan/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red shield on the forehead", "white line along the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2325 @@
+{
+  "taxon": "greater-yellowlegs",
+  "photos": [
+    {
+      "id": "greater-yellowlegs-inat-2661860",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2390047",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2661860/large.jpg",
+      "bytes": 539385,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-2661865",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2390047",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2661865/large.jpg",
+      "bytes": 492552,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-2661866",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2390047",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2661866/large.jpg",
+      "bytes": 450132,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-2394905",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1954401",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2394905/large.jpg",
+      "bytes": 58489,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-2394906",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1954401",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2394906/large.jpg",
+      "bytes": 68968,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-65334908",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/41199191",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/65334908/large.jpg",
+      "bytes": 754815,
+      "author": "Andy Kleinhesselink",
+      "license": "CC0-1.0",
+      "attribution": "Andy Kleinhesselink, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.481,
+            "width": 0.233,
+            "height": 0.352
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-11162625",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8391684",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11162625/large.jpg",
+      "bytes": 489997,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.332,
+            "width": 0.17,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-264906274",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153381057",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264906274/large.jpg",
+      "bytes": 358488,
+      "author": "Julie Mount",
+      "license": "CC0-1.0",
+      "attribution": "Julie Mount, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-185102567",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109788491",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185102567/large.jpg",
+      "bytes": 316143,
+      "author": "John Rosford",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Rosford, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-67498272",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/42247110",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67498272/large.jpeg",
+      "bytes": 245732,
+      "author": "Ken Kneidel",
+      "license": "CC0-1.0",
+      "attribution": "Ken Kneidel, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright yellow legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-264906255",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153381057",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264906255/large.jpg",
+      "bytes": 364981,
+      "author": "Julie Mount",
+      "license": "CC0-1.0",
+      "attribution": "Julie Mount, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-7679537",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6131620",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7679537/large.jpeg",
+      "bytes": 250740,
+      "author": "Sylvia Scharf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sylvia Scharf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-125797282",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/76919288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/125797282/large.jpeg",
+      "bytes": 496564,
+      "author": "Carter Dorscht",
+      "license": "CC0-1.0",
+      "attribution": "Carter Dorscht, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-505471100",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/281390384",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/505471100/large.jpg",
+      "bytes": 218480,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "heavily streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-396165099",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/223577576",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/396165099/large.jpg",
+      "bytes": 267955,
+      "author": "EJ Burns",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) EJ Burns, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-271710975",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/157120085",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/271710975/large.jpeg",
+      "bytes": 135251,
+      "author": "Agustina Medina",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Agustina Medina, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-67069944",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/42247110",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67069944/large.jpeg",
+      "bytes": 273097,
+      "author": "Ken Kneidel",
+      "license": "CC0-1.0",
+      "attribution": "Ken Kneidel, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "heavily streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-196671126",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/116506124",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/196671126/large.jpg",
+      "bytes": 192728,
+      "author": "Robin White",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robin White, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-370583198",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/209408038",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/370583198/large.jpg",
+      "bytes": 598089,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-196671143",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/116506124",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/196671143/large.jpg",
+      "bytes": 157588,
+      "author": "Robin White",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robin White, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-370583154",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/209408038",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/370583154/large.jpg",
+      "bytes": 605235,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-390215416",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/220400398",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390215416/large.jpeg",
+      "bytes": 259489,
+      "author": "Dorothy Johnson",
+      "license": "CC0-1.0",
+      "attribution": "Dorothy Johnson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.047,
+            "y": 0.544,
+            "width": 0.389,
+            "height": 0.289
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-668526420",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/366134971",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/668526420/large.jpg",
+      "bytes": 1294351,
+      "author": "M. Whitson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) M. Whitson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "heavily streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-290140442",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167482486",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290140442/large.jpeg",
+      "bytes": 175219,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-68313087",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/43023226",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/68313087/large.jpg",
+      "bytes": 525065,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "heavily streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-433087980",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/242913276",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433087980/large.jpg",
+      "bytes": 623073,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-574422083",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/317867785",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/574422083/large.jpg",
+      "bytes": 270287,
+      "author": "John G. Phillips",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John G. Phillips, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-23570200",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/15775365",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23570200/large.jpeg",
+      "bytes": 512348,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-45102142",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28915955",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45102142/large.jpg",
+      "bytes": 609869,
+      "author": "Brett/Tele",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brett/Tele, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-223080663",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/131116754",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223080663/large.jpeg",
+      "bytes": 453387,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-313799273",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/180173242",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/313799273/large.jpg",
+      "bytes": 157270,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-160775514",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/96748941",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/160775514/large.jpeg",
+      "bytes": 111535,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-721081414",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/393404805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/721081414/large.jpg",
+      "bytes": 76926,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-224345515",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/131799874",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/224345515/large.jpeg",
+      "bytes": 430939,
+      "author": "walkingfern",
+      "license": "CC0-1.0",
+      "attribution": "walkingfern, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-117174323",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71922472",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117174323/large.jpeg",
+      "bytes": 318348,
+      "author": "Mara Christensen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mara Christensen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-60350261",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38012157",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60350261/large.jpeg",
+      "bytes": 171879,
+      "author": "Jacob Crawford",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jacob Crawford, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-228277174",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/133969960",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/228277174/large.jpeg",
+      "bytes": 1006327,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-9795394",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7514783",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9795394/large.jpg",
+      "bytes": 231321,
+      "author": "Michael D Fox",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael D Fox, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.436,
+            "y": 0.304,
+            "width": 0.264,
+            "height": 0.322
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-604442200",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332989003",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604442200/large.jpg",
+      "bytes": 298801,
+      "author": "Z. Z.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Z. Z., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-461124288",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257095346",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461124288/large.jpg",
+      "bytes": 135397,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.238,
+            "width": 0.186,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-332374103",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/189694521",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/332374103/large.jpeg",
+      "bytes": 507395,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-465934010",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259548410",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/465934010/large.jpg",
+      "bytes": 39591,
+      "author": "Jim",
+      "license": "CC0-1.0",
+      "attribution": "Jim, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-353396639",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200317541",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353396639/large.jpg",
+      "bytes": 830591,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.411,
+            "y": 0.332,
+            "width": 0.414,
+            "height": 0.49
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-59607223",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37583452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59607223/large.jpg",
+      "bytes": 396500,
+      "author": "Rob Wadsworth",
+      "license": "CC0-1.0",
+      "attribution": "Rob Wadsworth, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-62117096",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39175945",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62117096/large.jpg",
+      "bytes": 479254,
+      "author": "threelark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) threelark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-179651317",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106883047",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179651317/large.jpg",
+      "bytes": 254997,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-3203255",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2816833",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3203255/large.jpg",
+      "bytes": 205761,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-334220940",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190627495",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334220940/large.jpg",
+      "bytes": 641791,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-469936504",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261564243",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469936504/large.jpg",
+      "bytes": 23219,
+      "author": "Dennis Vollmar",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dennis Vollmar, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-27553329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18022361",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27553329/large.jpg",
+      "bytes": 329555,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-93878195",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58789269",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/93878195/large.jpg",
+      "bytes": 1462468,
+      "author": "lallen",
+      "license": "CC0-1.0",
+      "attribution": "lallen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-12135008",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9002727",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12135008/large.jpg",
+      "bytes": 305971,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-62117176",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39175945",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62117176/large.jpg",
+      "bytes": 425023,
+      "author": "threelark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) threelark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white rump"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-341312687",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194207568",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/341312687/large.jpeg",
+      "bytes": 158728,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-2787901",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2486591",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2787901/large.jpg",
+      "bytes": 336604,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-31331673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20295485",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31331673/large.jpg",
+      "bytes": 274469,
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0-1.0",
+      "attribution": "Dan Fitzgerald (Fitz), no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-344470312",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195756652",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344470312/large.jpg",
+      "bytes": 900342,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-458638221",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255872396",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458638221/large.jpeg",
+      "bytes": 135096,
+      "author": "Texas Bird Family",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Texas Bird Family, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "backlit",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-242744257",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141663225",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242744257/large.jpg",
+      "bytes": 197810,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-inat-617949266",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339667122",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/617949266/large.jpg",
+      "bytes": 356612,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "greater-yellowlegs-fws-greater-yellowlegs-1",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-yellowlegs-1",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2015-12/17719.jpg",
+      "bytes": 3563409,
+      "author": "Lee/USFWS",
+      "license": "public-domain",
+      "attribution": "Lee/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-fws-greater-yellowlegs-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-yellowlegs-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2005-05/125.jpg",
+      "bytes": 265616,
+      "author": "Donna A./USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A./USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-fws-greater-yellowlegs-4",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-yellowlegs-4",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-3/4723.jpg",
+      "bytes": 154220,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-fws-greater-yellowlegs-3",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-yellowlegs-3",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2015-10/31230.jpg",
+      "bytes": 2895142,
+      "author": "Jessica/USFWS",
+      "license": "public-domain",
+      "attribution": "Jessica/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-fws-greater-yellowlegs-7",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-yellowlegs-7",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-12/51156839327_f37baafdbb_o.jpg",
+      "bytes": 10036991,
+      "author": "Mike Budd/USFWS",
+      "license": "public-domain",
+      "attribution": "Mike Budd/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-fws-greater-yellowlegs-huron-wetland-management-district-south-dakota",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-yellowlegs-huron-wetland-management-district-south-dakota",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2024-05/greater-yellowlegs.jpg",
+      "bytes": 9568465,
+      "author": "Sandra Uecker/USFWS",
+      "license": "public-domain",
+      "attribution": "Sandra Uecker/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long, slightly upturned bill, much longer than the head",
+          "bright yellow legs",
+          "dark bars on the flanks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-fws-greater-yellowlegs-texas-wetland",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/greater-yellowlegs-texas-wetland",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2025-04/greater-yellowlegs-at-texas-wetland.JPG",
+      "bytes": 761542,
+      "author": "Aubry Buzek/USFWS",
+      "license": "public-domain",
+      "attribution": "Aubry Buzek/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["long, slightly upturned bill, much longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.56,
+            "y": 0.45,
+            "width": 0.2,
+            "height": 0.42
+          }
+        }
+      ]
+    }
+  ]
+}

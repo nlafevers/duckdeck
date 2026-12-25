@@ -1,0 +1,1366 @@
+{
+  "taxon": "whooping-crane",
+  "photos": [
+    {
+      "id": "whooping-crane-inat-469108465",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261148142",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469108465/large.jpeg",
+      "bytes": 180589,
+      "author": "susanaber",
+      "license": "CC0-1.0",
+      "attribution": "susanaber, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty patches of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-578506899",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/320000089",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/578506899/large.jpg",
+      "bytes": 166557,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white body",
+          "rusty patches of a young bird",
+          "rusty young bird with white adults"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.218,
+            "y": 0.284,
+            "width": 0.669,
+            "height": 0.278
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-477670480",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265890631",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/477670480/large.jpeg",
+      "bytes": 208850,
+      "author": "Linda Jo Conn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Linda Jo Conn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty patches of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-1117942",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/880400",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1117942/large.jpg",
+      "bytes": 255051,
+      "author": "Dr. Andrew G. Cannizzaro",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Cannizzaro, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black wingtips", "neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-477670455",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265890631",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/477670455/large.jpeg",
+      "bytes": 240690,
+      "author": "Linda Jo Conn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Linda Jo Conn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "rusty patches of a young bird", "red crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-776437457",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421134513",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776437457/large.jpg",
+      "bytes": 203132,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.495,
+            "width": 0.279,
+            "height": 0.233
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-776482504",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421159401",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776482504/large.jpg",
+      "bytes": 306281,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.109,
+            "y": 0.461,
+            "width": 0.716,
+            "height": 0.165
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-608902162",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335202531",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608902162/large.jpg",
+      "bytes": 225283,
+      "author": "Anna Stalcup",
+      "license": "CC0-1.0",
+      "attribution": "Anna Stalcup, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown", "black mark on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-632431637",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/346907745",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/632431637/large.jpg",
+      "bytes": 406901,
+      "author": "John Thomlinson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Thomlinson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-458673546",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255889029",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458673546/large.jpeg",
+      "bytes": 368587,
+      "author": "JD Flores",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) JD Flores, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black wingtips", "neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.701,
+            "y": 0.247,
+            "width": 0.27,
+            "height": 0.352
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-351306261",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199226619",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351306261/large.jpg",
+      "bytes": 316820,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown", "black mark on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-351298044",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199222142",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351298044/large.jpg",
+      "bytes": 332880,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black mark on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-616161648",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338781761",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/616161648/large.jpg",
+      "bytes": 734312,
+      "author": "Suanne Pyle",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Suanne Pyle, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.291,
+            "y": 0.367,
+            "width": 0.308,
+            "height": 0.272
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-248288507",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144638695",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248288507/large.jpeg",
+      "bytes": 100978,
+      "author": "Tia Offner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tia Offner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-18533741",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12785637",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18533741/large.jpeg",
+      "bytes": 118584,
+      "author": "Juan Chavez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Juan Chavez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black wingtips", "neck and legs stretched out"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.249,
+            "y": 0.449,
+            "width": 0.42,
+            "height": 0.326
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-340264588",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193687303",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/340264588/large.jpg",
+      "bytes": 294352,
+      "author": "John Matthew Erickson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty patches of a young bird",
+          "much whiter and larger than the Sandhill Cranes around it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-385565623",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/217918842",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385565623/large.jpeg",
+      "bytes": 220337,
+      "author": "Kim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown", "black mark on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-476521152",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265304380",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476521152/large.jpg",
+      "bytes": 356708,
+      "author": "Sue Ann Kendall",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sue Ann Kendall, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "rusty patches of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-726371004",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396100978",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/726371004/large.jpg",
+      "bytes": 135769,
+      "author": "Kim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black wingtips", "rusty young bird with white adults"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-618573078",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339972640",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/618573078/large.jpg",
+      "bytes": 138503,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown", "black mark on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-630672829",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/346019017",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/630672829/large.jpg",
+      "bytes": 322805,
+      "author": "Eleanor Pate",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eleanor Pate, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black wingtips"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.125,
+            "y": 0.379,
+            "width": 0.874,
+            "height": 0.256
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-607327640",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334432396",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607327640/large.jpg",
+      "bytes": 270312,
+      "author": "mattmsa",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) mattmsa, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty patches of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-351431090",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199289059",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351431090/large.jpg",
+      "bytes": 327066,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty patches of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-226626682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/133079610",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226626682/large.jpg",
+      "bytes": 33679,
+      "author": "Bud Lensing",
+      "license": "CC0-1.0",
+      "attribution": "Bud Lensing, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "much whiter and larger than the Sandhill Cranes around it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-615600163",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338499274",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/615600163/large.jpg",
+      "bytes": 242073,
+      "author": "Karen Burns Ball",
+      "license": "CC0-1.0",
+      "attribution": "Karen Burns Ball, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-770425473",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/418182360",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770425473/large.jpg",
+      "bytes": 71145,
+      "author": "Michelle W. （鍾偉瑋）",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michelle W. （鍾偉瑋）, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black wingtips", "rusty young bird with white adults"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.016,
+            "y": 0.378,
+            "width": 0.934,
+            "height": 0.331
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-599029245",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330356517",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599029245/large.jpg",
+      "bytes": 314306,
+      "author": "Craig Hensley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Craig Hensley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-728719294",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/397320546",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/728719294/large.jpg",
+      "bytes": 387634,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "rusty patches of a young bird",
+          "rusty young bird with white adults"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-380868161",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/215438090",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/380868161/large.jpeg",
+      "bytes": 253939,
+      "author": "Jared Shorma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "red crown", "black mark on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-89312976",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/56064031",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89312976/large.jpg",
+      "bytes": 140035,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.421,
+            "y": 0.461,
+            "width": 0.201,
+            "height": 0.289
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-27301860",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17881921",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27301860/large.jpeg",
+      "bytes": 852414,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "much whiter and larger than the Sandhill Cranes around it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-6337075",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5145391",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6337075/large.jpg",
+      "bytes": 132827,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black wingtips",
+          "neck and legs stretched out",
+          "black mark on the face"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-117702172",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72216217",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117702172/large.jpg",
+      "bytes": 189972,
+      "author": "Jackie Riley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jackie Riley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black wingtips",
+          "neck and legs stretched out",
+          "black mark on the face"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-346721579",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196934528",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346721579/large.jpg",
+      "bytes": 474508,
+      "author": "Eleanor Pate",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eleanor Pate, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white body", "black mark on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-458673568",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255889029",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458673568/large.jpeg",
+      "bytes": 439046,
+      "author": "JD Flores",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) JD Flores, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black wingtips",
+          "neck and legs stretched out",
+          "black mark on the face"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-345931708",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196480186",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345931708/large.jpeg",
+      "bytes": 153247,
+      "author": "Jodhan Fine",
+      "license": "CC0-1.0",
+      "attribution": "Jodhan Fine, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white body",
+          "rusty patches of a young bird",
+          "rusty young bird with white adults"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-inat-590270571",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325962524",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590270571/large.jpg",
+      "bytes": 962528,
+      "author": "Samuel Maddux",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Samuel Maddux, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty patches of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "whooping-crane-fws-whooping-crane-chick",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/whooping-crane-chick",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2023-09/Whooping%20crane%20chick.jpg",
+      "bytes": 169807,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty down of a chick"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "whooping-crane-fws-whooping-cranes-quivira-national-wildlife-refuge-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/whooping-cranes-quivira-national-wildlife-refuge-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2025-12/30919147872_5eb7dc2daf_o.jpg",
+      "bytes": 1626889,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white body", "rusty patches of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.62,
+            "y": 0.36,
+            "width": 0.27,
+            "height": 0.26
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "taxon": "black-rail",
+  "photos": [
+    {
+      "id": "black-rail-inat-33259448",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21493803",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33259448/large.jpg",
+      "bytes": 330039,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark gray body",
+          "chestnut back of the neck",
+          "red eye",
+          "short black bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-inat-33259453",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21493803",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33259453/large.jpg",
+      "bytes": 579152,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark gray body",
+          "chestnut back of the neck",
+          "red eye",
+          "white spots on the back",
+          "short black bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-inat-359134650",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203281240",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359134650/large.jpeg",
+      "bytes": 550585,
+      "author": "JD Flores",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) JD Flores, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark gray body",
+          "red eye",
+          "white spots on the back",
+          "short black bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-inat-56085755",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35561765",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56085755/large.jpg",
+      "bytes": 407523,
+      "author": "Eamon Corbett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eamon Corbett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark gray body", "short black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-inat-359134618",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203281240",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359134618/large.jpeg",
+      "bytes": 509038,
+      "author": "JD Flores",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) JD Flores, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark gray body", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-inat-56086488",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35561765",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56086488/large.jpg",
+      "bytes": 237312,
+      "author": "Eamon Corbett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eamon Corbett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark gray body",
+          "chestnut back of the neck",
+          "red eye",
+          "white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-inat-171481550",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102565317",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171481550/large.jpg",
+      "bytes": 176406,
+      "author": "Jodhan Fine",
+      "license": "CC0-1.0",
+      "attribution": "Jodhan Fine, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark gray body",
+          "chestnut back of the neck",
+          "red eye",
+          "white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-inat-33259511",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21493838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33259511/large.jpg",
+      "bytes": 446516,
+      "author": "kirk gardner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kirk gardner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["dark gray body", "red eye", "white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "black-rail-fws-blackrail-jarrettwoodrow-usfwsjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/blackrail-jarrettwoodrow-usfwsjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2020-12/blackrail-jarrettwoodrow-usfws.jpg",
+      "bytes": 365622,
+      "author": "Jarrett Woodrow/USFWS",
+      "license": "public-domain",
+      "attribution": "Jarrett Woodrow/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark gray body", "chestnut back of the neck", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-rail-fws-febr-figure-3jpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/febr-figure-3jpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2022-06/FEBR%20Figure%203.jpg",
+      "bytes": 485716,
+      "author": "J. Wilson/USFWS",
+      "license": "public-domain",
+      "attribution": "J. Wilson/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black, downy chick"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

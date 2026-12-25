@@ -1,0 +1,1305 @@
+{
+  "taxon": "ridgways-rail",
+  "photos": [
+    {
+      "id": "ridgways-rail-inat-156408329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/94296081",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/156408329/large.jpg",
+      "bytes": 931389,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-254167300",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147682861",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/254167300/large.jpg",
+      "bytes": 960251,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-485341077",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269913592",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485341077/large.jpeg",
+      "bytes": 690506,
+      "author": "yongestation",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) yongestation, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.481,
+            "width": 0.28,
+            "height": 0.249
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-513621614",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/285747778",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513621614/large.jpg",
+      "bytes": 525499,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-354461602",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200861284",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354461602/large.jpeg",
+      "bytes": 740067,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-463856204",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258523025",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463856204/large.jpg",
+      "bytes": 680646,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-319274889",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/183045493",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/319274889/large.jpeg",
+      "bytes": 287085,
+      "author": "Adam J. Searcy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adam J. Searcy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-118230771",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72508352",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118230771/large.jpg",
+      "bytes": 396788,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-354096352",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200675319",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354096352/large.jpeg",
+      "bytes": 555805,
+      "author": "Archer Silverman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Archer Silverman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-25249",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12890",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25249/large.jpg",
+      "bytes": 284132,
+      "author": "Bob Dodge",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Dodge, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-420246229",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/236231279",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/420246229/large.jpeg",
+      "bytes": 247164,
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-462803048",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257990386",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462803048/large.png",
+      "bytes": 1193047,
+      "author": "Arvel Hernandez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arvel Hernandez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-334677049",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190858518",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334677049/large.jpeg",
+      "bytes": 167601,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-617367309",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339382496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/617367309/large.jpg",
+      "bytes": 159855,
+      "author": "yongestation",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) yongestation, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-22814",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/11134",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/22814/large.jpg",
+      "bytes": 177590,
+      "author": "Bob Dodge",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Dodge, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-2523381",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2108421",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2523381/large.jpg",
+      "bytes": 867514,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.215,
+            "width": 0.265,
+            "height": 0.42
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-485340858",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269913592",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/485340858/large.jpeg",
+      "bytes": 587939,
+      "author": "yongestation",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) yongestation, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-354095936",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200675318",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/354095936/large.jpeg",
+      "bytes": 547815,
+      "author": "Archer Silverman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Archer Silverman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-511253151",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/284473943",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/511253151/large.jpg",
+      "bytes": 534161,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-408956609",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/230330208",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408956609/large.jpeg",
+      "bytes": 525676,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.374,
+            "y": 0.232,
+            "width": 0.451,
+            "height": 0.332
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-363449296",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205544013",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363449296/large.jpeg",
+      "bytes": 466373,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-99929299",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/62374849",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99929299/large.jpeg",
+      "bytes": 225794,
+      "author": "scurfytwigles",
+      "license": "CC0-1.0",
+      "attribution": "scurfytwigles, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-360688947",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/204090411",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/360688947/large.jpg",
+      "bytes": 451828,
+      "author": "Melissa McMasters",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Melissa McMasters, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-349565545",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198348471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349565545/large.jpeg",
+      "bytes": 341369,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.452,
+            "y": 0.311,
+            "width": 0.295,
+            "height": 0.424
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-284348598",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/164347941",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/284348598/large.jpg",
+      "bytes": 283833,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-246764867",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143844072",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246764867/large.jpg",
+      "bytes": 246949,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-280108961",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/162023155",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/280108961/large.jpeg",
+      "bytes": 513848,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-75776808",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/47770855",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75776808/large.jpeg",
+      "bytes": 518990,
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-334677038",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190858518",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/334677038/large.jpeg",
+      "bytes": 151310,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-286340144",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/165418435",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/286340144/large.jpg",
+      "bytes": 401979,
+      "author": "Eric Klug",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Klug, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-2197206",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1811749",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2197206/large.jpg",
+      "bytes": 611361,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-470116342",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261655764",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470116342/large.jpg",
+      "bytes": 208472,
+      "author": "Peter Chen 2.0",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-1408887",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1121109",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1408887/large.jpg",
+      "bytes": 339180,
+      "author": "Scott Loarie",
+      "license": "CC0-1.0",
+      "attribution": "Scott Loarie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-inat-29890608",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19430700",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29890608/large.jpeg",
+      "bytes": 249633,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.342,
+            "width": 0.28,
+            "height": 0.258
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "ridgways-rail-fws-yuma-ridgways-rail-3",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/yuma-ridgways-rail-3",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2023-04/YRIRA2.jpg",
+      "bytes": 4451796,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "ridgways-rail-fws-light-footed-ridgways-rail-seal-beach-national-wildlife-refuge-california",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/light-footed-ridgways-rail-seal-beach-national-wildlife-refuge-california",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-06/Light-footedRidgway%27sRail-SealBeachRefuge-CA-KirkGilliganUSFWS.jpg",
+      "bytes": 1330888,
+      "author": "Kirk Gilligan/USFWS",
+      "license": "public-domain",
+      "attribution": "Kirk Gilligan/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange-brown breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.4,
+            "width": 0.28,
+            "height": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "ridgways-rail-fws-light-footed-ridgways-rail-batiquitos-lagoon",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/light-footed-ridgways-rail-batiquitos-lagoon",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2022-08/light%20footed%20Ridgway%27s%20rail.jpg",
+      "bytes": 1438651,
+      "author": "Joanna Gilkeson/USFWS",
+      "license": "public-domain",
+      "attribution": "Joanna Gilkeson/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "ridgways-rail-fws-light-footed-ridgway-rail",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/light-footed-ridgway-rail",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/Light-footed%20Ridgeway%20Rail%20by%20andrew%20fisher%20%281%29.jpg",
+      "bytes": 290419,
+      "author": "Andrew Fisher/USFWS",
+      "license": "public-domain",
+      "attribution": "Andrew Fisher/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "white bars on the flanks", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "ridgways-rail-fws-light-footed-ridgways-rail-artificial-nest-high-tide",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/light-footed-ridgways-rail-artificial-nest-high-tide",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-11/LFCR%20on%20artificial%20nest%20at%20high%20tide%20-%20close-up%20-%20Nov%202013.jpg",
+      "bytes": 3545683,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-brown breast", "long orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "ridgways-rail-fws-california-clapper-railjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/california-clapper-railjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-09/California%20Ridgway%27s%20rail.jpg",
+      "bytes": 1828789,
+      "author": "Andy Raabe/USFWS",
+      "license": "public-domain",
+      "attribution": "Andy Raabe/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bars on the flanks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

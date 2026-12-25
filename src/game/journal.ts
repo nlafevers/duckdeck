@@ -18,6 +18,7 @@ export type Category =
   | 'eclipse'
   | 'young'
   | 'adult-water'
+  | 'adult-ground'
   | 'adult-flight';
 
 export const categoryNames: Record<Category, string> = {
@@ -28,12 +29,22 @@ export const categoryNames: Record<Category, string> = {
   eclipse: 'Drakes in eclipse plumage',
   young: 'Young birds',
   'adult-water': 'Adults on the water',
+  'adult-ground': 'Adults on land or water',
   'adult-flight': 'Adults in flight',
 };
 
+/**
+ * Groups that players mostly meet on the water. The other birds whose sexes look alike, such as
+ * cranes and rails, mostly stand or wade, so for them land and water count as one (D-079).
+ */
+const waterGroups: readonly SpeciesGroup[] = ['whistling-duck', 'goose', 'swan'];
+
 /** The kinds of photos that the player has to know to master a species. */
 export function categoriesOf(taxon: TraitTaxon): Category[] {
-  if (sexesLookAlike(taxon)) return ['adult-water', 'adult-flight', 'young'];
+  if (sexesLookAlike(taxon)) {
+    const settled = waterGroups.includes(taxon.group) ? 'adult-water' : 'adult-ground';
+    return [settled, 'adult-flight', 'young'];
+  }
   const all: Category[] = [
     'drake-water',
     'drake-flight',
@@ -52,7 +63,10 @@ export function categorize(tags: PhotoTags, taxon: TraitTaxon): Category | null 
   if (age !== 'adult') return null;
   const { pose } = tags;
   const place = pose === 'swimming' ? 'water' : pose === 'flying' ? 'flight' : null;
-  if (sexesLookAlike(taxon)) return place && `adult-${place}`;
+  if (sexesLookAlike(taxon)) {
+    if (waterGroups.includes(taxon.group) || place === 'flight') return place && `adult-${place}`;
+    return place === 'water' || pose === 'standing' ? 'adult-ground' : null;
+  }
   if (sex === 'drake' && eclipse === 'yes') return 'eclipse';
   // A drake in neither plumage, such as one still molting, counts toward no category.
   if (sex === 'drake' && taxon.hasEclipse && eclipse === undefined) return null;

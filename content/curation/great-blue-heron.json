@@ -1,0 +1,1410 @@
+{
+  "taxon": "great-blue-heron",
+  "photos": [
+    {
+      "id": "great-blue-heron-inat-417269448",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/234693154",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417269448/large.jpg",
+      "bytes": 597774,
+      "author": "Marcel_Pepin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-449182983",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/251081370",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449182983/large.jpg",
+      "bytes": 1004275,
+      "author": "Andrew Murray",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Murray, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-187323358",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110994489",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187323358/large.jpeg",
+      "bytes": 204661,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-347621299",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197378328",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347621299/large.jpg",
+      "bytes": 61146,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight", "long legs trailing behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-537047753",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/298166151",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/537047753/large.jpg",
+      "bytes": 176779,
+      "author": "Willem Span",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Willem Span, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-343152903",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195109148",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343152903/large.jpeg",
+      "bytes": 326180,
+      "author": "Quinn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-259572910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150525508",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259572910/large.jpeg",
+      "bytes": 421241,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes", "yellow-orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-131197823",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80067718",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131197823/large.jpg",
+      "bytes": 689051,
+      "author": "Andrew Hrycyna",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Hrycyna, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes", "several young in a nest"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-597808424",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329758753",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/597808424/large.jpg",
+      "bytes": 173949,
+      "author": "Nathan May",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan May, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-434799791",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/243810574",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/434799791/large.jpg",
+      "bytes": 357867,
+      "author": "Martin Tremblay",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Martin Tremblay, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight", "long legs trailing behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-421251243",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/236758710",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/421251243/large.jpeg",
+      "bytes": 626269,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-322007256",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/184468797",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/322007256/large.jpg",
+      "bytes": 190670,
+      "author": "Caleb Catto",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Caleb Catto, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-346463805",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196806714",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346463805/large.jpeg",
+      "bytes": 528543,
+      "author": "Ken Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap without plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-580611489",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/321079222",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580611489/large.jpg",
+      "bytes": 451235,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight", "long legs trailing behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-765646270",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415778248",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765646270/large.jpg",
+      "bytes": 926498,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long legs trailing behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-704727855",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/384963692",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/704727855/large.jpg",
+      "bytes": 145320,
+      "author": "Daniel S. Katz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown with a black stripe",
+          "black head plume",
+          "yellow-orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-620806406",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341067597",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/620806406/large.jpg",
+      "bytes": 898465,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-180830136",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107508575",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180830136/large.jpeg",
+      "bytes": 260113,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-463459509",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258331023",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463459509/large.jpg",
+      "bytes": 274243,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown with a black stripe",
+          "black head plume",
+          "yellow-orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-690425905",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/377551204",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/690425905/large.jpg",
+      "bytes": 373308,
+      "author": "Lisa Wiencek Gerbec",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Wiencek Gerbec, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["blue-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.514,
+            "y": 0.145,
+            "width": 0.358,
+            "height": 0.653
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-553021908",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/306648350",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/553021908/large.jpg",
+      "bytes": 219959,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown with a black stripe",
+          "black head plume",
+          "yellow-orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-265588130",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153750886",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/265588130/large.jpeg",
+      "bytes": 472161,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown with a black stripe",
+          "black head plume",
+          "yellow-orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-252418314",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146772672",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252418314/large.jpeg",
+      "bytes": 324358,
+      "author": "William Petrie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Petrie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe", "yellow-orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-349953064",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198538525",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349953064/large.jpeg",
+      "bytes": 202939,
+      "author": "Ryan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ryan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe", "shaggy neck feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-7670840",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6126389",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7670840/large.jpg",
+      "bytes": 581703,
+      "author": "Henggang Cui",
+      "license": "CC0-1.0",
+      "attribution": "Henggang Cui, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe", "yellow-orange bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-500157119",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/278549374",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/500157119/large.jpg",
+      "bytes": 168281,
+      "author": "joy4birds",
+      "license": "CC0-1.0",
+      "attribution": "joy4birds, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-256463023",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148881253",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256463023/large.jpg",
+      "bytes": 224549,
+      "author": "Aitor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aitor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe", "shaggy neck feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-169524937",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101502492",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169524937/large.jpeg",
+      "bytes": 337170,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-13033684",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9552159",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13033684/large.jpg",
+      "bytes": 313752,
+      "author": "L. K. Holt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) L. K. Holt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["neck folded back in flight", "blue-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.047,
+            "y": 0.402,
+            "width": 0.295,
+            "height": 0.303
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-230750494",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135303880",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230750494/large.jpeg",
+      "bytes": 115208,
+      "author": "Bill Levine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["shaggy neck feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-356131230",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/201720859",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/356131230/large.jpg",
+      "bytes": 187195,
+      "author": "davis0117",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) davis0117, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "neck folded back in flight",
+          "black head plume",
+          "long legs trailing behind",
+          "white crown with a black stripe"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-348995191",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198059015",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/348995191/large.jpg",
+      "bytes": 831966,
+      "author": "Punkus",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Punkus, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white crown with a black stripe",
+          "black head plume",
+          "shaggy neck feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-56528225",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35820107",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/56528225/large.jpeg",
+      "bytes": 86805,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["blue-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.436,
+            "y": 0.299,
+            "width": 0.171,
+            "height": 0.454
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-63254028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39843334",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63254028/large.jpg",
+      "bytes": 344545,
+      "author": "Lyndsey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lyndsey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["shaggy neck feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-359593179",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203519189",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359593179/large.jpg",
+      "bytes": 303033,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe", "shaggy neck feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-172429942",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103071800",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172429942/large.jpg",
+      "bytes": 475325,
+      "author": "Sandy Wolkenberg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white crown with a black stripe", "blue-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-547941291",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/303980573",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/547941291/large.jpg",
+      "bytes": 341486,
+      "author": "criminy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) criminy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-548936425",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/304498144",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/548936425/large.jpg",
+      "bytes": 68334,
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ryan F. Mandelbaum, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-6166999",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5035500",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6166999/large.jpg",
+      "bytes": 297060,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["blue-gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.449,
+            "width": 0.42,
+            "height": 0.186
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-226693560",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/133117043",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226693560/large.jpeg",
+      "bytes": 239588,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-584494565",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/323048903",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/584494565/large.jpg",
+      "bytes": 593305,
+      "author": "criminy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) criminy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-blue-heron-inat-457070974",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255094110",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/457070974/large.jpeg",
+      "bytes": 47105,
+      "author": "A.L.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) A.L., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["neck folded back in flight", "long legs trailing behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2001 @@
+{
+  "taxon": "pectoral-sandpiper",
+  "photos": [
+    {
+      "id": "pectoral-sandpiper-inat-127920176",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/78184877",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127920176/large.jpg",
+      "bytes": 116758,
+      "author": "Peter Chen 2.0",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "bill paler at the base",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-189324845",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112101365",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189324845/large.jpg",
+      "bytes": 728372,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "bill paler at the base",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-17145415",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/11971079",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17145415/large.jpeg",
+      "bytes": 223589,
+      "author": "José Belem Hernández Díaz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) José Belem Hernández Díaz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.402,
+            "width": 0.14,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-4090013",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3513444",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4090013/large.JPG",
+      "bytes": 444234,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "bill paler at the base"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-497355938",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/276977704",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/497355938/large.jpg",
+      "bytes": 207404,
+      "author": "Cody Delano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cody Delano, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "bill paler at the base"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-512247473",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/284999894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/512247473/large.jpg",
+      "bytes": 534727,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-642114952",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/351842489",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642114952/large.jpg",
+      "bytes": 583000,
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-277708092",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/160697845",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/277708092/large.jpg",
+      "bytes": 561630,
+      "author": "John Matthew Erickson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-506005600",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/281669367",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/506005600/large.jpg",
+      "bytes": 191112,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bill paler at the base"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-1833956",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1479370",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1833956/large.JPG",
+      "bytes": 210742,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bill paler at the base", "yellowish legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-856300",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/679889",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/856300/large.JPG",
+      "bytes": 111495,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-188814678",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/111821288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/188814678/large.jpeg",
+      "bytes": 310830,
+      "author": "Lisa Wiencek Gerbec",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Wiencek Gerbec, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.29,
+            "y": 0.308,
+            "width": 0.41,
+            "height": 0.318
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-189322172",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112099648",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189322172/large.jpg",
+      "bytes": 744284,
+      "author": "Victor Engel",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Victor Engel, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-663063585",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/363251366",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/663063585/large.jpg",
+      "bytes": 341630,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellowish legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-118467339",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72640931",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118467339/large.jpeg",
+      "bytes": 92876,
+      "author": "Andrew Campbell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Campbell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-516638253",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/287356066",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/516638253/large.jpg",
+      "bytes": 227137,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-27251811",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17851612",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27251811/large.jpeg",
+      "bytes": 553836,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-290991452",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167949669",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290991452/large.jpeg",
+      "bytes": 877062,
+      "author": "River Ahlquist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) River Ahlquist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.161,
+            "width": 0.607,
+            "height": 0.697
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-1833957",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1479370",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1833957/large.JPG",
+      "bytes": 203468,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-127913101",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/78180983",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127913101/large.jpg",
+      "bytes": 167590,
+      "author": "Peter Chen 2.0",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-127100518",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/77707986",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127100518/large.jpeg",
+      "bytes": 147767,
+      "author": "Paul Roots",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Roots, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-649911917",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/356382925",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/649911917/large.jpg",
+      "bytes": 110707,
+      "author": "johnyochum",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) johnyochum, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-70973357",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/44770258",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/70973357/large.jpeg",
+      "bytes": 513205,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.315,
+            "width": 0.358,
+            "height": 0.228
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-611363452",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/336430575",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/611363452/large.jpg",
+      "bytes": 172993,
+      "author": "Craig Hensley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Craig Hensley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-368764525",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/208421507",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/368764525/large.jpeg",
+      "bytes": 307432,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-645909391",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/354036569",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/645909391/large.jpg",
+      "bytes": 246750,
+      "author": "Brent Cox",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brent Cox, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-860826",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/683705",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/860826/large.JPG",
+      "bytes": 91060,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-349612044",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198365403",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349612044/large.jpg",
+      "bytes": 722182,
+      "author": "Jay Pruett",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.202,
+            "y": 0.262,
+            "width": 0.28,
+            "height": 0.536
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-126168499",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/77159504",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/126168499/large.jpg",
+      "bytes": 421095,
+      "author": "sudomir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sudomir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-366208951",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/207061520",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/366208951/large.jpeg",
+      "bytes": 444857,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellowish legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-541448976",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/300501979",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/541448976/large.jpg",
+      "bytes": 1259616,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-743313635",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/404742479",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/743313635/large.jpg",
+      "bytes": 54061,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-229707264",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/134733769",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/229707264/large.jpeg",
+      "bytes": 158373,
+      "author": "kayler09",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kayler09, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-426649504",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/239542511",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/426649504/large.jpeg",
+      "bytes": 575557,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bill paler at the base", "yellowish legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-226265153",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/132886172",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/226265153/large.jpeg",
+      "bytes": 436538,
+      "author": "Adrienne van den Beemt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adrienne van den Beemt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-158059369",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/95223146",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/158059369/large.jpg",
+      "bytes": 92476,
+      "author": "gabbieb",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) gabbieb, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-713600653",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/389569412",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/713600653/large.jpg",
+      "bytes": 861000,
+      "author": "sofi v",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sofi v, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.336,
+            "width": 0.28,
+            "height": 0.311
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-94348539",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/59066071",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/94348539/large.jpeg",
+      "bytes": 483280,
+      "author": "Robert Blackmore",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Blackmore, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-255504022",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1997046",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255504022/large.jpeg",
+      "bytes": 188483,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-740256708",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/403193770",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/740256708/large.jpg",
+      "bytes": 105365,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-427628184",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/240055532",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/427628184/large.png",
+      "bytes": 4662508,
+      "author": "stephen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) stephen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-31357960",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20309560",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31357960/large.jpeg",
+      "bytes": 111038,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-324647909",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/185857061",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/324647909/large.jpg",
+      "bytes": 76426,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-46946228",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30062799",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46946228/large.jpg",
+      "bytes": 654934,
+      "author": "InAweofGod'sCreation",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) InAweofGod'sCreation, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-1097429",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/864927",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1097429/large.jpg",
+      "bytes": 113762,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.398,
+            "width": 0.38,
+            "height": 0.332
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-321523227",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/184213593",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/321523227/large.jpeg",
+      "bytes": 228917,
+      "author": "Mary K. Hanson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary K. Hanson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty edges on the back feathers and crown",
+          "white lines along the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-4917520",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4132706",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4917520/large.jpg",
+      "bytes": 290291,
+      "author": "Dr. Andrew G. Cannizzaro",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Cannizzaro, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-317783937",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/182278363",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/317783937/large.jpeg",
+      "bytes": 683909,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty edges on the back feathers and crown",
+          "white lines along the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-160326659",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/96502951",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/160326659/large.jpeg",
+      "bytes": 493191,
+      "author": "Seth Wollney",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Seth Wollney, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-576662308",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/319041277",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576662308/large.jpg",
+      "bytes": 165588,
+      "author": "sudomir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sudomir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellowish legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-10888526",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8215712",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10888526/large.jpeg",
+      "bytes": 489639,
+      "author": "Shirley Zundell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-357728038",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202542742",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357728038/large.jpg",
+      "bytes": 425568,
+      "author": "Brent Cox",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brent Cox, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "bill paler at the base",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-98885338",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61771179",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/98885338/large.jpg",
+      "bytes": 819706,
+      "author": "Mary Krieger",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary Krieger, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty edges on the back feathers and crown",
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-101396756",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63204418",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101396756/large.jpeg",
+      "bytes": 198356,
+      "author": "Textile Ranger",
+      "license": "CC0-1.0",
+      "attribution": "Textile Ranger, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-259997188",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150748625",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259997188/large.jpg",
+      "bytes": 979918,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellowish legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-99256532",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/61987960",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99256532/large.jpg",
+      "bytes": 344553,
+      "author": "Mary Krieger",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary Krieger, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty edges on the back feathers and crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-146894925",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/89004579",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146894925/large.jpeg",
+      "bytes": 47047,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-inat-31397583",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20334120",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31397583/large.jpeg",
+      "bytes": 525046,
+      "author": "Tristan Jobin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "streaked breast with a sharp edge against the white belly",
+          "yellowish legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pectoral-sandpiper-fws-pesa-pair-flightjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pesa-pair-flightjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-08/PESA_pairflight%20crop.jpg",
+      "bytes": 1131427,
+      "author": "Peter Pearsall/USFWS",
+      "license": "public-domain",
+      "attribution": "Peter Pearsall/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp edge against the white belly"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

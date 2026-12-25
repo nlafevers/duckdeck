@@ -1,0 +1,989 @@
+{
+  "taxon": "tundra-swan",
+  "photos": [
+    {
+      "id": "tundra-swan-inat-44161188",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28335444",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44161188/large.jpg",
+      "bytes": 571743,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-30482867",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19781144",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30482867/large.jpeg",
+      "bytes": 152365,
+      "author": "Ashwin Srinivasan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ashwin Srinivasan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "straight neck, rounded head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.332,
+            "width": 0.342,
+            "height": 0.326
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-109839603",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67909337",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109839603/large.jpeg",
+      "bytes": 186282,
+      "author": "Susan Christman Williams",
+      "license": "CC0-1.0",
+      "attribution": "Susan Christman Williams, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "yellow spot in front of the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-143239385",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/86911338",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/143239385/large.jpg",
+      "bytes": 179893,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "yellow spot in front of the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-106667865",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66201145",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106667865/large.jpg",
+      "bytes": 100032,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray head and neck", "pink on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-776277792",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421060958",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776277792/large.jpg",
+      "bytes": 104245,
+      "author": "nuthatchnicole",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) nuthatchnicole, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-170164656",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101861389",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170164656/large.jpg",
+      "bytes": 467516,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-57785059",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36546855",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57785059/large.jpg",
+      "bytes": 97560,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "eye nearly separate from the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-37480687",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/24238578",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37480687/large.jpeg",
+      "bytes": 383629,
+      "author": "Reuven Martin",
+      "license": "CC0-1.0",
+      "attribution": "Reuven Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.315,
+            "width": 0.233,
+            "height": 0.352
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-250729447",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145908916",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250729447/large.jpeg",
+      "bytes": 417261,
+      "author": "Don Wellmann",
+      "license": "CC0-1.0",
+      "attribution": "Don Wellmann, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray head and neck", "pink on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-260855",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205488",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260855/large.JPG",
+      "bytes": 54302,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "yellow spot in front of the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-3196240",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2812114",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3196240/large.JPG",
+      "bytes": 894632,
+      "author": "aarongunnar",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) aarongunnar, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "yellow spot in front of the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-642786641",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/352182273",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642786641/large.jpg",
+      "bytes": 30735,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-172534123",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103127160",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/172534123/large.jpg",
+      "bytes": 374288,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.238,
+            "width": 0.327,
+            "height": 0.374
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-57785056",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36546855",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57785056/large.jpg",
+      "bytes": 65407,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-180609175",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107391437",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180609175/large.jpg",
+      "bytes": 273317,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black bill",
+          "yellow spot in front of the eye",
+          "eye nearly separate from the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-673667926",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/368822228",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/673667926/large.jpg",
+      "bytes": 187458,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-119564167",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73247807",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119564167/large.jpeg",
+      "bytes": 142513,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow spot in front of the eye", "black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-119564124",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73247807",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119564124/large.jpeg",
+      "bytes": 272286,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "yellow spot in front of the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-183205026",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108773180",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183205026/large.jpeg",
+      "bytes": 565689,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "eye nearly separate from the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-1333574",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1063758",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1333574/large.JPG",
+      "bytes": 52704,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-106478542",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66096480",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106478542/large.jpg",
+      "bytes": 250132,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.062,
+            "y": 0.355,
+            "width": 0.919,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-173324674",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103545198",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173324674/large.jpg",
+      "bytes": 363454,
+      "author": "Mark Connolly",
+      "license": "CC0-1.0",
+      "attribution": "Mark Connolly, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-106319784",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66008275",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106319784/large.jpeg",
+      "bytes": 386418,
+      "author": "Mary K. Hanson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary K. Hanson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "straight neck, rounded head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-inat-180949458",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/107572624",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/180949458/large.jpeg",
+      "bytes": 456355,
+      "author": "Susan Christman Williams",
+      "license": "CC0-1.0",
+      "attribution": "Susan Christman Williams, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "eye nearly separate from the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "tundra-swan-fws-five-tundra-swans-flight",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/five-tundra-swans-flight",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2023-05/32.%20Tundra%20Swan%20Flyover.jpg",
+      "bytes": 1262449,
+      "author": "Jake Bonello/USFWS",
+      "license": "public-domain",
+      "attribution": "Jake Bonello/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-fws-migrating-tundra-swansjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/migrating-tundra-swansjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2022-01/Migrating%20tundra%20swans.jpg",
+      "bytes": 6449643,
+      "author": "Tom Koerner/USFWS",
+      "license": "public-domain",
+      "attribution": "Tom Koerner/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-fws-selawik-tundra-swans",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/selawik-tundra-swans",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-07/_W5B1000_SH.jpg",
+      "bytes": 3572549,
+      "author": "Steve Hillebrand/USFWS",
+      "license": "public-domain",
+      "attribution": "Steve Hillebrand/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "mixed",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray young birds between white adults"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-fws-tundra-swan-izembek-national-wildlife-refuge-kristine-sowljpeg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/tundra-swan-izembek-national-wildlife-refuge-kristine-sowljpeg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2022-03/Tundra%20Swan%20in%20Izembek%20National%20Wildlife%20Refuge%20by%20Kristine%20Sowl.jpeg",
+      "bytes": 259933,
+      "author": "Kristine Sowl/USFWS",
+      "license": "public-domain",
+      "attribution": "Kristine Sowl/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black bill", "all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-fws-izembek-tundra-swansjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/izembek-tundra-swansjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-11/tundra%20swans%20katrina%20liebich.jpg",
+      "bytes": 109194,
+      "author": "Katrina Liebich/USFWS",
+      "license": "public-domain",
+      "attribution": "Katrina Liebich/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["all white wings and long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.13,
+            "width": 0.46,
+            "height": 0.12
+          }
+        }
+      ]
+    }
+  ]
+}

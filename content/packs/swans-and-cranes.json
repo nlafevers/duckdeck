@@ -1,0 +1,14 @@
+{
+  "id": "swans-and-cranes",
+  "name": "Swans & Cranes",
+  "description": "The swans and cranes of the four North American flyways, with the heron and the pelican that they are mistaken for.",
+  "taxa": [
+    "tundra-swan",
+    "trumpeter-swan",
+    "mute-swan",
+    "sandhill-crane",
+    "whooping-crane",
+    "great-blue-heron",
+    "american-white-pelican"
+  ]
+}

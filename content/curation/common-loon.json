@@ -1,0 +1,1313 @@
+{
+  "taxon": "common-loon",
+  "photos": [
+    {
+      "id": "common-loon-inat-427504217",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/239989763",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/427504217/large.png",
+      "bytes": 908067,
+      "author": "Hungry-Sarracenia Photo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hungry-Sarracenia Photo, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "pale edges on the back feathers of a young bird"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-420212044",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/236213618",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/420212044/large.jpeg",
+      "bytes": 234323,
+      "author": "Patrick Jackson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Patrick Jackson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["checkered black and white back", "striped collar", "black head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.458,
+            "width": 0.467,
+            "height": 0.411
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-331838832",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/189430197",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/331838832/large.jpg",
+      "bytes": 379921,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "pale edges on the back feathers of a young bird",
+          "pale gray bill with a dark upper edge"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-453601229",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253343222",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453601229/large.jpeg",
+      "bytes": 174641,
+      "author": "ChrisMcV",
+      "license": "CC0-1.0",
+      "attribution": "ChrisMcV, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "pale edges on the back feathers of a young bird"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-604549206",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333040767",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/604549206/large.jpg",
+      "bytes": 963363,
+      "author": "ian bullock",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) ian bullock, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "pale edges on the back feathers of a young bird",
+          "pale gray bill with a dark upper edge"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-740226264",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/403178228",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/740226264/large.jpg",
+      "bytes": 78303,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["pale edges on the back feathers of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.271,
+            "y": 0.399,
+            "width": 0.429,
+            "height": 0.263
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-433105844",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/242923356",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433105844/large.jpeg",
+      "bytes": 156447,
+      "author": "Derek Spencer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Derek Spencer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["brown down"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.436,
+            "y": 0.47,
+            "width": 0.451,
+            "height": 0.218
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-352202289",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199692161",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352202289/large.jpeg",
+      "bytes": 179227,
+      "author": "Thorsten Hackbarth",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thorsten Hackbarth, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "pale edges on the back feathers of a young bird",
+          "pale gray bill with a dark upper edge"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-427504235",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/239989765",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/427504235/large.png",
+      "bytes": 1075769,
+      "author": "Hungry-Sarracenia Photo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hungry-Sarracenia Photo, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "checkered black and white back",
+          "striped collar",
+          "black head",
+          "heavy bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-216336647",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/127429172",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/216336647/large.jpg",
+      "bytes": 719603,
+      "author": "Betsy Lambert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Betsy Lambert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["checkered black and white back", "striped collar", "black head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.452,
+            "y": 0.551,
+            "width": 0.404,
+            "height": 0.154
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-608727133",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335117543",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608727133/large.jpg",
+      "bytes": 164946,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "checkered black and white back",
+          "striped collar",
+          "black head",
+          "heavy bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-247127986",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144039130",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247127986/large.jpeg",
+      "bytes": 328390,
+      "author": "Mila C.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mila C., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-66087476",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/41658000",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66087476/large.jpg",
+      "bytes": 364450,
+      "author": "Farren Dell Rossman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Farren Dell Rossman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["checkered black and white back", "striped collar"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-171481307",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102565488",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171481307/large.jpg",
+      "bytes": 98796,
+      "author": "Christian Back",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christian Back, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "checkered black and white back",
+          "striped collar",
+          "black head",
+          "heavy bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-184263661",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109339342",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/184263661/large.jpg",
+      "bytes": 353680,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-349133502",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198127721",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/349133502/large.jpg",
+      "bytes": 675943,
+      "author": "Christian Back",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christian Back, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "checkered black and white back",
+          "striped collar",
+          "black head",
+          "heavy bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-763900386",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/414908054",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763900386/large.jpg",
+      "bytes": 457388,
+      "author": "Adam Breneman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adam Breneman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-251264204",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146181055",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251264204/large.jpg",
+      "bytes": 630638,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-214250862",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/126282452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/214250862/large.jpeg",
+      "bytes": 261018,
+      "author": "ChrisMcV",
+      "license": "CC0-1.0",
+      "attribution": "ChrisMcV, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "checkered black and white back",
+          "black head",
+          "heavy bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-592962484",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327312453",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/592962484/large.jpg",
+      "bytes": 136450,
+      "author": "ChrisMcV",
+      "license": "CC0-1.0",
+      "attribution": "ChrisMcV, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-116586153",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71593367",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/116586153/large.jpg",
+      "bytes": 92293,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "checkered black and white back",
+          "striped collar",
+          "black head",
+          "heavy bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-367417194",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/207701717",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/367417194/large.jpg",
+      "bytes": 185866,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "checkered black and white back",
+          "striped collar",
+          "black head",
+          "heavy bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-433106764",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/242923837",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/433106764/large.jpeg",
+      "bytes": 293683,
+      "author": "Derek Spencer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Derek Spencer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["feet trailing behind the body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.473,
+            "width": 0.249,
+            "height": 0.184
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-257072538",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149207876",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257072538/large.jpeg",
+      "bytes": 308297,
+      "author": "Daniel Levitis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Levitis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-602831923",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332207997",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/602831923/large.jpg",
+      "bytes": 228060,
+      "author": "Andrew Lai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Lai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head", "striped collar", "feet trailing behind the body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-129475804",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/79076104",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/129475804/large.jpeg",
+      "bytes": 166844,
+      "author": "redrovertracy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) redrovertracy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["checkered black and white back", "black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-146156199",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/88575807",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146156199/large.jpeg",
+      "bytes": 499869,
+      "author": "Alexis Williams",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alexis Williams, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black head", "striped collar", "feet trailing behind the body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-594967311",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328347465",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/594967311/large.jpg",
+      "bytes": 9541,
+      "author": "Ken Carman",
+      "license": "CC0-1.0",
+      "attribution": "Ken Carman, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["feet trailing behind the body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-524112643",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291309206",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524112643/large.jpg",
+      "bytes": 83990,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head", "striped collar", "feet trailing behind the body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-524112632",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291309206",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/524112632/large.jpg",
+      "bytes": 70482,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head", "striped collar", "feet trailing behind the body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.234,
+            "y": 0.367,
+            "width": 0.513,
+            "height": 0.384
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-250199574",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145638003",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250199574/large.jpeg",
+      "bytes": 94503,
+      "author": "Jake McCumber",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jake McCumber, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-14016596",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10157113",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14016596/large.jpeg",
+      "bytes": 127415,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "pale edges on the back feathers of a young bird"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-57545169",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36406024",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57545169/large.jpg",
+      "bytes": 136555,
+      "author": "Jessica",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jessica, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-351012727",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199078677",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351012727/large.png",
+      "bytes": 1338599,
+      "author": "Sean Vanderluit",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["jagged border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-109654515",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67809214",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109654515/large.jpg",
+      "bytes": 282059,
+      "author": "Caroline Quinn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Caroline Quinn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "heavy bill held level",
+          "jagged border between dark and white on the neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-192482214",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/113960862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192482214/large.jpeg",
+      "bytes": 272250,
+      "author": "Tyler Ekholm",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tyler Ekholm, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head", "striped collar"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "common-loon-inat-192482320",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/113960862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192482320/large.jpeg",
+      "bytes": 318036,
+      "author": "Tyler Ekholm",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tyler Ekholm, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head", "striped collar"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1727 @@
+{
+  "taxon": "clarks-grebe",
+  "photos": [
+    {
+      "id": "clarks-grebe-inat-598112514",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329910938",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/598112514/large.jpg",
+      "bytes": 65894,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-18052302",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12505285",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18052302/large.jpg",
+      "bytes": 161714,
+      "author": "Rolf Lawrenz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rolf Lawrenz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-601601339",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331606892",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601601339/large.jpg",
+      "bytes": 147963,
+      "author": "Karen Fraser",
+      "license": "CC0-1.0",
+      "attribution": "Karen Fraser, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white around the eye", "orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-255225382",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148232779",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255225382/large.jpg",
+      "bytes": 124849,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-350430515",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198781516",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350430515/large.jpeg",
+      "bytes": 209549,
+      "author": "Henrik Kibak",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Henrik Kibak, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-4759064",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4026371",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4759064/large.jpeg",
+      "bytes": 332485,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-3206777",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2819395",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3206777/large.jpg",
+      "bytes": 252242,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-55240179",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/35047491",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/55240179/large.jpg",
+      "bytes": 456567,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-2748968",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2457713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2748968/large.JPG",
+      "bytes": 41656,
+      "author": "Justin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white around the eye", "long neck with a narrow dark line behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-342830034",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194949563",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342830034/large.jpg",
+      "bytes": 256329,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-261305782",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151444260",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/261305782/large.jpeg",
+      "bytes": 197730,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-178586455",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106323291",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178586455/large.jpeg",
+      "bytes": 39205,
+      "author": "Annette Herz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annette Herz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-342407575",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194747530",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342407575/large.jpg",
+      "bytes": 458304,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white around the eye", "long neck with a narrow dark line behind"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.047,
+            "y": 0.037,
+            "width": 0.918,
+            "height": 0.949
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-766154239",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416045879",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766154239/large.jpg",
+      "bytes": 887246,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-6483549",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5241993",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6483549/large.jpg",
+      "bytes": 235982,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-20340510",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/13791989",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20340510/large.jpg",
+      "bytes": 431302,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.083,
+            "y": 0.404,
+            "width": 0.595,
+            "height": 0.417
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-394377626",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/222625551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/394377626/large.jpeg",
+      "bytes": 479713,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long neck with a narrow dark line behind", "pale chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-365833227",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/206859020",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/365833227/large.jpg",
+      "bytes": 163686,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white around the eye", "orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-638812511",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/350139380",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/638812511/large.jpg",
+      "bytes": 575871,
+      "author": "Bob Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-257696736",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149538023",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257696736/large.jpeg",
+      "bytes": 196718,
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white around the eye", "orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-82527502",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/51930780",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/82527502/large.jpg",
+      "bytes": 255516,
+      "author": "Hydrocycler (Elizabeth Dougherty)",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hydrocycler (Elizabeth Dougherty), some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white around the eye", "orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-596821159",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329268816",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/596821159/large.jpg",
+      "bytes": 548497,
+      "author": "Chris Spain",
+      "license": "CC0-1.0",
+      "attribution": "Chris Spain, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white around the eye", "long neck with a narrow dark line behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-58683595",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37057563",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58683595/large.jpeg",
+      "bytes": 224413,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-267001300",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/154519173",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/267001300/large.jpeg",
+      "bytes": 225781,
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-398943851",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/225042010",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/398943851/large.jpeg",
+      "bytes": 402197,
+      "author": "Dan Horowitz",
+      "license": "CC0-1.0",
+      "attribution": "Dan Horowitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-117487199",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72095595",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/117487199/large.jpeg",
+      "bytes": 117311,
+      "author": "Mary K. Hanson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary K. Hanson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-247656975",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144310711",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247656975/large.jpg",
+      "bytes": 213877,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["orange-yellow bill", "long neck with a narrow dark line behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-460536066",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256811233",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460536066/large.jpg",
+      "bytes": 207726,
+      "author": "Chris Sulots",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris Sulots, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-13143761",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9628085",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13143761/large.jpg",
+      "bytes": 244859,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-60203642",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37928559",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60203642/large.jpg",
+      "bytes": 434060,
+      "author": "Hydrocycler (Elizabeth Dougherty)",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hydrocycler (Elizabeth Dougherty), some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-12542176",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9260488",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12542176/large.jpg",
+      "bytes": 329854,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-2787880",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2486573",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2787880/large.jpg",
+      "bytes": 309364,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-1422859",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1131711",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1422859/large.jpg",
+      "bytes": 27698,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-59821081",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37700938",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59821081/large.jpg",
+      "bytes": 452475,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-64081888",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40345904",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64081888/large.jpg",
+      "bytes": 114777,
+      "author": "P Holroyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) P Holroyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-482329288",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/268338802",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/482329288/large.jpg",
+      "bytes": 427174,
+      "author": "Michael, Antoni, Nihat and Saygin Hinczewski",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael, Antoni, Nihat and Saygin Hinczewski, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-609144789",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335325691",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/609144789/large.jpg",
+      "bytes": 395750,
+      "author": "William Walker",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Walker, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-112762048",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69489660",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112762048/large.jpg",
+      "bytes": 148495,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-601924827",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331764800",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601924827/large.jpg",
+      "bytes": 562331,
+      "author": "Eric Austin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Austin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-628549842",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/344939506",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628549842/large.jpg",
+      "bytes": 207580,
+      "author": "Timothy Whitehead",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white around the eye", "orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-16805568",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/11751634",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/16805568/large.jpg",
+      "bytes": 159131,
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0-1.0",
+      "attribution": "Dan Fitzgerald (Fitz), no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-228829217",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/134264107",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/228829217/large.jpeg",
+      "bytes": 122237,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white around the eye", "orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-290994832",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167946853",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/290994832/large.jpeg",
+      "bytes": 190999,
+      "author": "Matt D'Agrosa",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt D'Agrosa, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-479590430",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/266906680",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/479590430/large.jpg",
+      "bytes": 511170,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-337254314",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/192150483",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337254314/large.jpeg",
+      "bytes": 413434,
+      "author": "Rachel Stringham",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white around the eye", "orange-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-284170109",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/164345931",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/284170109/large.jpeg",
+      "bytes": 106636,
+      "author": "Mary K. Hanson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mary K. Hanson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white around the eye", "long neck with a narrow dark line behind"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-657696455",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360436761",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/657696455/large.jpg",
+      "bytes": 525904,
+      "author": "Hannah Stitt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hannah Stitt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-inat-514877116",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/286416625",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/514877116/large.jpg",
+      "bytes": 439434,
+      "author": "jubileej",
+      "license": "CC0-1.0",
+      "attribution": "jubileej, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long neck with a narrow dark line behind", "pale chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "clarks-grebe-fws-clarks-grebe",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/clarks-grebe",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-2/3903.jpg",
+      "bytes": 736692,
+      "author": "Lee/USFWS",
+      "license": "public-domain",
+      "attribution": "Lee/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white around the eye",
+          "orange-yellow bill",
+          "long neck with a narrow dark line behind"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.27,
+            "width": 0.4,
+            "height": 0.36
+          }
+        }
+      ]
+    }
+  ]
+}

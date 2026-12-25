@@ -237,6 +237,7 @@ describe('Geese & Brant pack', () => {
 describe.each([
   { id: 'swans-and-cranes', count: 7, look: ['trumpeter-swan', 'whooping-crane'] },
   { id: 'marsh-birds', count: 16, look: ['black-rail', 'ridgways-rail'] },
+  { id: 'loons-grebes-and-cormorants', count: 18, look: ['common-loon', 'anhinga'] },
 ])('$id pack', ({ id, count, look }) => {
   const manifest = buildPackManifest(library, id, '0.1.0');
   const { pack, photos } = manifest;

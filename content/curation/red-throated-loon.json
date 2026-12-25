@@ -1,0 +1,1308 @@
+{
+  "taxon": "red-throated-loon",
+  "photos": [
+    {
+      "id": "red-throated-loon-inat-2991678",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2660491",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2991678/large.jpg",
+      "bytes": 530424,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-2985563",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2656471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2985563/large.jpg",
+      "bytes": 641712,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-173594416",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103686388",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173594416/large.jpeg",
+      "bytes": 219094,
+      "author": "rowan_m",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) rowan_m, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-492102675",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/273628668",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/492102675/large.jpg",
+      "bytes": 170655,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-347053651",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197097371",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347053651/large.jpg",
+      "bytes": 80832,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-422385673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/237348773",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/422385673/large.jpeg",
+      "bytes": 372768,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark red throat", "gray head", "thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-268517",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5479707",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268517/large.JPG",
+      "bytes": 58992,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-248675766",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144837126",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248675766/large.jpg",
+      "bytes": 772576,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white face and front of the neck",
+          "thin bill tilted up",
+          "fine white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-474179015",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/263903078",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474179015/large.jpeg",
+      "bytes": 192344,
+      "author": "Anna Hess",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anna Hess, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-609407693",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1186980",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/609407693/large.jpg",
+      "bytes": 587817,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-459095986",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256103369",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459095986/large.jpg",
+      "bytes": 685848,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark red throat", "gray head", "plain brown back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-14445079",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10403028",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14445079/large.jpeg",
+      "bytes": 153608,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white face and front of the neck",
+          "thin bill tilted up",
+          "fine white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-59353811",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37440452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59353811/large.jpg",
+      "bytes": 201326,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck", "thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-293928409",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/169532953",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/293928409/large.jpeg",
+      "bytes": 31524,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-30412941",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19738907",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30412941/large.png",
+      "bytes": 303726,
+      "author": "Steven Bodzin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Steven Bodzin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-31176292",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20198863",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31176292/large.jpg",
+      "bytes": 73261,
+      "author": "Hamilton Turner",
+      "license": "CC0-1.0",
+      "attribution": "Hamilton Turner, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white face and front of the neck",
+          "thin bill tilted up",
+          "fine white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-60204894",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37929139",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60204894/large.jpg",
+      "bytes": 214263,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-589944419",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325801533",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/589944419/large.jpg",
+      "bytes": 216271,
+      "author": "pachips",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) pachips, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-403976151",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227699767",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403976151/large.jpeg",
+      "bytes": 533497,
+      "author": "Charlotte Kirchner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-774357848",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420108966",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774357848/large.jpg",
+      "bytes": 176407,
+      "author": "inbetweenbays",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) inbetweenbays, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white face and front of the neck", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-119196812",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73044996",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119196812/large.jpeg",
+      "bytes": 457915,
+      "author": "Spencer McIntyre",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Spencer McIntyre, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.355,
+            "width": 0.202,
+            "height": 0.186
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-261643483",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/151624849",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/261643483/large.jpeg",
+      "bytes": 255162,
+      "author": "Dan Horowitz",
+      "license": "CC0-1.0",
+      "attribution": "Dan Horowitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white face and front of the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-173410779",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103590085",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173410779/large.jpg",
+      "bytes": 170565,
+      "author": "Nart Barileva",
+      "license": "CC0-1.0",
+      "attribution": "Nart Barileva, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-18543906",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12791061",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18543906/large.jpeg",
+      "bytes": 444161,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck", "thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-707347822",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/386334094",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/707347822/large.jpg",
+      "bytes": 494432,
+      "author": "William Knee-Walden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Knee-Walden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-474723169",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264272519",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474723169/large.jpg",
+      "bytes": 521222,
+      "author": "Michael Newlon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael Newlon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white face and front of the neck", "thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-638065798",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/349754734",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/638065798/large.jpg",
+      "bytes": 110652,
+      "author": "Andrew Lai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Lai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white face and front of the neck",
+          "thin bill tilted up",
+          "fine white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-112659495",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69435535",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112659495/large.jpg",
+      "bytes": 197343,
+      "author": "Devon Bradley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Devon Bradley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white face and front of the neck",
+          "thin bill tilted up",
+          "fine white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-13571316",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9898158",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13571316/large.jpeg",
+      "bytes": 577064,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["white face and front of the neck", "thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-6092461",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4987079",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6092461/large.jpg",
+      "bytes": 500198,
+      "author": "Mirko Schoenitz",
+      "license": "CC0-1.0",
+      "attribution": "Mirko Schoenitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white face and front of the neck",
+          "thin bill tilted up",
+          "fine white spots on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-240548624",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/140520301",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/240548624/large.jpeg",
+      "bytes": 448481,
+      "author": "carbenoid",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) carbenoid, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white face and front of the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-6136890",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5016571",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6136890/large.jpeg",
+      "bytes": 368466,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin bill tilted up", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-525402122",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/291988467",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525402122/large.jpg",
+      "bytes": 129763,
+      "author": "Chris Conard",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris Conard, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark red throat", "thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-25523500",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16894727",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25523500/large.jpg",
+      "bytes": 489240,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-256705334",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149016412",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256705334/large.jpg",
+      "bytes": 494131,
+      "author": "Alina Martin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alina Martin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-59301628",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37410281",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59301628/large.jpeg",
+      "bytes": 442917,
+      "author": "Braden J. Judson",
+      "license": "CC0-1.0",
+      "attribution": "Braden J. Judson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white face and front of the neck", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-205959716",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121693673",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205959716/large.jpeg",
+      "bytes": 46409,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-inat-639862669",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/350674101",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/639862669/large.jpg",
+      "bytes": 191217,
+      "author": "brendanboyd",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) brendanboyd, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up", "fine white spots on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-throated-loon-fws-red-throated-loon-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/red-throated-loon-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-2/2607.jpg",
+      "bytes": 1505689,
+      "author": "Dave/USFWS",
+      "license": "public-domain",
+      "attribution": "Dave/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark red throat", "gray head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-throated-loon-fws-juvenile-red-throated-loon",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/juvenile-red-throated-loon",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-3/6810.jpg",
+      "bytes": 11048805,
+      "author": "Lee/USFWS",
+      "license": "public-domain",
+      "attribution": "Lee/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin bill tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

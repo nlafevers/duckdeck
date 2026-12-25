@@ -1,0 +1,1192 @@
+{
+  "taxon": "yellow-billed-loon",
+  "photos": [
+    {
+      "id": "yellow-billed-loon-inat-318824705",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/182823666",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318824705/large.jpeg",
+      "bytes": 295169,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-59564673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37558874",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59564673/large.jpeg",
+      "bytes": 190223,
+      "author": "Alexis Tinker-Tsavalas",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 7,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-599880113",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330768959",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/599880113/large.jpg",
+      "bytes": 101664,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-249143236",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145076917",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249143236/large.jpeg",
+      "bytes": 186165,
+      "author": "Madeleine Claire",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Madeleine Claire, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale head and neck", "pale edges on the back feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-253037883",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147089439",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253037883/large.jpg",
+      "bytes": 375918,
+      "author": "David Rankin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Rankin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-48634020",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31096797",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48634020/large.jpeg",
+      "bytes": 795669,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-10945284",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8252850",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10945284/large.jpeg",
+      "bytes": 77450,
+      "author": "Adam J. Searcy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adam J. Searcy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-600159685",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330906426",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/600159685/large.jpg",
+      "bytes": 568915,
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0-1.0",
+      "attribution": "Dan Fitzgerald (Fitz), no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-476394904",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265239863",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476394904/large.jpg",
+      "bytes": 333952,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-396302806",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/223649599",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/396302806/large.jpeg",
+      "bytes": 333019,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "white squares on the black back", "black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-177470028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105732316",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177470028/large.jpeg",
+      "bytes": 465936,
+      "author": "Fred Derks",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Fred Derks, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale yellow bill", "large pale bill with a straight upper edge"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-183813515",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109100042",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/183813515/large.jpg",
+      "bytes": 128485,
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-202189041",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119594678",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/202189041/large.jpeg",
+      "bytes": 140537,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-720356228",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/393036004",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/720356228/large.jpg",
+      "bytes": 146321,
+      "author": "Leo Cantiran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Leo Cantiran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-471236450",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/262298717",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/471236450/large.jpg",
+      "bytes": 706808,
+      "author": "Thomas Galewski",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thomas Galewski, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bill held tilted up", "pale yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-10407993",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7892336",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10407993/large.jpeg",
+      "bytes": 68874,
+      "author": "Adam J. Searcy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Adam J. Searcy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-105332346",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/65441767",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105332346/large.jpg",
+      "bytes": 207381,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-324298880",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/185683859",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/324298880/large.jpeg",
+      "bytes": 245484,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-598931506",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/330309314",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/598931506/large.jpg",
+      "bytes": 903461,
+      "author": "Rajan Rao",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.316,
+            "y": 0.367,
+            "width": 0.557,
+            "height": 0.236
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-381235858",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/215620481",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/381235858/large.jpeg",
+      "bytes": 151126,
+      "author": "Tristan Jobin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-201708111",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119331471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201708111/large.jpeg",
+      "bytes": 511643,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head", "white squares on the black back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-163702935",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/98338424",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/163702935/large.jpg",
+      "bytes": 112282,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale yellow bill", "white squares on the black back", "black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-47866160",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30634561",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47866160/large.jpg",
+      "bytes": 596044,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-110400099",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68216937",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110400099/large.jpg",
+      "bytes": 17176,
+      "author": "tlaloc27",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tlaloc27, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-340321284",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193715449",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/340321284/large.jpeg",
+      "bytes": 289016,
+      "author": "Weiting Liu",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Weiting Liu, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-184745652",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109597995",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/184745652/large.jpg",
+      "bytes": 91052,
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["pale yellow bill", "pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.402,
+            "width": 0.249,
+            "height": 0.186
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-2966720",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2643718",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2966720/large.jpg",
+      "bytes": 548507,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["black head", "white squares on the black back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.312,
+            "y": 0.458,
+            "width": 0.248,
+            "height": 0.154
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-102703799",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63939104",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102703799/large.jpeg",
+      "bytes": 67550,
+      "author": "Chris (CP) and Pamela (PP) Pipes",
+      "license": "CC0-1.0",
+      "attribution": "Chris (CP) and Pamela (PP) Pipes, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-28434219",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18582621",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28434219/large.jpg",
+      "bytes": 892597,
+      "author": "carnifex",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) carnifex, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-108644911",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67270393",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108644911/large.jpeg",
+      "bytes": 426633,
+      "author": "Ben Keen",
+      "license": "CC0-1.0",
+      "attribution": "Ben Keen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bill held tilted up", "pale yellow bill", "pale head and neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-339608190",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193331702",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339608190/large.jpg",
+      "bytes": 69998,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-602172443",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331883741",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/602172443/large.jpg",
+      "bytes": 170632,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale yellow bill",
+          "pale head and neck",
+          "pale edges on the back feathers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-inat-110553136",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68297063",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110553136/large.jpeg",
+      "bytes": 95092,
+      "author": "Braden J. Judson",
+      "license": "CC0-1.0",
+      "attribution": "Braden J. Judson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["bill held tilted up"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.421,
+            "y": 0.402,
+            "width": 0.17,
+            "height": 0.153
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "yellow-billed-loon-fws-yellow-billed-loon-nestbob-wickblmjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/yellow-billed-loon-nestbob-wickblmjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/Yellow-billed%20loon%20on%20nest_Bob%20Wick_BLM.jpg",
+      "bytes": 900332,
+      "author": "Bob Wick/BLM",
+      "license": "public-domain",
+      "attribution": "Bob Wick/BLM",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellow bill", "white squares on the black back", "black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.25,
+            "width": 0.25,
+            "height": 0.36
+          }
+        }
+      ]
+    },
+    {
+      "id": "yellow-billed-loon-fws-yellow-billedloonryanaskrenusgsberinglandbridgealaskajpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/yellow-billedloonryanaskrenusgsberinglandbridgealaskajpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/yellow-billed_loon_Ryan_Askren_USGS_Bering_Land_Bridge_Alaska.jpg",
+      "bytes": 1045940,
+      "author": "Ryan Askren/USGS",
+      "license": "public-domain",
+      "attribution": "Ryan Askren/USGS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale yellow bill", "white squares on the black back", "black head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

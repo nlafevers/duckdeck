@@ -1132,5 +1132,523 @@
     "publisher": "Kansas Department of Wildlife and Parks",
     "url": "https://www.ksoutdoors.gov/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/snipe",
     "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-common-loon",
+    "title": "Common Loon: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Common_Loon/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-common-loon",
+    "title": "Common Loon",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/common-loon",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-red-throated-loon",
+    "title": "Red-throated Loon: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Red-throated_Loon/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-red-throated-loon",
+    "title": "Red-throated Loon",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/red-throated-loon",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-pacific-loon",
+    "title": "Pacific Loon: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Pacific_Loon/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-pacific-loon",
+    "title": "Pacific Loon",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/pacific-loon",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-yellow-billed-loon",
+    "title": "Yellow-billed Loon: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Yellow-billed_Loon/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-yellow-billed-loon",
+    "title": "Yellow-billed Loon",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/yellow-billed-loon",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-pied-billed-grebe",
+    "title": "Pied-billed Grebe: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Pied-billed_Grebe/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-pied-billed-grebe",
+    "title": "Pied-billed Grebe",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/pied-billed-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-horned-grebe",
+    "title": "Horned Grebe: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Horned_Grebe/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-horned-grebe",
+    "title": "Horned Grebe",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/horned-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-eared-grebe",
+    "title": "Eared Grebe: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Eared_Grebe/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-eared-grebe",
+    "title": "Eared Grebe",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/eared-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-red-necked-grebe",
+    "title": "Red-necked Grebe: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Red-necked_Grebe/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-red-necked-grebe",
+    "title": "Red-necked Grebe",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/red-necked-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-western-grebe",
+    "title": "Western Grebe: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Western_Grebe/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-western-grebe",
+    "title": "Western Grebe",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/western-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-clarks-grebe",
+    "title": "Clark’s Grebe: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Clarks_Grebe/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-clarks-grebe",
+    "title": "Clark’s Grebe",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/clarks-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-least-grebe",
+    "title": "Least Grebe",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/least-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-double-crested-cormorant",
+    "title": "Double-crested Cormorant: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Double-crested_Cormorant/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-double-crested-cormorant",
+    "title": "Double-crested Cormorant",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/double-crested-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-neotropic-cormorant",
+    "title": "Neotropic Cormorant: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Neotropic_Cormorant/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-neotropic-cormorant",
+    "title": "Neotropic Cormorant",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/neotropic-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-great-cormorant",
+    "title": "Great Cormorant: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Great_Cormorant/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-great-cormorant",
+    "title": "Great Cormorant",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/great-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-brandts-cormorant",
+    "title": "Brandt’s Cormorant: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Brandts_Cormorant/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-brandts-cormorant",
+    "title": "Brandt’s Cormorant",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/brandts-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-pelagic-cormorant",
+    "title": "Pelagic Cormorant: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Pelagic_Cormorant/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-pelagic-cormorant",
+    "title": "Pelagic Cormorant",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/pelagic-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-red-faced-cormorant",
+    "title": "Red-faced Cormorant: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Red-faced_Cormorant/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-red-faced-cormorant",
+    "title": "Red-faced Cormorant",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/red-faced-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-anhinga",
+    "title": "Anhinga: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Anhinga/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-anhinga",
+    "title": "Anhinga",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/anhinga",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-great-cormorant",
+    "title": "Great Cormorant: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h1190id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-western-grebe",
+    "title": "Western Grebe: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/Idtips/h0010id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-clarks-grebe",
+    "title": "Clark’s Grebe: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h0011id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-least-grebe",
+    "title": "Least Grebe: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h0050id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-anhinga",
+    "title": "Anhinga: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h1180id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-red-necked-grebe",
+    "title": "Red-necked Grebe: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h0020id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-eared-grebe",
+    "title": "Eared Grebe: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h0040id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-red-throated-loon",
+    "title": "Red-throated Loon: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h0110id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-pelagic-cormorant",
+    "title": "Pelagic Cormorant: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/account/h1230id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-common-loon",
+    "title": "Common Loon",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/common-loon",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-horned-grebe",
+    "title": "Horned Grebe",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/horned-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-pied-billed-grebe",
+    "title": "Pied-billed Grebe",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/pied-billed-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-double-crested-cormorant",
+    "title": "Double-crested Cormorant",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/double-crested-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "ct-pied-billed-grebe",
+    "title": "Pied-billed Grebe",
+    "publisher": "Connecticut Department of Energy and Environmental Protection",
+    "url": "https://portal.ct.gov/DEEP/Wildlife/Fact-Sheets/Pied-billed-Grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "twra-anhinga",
+    "title": "Anhinga",
+    "publisher": "Tennessee Wildlife Resources Agency",
+    "url": "https://www.tn.gov/twra/wildlife/birds/waterbirds/anhinga.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "twra-horned-grebe",
+    "title": "Horned Grebe",
+    "publisher": "Tennessee Wildlife Resources Agency",
+    "url": "https://www.tn.gov/twra/wildlife/birds/waterbirds/horned-grebe.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fwc-anhinga",
+    "title": "Anhinga",
+    "publisher": "Florida Fish and Wildlife Conservation Commission",
+    "url": "https://myfwc.com/wildlifehabitats/profiles/birds/waterbirds/anhinga/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "texas-atlas-neotropic-cormorant",
+    "title": "Neotropic Cormorant",
+    "publisher": "Texas Breeding Bird Atlas, Texas A&M University",
+    "url": "https://txtbba.tamu.edu/species-accounts/neotropic-cormorant",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "texas-atlas-least-grebe",
+    "title": "Least Grebe",
+    "publisher": "Texas Breeding Bird Atlas, Texas A&M University",
+    "url": "https://txtbba.tamu.edu/species-accounts/least-grebe/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "texas-atlas-western-grebe",
+    "title": "Western Grebe and Clark’s Grebe",
+    "publisher": "Texas Breeding Bird Atlas, Texas A&M University",
+    "url": "https://txtbba.tamu.edu/?p=145",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "texas-atlas-anhinga",
+    "title": "Anhinga",
+    "publisher": "Texas Breeding Bird Atlas, Texas A&M University",
+    "url": "https://txtbba.tamu.edu/?p=163",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "michigan-checklist",
+    "title": "Distributional Checklist of Michigan Birds",
+    "publisher": "University of Michigan Museum of Zoology",
+    "url": "https://prod.lsa.umich.edu/ummz/birds/michigan-birds/distributional-checklist.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nebraska-common-loon",
+    "title": "Common Loon",
+    "publisher": "Birds of Nebraska Online, Nebraska Game and Parks Commission",
+    "url": "https://birds.outdoornebraska.gov/common-loon/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nebraska-red-throated-loon",
+    "title": "Red-throated Loon",
+    "publisher": "Birds of Nebraska Online, Nebraska Game and Parks Commission",
+    "url": "https://birds.outdoornebraska.gov/red-throated-loon/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nebraska-pacific-loon",
+    "title": "Pacific Loon",
+    "publisher": "Birds of Nebraska Online, Nebraska Game and Parks Commission",
+    "url": "https://birds.outdoornebraska.gov/pacific-loon/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nebraska-eared-grebe",
+    "title": "Eared Grebe",
+    "publisher": "Birds of Nebraska Online, Nebraska Game and Parks Commission",
+    "url": "https://birds.outdoornebraska.gov/eared-grebe/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nebraska-red-necked-grebe",
+    "title": "Red-necked Grebe",
+    "publisher": "Birds of Nebraska Online, Nebraska Game and Parks Commission",
+    "url": "https://birds.outdoornebraska.gov/red-necked-grebe/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nebraska-western-grebe",
+    "title": "Western Grebe",
+    "publisher": "Birds of Nebraska Online, Nebraska Game and Parks Commission",
+    "url": "https://birds.outdoornebraska.gov/western-grebe/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "nebraska-cormorants",
+    "title": "Species accounts: cormorants and Anhinga",
+    "publisher": "Birds of Nebraska Online, Nebraska Game and Parks Commission",
+    "url": "https://birds.outdoornebraska.gov/category/species/page/63",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "north-dakota-western-grebe",
+    "title": "Western Grebe",
+    "publisher": "North Dakota Game and Fish Department",
+    "url": "https://gf.nd.gov/ecology/species/birds/western-grebe",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "north-dakota-checklist",
+    "title": "Birds of North Dakota, 2016",
+    "publisher": "North Dakota Game and Fish Department",
+    "url": "https://gf.nd.gov/sites/default/files/publications/nd-bird-checklist-2016.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "minnesota-red-necked-grebe",
+    "title": "Red-necked Grebe Survey Report, 2008",
+    "publisher": "Minnesota Department of Natural Resources",
+    "url": "https://files.dnr.state.mn.us/eco/nongame/projects/consgrant_reports/2008/2008-red-necked-grebe-survey-report.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "adfg-waterbirds",
+    "title": "Alaska Wildlife Action Plan, Appendix 4: Waterbirds",
+    "publisher": "Alaska Department of Fish and Game",
+    "url": "https://www.adfg.alaska.gov/static/species/wildlife_action_plan/appendix4_waterbirds.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "arizona-neotropic-cormorant",
+    "title": "Status of the Neotropic Cormorant in Arizona, with Notes on Identification and Aging",
+    "publisher": "Arizona Birds, Arizona Field Ornithologists",
+    "url": "https://www.arizonabirds.org/journal/2008/arizona-birds-status-neotropic-cormorant-arizona-identification-aging.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "southeastern-naturalist-neotropic-cormorant",
+    "title": "Neotropic Cormorants in Mississippi",
+    "publisher": "Southeastern Naturalist",
+    "url": "https://eaglehill.us/SENAonline/articles/SENA-9-2/22-Hanson.shtml",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "southeast-louisiana-checklist",
+    "title": "Birds of Southeastern Louisiana",
+    "publisher": "Tulane University",
+    "url": "https://www2.tulane.edu/~danny/sela.htm",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "chat-eared-grebe",
+    "title": "The Eared Grebe in the Southeast, 1987",
+    "publisher": "Carolina Bird Club",
+    "url": "https://www.carolinabirdclub.org/chat/issues/1987/v51n2eagr.pdf",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mass-audubon-great-cormorant",
+    "title": "Great Cormorant",
+    "publisher": "Mass Audubon",
+    "url": "https://www.massaudubon.org/our-work/birds-wildlife/bird-conservation-research/state-of-the-birds/find-a-bird?id=GRCO",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "fws-seabird-brochure",
+    "title": "Seabird Identification Brochure",
+    "publisher": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/sites/default/files/documents/Seabird_ID_Brochure.pdf",
+    "accessed": "2026-12-25"
   }
 ]

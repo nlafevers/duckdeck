@@ -39,6 +39,9 @@ export const speciesGroupSchema = z.enum([
   'pelican',
   'rail',
   'shorebird',
+  'loon',
+  'grebe',
+  'cormorant',
 ]);
 export type SpeciesGroup = z.infer<typeof speciesGroupSchema>;
 

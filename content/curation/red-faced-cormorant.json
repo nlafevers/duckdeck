@@ -1,0 +1,688 @@
+{
+  "taxon": "red-faced-cormorant",
+  "photos": [
+    {
+      "id": "red-faced-cormorant-inat-2811028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2503767",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2811028/large.jpg",
+      "bytes": 1013531,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright red face", "pale bill", "white patch on the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-44377351",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28467427",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44377351/large.jpeg",
+      "bytes": 510932,
+      "author": "Subir B. Shakya",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-5566713",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4603989",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5566713/large.jpg",
+      "bytes": 480780,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright red face", "pale bill", "brownish wings and a glossy body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-193523218",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/114608629",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/193523218/large.jpeg",
+      "bytes": 339475,
+      "author": "Валерия Ковалева",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright red face", "tufts on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-157440279",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/94879136",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/157440279/large.jpeg",
+      "bytes": 692993,
+      "author": "Brooke Smith",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke Smith, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-562319212",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/311501967",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/562319212/large.jpg",
+      "bytes": 91082,
+      "author": "Pavel Smirnov",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pavel Smirnov, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-301440706",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/173570615",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/301440706/large.jpg",
+      "bytes": 221507,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-776762146",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421358949",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776762146/large.jpg",
+      "bytes": 188690,
+      "author": "Ann McKenzie",
+      "license": "CC0-1.0",
+      "attribution": "Ann McKenzie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white patch on the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.363,
+            "width": 0.311,
+            "height": 0.463
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-674808403",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/369449037",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/674808403/large.jpg",
+      "bytes": 192501,
+      "author": "Ann McKenzie",
+      "license": "CC0-1.0",
+      "attribution": "Ann McKenzie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale bill", "tufts on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-46780159",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29956896",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/46780159/large.jpg",
+      "bytes": 610407,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill", "tufts on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-222781211",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/130955661",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/222781211/large.jpeg",
+      "bytes": 167062,
+      "author": "Lena Perova",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lena Perova, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "tufts on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-205957493",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121692551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205957493/large.jpeg",
+      "bytes": 385651,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.421,
+            "y": 0.495,
+            "width": 0.233,
+            "height": 0.303
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-211709395",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/124875985",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/211709395/large.jpeg",
+      "bytes": 120116,
+      "author": "Светлана Царахова",
+      "license": "CC0-1.0",
+      "attribution": "Светлана Царахова, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "tufts on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-721681096",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/393712160",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/721681096/large.jpg",
+      "bytes": 307305,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright red face", "pale bill", "tufts on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-inat-198726501",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/117657955",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/198726501/large.jpeg",
+      "bytes": 256725,
+      "author": "Валерия Ковалева",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright red face", "pale bill", "tufts on the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-faced-cormorant-fws-red-faced-cormorant-5",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/red-faced-cormorant-5",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2013-07/30994.jpg",
+      "bytes": 19491132,
+      "author": "Robin/USFWS",
+      "license": "public-domain",
+      "attribution": "Robin/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-fws-red-faced-cormorants-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/red-faced-cormorants-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2013-07/30992.jpg",
+      "bytes": 17743011,
+      "author": "Robin/USFWS",
+      "license": "public-domain",
+      "attribution": "Robin/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-fws-red-faced-cormorant-nest",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/red-faced-cormorant-nest",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2017-06/26637.jpg",
+      "bytes": 11222680,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-fws-red-faced-cormorant-perched-rock-ledge",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/red-faced-cormorant-perched-rock-ledge",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-6/26632.jpg",
+      "bytes": 17194317,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-fws-several-red-faced-cormorants-rock-ledge",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/several-red-faced-cormorants-rock-ledge",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2017-06/26634.jpg",
+      "bytes": 22058331,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-fws-red-faced-cormorants-perched-rocks",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/red-faced-cormorants-perched-rocks",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2017-06/26635.jpg",
+      "bytes": 26763394,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-fws-two-red-faced-cormorants",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/two-red-faced-cormorants",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2017-06/26648.jpg",
+      "bytes": 14012790,
+      "author": "Lisa/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright red face", "pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1537 @@
+{
+  "taxon": "least-grebe",
+  "photos": [
+    {
+      "id": "least-grebe-inat-148010750",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/89615900",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/148010750/large.jpeg",
+      "bytes": 454403,
+      "author": "Sebastián de Jesús Herrera Buenfil",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-133558242",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/81426375",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/133558242/large.jpeg",
+      "bytes": 286893,
+      "author": "Sebastián de Jesús Herrera Buenfil",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-169007490",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101221986",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169007490/large.jpeg",
+      "bytes": 270144,
+      "author": "Textile Ranger",
+      "license": "CC0-1.0",
+      "attribution": "Textile Ranger, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-223776589",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/131491912",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223776589/large.jpeg",
+      "bytes": 298866,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-182985991",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108656434",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182985991/large.jpeg",
+      "bytes": 326246,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-1983024",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1613552",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1983024/large.JPG",
+      "bytes": 243256,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill", "black throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-254141661",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147668734",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/254141661/large.jpg",
+      "bytes": 601247,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-6249221",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5087472",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6249221/large.jpg",
+      "bytes": 294427,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-353509055",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200372635",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353509055/large.jpg",
+      "bytes": 223353,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-401811678",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226555403",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/401811678/large.jpg",
+      "bytes": 717618,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.332,
+            "width": 0.373,
+            "height": 0.256
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-104422506",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/64906332",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/104422506/large.jpeg",
+      "bytes": 270613,
+      "author": "Yolanda M. Leon",
+      "license": "CC0-1.0",
+      "attribution": "Yolanda M. Leon, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-454792058",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253958167",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454792058/large.jpg",
+      "bytes": 404345,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-330390678",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/188721852",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330390678/large.jpeg",
+      "bytes": 551637,
+      "author": "Javier Hernandez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Javier Hernandez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-608186845",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334854568",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608186845/large.jpg",
+      "bytes": 379515,
+      "author": "Inacio Oliveira",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Inacio Oliveira, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-135310061",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/82444881",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/135310061/large.jpeg",
+      "bytes": 60094,
+      "author": "Melvin Bonilla",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Melvin Bonilla, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-1155433",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/906667",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1155433/large.jpg",
+      "bytes": 108064,
+      "author": "José Belem Hernández Díaz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) José Belem Hernández Díaz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.452,
+            "y": 0.223,
+            "width": 0.342,
+            "height": 0.647
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-86615750",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/54438504",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/86615750/large.jpg",
+      "bytes": 431712,
+      "author": "Fernando Sessegolo",
+      "license": "CC0-1.0",
+      "attribution": "Fernando Sessegolo, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-352224762",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199704376",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352224762/large.jpg",
+      "bytes": 793081,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.382,
+            "y": 0.295,
+            "width": 0.526,
+            "height": 0.381
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-169173370",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101304496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169173370/large.jpg",
+      "bytes": 585247,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-57205690",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36206978",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57205690/large.jpeg",
+      "bytes": 135386,
+      "author": "Henggang Cui",
+      "license": "CC0-1.0",
+      "attribution": "Henggang Cui, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-120622944",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73848176",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/120622944/large.jpeg",
+      "bytes": 209306,
+      "author": "novvictan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) novvictan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-5424677",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4490853",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5424677/large.jpeg",
+      "bytes": 21133,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-689896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/543154",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/689896/large.JPG",
+      "bytes": 330660,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-49193238",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31433397",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49193238/large.jpg",
+      "bytes": 383761,
+      "author": "Seig",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Seig, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "black throat", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-49427142",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31573921",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49427142/large.jpeg",
+      "bytes": 293584,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-59353732",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37440420",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59353732/large.jpg",
+      "bytes": 56930,
+      "author": "tcantrell52",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) tcantrell52, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.685,
+            "y": 0.187,
+            "width": 0.311,
+            "height": 0.336
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-471106526",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/262224089",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/471106526/large.jpeg",
+      "bytes": 192097,
+      "author": "Joseph Aubert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-255270345",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148256905",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255270345/large.jpg",
+      "bytes": 522232,
+      "author": "Frank Thomas Sautter",
+      "license": "CC0-1.0",
+      "attribution": "Frank Thomas Sautter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-58654638",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37040984",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58654638/large.jpeg",
+      "bytes": 186178,
+      "author": "Craig Hensley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Craig Hensley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-350100099",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/198612713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350100099/large.jpg",
+      "bytes": 236147,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-28153429",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18417573",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28153429/large.jpeg",
+      "bytes": 89620,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["striped head of a young bird", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-357922183",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202643957",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357922183/large.jpeg",
+      "bytes": 220469,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-6041678",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4952843",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6041678/large.jpeg",
+      "bytes": 334564,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-112438026",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69305054",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112438026/large.jpeg",
+      "bytes": 374932,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-63560676",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40023643",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63560676/large.jpg",
+      "bytes": 243378,
+      "author": "William Stephens",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Stephens, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-108070309",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/66961416",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108070309/large.jpeg",
+      "bytes": 530108,
+      "author": "Michael D Fox",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael D Fox, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-613562250",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337507336",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613562250/large.jpg",
+      "bytes": 193011,
+      "author": "Craig Hensley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Craig Hensley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-177250229",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105617685",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177250229/large.jpg",
+      "bytes": 140661,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-420819351",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/236534812",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/420819351/large.jpg",
+      "bytes": 490596,
+      "author": "Karen Szafrajda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Karen Szafrajda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-685449480",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374981801",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/685449480/large.jpg",
+      "bytes": 645916,
+      "author": "Guillermo Debandi",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guillermo Debandi, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-248895954",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144949957",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248895954/large.jpg",
+      "bytes": 602871,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-177510232",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105753047",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177510232/large.png",
+      "bytes": 1242461,
+      "author": "Shiva Shenoy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shiva Shenoy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-207865999",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/122749132",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207865999/large.jpeg",
+      "bytes": 159806,
+      "author": "RJ Baltierra",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) RJ Baltierra, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-218656319",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128714665",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/218656319/large.jpg",
+      "bytes": 456209,
+      "author": "Mark Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Mark Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-37626157",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/24333778",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/37626157/large.jpg",
+      "bytes": 453893,
+      "author": "Mark Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Mark Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-326507771",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/186791821",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/326507771/large.jpeg",
+      "bytes": 106231,
+      "author": "Tia Offner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tia Offner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill", "fluffy, pale rear end"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "least-grebe-inat-182986057",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108656434",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182986057/large.jpeg",
+      "bytes": 281160,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden-yellow eye", "thin, dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

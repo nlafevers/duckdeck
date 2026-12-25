@@ -1,0 +1,1285 @@
+{
+  "taxon": "eared-grebe",
+  "photos": [
+    {
+      "id": "eared-grebe-inat-29425472",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19162643",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29425472/large.jpg",
+      "bytes": 143139,
+      "author": "Jon Sullivan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jon Sullivan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-726684626",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396259507",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/726684626/large.jpg",
+      "bytes": 262524,
+      "author": "Alberto Sánchez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.091,
+            "y": 0.367,
+            "width": 0.417,
+            "height": 0.2
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-199021119",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/117823996",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/199021119/large.jpg",
+      "bytes": 141759,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-675476747",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/369779745",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/675476747/large.jpg",
+      "bytes": 151607,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-63322194",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39884132",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63322194/large.jpg",
+      "bytes": 28938,
+      "author": "crseaquist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) crseaquist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-469466029",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261326915",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/469466029/large.jpeg",
+      "bytes": 377949,
+      "author": "Hawk T.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hawk T., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-274868238",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/159095954",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/274868238/large.jpeg",
+      "bytes": 165135,
+      "author": "Dan Horowitz",
+      "license": "CC0-1.0",
+      "attribution": "Dan Horowitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-5705078",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4719612",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5705078/large.jpg",
+      "bytes": 655223,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "thin bill that turns up slightly",
+          "red eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-3090414",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2737658",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3090414/large.jpg",
+      "bytes": 244154,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "thin bill that turns up slightly",
+          "peaked crown"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-207581129",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/122593542",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207581129/large.jpg",
+      "bytes": 469230,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-242873564",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141732209",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242873564/large.jpeg",
+      "bytes": 109020,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye", "dusky gray neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-658315226",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360759385",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/658315226/large.jpg",
+      "bytes": 81833,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.427,
+            "y": 0.53,
+            "width": 0.267,
+            "height": 0.206
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-47450758",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30374433",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47450758/large.jpeg",
+      "bytes": 105536,
+      "author": "Isaac Krone",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.379,
+            "width": 0.202,
+            "height": 0.256
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-13325031",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9736746",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13325031/large.jpg",
+      "bytes": 174959,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-174970603",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104424328",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174970603/large.jpeg",
+      "bytes": 340787,
+      "author": "Rachel Stringham",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rachel Stringham, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky gray neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-205698063",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121549880",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205698063/large.jpg",
+      "bytes": 567166,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-144121553",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/87417616",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/144121553/large.jpeg",
+      "bytes": 246482,
+      "author": "Clay Gibbons",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Clay Gibbons, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-174592328",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104206836",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174592328/large.jpeg",
+      "bytes": 343545,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "red eye",
+          "peaked crown"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-766156356",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416047037",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766156356/large.jpg",
+      "bytes": 1000171,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "dusky gray neck",
+          "red eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-660475426",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360937287",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/660475426/large.jpg",
+      "bytes": 106432,
+      "author": "allan5519",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) allan5519, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "black neck", "peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-179295688",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106698209",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179295688/large.jpeg",
+      "bytes": 315489,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-28250632",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18475206",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28250632/large.jpg",
+      "bytes": 109700,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.357,
+            "width": 0.28,
+            "height": 0.227
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-2994969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2664465",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2994969/large.jpg",
+      "bytes": 196239,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "dusky gray neck",
+          "red eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-176452908",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105198198",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/176452908/large.jpeg",
+      "bytes": 328917,
+      "author": "velodrome",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) velodrome, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye", "dusky gray neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-26381912",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17370494",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26381912/large.jpg",
+      "bytes": 541324,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye", "dusky gray neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-64711012",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40819758",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64711012/large.jpeg",
+      "bytes": 284594,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-112010976",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69079496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112010976/large.jpg",
+      "bytes": 667543,
+      "author": "Herb Hwang",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Herb Hwang, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye", "peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-11384961",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8526073",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11384961/large.jpg",
+      "bytes": 229044,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye", "dusky gray neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-489619231",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/272155443",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/489619231/large.jpeg",
+      "bytes": 395278,
+      "author": "Guillermo Roque",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guillermo Roque, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-11984428",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8904829",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11984428/large.jpeg",
+      "bytes": 414394,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-263344353",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/152541443",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263344353/large.jpg",
+      "bytes": 209896,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-240461852",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/140473205",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/240461852/large.jpeg",
+      "bytes": 364068,
+      "author": "Hawk T.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hawk T., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "dusky gray neck",
+          "red eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-683692680",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374081170",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/683692680/large.jpg",
+      "bytes": 112513,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-477410003",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265759425",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/477410003/large.jpeg",
+      "bytes": 360654,
+      "author": "Viktor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Viktor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "peaked crown"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-437480264",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245184944",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/437480264/large.jpg",
+      "bytes": 357142,
+      "author": "Pat Farris",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pat Farris, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark cap that reaches down behind the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-9060270",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7057930",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9060270/large.jpeg",
+      "bytes": 114562,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["fan of golden feathers behind the eye", "black neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-246633201",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143773627",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246633201/large.jpg",
+      "bytes": 172083,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "thin bill that turns up slightly",
+          "dusky gray neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "eared-grebe-inat-777489177",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421642411",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/777489177/large.jpg",
+      "bytes": 223409,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark cap that reaches down behind the eye",
+          "thin bill that turns up slightly",
+          "dusky gray neck"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

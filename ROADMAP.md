@@ -784,14 +784,29 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - DD-2.4: judge each shot against the table, and link to it from the start of a hunt. A hunt must refuse a table that is not confirmed.
     - Add the other 43 states, those with the most hunters first.
 
-- [ ] **DD-2.6** Loons, grebes, and cormorants pack
-  - **Detail:** sketch
+- [-] **DD-2.6** Loons, grebes, and cormorants pack (Branch: milestone/dd-2.6-loons-grebes-cormorants)
+  - **Detail:** ready
   - **Goal:** Players learn the waterbirds that hunters mistake for ducks and geese, before Hunt Challenge Mode uses them.
+  - **Repos:** duckdeck
   - **Depends on:** DD-2.2
-  - **Scope:** An optional pack of loons, grebes, and cormorants that are regular in the flyways (D-021), with photos, credits, agreed labels, and rules for their age.
-  - **Out of scope:** regulation status (DD-2.3)
-  - **Decisions needed:** which species; the pack's name; whether other birds taken for ducks and geese belong in it
+  - **Scope:**
+    - An optional pack, Loons, Grebes & Cormorants, with the birds that are regular in the flyways (D-021): Common, Red-throated, Pacific, and Yellow-billed Loon; Pied-billed, Horned, Eared, Red-necked, Western, Clark's, and Least Grebe; Double-crested, Neotropic, Great, Brandt's, Pelagic, and Red-faced Cormorant; and the Anhinga
+    - Photos, credits, and agreed labels for all of them (D-067), with rules for their age
+    - The ducks and geese that they are taken for, as look-alikes on both sides
+    - Their place in the federal list of birds that no state may open, because every bird of a pack needs a status (DD-2.3)
+  - **Out of scope:** murres, guillemots, and other seabirds; the Arctic Loon, which reaches only western Alaska
+  - **Decisions needed:** which species and which name (recommended: the 18 species above, and Loons, Grebes & Cormorants); how to tell the age of these birds; which kinds of photos count toward mastery
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Before the merge: start the deploy workflow on the milestone's branch, so that the new photos are uploaded and checked
+    - Demo: screenshots of the settings, the home screen, a loon, a grebe, and a cormorant
   - **Done when:** players can turn on the pack, and it has easy, medium, and hard photos of every bird.
+  - **Plan:**
+    - [ ] **DD-2.6.1** Taxa, names, look-alikes, flyway abundance, and protected status, each with its sources
+    - [ ] **DD-2.6.2** Rules for the age and plumage tags of these birds, and for the kinds of photos that count toward mastery
+    - [ ] **DD-2.6.3** Photos with tags, credits, agreed labels, and smaller copies
+    - [ ] **DD-2.6.4** The pack in the app: settings, home screen, look-alike groups, and downloads
+    - [ ] **DD-2.6.5** Tests, documentation, and a demo
 
 - [ ] **DD-2.4** Hunt Challenge Mode
   - **Detail:** sketch

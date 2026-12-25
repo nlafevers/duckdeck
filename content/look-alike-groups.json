@@ -93,5 +93,10 @@
       "short-billed-dowitcher",
       "long-billed-dowitcher"
     ]
+  },
+  {
+    "id": "yellowlegs",
+    "name": "Yellowlegs and Pectoral Sandpiper",
+    "taxa": ["greater-yellowlegs", "lesser-yellowlegs", "pectoral-sandpiper"]
   }
 ]

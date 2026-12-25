@@ -1,0 +1,2442 @@
+{
+  "taxon": "lesser-yellowlegs",
+  "photos": [
+    {
+      "id": "lesser-yellowlegs-inat-12173599",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9026010",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12173599/large.jpeg",
+      "bytes": 138021,
+      "author": "Jason Hill",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Hill, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.364,
+            "y": 0.336,
+            "width": 0.28,
+            "height": 0.331
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-71979870",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45394808",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71979870/large.jpeg",
+      "bytes": 37172,
+      "author": "natgrace18",
+      "license": "CC0-1.0",
+      "attribution": "natgrace18, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-249110975",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145061274",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249110975/large.jpg",
+      "bytes": 230678,
+      "author": "Devon Bradley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Devon Bradley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.215,
+            "width": 0.13,
+            "height": 0.289
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-33300213",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21518441",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33300213/large.jpeg",
+      "bytes": 166024,
+      "author": "Rocio Reybal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rocio Reybal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "white rump"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-123658655",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75574433",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123658655/large.jpg",
+      "bytes": 109136,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow legs", "finely streaked neck and breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-127264645",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/77799445",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127264645/large.jpeg",
+      "bytes": 171739,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-202562573",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119803213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/202562573/large.jpeg",
+      "bytes": 76083,
+      "author": "Kim Selbee",
+      "license": "CC0-1.0",
+      "attribution": "Kim Selbee, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white rump"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-392725997",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/221747843",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392725997/large.jpg",
+      "bytes": 603928,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.234,
+            "y": 0.098,
+            "width": 0.544,
+            "height": 0.453
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-840869",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/667309",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/840869/large.JPG",
+      "bytes": 74530,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.265,
+            "y": 0.122,
+            "width": 0.529,
+            "height": 0.36
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-123716563",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75608304",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123716563/large.jpeg",
+      "bytes": 269697,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-210882218",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/124418704",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/210882218/large.jpeg",
+      "bytes": 74496,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-296141929",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/170733988",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/296141929/large.jpeg",
+      "bytes": 79562,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-3528936",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/3063104",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3528936/large.jpg",
+      "bytes": 732017,
+      "author": "Michael D Fox",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael D Fox, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-66274102",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/41771081",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66274102/large.jpeg",
+      "bytes": 150868,
+      "author": "Clay",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Clay, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-123819957",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75666501",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123819957/large.jpg",
+      "bytes": 131326,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-135155898",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/82354645",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/135155898/large.jpeg",
+      "bytes": 184507,
+      "author": "Juan Rafael Rodríguez Razgado",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Juan Rafael Rodríguez Razgado, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.477,
+            "y": 0.481,
+            "width": 0.348,
+            "height": 0.394
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-130080894",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/79417209",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130080894/large.jpeg",
+      "bytes": 330300,
+      "author": "Reuven Martin",
+      "license": "CC0-1.0",
+      "attribution": "Reuven Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-203682012",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120428063",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203682012/large.jpg",
+      "bytes": 562515,
+      "author": "Akr",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Akr, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-192595626",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/114029993",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192595626/large.jpg",
+      "bytes": 163968,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-123658646",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75574433",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123658646/large.jpg",
+      "bytes": 78757,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-3390275",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2954976",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3390275/large.JPG",
+      "bytes": 438177,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-188893434",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/111866954",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/188893434/large.jpeg",
+      "bytes": 688166,
+      "author": "Ryan Watson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ryan Watson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.427,
+            "y": 0.355,
+            "width": 0.164,
+            "height": 0.35
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-510326924",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/283988231",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/510326924/large.jpg",
+      "bytes": 276915,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-661637933",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/362507621",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/661637933/large.jpg",
+      "bytes": 210647,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-11155762",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8387467",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11155762/large.jpg",
+      "bytes": 896361,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-484969643",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269711157",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484969643/large.jpg",
+      "bytes": 649459,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.276,
+            "width": 0.28,
+            "height": 0.339
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-126812103",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/77535178",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/126812103/large.jpeg",
+      "bytes": 140832,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "finely streaked neck and breast"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-3390276",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2954976",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3390276/large.JPG",
+      "bytes": 443938,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-91038650",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/57091773",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91038650/large.jpg",
+      "bytes": 928083,
+      "author": "Andrew Hrycyna",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Hrycyna, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-155062016",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/93547983",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155062016/large.jpg",
+      "bytes": 629818,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-6367371",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5165437",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6367371/large.jpg",
+      "bytes": 297910,
+      "author": "Robbie Hannawacker",
+      "license": "CC0-1.0",
+      "attribution": "Robbie Hannawacker, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-146487323",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/88758586",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146487323/large.jpg",
+      "bytes": 247327,
+      "author": "Dale Knox",
+      "license": "CC0-1.0",
+      "attribution": "Dale Knox, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-31397360",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20334113",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31397360/large.jpeg",
+      "bytes": 476839,
+      "author": "Tristan Jobin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-300448585",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/173032675",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300448585/large.jpg",
+      "bytes": 125285,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-2256624",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1855798",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2256624/large.jpg",
+      "bytes": 140026,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.252,
+            "width": 0.28,
+            "height": 0.476
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-23570220",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/15775374",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23570220/large.jpeg",
+      "bytes": 70976,
+      "author": "Carol Ann Vermeer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carol Ann Vermeer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-642528580",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/352054866",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642528580/large.jpg",
+      "bytes": 384710,
+      "author": "Erik Schiff",
+      "license": "CC0-1.0",
+      "attribution": "Erik Schiff, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-2256625",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1855798",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2256625/large.jpg",
+      "bytes": 176669,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-132775521",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80982175",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/132775521/large.jpeg",
+      "bytes": 133563,
+      "author": "Eduardo Luis Beltrocco",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eduardo Luis Beltrocco, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.374,
+            "y": 0.357,
+            "width": 0.248,
+            "height": 0.269
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-9951288",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7613022",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9951288/large.jpg",
+      "bytes": 247446,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.315,
+            "width": 0.373,
+            "height": 0.207
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-10260445",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7802603",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10260445/large.jpeg",
+      "bytes": 545435,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-310580379",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/178479253",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/310580379/large.jpg",
+      "bytes": 308161,
+      "author": "Sunny Zhang 张迎新",
+      "license": "CC0-1.0",
+      "attribution": "Sunny Zhang 张迎新, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-45048473",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28882944",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45048473/large.jpeg",
+      "bytes": 28366,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "below",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-12078517",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8960208",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12078517/large.jpeg",
+      "bytes": 383024,
+      "author": "Reuven Martin",
+      "license": "CC0-1.0",
+      "attribution": "Reuven Martin, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-243877034",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/142267373",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243877034/large.jpeg",
+      "bytes": 27290,
+      "author": "Scott Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Scott Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-71348326",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45006871",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71348326/large.jpg",
+      "bytes": 71166,
+      "author": "Roland Godon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Roland Godon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright yellow legs", "white rump"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-213209185",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/125710466",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/213209185/large.jpeg",
+      "bytes": 277981,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-4759082",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4026385",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4759082/large.jpeg",
+      "bytes": 172980,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-227214313",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/133397910",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/227214313/large.jpeg",
+      "bytes": 298229,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-178573263",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106315864",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/178573263/large.jpg",
+      "bytes": 1268664,
+      "author": "Christian Back",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christian Back, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-10084488",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7694580",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10084488/large.jpg",
+      "bytes": 174605,
+      "author": "Mirko Schoenitz",
+      "license": "CC0-1.0",
+      "attribution": "Mirko Schoenitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-435235610",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/244036046",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435235610/large.jpg",
+      "bytes": 264016,
+      "author": "Joeb",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joeb, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-746053052",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406102498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/746053052/large.jpg",
+      "bytes": 803802,
+      "author": "Katrina Smith",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Katrina Smith, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-164393351",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/98702592",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/164393351/large.jpeg",
+      "bytes": 604100,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-11189610",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8408246",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11189610/large.jpg",
+      "bytes": 562396,
+      "author": "Terry Woodward",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Terry Woodward, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.452,
+            "y": 0.238,
+            "width": 0.404,
+            "height": 0.467
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-333578265",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190306944",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333578265/large.jpeg",
+      "bytes": 141301,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-251749956",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146432184",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251749956/large.jpeg",
+      "bytes": 284758,
+      "author": "Oscar Gonzalez Diaz",
+      "license": "CC0-1.0",
+      "attribution": "Oscar Gonzalez Diaz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-185036114",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109752846",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185036114/large.jpeg",
+      "bytes": 81826,
+      "author": "Cody Stricker",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cody Stricker, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["bright yellow legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.397,
+            "width": 0.295,
+            "height": 0.284
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-136177381",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/82943658",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/136177381/large.jpeg",
+      "bytes": 155840,
+      "author": "Rodrigo Paiva Lázaro",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rodrigo Paiva Lázaro, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-6159725",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5031240",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6159725/large.jpeg",
+      "bytes": 323820,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-443026012",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/247993686",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443026012/large.jpeg",
+      "bytes": 75657,
+      "author": "robinlanark",
+      "license": "CC0-1.0",
+      "attribution": "robinlanark, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-69804965",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/44023866",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/69804965/large.jpg",
+      "bytes": 30768,
+      "author": "RAP",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) RAP, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "white rump"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-210882259",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/124418704",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/210882259/large.jpeg",
+      "bytes": 49334,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white rump"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.075,
+            "width": 0.389,
+            "height": 0.817
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-450889",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361032",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/450889/large.jpg",
+      "bytes": 546976,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-87831619",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/55173605",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/87831619/large.jpg",
+      "bytes": 187468,
+      "author": "Peter Waycik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Waycik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["thin, straight bill, hardly longer than the head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-153203504",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/92520360",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/153203504/large.jpeg",
+      "bytes": 253715,
+      "author": "ChrisMcV",
+      "license": "CC0-1.0",
+      "attribution": "ChrisMcV, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "bright yellow legs",
+          "crisp pale spots on a brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-607169525",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334354258",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/607169525/large.jpg",
+      "bytes": 176715,
+      "author": "Jan Ebr &amp; Ivana Ebrová",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "thin, straight bill, hardly longer than the head",
+          "gray winter plumage"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-inat-60555198",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/38128866",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60555198/large.jpg",
+      "bytes": 624939,
+      "author": "José Jair Texon Zanatta",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) José Jair Texon Zanatta, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright yellow legs"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "lesser-yellowlegs-fws-lesser-yellow-legs-chicks",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/lesser-yellow-legs-chicks",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-06/4936.JPG",
+      "bytes": 3531744,
+      "author": "S/USFWS",
+      "license": "public-domain",
+      "attribution": "S/USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "above",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["downy chicks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

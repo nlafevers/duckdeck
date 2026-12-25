@@ -51,7 +51,7 @@ How the values were set:
 
 Geese have their own scale: the share is of the flyway's goose harvest, not of all waterfowl, and it is an average over ten seasons, because goose harvests change more from year to year. The same percentages apply.
 
-For cranes, rails, gallinules, snipe, and woodcock, the harvest report gives figures too, but each is hunted in its own way, so they cannot be compared as shares. They only show where a bird is regular and which flyways have more of it. Swans, dowitchers, and birds that nobody hunts are rated from surveys and range descriptions. The record's note says what each value rests on.
+For cranes, rails, gallinules, snipe, and woodcock, the harvest report gives figures too, but each is hunted in its own way, so they cannot be compared as shares. They only show where a bird is regular and which flyways have more of it. Swans, dowitchers, yellowlegs, and other birds that nobody hunts are rated from surveys and range descriptions. The record's note says what each value rests on.
 
 Harvest covers U.S. hunting only, and some regional sources describe a single state, so expect to refine these values. The optional `seasons` field is empty until it can be sourced.
 
@@ -161,20 +161,22 @@ Do not use the date for the other geese either, because birds from last year can
 
 In the Swans & Cranes and Marsh Birds packs, field marks show the age where they can (D-080):
 
-| Birds                                                                              | Adult                                                  | Young                                                             |
-| :--------------------------------------------------------------------------------- | :----------------------------------------------------- | :---------------------------------------------------------------- |
-| Swans                                                                              | All white, with a black bill, or orange on a Mute Swan | Gray or brownish feathers, or a pinkish bill                      |
-| Cranes                                                                             | Bare red crown                                         | Rusty head without red                                            |
-| Great Blue Heron                                                                   | White crown with a black stripe                        | Dark cap                                                          |
-| American White Pelican                                                             | White, with a bright orange or yellow bill             | Gray-brown wash on the wings and head                             |
-| Sora                                                                               | Black face                                             | Buffy face and breast without black                               |
-| Virginia Rail                                                                      | Gray cheeks and a clean, rusty breast                  | Dark blotches below                                               |
-| Black Rail                                                                         | Red eye                                                | Black down                                                        |
-| Gallinules                                                                         | Red shield, or purple body                             | Brownish or tan, without a shield                                 |
-| Dowitchers                                                                         | Orange breeding plumage                                | Fresh back feathers with orange edges and stripes, in late summer |
-| King, Clapper, and Ridgway's Rails, Yellow Rail, Wilson's Snipe, American Woodcock | None that a photo shows well                           | Chicks in down                                                    |
+| Birds                                                                              | Adult                                                  | Young                                                              |
+| :--------------------------------------------------------------------------------- | :----------------------------------------------------- | :----------------------------------------------------------------- |
+| Swans                                                                              | All white, with a black bill, or orange on a Mute Swan | Gray or brownish feathers, or a pinkish bill                       |
+| Cranes                                                                             | Bare red crown                                         | Rusty head without red                                             |
+| Great Blue Heron                                                                   | White crown with a black stripe                        | Dark cap                                                           |
+| American White Pelican                                                             | White, with a bright orange or yellow bill             | Gray-brown wash on the wings and head                              |
+| Sora                                                                               | Black face                                             | Buffy face and breast without black                                |
+| Virginia Rail                                                                      | Gray cheeks and a clean, rusty breast                  | Dark blotches below                                                |
+| Black Rail                                                                         | Red eye                                                | Black down                                                         |
+| Gallinules                                                                         | Red shield, or purple body                             | Brownish or tan, without a shield                                  |
+| Dowitchers                                                                         | Orange breeding plumage                                | Fresh back feathers with orange edges and stripes, in late summer  |
+| Yellowlegs                                                                         | Breeding plumage, with dark bars on the flanks         | Crisp pale spots on a brown back, from July to September           |
+| Pectoral Sandpiper                                                                 | None that a photo shows well                           | Rusty edges on the crown and back, with white lines along the back |
+| King, Clapper, and Ridgway's Rails, Yellow Rail, Wilson's Snipe, American Woodcock | None that a photo shows well                           | Chicks in down                                                     |
 
-The date counts for rails from April 1 to May 15, for Wilson's Snipe from April 1 to May 31, and for dowitchers from April 1 to June 30. Do not use it for the American Woodcock, which nests from late winter on and is full-grown within weeks, and not for gallinules, swans, cranes, herons, and pelicans. A bird with chicks is an adult at any time.
+The date counts for rails from April 1 to May 15, for Wilson's Snipe from April 1 to May 31, and for dowitchers, yellowlegs, and the Pectoral Sandpiper from April 1 to June 30. Do not use it for the American Woodcock, which nests from late winter on and is full-grown within weeks, and not for gallinules, swans, cranes, herons, and pelicans. A bird with chicks is an adult at any time.
 
 The sexes of geese and of all birds in these two packs look alike, or nearly so, so `sex` is always `unknown`.
 

@@ -4745,6 +4745,408 @@
     "sha256": "9b5385a17661b8af41ca8c7a8f1a86ae5bc3bea9f4393aaa99d2672c5d73f823",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99116854/large.jpg"
   },
+  "greater-yellowlegs-fws-greater-yellowlegs-0": {
+    "file": "greater-yellowlegs-fws-greater-yellowlegs-0-07576ef1.webp",
+    "bytes": 89248,
+    "sha256": "07576ef15d7c80c1f31378dfddbd6b6d051f8f836864e0058d06679ee26cf334",
+    "original": "https://www.fws.gov/sites/default/files/images/2005-05/125.jpg"
+  },
+  "greater-yellowlegs-fws-greater-yellowlegs-1": {
+    "file": "greater-yellowlegs-fws-greater-yellowlegs-1-a0663889.webp",
+    "bytes": 206724,
+    "sha256": "a06638895a169a29b0be1b4e0f21815c81686f9cd700ac55a0f32e565e0d35e7",
+    "original": "https://www.fws.gov/sites/default/files/images/2015-12/17719.jpg"
+  },
+  "greater-yellowlegs-fws-greater-yellowlegs-3": {
+    "file": "greater-yellowlegs-fws-greater-yellowlegs-3-76f7490d.webp",
+    "bytes": 96290,
+    "sha256": "76f7490d06998b55b28a71bcb71f2e76c0660cfbe387d07c2ce80d944401aed8",
+    "original": "https://www.fws.gov/sites/default/files/images/2015-10/31230.jpg"
+  },
+  "greater-yellowlegs-fws-greater-yellowlegs-4": {
+    "file": "greater-yellowlegs-fws-greater-yellowlegs-4-3ef0b685.webp",
+    "bytes": 43382,
+    "sha256": "3ef0b6857050780ee75de0850b4e10a311f1680205e925c4ed1cd57d6a1368a2",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-03-3/4723.jpg"
+  },
+  "greater-yellowlegs-fws-greater-yellowlegs-7": {
+    "file": "greater-yellowlegs-fws-greater-yellowlegs-7-fdb200ad.webp",
+    "bytes": 18564,
+    "sha256": "fdb200ad6ac82bd2c149aa8c3185eb9cca45cbfe1c950007232dc021d17cbabe",
+    "original": "https://www.fws.gov/sites/default/files/images/2024-12/51156839327_f37baafdbb_o.jpg"
+  },
+  "greater-yellowlegs-fws-greater-yellowlegs-huron-wetland-management-district-south-dakota": {
+    "file": "greater-yellowlegs-fws-greater-yellowlegs-huron-wetland-management-district-south-dakota-4b9eef9d.webp",
+    "bytes": 61968,
+    "sha256": "4b9eef9d72aeec0bde71de37df13b5d70d6f1e1bd86e60032d1909a38306cae9",
+    "original": "https://www.fws.gov/sites/default/files/banner_images/2024-05/greater-yellowlegs.jpg"
+  },
+  "greater-yellowlegs-fws-greater-yellowlegs-texas-wetland": {
+    "file": "greater-yellowlegs-fws-greater-yellowlegs-texas-wetland-61706d51.webp",
+    "bytes": 75196,
+    "sha256": "61706d51261ec9f6b7084e64b0fd6f38097c02c33abdb517110751b23bd25302",
+    "original": "https://www.fws.gov/sites/default/files/images/2025-04/greater-yellowlegs-at-texas-wetland.JPG"
+  },
+  "greater-yellowlegs-inat-11162625": {
+    "file": "greater-yellowlegs-inat-11162625-9cf21b38.webp",
+    "bytes": 44332,
+    "sha256": "9cf21b38f7a2ee133135c8905ecb5fda4153a8010990548d7abed4729d19bc1a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11162625/large.jpg"
+  },
+  "greater-yellowlegs-inat-117174323": {
+    "file": "greater-yellowlegs-inat-117174323-2121cd5f.webp",
+    "bytes": 28438,
+    "sha256": "2121cd5f6190f5515280c93f03a7dbe401cffb070051852f192e023f186d6f00",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/117174323/large.jpeg"
+  },
+  "greater-yellowlegs-inat-12135008": {
+    "file": "greater-yellowlegs-inat-12135008-b48adaa3.webp",
+    "bytes": 39768,
+    "sha256": "b48adaa3c52af7a02ba5bbfc79d4fb37ea59b60f0d872b186ebe1935bcc3bc6c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12135008/large.jpg"
+  },
+  "greater-yellowlegs-inat-125797282": {
+    "file": "greater-yellowlegs-inat-125797282-a802b186.webp",
+    "bytes": 47120,
+    "sha256": "a802b18685807df94f1544d047314a9edfdaecf4e34e087dc6d52e1779d9ba77",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/125797282/large.jpeg"
+  },
+  "greater-yellowlegs-inat-160775514": {
+    "file": "greater-yellowlegs-inat-160775514-3bed8f21.webp",
+    "bytes": 17770,
+    "sha256": "3bed8f217851968b39411e78d1112dad96ef44004cc28c501ffdc807e97ca5ea",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160775514/large.jpeg"
+  },
+  "greater-yellowlegs-inat-179651317": {
+    "file": "greater-yellowlegs-inat-179651317-25331ccf.webp",
+    "bytes": 84796,
+    "sha256": "25331ccfcf08c3cc61898c77e5191c3b100c67377659af775f98f0d89556a61b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/179651317/large.jpg"
+  },
+  "greater-yellowlegs-inat-185102567": {
+    "file": "greater-yellowlegs-inat-185102567-ef3d61df.webp",
+    "bytes": 126046,
+    "sha256": "ef3d61dfa1111a83fe640ac619c5154770b63699e87596ea5eb707ed5ada390c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185102567/large.jpg"
+  },
+  "greater-yellowlegs-inat-196671126": {
+    "file": "greater-yellowlegs-inat-196671126-8e507446.webp",
+    "bytes": 45566,
+    "sha256": "8e507446ab4177fede4c2687afbc353ca6e3a936da368329ec190af2783b5156",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196671126/large.jpg"
+  },
+  "greater-yellowlegs-inat-196671143": {
+    "file": "greater-yellowlegs-inat-196671143-39a0214b.webp",
+    "bytes": 40874,
+    "sha256": "39a0214b6dcd1c5a3bf20008d0e30c888ade62467f03c7e7ff34f1bb674ffb0f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/196671143/large.jpg"
+  },
+  "greater-yellowlegs-inat-223080663": {
+    "file": "greater-yellowlegs-inat-223080663-d93d3bdf.webp",
+    "bytes": 78672,
+    "sha256": "d93d3bdf2fdd483e886b73ef5e4242e3086d2f55c4b77d5183301fd14fd99921",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/223080663/large.jpeg"
+  },
+  "greater-yellowlegs-inat-224345515": {
+    "file": "greater-yellowlegs-inat-224345515-8af28f5f.webp",
+    "bytes": 40642,
+    "sha256": "8af28f5f555230d5a82e4bd6463f2b2df7ca48940818c92b7ac00b505b981b1e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/224345515/large.jpeg"
+  },
+  "greater-yellowlegs-inat-228277174": {
+    "file": "greater-yellowlegs-inat-228277174-9504b4f1.webp",
+    "bytes": 144230,
+    "sha256": "9504b4f1072fa47fd0b532064f58ae86a7993c41e693de55ba1f751ca40da76b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/228277174/large.jpeg"
+  },
+  "greater-yellowlegs-inat-23570200": {
+    "file": "greater-yellowlegs-inat-23570200-88527a53.webp",
+    "bytes": 66306,
+    "sha256": "88527a53afe42a219f3076634476af57dfc91764fb65047a195ad0ca667823ed",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23570200/large.jpeg"
+  },
+  "greater-yellowlegs-inat-2394905": {
+    "file": "greater-yellowlegs-inat-2394905-fcece271.webp",
+    "bytes": 23904,
+    "sha256": "fcece271d51c0318b418ecacd061433ed6de1956e1f48518aefd704a6609af0e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2394905/large.jpg"
+  },
+  "greater-yellowlegs-inat-2394906": {
+    "file": "greater-yellowlegs-inat-2394906-f5955b1a.webp",
+    "bytes": 27590,
+    "sha256": "f5955b1a682d41bdb74177700ae59dd738bf646ca327d98724381fe9a1aac1fe",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2394906/large.jpg"
+  },
+  "greater-yellowlegs-inat-242744257": {
+    "file": "greater-yellowlegs-inat-242744257-7d0588fa.webp",
+    "bytes": 58266,
+    "sha256": "7d0588fa6a38667d31180ec745ea043554161941ce3cb10717e0c32918f3bfa1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/242744257/large.jpg"
+  },
+  "greater-yellowlegs-inat-264906255": {
+    "file": "greater-yellowlegs-inat-264906255-ad29cc3e.webp",
+    "bytes": 89788,
+    "sha256": "ad29cc3ea64fdc25b3c9e2ba8df3b4ef7b909b4c3ebd15e913652a0e48efdb00",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/264906255/large.jpg"
+  },
+  "greater-yellowlegs-inat-264906274": {
+    "file": "greater-yellowlegs-inat-264906274-57978704.webp",
+    "bytes": 87386,
+    "sha256": "5797870407671bfb3d6a0e768476c53cdb63a0d5997b9056ea9e17759b1cb904",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/264906274/large.jpg"
+  },
+  "greater-yellowlegs-inat-2661860": {
+    "file": "greater-yellowlegs-inat-2661860-a0a4825c.webp",
+    "bytes": 54992,
+    "sha256": "a0a4825c1019600d8503c66c675696a66c68a1e2cbbe194e8b898b7722c6df0d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2661860/large.jpg"
+  },
+  "greater-yellowlegs-inat-2661865": {
+    "file": "greater-yellowlegs-inat-2661865-80404c34.webp",
+    "bytes": 49312,
+    "sha256": "80404c341c75634cef97445956181b3d0cfa03049492caac79a09880e035be22",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2661865/large.jpg"
+  },
+  "greater-yellowlegs-inat-2661866": {
+    "file": "greater-yellowlegs-inat-2661866-e4c7c420.webp",
+    "bytes": 28360,
+    "sha256": "e4c7c4201545414dd6c201a5e4ee8a5df3840f09a941d4ee4d7a0eca1d23a2e3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2661866/large.jpg"
+  },
+  "greater-yellowlegs-inat-271710975": {
+    "file": "greater-yellowlegs-inat-271710975-14126ece.webp",
+    "bytes": 13502,
+    "sha256": "14126ece1f9fb8353c61dba2c441eba012f020800a070b351e1e76f121c1ebed",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/271710975/large.jpeg"
+  },
+  "greater-yellowlegs-inat-27553329": {
+    "file": "greater-yellowlegs-inat-27553329-75c8c9d4.webp",
+    "bytes": 105644,
+    "sha256": "75c8c9d49e70dafa3e107582b68269f55989611417fa79da58999891c572e0f2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27553329/large.jpg"
+  },
+  "greater-yellowlegs-inat-2787901": {
+    "file": "greater-yellowlegs-inat-2787901-d8eb5a7e.webp",
+    "bytes": 7142,
+    "sha256": "d8eb5a7e5abcc69e5530c611703c11ffac6ccf6f2efad781800533b17bb1a7bf",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2787901/large.jpg"
+  },
+  "greater-yellowlegs-inat-290140442": {
+    "file": "greater-yellowlegs-inat-290140442-9d44af36.webp",
+    "bytes": 67202,
+    "sha256": "9d44af36d1ecfc389b369da8e87e8b813eab04663a26588212c4f364d9f1930d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/290140442/large.jpeg"
+  },
+  "greater-yellowlegs-inat-31331673": {
+    "file": "greater-yellowlegs-inat-31331673-de125426.webp",
+    "bytes": 87904,
+    "sha256": "de12542694aef3a836c4008d13a577ee3d326e32d43f8376fa45ceca98a7616e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31331673/large.jpg"
+  },
+  "greater-yellowlegs-inat-313799273": {
+    "file": "greater-yellowlegs-inat-313799273-de678619.webp",
+    "bytes": 19702,
+    "sha256": "de678619447b034a3239bf5ccbfafdc61e73b912412da41ffcbd80961a0656e6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/313799273/large.jpg"
+  },
+  "greater-yellowlegs-inat-3203255": {
+    "file": "greater-yellowlegs-inat-3203255-b29dbc2e.webp",
+    "bytes": 46782,
+    "sha256": "b29dbc2e2885db3058f79b6d6b23e8a1430e485aba000e19550084019fdec1d3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3203255/large.jpg"
+  },
+  "greater-yellowlegs-inat-332374103": {
+    "file": "greater-yellowlegs-inat-332374103-23ea52f2.webp",
+    "bytes": 103188,
+    "sha256": "23ea52f20c3fa8b00fb385ae2c6f67190f11ffbccd083c5be0a96fee447b6478",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/332374103/large.jpeg"
+  },
+  "greater-yellowlegs-inat-334220940": {
+    "file": "greater-yellowlegs-inat-334220940-d7d5c2ad.webp",
+    "bytes": 124402,
+    "sha256": "d7d5c2add43c76b78101196677e11f202789fc930903195a29f79a179c4ed0d8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/334220940/large.jpg"
+  },
+  "greater-yellowlegs-inat-341312687": {
+    "file": "greater-yellowlegs-inat-341312687-07b1e645.webp",
+    "bytes": 34064,
+    "sha256": "07b1e645587cea2510cb28e9c95dea6d3da6fbd6468a9d5d8268b7825bd74cec",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/341312687/large.jpeg"
+  },
+  "greater-yellowlegs-inat-344470312": {
+    "file": "greater-yellowlegs-inat-344470312-80c91bc2.webp",
+    "bytes": 159800,
+    "sha256": "80c91bc291bfd330731d984d469f02a058faa57fd9fa82ad52c7d7a1b67723dd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/344470312/large.jpg"
+  },
+  "greater-yellowlegs-inat-353396639": {
+    "file": "greater-yellowlegs-inat-353396639-c983ac8d.webp",
+    "bytes": 99814,
+    "sha256": "c983ac8de8caf6f666cc101dd741502a7099f6e6e678f0c5f595c473970f12fa",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/353396639/large.jpg"
+  },
+  "greater-yellowlegs-inat-370583154": {
+    "file": "greater-yellowlegs-inat-370583154-6b31b169.webp",
+    "bytes": 75908,
+    "sha256": "6b31b1691364b71d8b50f9b4012dce56f417632cff4a1b795577a83922900c0a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370583154/large.jpg"
+  },
+  "greater-yellowlegs-inat-370583198": {
+    "file": "greater-yellowlegs-inat-370583198-fcdc7bb6.webp",
+    "bytes": 73236,
+    "sha256": "fcdc7bb650bdf3ae2e20d424c4766f877184307ae4035731f379b2f7010257c8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/370583198/large.jpg"
+  },
+  "greater-yellowlegs-inat-390215416": {
+    "file": "greater-yellowlegs-inat-390215416-af346f36.webp",
+    "bytes": 125016,
+    "sha256": "af346f36cb3f5182aa4c2bf0a916b99393e7f10f80fc28b301c9a0a681896d12",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/390215416/large.jpeg"
+  },
+  "greater-yellowlegs-inat-396165099": {
+    "file": "greater-yellowlegs-inat-396165099-aab12135.webp",
+    "bytes": 55838,
+    "sha256": "aab12135df8ea45a56dc6d5bdf3d61effe1867b21cfe9f6c2e05fcf6e862691f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/396165099/large.jpg"
+  },
+  "greater-yellowlegs-inat-433087980": {
+    "file": "greater-yellowlegs-inat-433087980-d739250f.webp",
+    "bytes": 91530,
+    "sha256": "d739250f56a5bf25a2ffe95ad7dcc0dd0b450151d36c9d727f25cc48b85000ac",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/433087980/large.jpg"
+  },
+  "greater-yellowlegs-inat-45102142": {
+    "file": "greater-yellowlegs-inat-45102142-852f4a2a.webp",
+    "bytes": 114760,
+    "sha256": "852f4a2a08933c3c3188201cf65e0f8659b286fba17d4ad91c9d3d5ff7dcccb2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/45102142/large.jpg"
+  },
+  "greater-yellowlegs-inat-458638221": {
+    "file": "greater-yellowlegs-inat-458638221-a9ef1397.webp",
+    "bytes": 4086,
+    "sha256": "a9ef1397607444ffa942fc559e19b6cb215835d5a16e419f0c70a1ad93d916bd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/458638221/large.jpeg"
+  },
+  "greater-yellowlegs-inat-461124288": {
+    "file": "greater-yellowlegs-inat-461124288-0e173044.webp",
+    "bytes": 22100,
+    "sha256": "0e173044dc244e76f5f0d5beb0e421df2c6b8872112946ef3740b9f76187fe97",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/461124288/large.jpg"
+  },
+  "greater-yellowlegs-inat-465934010": {
+    "file": "greater-yellowlegs-inat-465934010-960a49d7.webp",
+    "bytes": 15706,
+    "sha256": "960a49d7dca66737780eb793d8da14d05fad82a75734dd401cbc9ea2987b237f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/465934010/large.jpg"
+  },
+  "greater-yellowlegs-inat-469936504": {
+    "file": "greater-yellowlegs-inat-469936504-8f1ae005.webp",
+    "bytes": 15090,
+    "sha256": "8f1ae005b0e367fdc20c1aca485aeba3f2d525bf388aad76dab009a63c5c4bfd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/469936504/large.jpg"
+  },
+  "greater-yellowlegs-inat-505471100": {
+    "file": "greater-yellowlegs-inat-505471100-69d76f1b.webp",
+    "bytes": 93918,
+    "sha256": "69d76f1b2911263f7eb0ccadcc98514bdca5718ef6268c6590969631aa56aef6",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/505471100/large.jpg"
+  },
+  "greater-yellowlegs-inat-574422083": {
+    "file": "greater-yellowlegs-inat-574422083-11762354.webp",
+    "bytes": 109594,
+    "sha256": "11762354f0b39b8b3adc76d605de953d56265d61b6b89ca2a348c1352d271872",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/574422083/large.jpg"
+  },
+  "greater-yellowlegs-inat-59607223": {
+    "file": "greater-yellowlegs-inat-59607223-b2fcc7aa.webp",
+    "bytes": 147886,
+    "sha256": "b2fcc7aac7c210442295b287d407ae61f68aafe1ff0a7b675d094476139dacf4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/59607223/large.jpg"
+  },
+  "greater-yellowlegs-inat-60350261": {
+    "file": "greater-yellowlegs-inat-60350261-ac0ff379.webp",
+    "bytes": 80552,
+    "sha256": "ac0ff379b8eac597a362bef26f3023f649ab3e8429bf0272c162c525a0270986",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60350261/large.jpeg"
+  },
+  "greater-yellowlegs-inat-604442200": {
+    "file": "greater-yellowlegs-inat-604442200-21b1634a.webp",
+    "bytes": 38462,
+    "sha256": "21b1634ab04ec9bfb680ea12fa7978c56f087b6797f472ef135e4cc9a7e57f2c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/604442200/large.jpg"
+  },
+  "greater-yellowlegs-inat-617949266": {
+    "file": "greater-yellowlegs-inat-617949266-12bbff13.webp",
+    "bytes": 75104,
+    "sha256": "12bbff13c6942eb80b4139044fe5c1f02156a65019c926880b6a537de9770fef",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/617949266/large.jpg"
+  },
+  "greater-yellowlegs-inat-62117096": {
+    "file": "greater-yellowlegs-inat-62117096-0d48a609.webp",
+    "bytes": 67516,
+    "sha256": "0d48a609db14bad99f95fa27eebc72c3b391f555dcf5a7b54c342bc9ac0952e1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/62117096/large.jpg"
+  },
+  "greater-yellowlegs-inat-62117176": {
+    "file": "greater-yellowlegs-inat-62117176-46fa4468.webp",
+    "bytes": 45668,
+    "sha256": "46fa4468a4fed4a2226284e408675ff2411ac68dac7e718370712bc6e55ebdb4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/62117176/large.jpg"
+  },
+  "greater-yellowlegs-inat-65334908": {
+    "file": "greater-yellowlegs-inat-65334908-02b322dd.webp",
+    "bytes": 119056,
+    "sha256": "02b322dd84b71d7ff0ee2320132f171a601876f322e193147944a68462ea1d79",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/65334908/large.jpg"
+  },
+  "greater-yellowlegs-inat-668526420": {
+    "file": "greater-yellowlegs-inat-668526420-b7c90fd4.webp",
+    "bytes": 238558,
+    "sha256": "b7c90fd4bf5b77c23d08909768e9902321bcbb559272a5e3cb2e892812946469",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/668526420/large.jpg"
+  },
+  "greater-yellowlegs-inat-67069944": {
+    "file": "greater-yellowlegs-inat-67069944-5868455a.webp",
+    "bytes": 44616,
+    "sha256": "5868455a806540f015c9cb07ba66c2baa7970b34b6e81bda414c43ed9b038990",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/67069944/large.jpeg"
+  },
+  "greater-yellowlegs-inat-67498272": {
+    "file": "greater-yellowlegs-inat-67498272-c7e3fcca.webp",
+    "bytes": 41196,
+    "sha256": "c7e3fccac8b27a81882469b14a583ebe764fcbf1a7d3b67c7a4f742d687cbbb7",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/67498272/large.jpeg"
+  },
+  "greater-yellowlegs-inat-68313087": {
+    "file": "greater-yellowlegs-inat-68313087-4f272550.webp",
+    "bytes": 162650,
+    "sha256": "4f2725505e0776fd873adb1bbc0d72f5f0ca3d53989735649096df12b7e45ece",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/68313087/large.jpg"
+  },
+  "greater-yellowlegs-inat-721081414": {
+    "file": "greater-yellowlegs-inat-721081414-64b6df0e.webp",
+    "bytes": 37500,
+    "sha256": "64b6df0eab752e03999a8aa0218af228d85044964cc1d7918972ce5ce796be13",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/721081414/large.jpg"
+  },
+  "greater-yellowlegs-inat-7679537": {
+    "file": "greater-yellowlegs-inat-7679537-1cf85467.webp",
+    "bytes": 86790,
+    "sha256": "1cf8546798381a2b434b352914f733cd2d324ef7b19fb40acd0b17a1ff776b05",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/7679537/large.jpeg"
+  },
+  "greater-yellowlegs-inat-93878195": {
+    "file": "greater-yellowlegs-inat-93878195-860d6a46.webp",
+    "bytes": 318734,
+    "sha256": "860d6a46eb9e9c641132fa0f068821f8d0de0742532930ad778dcd2c4831c6ab",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/93878195/large.jpg"
+  },
+  "greater-yellowlegs-inat-9795394": {
+    "file": "greater-yellowlegs-inat-9795394-6208ee9e.webp",
+    "bytes": 11654,
+    "sha256": "6208ee9edf2e7e72ae23e9b9095c3140d8bce65c9521a813de55d07789be0c3c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/9795394/large.jpg"
+  },
   "green-winged-teal-inat-178966976": {
     "file": "green-winged-teal-inat-178966976-8a063245.webp",
     "bytes": 144054,
@@ -5620,6 +6022,420 @@
     "bytes": 69732,
     "sha256": "802589878203ef447b976a4aa014bb0100a65b4f279624e6c9a05009eedcdedc",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/763830620/large.jpg"
+  },
+  "lesser-yellowlegs-fws-lesser-yellow-legs-chicks": {
+    "file": "lesser-yellowlegs-fws-lesser-yellow-legs-chicks-9810318b.webp",
+    "bytes": 217694,
+    "sha256": "9810318bfd95b1ecff5e2f80fdeb1f7626bcf9323ccac79280a9ae0facd87fe5",
+    "original": "https://www.fws.gov/sites/default/files/images/2006-06/4936.JPG"
+  },
+  "lesser-yellowlegs-inat-10084488": {
+    "file": "lesser-yellowlegs-inat-10084488-9bcd51bd.webp",
+    "bytes": 36882,
+    "sha256": "9bcd51bd15c0c20b52b1b632c1ce2c088a899ca5d31654fe7f5f2b3d760bc9e8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/10084488/large.jpg"
+  },
+  "lesser-yellowlegs-inat-10260445": {
+    "file": "lesser-yellowlegs-inat-10260445-e7ad5e08.webp",
+    "bytes": 197332,
+    "sha256": "e7ad5e0824e2a845cd0120347e457c85b38a96cb5dc38fa79a4b751793ee04a7",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/10260445/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-11155762": {
+    "file": "lesser-yellowlegs-inat-11155762-aebda743.webp",
+    "bytes": 142702,
+    "sha256": "aebda743837ecd05f1c2a1f5dbb044a0b403eb5581faac0451273249696f3b7a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11155762/large.jpg"
+  },
+  "lesser-yellowlegs-inat-11189610": {
+    "file": "lesser-yellowlegs-inat-11189610-ad8aa175.webp",
+    "bytes": 26348,
+    "sha256": "ad8aa1751a6704255064656f584c2c7df2779b1fb3afe4ef4c3f95be25869f57",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/11189610/large.jpg"
+  },
+  "lesser-yellowlegs-inat-12078517": {
+    "file": "lesser-yellowlegs-inat-12078517-1e988e50.webp",
+    "bytes": 243636,
+    "sha256": "1e988e50d31d8c738231b1be69e2578bd5784d5e5bdb6b9748282df4f6508733",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12078517/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-12173599": {
+    "file": "lesser-yellowlegs-inat-12173599-d63874be.webp",
+    "bytes": 50778,
+    "sha256": "d63874be4c48155f1648dbd0ef1b81e0ffd97964d2bd01e360c2881d85eae7c0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/12173599/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-123658646": {
+    "file": "lesser-yellowlegs-inat-123658646-65226434.webp",
+    "bytes": 25030,
+    "sha256": "65226434fc5d0ddf0ff0981061e0e215ed5ceef6a91e4878a65d4e3edf003794",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123658646/large.jpg"
+  },
+  "lesser-yellowlegs-inat-123658655": {
+    "file": "lesser-yellowlegs-inat-123658655-cd7f57a0.webp",
+    "bytes": 30428,
+    "sha256": "cd7f57a0e2f8696be7d39eed641b04b16a1fd62510b772734a04b084b034ea38",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123658655/large.jpg"
+  },
+  "lesser-yellowlegs-inat-123716563": {
+    "file": "lesser-yellowlegs-inat-123716563-1b8587d1.webp",
+    "bytes": 77878,
+    "sha256": "1b8587d1af0b248fcfd1dfe808c9ac404e20915e10bcb4366c3e3329e7fa31e8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123716563/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-123819957": {
+    "file": "lesser-yellowlegs-inat-123819957-d078f1ba.webp",
+    "bytes": 51134,
+    "sha256": "d078f1ba30f07dfe950e663ba75193d57f8047dc5c8a9df8d856d6c6c7fabb16",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/123819957/large.jpg"
+  },
+  "lesser-yellowlegs-inat-126812103": {
+    "file": "lesser-yellowlegs-inat-126812103-80195a86.webp",
+    "bytes": 53370,
+    "sha256": "80195a863def34b81d460462ceac36809813895901ef47f4d8ae1c63b33366a8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126812103/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-127264645": {
+    "file": "lesser-yellowlegs-inat-127264645-07dc5f95.webp",
+    "bytes": 81446,
+    "sha256": "07dc5f95a3f5268abc366c3e4ccf3c94a1b3d472c9b4c04498abf88acdb84cc2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/127264645/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-130080894": {
+    "file": "lesser-yellowlegs-inat-130080894-06821ceb.webp",
+    "bytes": 139242,
+    "sha256": "06821ceb6f4ef2f9fbdafe2260722a119424d5b8df08306ddb8e26ad941659f3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/130080894/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-132775521": {
+    "file": "lesser-yellowlegs-inat-132775521-dc8229c5.webp",
+    "bytes": 48090,
+    "sha256": "dc8229c58a74942d4fc440936e657c152fe61b75b539eaef813122ab37b16b3c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/132775521/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-135155898": {
+    "file": "lesser-yellowlegs-inat-135155898-6db6f9ad.webp",
+    "bytes": 39776,
+    "sha256": "6db6f9addd9b2ab53723bfd47041191e3da0a3dbe4b54709425e501695e9fbad",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/135155898/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-136177381": {
+    "file": "lesser-yellowlegs-inat-136177381-a982ae8c.webp",
+    "bytes": 72974,
+    "sha256": "a982ae8c03b4f4eb746502da33673335402bafb0b524d828b534a0763a03779e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/136177381/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-146487323": {
+    "file": "lesser-yellowlegs-inat-146487323-30a62af4.webp",
+    "bytes": 95818,
+    "sha256": "30a62af4a6df6596afc95cc23acced87287bebe33a27be3ec5330afeed836d1d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/146487323/large.jpg"
+  },
+  "lesser-yellowlegs-inat-153203504": {
+    "file": "lesser-yellowlegs-inat-153203504-430e222c.webp",
+    "bytes": 74346,
+    "sha256": "430e222c005856ff085e6629605f64093830496986257067766a298123f5e7f5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/153203504/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-155062016": {
+    "file": "lesser-yellowlegs-inat-155062016-9d46bcfc.webp",
+    "bytes": 64422,
+    "sha256": "9d46bcfcaa6874279d2b48dc82625a68328e2240646a6dd416a2c3a623e4089f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/155062016/large.jpg"
+  },
+  "lesser-yellowlegs-inat-164393351": {
+    "file": "lesser-yellowlegs-inat-164393351-b7f2e503.webp",
+    "bytes": 77942,
+    "sha256": "b7f2e50330c02bcab5698fdb3e4ddfe08d6ab5d6b17090e1d03dc3f716d78c6a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/164393351/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-178573263": {
+    "file": "lesser-yellowlegs-inat-178573263-541f7c65.webp",
+    "bytes": 123152,
+    "sha256": "541f7c652e90f2db1743987ad24a4caa040a44d28657319dd25ae852725359bb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/178573263/large.jpg"
+  },
+  "lesser-yellowlegs-inat-185036114": {
+    "file": "lesser-yellowlegs-inat-185036114-3525821a.webp",
+    "bytes": 7952,
+    "sha256": "3525821a4c70093416d97f4441dcebdcff7cd5b4deffc21b411b23bbe9590d72",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/185036114/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-188893434": {
+    "file": "lesser-yellowlegs-inat-188893434-304ede4c.webp",
+    "bytes": 148364,
+    "sha256": "304ede4c824ab185fecb188d3c14db5eb9a142760ba1c88eaf24357ce11d802c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188893434/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-192595626": {
+    "file": "lesser-yellowlegs-inat-192595626-1d9d1ed8.webp",
+    "bytes": 60716,
+    "sha256": "1d9d1ed88249908f36c2ac89d5730cfd0769cefe45a76aa4a305b56fcfd62260",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/192595626/large.jpg"
+  },
+  "lesser-yellowlegs-inat-202562573": {
+    "file": "lesser-yellowlegs-inat-202562573-b8b1581a.webp",
+    "bytes": 17088,
+    "sha256": "b8b1581a65defcea043f4e58034c3bf1d1c00aa5a0bef08c0ea45dc65dad75ca",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/202562573/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-203682012": {
+    "file": "lesser-yellowlegs-inat-203682012-d36fde37.webp",
+    "bytes": 332234,
+    "sha256": "d36fde376261983ae660822929a83f09afb7a14284df8a61158fc3dcf3070ee4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/203682012/large.jpg"
+  },
+  "lesser-yellowlegs-inat-210882218": {
+    "file": "lesser-yellowlegs-inat-210882218-53a880eb.webp",
+    "bytes": 32346,
+    "sha256": "53a880ebd6a691f8fe5d8612ecafefc3df611e96bb954ce104be620022a5fef8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/210882218/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-210882259": {
+    "file": "lesser-yellowlegs-inat-210882259-3efcd322.webp",
+    "bytes": 15588,
+    "sha256": "3efcd3227776aaee70d82e9e628fcd62236999766dcc3d38f217df1f4d4d49ed",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/210882259/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-213209185": {
+    "file": "lesser-yellowlegs-inat-213209185-dc4a22cf.webp",
+    "bytes": 120278,
+    "sha256": "dc4a22cf8952deccb65a36cce56161c33ca4ebb8258f8591f9bd84e283ddb3c7",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/213209185/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-2256624": {
+    "file": "lesser-yellowlegs-inat-2256624-e4f19615.webp",
+    "bytes": 37446,
+    "sha256": "e4f19615db62995038b5bb5e18cd2b413e2b94775e42d8179972cadb4bc636b1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2256624/large.jpg"
+  },
+  "lesser-yellowlegs-inat-2256625": {
+    "file": "lesser-yellowlegs-inat-2256625-380bee3d.webp",
+    "bytes": 55558,
+    "sha256": "380bee3dbdfe9710601e003e1c07d0593e232d364f1a4ac7522fc2f5d51122d4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/2256625/large.jpg"
+  },
+  "lesser-yellowlegs-inat-227214313": {
+    "file": "lesser-yellowlegs-inat-227214313-2e9cd80c.webp",
+    "bytes": 90128,
+    "sha256": "2e9cd80c800d848859bb0e6c85b11c9efc951cfe3c364f938dc09cf9acdf21a4",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/227214313/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-23570220": {
+    "file": "lesser-yellowlegs-inat-23570220-f269567f.webp",
+    "bytes": 19408,
+    "sha256": "f269567f0cdd932afb18e3d185ea72bf7708d57628bf4dbd172f8bd78bf8cf5b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/23570220/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-243877034": {
+    "file": "lesser-yellowlegs-inat-243877034-9cf16030.webp",
+    "bytes": 10846,
+    "sha256": "9cf16030d893dd8cd87e278364027f61c5d897646b4ad1237fc63c53f2bc04f2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/243877034/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-249110975": {
+    "file": "lesser-yellowlegs-inat-249110975-9ec1476a.webp",
+    "bytes": 53446,
+    "sha256": "9ec1476a9bd892ed202d774a9eff7010d9241a1cfd0ba2ca7e7daea94e7dc21e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/249110975/large.jpg"
+  },
+  "lesser-yellowlegs-inat-251749956": {
+    "file": "lesser-yellowlegs-inat-251749956-23a8a2c4.webp",
+    "bytes": 48472,
+    "sha256": "23a8a2c4054d66f3143bedda819e3d5d383d6cac1f2fca3f8947f3e6e60746c5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/251749956/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-296141929": {
+    "file": "lesser-yellowlegs-inat-296141929-94464fae.webp",
+    "bytes": 17604,
+    "sha256": "94464fae8df04484036c84fe9c6f113d51758a8e9535be7e35ce51d96461d65c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/296141929/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-300448585": {
+    "file": "lesser-yellowlegs-inat-300448585-073e9c9f.webp",
+    "bytes": 54802,
+    "sha256": "073e9c9f1d89d96ab62d18d376101fc0b0a518677c0c3e944e0bd2e60766fd43",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/300448585/large.jpg"
+  },
+  "lesser-yellowlegs-inat-310580379": {
+    "file": "lesser-yellowlegs-inat-310580379-15c14add.webp",
+    "bytes": 67108,
+    "sha256": "15c14addd5f86609bfd16b4f82bab06b91a57bf565aa1f024a1f509f743d86a9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/310580379/large.jpg"
+  },
+  "lesser-yellowlegs-inat-31397360": {
+    "file": "lesser-yellowlegs-inat-31397360-84364cc0.webp",
+    "bytes": 49416,
+    "sha256": "84364cc00057917f6d4c86b89a20b2892b7fe8f63d9c495c3fbdfe6c204825e3",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31397360/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-33300213": {
+    "file": "lesser-yellowlegs-inat-33300213-8ccaa01d.webp",
+    "bytes": 73566,
+    "sha256": "8ccaa01df2ba644d76cf0256f8aa512e5e2f743776a4f642ea68f7010cce9633",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/33300213/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-333578265": {
+    "file": "lesser-yellowlegs-inat-333578265-bec49125.webp",
+    "bytes": 51582,
+    "sha256": "bec4912515cd4c630f9ef3e9114fa027ffda89694191e0e8692172c2fdea5b13",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/333578265/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-3390275": {
+    "file": "lesser-yellowlegs-inat-3390275-9bf7b537.webp",
+    "bytes": 92266,
+    "sha256": "9bf7b537d1d0d394193b705c3f2b310f2d5ae5e77ad79a22f41d993f1e43447d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3390275/large.JPG"
+  },
+  "lesser-yellowlegs-inat-3390276": {
+    "file": "lesser-yellowlegs-inat-3390276-2ba27fc6.webp",
+    "bytes": 99566,
+    "sha256": "2ba27fc665cc3984e7b4a1d639b11217f66384eb7afd30214e266ac83ceec272",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3390276/large.JPG"
+  },
+  "lesser-yellowlegs-inat-3528936": {
+    "file": "lesser-yellowlegs-inat-3528936-25940ee3.webp",
+    "bytes": 98814,
+    "sha256": "25940ee38d120a297501316127e2eff7c97669f9b8be92b95ec8972ac0674c2a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/3528936/large.jpg"
+  },
+  "lesser-yellowlegs-inat-392725997": {
+    "file": "lesser-yellowlegs-inat-392725997-dca96308.webp",
+    "bytes": 107054,
+    "sha256": "dca96308700fe9bc98fb71cca4d9f29797d6ea4bee24bb19246be1a398224038",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/392725997/large.jpg"
+  },
+  "lesser-yellowlegs-inat-435235610": {
+    "file": "lesser-yellowlegs-inat-435235610-ef6711e7.webp",
+    "bytes": 76510,
+    "sha256": "ef6711e77e1cc92bf76aaf51c33a4a7ffb7050948071a4af1928eba637990b9e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/435235610/large.jpg"
+  },
+  "lesser-yellowlegs-inat-443026012": {
+    "file": "lesser-yellowlegs-inat-443026012-f9ca5637.webp",
+    "bytes": 25600,
+    "sha256": "f9ca5637462a7a2b2a7517d3ef765009ae456b9008f15fa6140915af0d26581d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/443026012/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-45048473": {
+    "file": "lesser-yellowlegs-inat-45048473-7cbf3604.webp",
+    "bytes": 5164,
+    "sha256": "7cbf3604f676bf1542b28e094ba19cd78153201580a7b41e324d8e8264634f1e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/45048473/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-450889": {
+    "file": "lesser-yellowlegs-inat-450889-c9a4666f.webp",
+    "bytes": 100368,
+    "sha256": "c9a4666f8b84b5a7c9e2fa6a4231c035f453fe394c01cdd947c2ef514a9ea59e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/450889/large.jpg"
+  },
+  "lesser-yellowlegs-inat-4759082": {
+    "file": "lesser-yellowlegs-inat-4759082-e110c745.webp",
+    "bytes": 31866,
+    "sha256": "e110c74558209ebd343d357af8a68b2163f037abea5a14a233834a3b204a368d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4759082/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-484969643": {
+    "file": "lesser-yellowlegs-inat-484969643-c8ce42a3.webp",
+    "bytes": 54152,
+    "sha256": "c8ce42a30c67df5cc0e4032da7c34b0149b20132b69d0bff0da4989334cd9f51",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/484969643/large.jpg"
+  },
+  "lesser-yellowlegs-inat-510326924": {
+    "file": "lesser-yellowlegs-inat-510326924-ca95cef6.webp",
+    "bytes": 144364,
+    "sha256": "ca95cef6d54fcb176a6eeb2235c6eb50fd7ba64446dd30fd194250c285d0df70",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/510326924/large.jpg"
+  },
+  "lesser-yellowlegs-inat-60555198": {
+    "file": "lesser-yellowlegs-inat-60555198-70d8e266.webp",
+    "bytes": 30598,
+    "sha256": "70d8e266793a33d829d028cf68c6ca754e3d13d8823c647640eac516baf5d37b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/60555198/large.jpg"
+  },
+  "lesser-yellowlegs-inat-607169525": {
+    "file": "lesser-yellowlegs-inat-607169525-0aac646a.webp",
+    "bytes": 21732,
+    "sha256": "0aac646ae136f0a4431a3f2a3621a4e169ed898b6e76c317567c1703e29c461d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/607169525/large.jpg"
+  },
+  "lesser-yellowlegs-inat-6159725": {
+    "file": "lesser-yellowlegs-inat-6159725-c4c738a4.webp",
+    "bytes": 57784,
+    "sha256": "c4c738a435807565b6d5da4f0540863b7d9e09d3f380a007d8ae0f1ee5d87977",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6159725/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-6367371": {
+    "file": "lesser-yellowlegs-inat-6367371-fba284c0.webp",
+    "bytes": 38698,
+    "sha256": "fba284c03f4adf43852c9a291b30df49d3250364c949ebc556926ca7c8a16535",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/6367371/large.jpg"
+  },
+  "lesser-yellowlegs-inat-642528580": {
+    "file": "lesser-yellowlegs-inat-642528580-8e05bffd.webp",
+    "bytes": 104414,
+    "sha256": "8e05bffd9b1d2570d4934cae227b7225063d334650edc12d2439731891598773",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/642528580/large.jpg"
+  },
+  "lesser-yellowlegs-inat-661637933": {
+    "file": "lesser-yellowlegs-inat-661637933-c58243fc.webp",
+    "bytes": 71142,
+    "sha256": "c58243fc1cc633ed39409544b95f1d7a1c01137bfacccc4dba611b2829b25791",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/661637933/large.jpg"
+  },
+  "lesser-yellowlegs-inat-66274102": {
+    "file": "lesser-yellowlegs-inat-66274102-3d41383f.webp",
+    "bytes": 66188,
+    "sha256": "3d41383fcc5f817b6ed7549641df14119c9996f4fc96a5ee02a72b8b159a0545",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/66274102/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-69804965": {
+    "file": "lesser-yellowlegs-inat-69804965-a90521bd.webp",
+    "bytes": 13118,
+    "sha256": "a90521bd16193e86fd0316e775e1aeb58a625676aec52869cb800f6028ca5145",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/69804965/large.jpg"
+  },
+  "lesser-yellowlegs-inat-71348326": {
+    "file": "lesser-yellowlegs-inat-71348326-55adac37.webp",
+    "bytes": 22982,
+    "sha256": "55adac37d615886818274a429ad85d7bf764a7ccaaffabdf4c5c521481ef6cf2",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/71348326/large.jpg"
+  },
+  "lesser-yellowlegs-inat-71979870": {
+    "file": "lesser-yellowlegs-inat-71979870-5ed05429.webp",
+    "bytes": 24826,
+    "sha256": "5ed0542932bcce257809a688ec5246c7007fe8c48ab2c13a27fd42857ec7291d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/71979870/large.jpeg"
+  },
+  "lesser-yellowlegs-inat-746053052": {
+    "file": "lesser-yellowlegs-inat-746053052-592c6066.webp",
+    "bytes": 84870,
+    "sha256": "592c6066e7fa92dd92f55d8fa48fb2ef7c9e126be2f017745a384909ca4a4969",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/746053052/large.jpg"
+  },
+  "lesser-yellowlegs-inat-840869": {
+    "file": "lesser-yellowlegs-inat-840869-8840e266.webp",
+    "bytes": 30404,
+    "sha256": "8840e266f8a1218c000040c9d0acdf4035ebe3c2442582833e698c8b80f90ccb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/840869/large.JPG"
+  },
+  "lesser-yellowlegs-inat-87831619": {
+    "file": "lesser-yellowlegs-inat-87831619-a6fe88ac.webp",
+    "bytes": 129000,
+    "sha256": "a6fe88acebbf2d218949911bb0b21a559081893b218d43173e4e72be0d7de120",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/87831619/large.jpg"
+  },
+  "lesser-yellowlegs-inat-91038650": {
+    "file": "lesser-yellowlegs-inat-91038650-4b215039.webp",
+    "bytes": 171798,
+    "sha256": "4b2150391f4c46107dbe8c25826c43da893b59811325e7cc193512a4be39f7cd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91038650/large.jpg"
+  },
+  "lesser-yellowlegs-inat-9951288": {
+    "file": "lesser-yellowlegs-inat-9951288-cea36671.webp",
+    "bytes": 106116,
+    "sha256": "cea3667196d5ea5f33da4b20cf886e6ed14f0f5868ccd7cc004638cc0ab8affb",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/9951288/large.jpg"
   },
   "long-billed-dowitcher-inat-1163838": {
     "file": "long-billed-dowitcher-inat-1163838-69512c47.webp",
@@ -6922,6 +7738,360 @@
     "bytes": 27098,
     "sha256": "b1f479411efb0f442fa5fc36a66b324a186a4d2e057a7c371b219a937db120dc",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/771698286/large.jpg"
+  },
+  "pectoral-sandpiper-fws-pesa-pair-flightjpg": {
+    "file": "pectoral-sandpiper-fws-pesa-pair-flightjpg-83e70b15.webp",
+    "bytes": 23298,
+    "sha256": "83e70b15dc20dcfcd4dc15892a797981be45d9969ffb867e04597c7a13bf3284",
+    "original": "https://www.fws.gov/sites/default/files/2021-08/PESA_pairflight%20crop.jpg"
+  },
+  "pectoral-sandpiper-inat-101396756": {
+    "file": "pectoral-sandpiper-inat-101396756-40ce577d.webp",
+    "bytes": 32812,
+    "sha256": "40ce577d80c45f03e0cb8189f1693a00699cc63f323d68d0f7d9a31df62101fe",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/101396756/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-10888526": {
+    "file": "pectoral-sandpiper-inat-10888526-02086a20.webp",
+    "bytes": 111198,
+    "sha256": "02086a200c311167cd338f6ff3d5661d54fca9e49f7d339e3a192662488a75c1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/10888526/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-1097429": {
+    "file": "pectoral-sandpiper-inat-1097429-7c334f39.webp",
+    "bytes": 71254,
+    "sha256": "7c334f399124854191b37bf69260fa6434b7e3b116ddafa0f2d06080472abafd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1097429/large.jpg"
+  },
+  "pectoral-sandpiper-inat-118467339": {
+    "file": "pectoral-sandpiper-inat-118467339-f6b28a5d.webp",
+    "bytes": 33514,
+    "sha256": "f6b28a5d6bc3a02c005ad60b4424c89bb9e310c37266a299a5b813d157b1c4f5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/118467339/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-126168499": {
+    "file": "pectoral-sandpiper-inat-126168499-1d8931d6.webp",
+    "bytes": 86362,
+    "sha256": "1d8931d692ef362840917b3b8d1463b10a9189a662f00469d663bf3b8c9f201f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/126168499/large.jpg"
+  },
+  "pectoral-sandpiper-inat-127100518": {
+    "file": "pectoral-sandpiper-inat-127100518-2282337c.webp",
+    "bytes": 54268,
+    "sha256": "2282337c0bd87dc88b074b477814bc8c9b37938ec5060ef1d2434b64e6e4335c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/127100518/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-127913101": {
+    "file": "pectoral-sandpiper-inat-127913101-a6915bff.webp",
+    "bytes": 101434,
+    "sha256": "a6915bffb8e3626342df8e09d2fad690e3ac7963822647ce8a3e816ffd41a1d5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/127913101/large.jpg"
+  },
+  "pectoral-sandpiper-inat-127920176": {
+    "file": "pectoral-sandpiper-inat-127920176-d9d63a10.webp",
+    "bytes": 67870,
+    "sha256": "d9d63a10284e05108d02230fa734f29e8df3826af03fcabe2daa7612e6d73074",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/127920176/large.jpg"
+  },
+  "pectoral-sandpiper-inat-146894925": {
+    "file": "pectoral-sandpiper-inat-146894925-ebb37df5.webp",
+    "bytes": 5702,
+    "sha256": "ebb37df573c50861ef34db5be55031423412ef838f45412cae37d3937d43e544",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/146894925/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-158059369": {
+    "file": "pectoral-sandpiper-inat-158059369-10d6bb20.webp",
+    "bytes": 15906,
+    "sha256": "10d6bb201494beffb02a68ed6d4da52cc4beefd816dac181b499474ea68c3c0f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/158059369/large.jpg"
+  },
+  "pectoral-sandpiper-inat-160326659": {
+    "file": "pectoral-sandpiper-inat-160326659-6639f2c7.webp",
+    "bytes": 44012,
+    "sha256": "6639f2c7f7aa62c1197dfc9ccc2b0e4be5982a4635a86b3c573e0818d8a02f7f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/160326659/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-17145415": {
+    "file": "pectoral-sandpiper-inat-17145415-cd82a2ac.webp",
+    "bytes": 21628,
+    "sha256": "cd82a2accf497fead1fd77e217e91e80548794d2fd0f9a03cf73d815d248da10",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/17145415/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-1833956": {
+    "file": "pectoral-sandpiper-inat-1833956-e59511e4.webp",
+    "bytes": 144730,
+    "sha256": "e59511e4ccb3c169e8b8c450b0c952f8afa92fe8b94dc30f20c4385bf45e5a16",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1833956/large.JPG"
+  },
+  "pectoral-sandpiper-inat-1833957": {
+    "file": "pectoral-sandpiper-inat-1833957-1a043cc2.webp",
+    "bytes": 148530,
+    "sha256": "1a043cc2b795f0e7faa504dc5b83ea7f337e77726c202999e63582e89263227b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/1833957/large.JPG"
+  },
+  "pectoral-sandpiper-inat-188814678": {
+    "file": "pectoral-sandpiper-inat-188814678-5a343de4.webp",
+    "bytes": 54504,
+    "sha256": "5a343de4f2b22c7f34da9f2c4ef953cda1ff5134f145f7ff32f202a426cf2565",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/188814678/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-189322172": {
+    "file": "pectoral-sandpiper-inat-189322172-97718aca.webp",
+    "bytes": 101660,
+    "sha256": "97718acac946e474be491ef5b724732968a6345dc2903a13451103d98bd1f213",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/189322172/large.jpg"
+  },
+  "pectoral-sandpiper-inat-189324845": {
+    "file": "pectoral-sandpiper-inat-189324845-9c55c412.webp",
+    "bytes": 84284,
+    "sha256": "9c55c412e62a4cc70802a22c90b4cfa20366a26492a9ebcbbafff2033d166d76",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/189324845/large.jpg"
+  },
+  "pectoral-sandpiper-inat-226265153": {
+    "file": "pectoral-sandpiper-inat-226265153-0e271eae.webp",
+    "bytes": 53566,
+    "sha256": "0e271eaebde54626d1b537f95fbd471a963f35913420e784169e4b2758428ebd",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/226265153/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-229707264": {
+    "file": "pectoral-sandpiper-inat-229707264-f693d10a.webp",
+    "bytes": 51992,
+    "sha256": "f693d10a01ce04746df877670981158e5dbde426c0c3421fcec94217bd78df95",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/229707264/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-255504022": {
+    "file": "pectoral-sandpiper-inat-255504022-a53026fb.webp",
+    "bytes": 82496,
+    "sha256": "a53026fbf875e16269cc4fa94e45028f671ca030c50311be10618906f469893c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/255504022/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-259997188": {
+    "file": "pectoral-sandpiper-inat-259997188-403363c0.webp",
+    "bytes": 185790,
+    "sha256": "403363c090c544904a9960fe4c90d8e2d056bf8414a5ae958cb07d007f5a9f02",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/259997188/large.jpg"
+  },
+  "pectoral-sandpiper-inat-27251811": {
+    "file": "pectoral-sandpiper-inat-27251811-a98cd422.webp",
+    "bytes": 52668,
+    "sha256": "a98cd422959e75b075c7c1e170bbe9738d10b16f59519c70490d54a79bf23611",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27251811/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-277708092": {
+    "file": "pectoral-sandpiper-inat-277708092-3969f227.webp",
+    "bytes": 71774,
+    "sha256": "3969f227cba83714053d5ec2b00111ff96c257167464423fc7d2313d1e76db4b",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/277708092/large.jpg"
+  },
+  "pectoral-sandpiper-inat-290991452": {
+    "file": "pectoral-sandpiper-inat-290991452-eb927358.webp",
+    "bytes": 78560,
+    "sha256": "eb927358d5e6b0aaf0e6e0ba7a41374e22586dafff54e48fcd643a2d67fe7eb9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/290991452/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-31357960": {
+    "file": "pectoral-sandpiper-inat-31357960-40a8d16e.webp",
+    "bytes": 31950,
+    "sha256": "40a8d16e8cdc4cd756fdf08f0859b6890678c4a31d60b34598b194d2a1111205",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31357960/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-31397583": {
+    "file": "pectoral-sandpiper-inat-31397583-e34215b9.webp",
+    "bytes": 69354,
+    "sha256": "e34215b96de56c401ecabd0ad95be8db4e817f6d2162ac9542d597d17c243493",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/31397583/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-317783937": {
+    "file": "pectoral-sandpiper-inat-317783937-6da6f11b.webp",
+    "bytes": 163052,
+    "sha256": "6da6f11b4da6fdc6496075dbbc0383f102ac9edd16364eab1b3c78c0e0ef445f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/317783937/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-321523227": {
+    "file": "pectoral-sandpiper-inat-321523227-454a410d.webp",
+    "bytes": 134404,
+    "sha256": "454a410d8412b36a220633695173b79731f85ad0869d6193ee721a3d15ca7728",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/321523227/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-324647909": {
+    "file": "pectoral-sandpiper-inat-324647909-57c9b74c.webp",
+    "bytes": 20166,
+    "sha256": "57c9b74c2f2933aee098e7a0685fecd54e231667a9fea8eec8be88fbd9c0142d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/324647909/large.jpg"
+  },
+  "pectoral-sandpiper-inat-349612044": {
+    "file": "pectoral-sandpiper-inat-349612044-c8eeac82.webp",
+    "bytes": 97174,
+    "sha256": "c8eeac8286a51b1a0c6d539522ffd3bc3fcbb7715b020c9cfdcbb4fa8fd303e1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/349612044/large.jpg"
+  },
+  "pectoral-sandpiper-inat-357728038": {
+    "file": "pectoral-sandpiper-inat-357728038-98e600a2.webp",
+    "bytes": 114906,
+    "sha256": "98e600a27b6cf4008cbbde619b71aebdc626e233c1dea37c993a2194daca4a68",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/357728038/large.jpg"
+  },
+  "pectoral-sandpiper-inat-366208951": {
+    "file": "pectoral-sandpiper-inat-366208951-b0d08172.webp",
+    "bytes": 64662,
+    "sha256": "b0d08172156098aff0b5b452d84db06090ac9d51b3fd4e2a3a3dcb3f1466e84d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/366208951/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-368764525": {
+    "file": "pectoral-sandpiper-inat-368764525-0b0c7ed5.webp",
+    "bytes": 142342,
+    "sha256": "0b0c7ed569e40b50757ace6ec66b2c92b0fb91b3244aadc2eeecf4a37906fb9a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/368764525/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-4090013": {
+    "file": "pectoral-sandpiper-inat-4090013-efcbfb41.webp",
+    "bytes": 81866,
+    "sha256": "efcbfb41920495db318e549510f2e9deef7858100e23190faae17bd8537f092c",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4090013/large.JPG"
+  },
+  "pectoral-sandpiper-inat-426649504": {
+    "file": "pectoral-sandpiper-inat-426649504-ea7a012b.webp",
+    "bytes": 135262,
+    "sha256": "ea7a012b28f73c804423b3156e58705761925dfd36edd911667cbb493e7d6bfa",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/426649504/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-427628184": {
+    "file": "pectoral-sandpiper-inat-427628184-e48e3ecd.webp",
+    "bytes": 84678,
+    "sha256": "e48e3ecd3a4f76fe56e12fece216d088bacb712371f4c451b2056cadea91aff1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/427628184/large.png"
+  },
+  "pectoral-sandpiper-inat-46946228": {
+    "file": "pectoral-sandpiper-inat-46946228-bbf1b6b4.webp",
+    "bytes": 37432,
+    "sha256": "bbf1b6b47b46838b901da5b696f5f3f3415d6b5efe31d01af50bf2a7af080e6a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/46946228/large.jpg"
+  },
+  "pectoral-sandpiper-inat-4917520": {
+    "file": "pectoral-sandpiper-inat-4917520-39e86a04.webp",
+    "bytes": 58702,
+    "sha256": "39e86a04415b203b88fce6983f4bd5f46db800c57ce8347f83269f024efaaa3f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/4917520/large.jpg"
+  },
+  "pectoral-sandpiper-inat-497355938": {
+    "file": "pectoral-sandpiper-inat-497355938-aee4a1cd.webp",
+    "bytes": 55020,
+    "sha256": "aee4a1cd9fb0aaf1ce73280aeca68939ae4a3660a64beca0cbe2f9b5611231d0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/497355938/large.jpg"
+  },
+  "pectoral-sandpiper-inat-506005600": {
+    "file": "pectoral-sandpiper-inat-506005600-68b0a9cf.webp",
+    "bytes": 38924,
+    "sha256": "68b0a9cfa1c4e0a582a510575ddb900363f12adeaf1f031965bc93897e714f55",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/506005600/large.jpg"
+  },
+  "pectoral-sandpiper-inat-512247473": {
+    "file": "pectoral-sandpiper-inat-512247473-5cd8aa82.webp",
+    "bytes": 176236,
+    "sha256": "5cd8aa820189540f0f63a2ddcedde80ec11b131572217908cb1274e85885b8a1",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/512247473/large.jpg"
+  },
+  "pectoral-sandpiper-inat-516638253": {
+    "file": "pectoral-sandpiper-inat-516638253-039b4a9d.webp",
+    "bytes": 161812,
+    "sha256": "039b4a9ddba38ac4741460f0943f939c4d95cf4a3df4f0f4b15b9480306a4aa0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/516638253/large.jpg"
+  },
+  "pectoral-sandpiper-inat-541448976": {
+    "file": "pectoral-sandpiper-inat-541448976-70a02fe0.webp",
+    "bytes": 296778,
+    "sha256": "70a02fe00240ddbd2b8ea450e5275165d341715d71379a6916dff56176e82b52",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/541448976/large.jpg"
+  },
+  "pectoral-sandpiper-inat-576662308": {
+    "file": "pectoral-sandpiper-inat-576662308-1ad13c08.webp",
+    "bytes": 67852,
+    "sha256": "1ad13c085772e6f667137175c9431cae0800d421ef80bf507d97674698fe13b9",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/576662308/large.jpg"
+  },
+  "pectoral-sandpiper-inat-611363452": {
+    "file": "pectoral-sandpiper-inat-611363452-fc32dec6.webp",
+    "bytes": 79904,
+    "sha256": "fc32dec6f064f62f23e4fd84e7a11487cb6f336ae398fdbb7b8189fc6858f945",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/611363452/large.jpg"
+  },
+  "pectoral-sandpiper-inat-642114952": {
+    "file": "pectoral-sandpiper-inat-642114952-9561151a.webp",
+    "bytes": 74424,
+    "sha256": "9561151a93e0fe2002db57ebe3d6af7c817c795a57abb2c6b4de1ce536bc84d5",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/642114952/large.jpg"
+  },
+  "pectoral-sandpiper-inat-645909391": {
+    "file": "pectoral-sandpiper-inat-645909391-dc63c5d9.webp",
+    "bytes": 92618,
+    "sha256": "dc63c5d9251dcac28f95d31003ade255aeb30a03807b29255c81fffb1c611b18",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/645909391/large.jpg"
+  },
+  "pectoral-sandpiper-inat-649911917": {
+    "file": "pectoral-sandpiper-inat-649911917-6bbc570f.webp",
+    "bytes": 33522,
+    "sha256": "6bbc570f6e1f40e57438c9e94a41e2a934a9303102832a0131996a5e55809b3e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/649911917/large.jpg"
+  },
+  "pectoral-sandpiper-inat-663063585": {
+    "file": "pectoral-sandpiper-inat-663063585-c7f47608.webp",
+    "bytes": 158558,
+    "sha256": "c7f47608e57c406585484b91496f3a328aa74ccfacb6bcb7eab78c5544133207",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/663063585/large.jpg"
+  },
+  "pectoral-sandpiper-inat-70973357": {
+    "file": "pectoral-sandpiper-inat-70973357-91be268f.webp",
+    "bytes": 59588,
+    "sha256": "91be268f63cad46f8bc3c4a3e9fd2450b095058d60ef04a834bed3685dbad78d",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/70973357/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-713600653": {
+    "file": "pectoral-sandpiper-inat-713600653-d8d6e692.webp",
+    "bytes": 85212,
+    "sha256": "d8d6e692ea8d2855334387b67870fef7354ea87c526fde904005d58207547f28",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/713600653/large.jpg"
+  },
+  "pectoral-sandpiper-inat-740256708": {
+    "file": "pectoral-sandpiper-inat-740256708-e2460dc4.webp",
+    "bytes": 43518,
+    "sha256": "e2460dc496c953c50fdcd5faf531cb479d2b56c79aabd31c3841c52a4e790f60",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/740256708/large.jpg"
+  },
+  "pectoral-sandpiper-inat-743313635": {
+    "file": "pectoral-sandpiper-inat-743313635-40e17850.webp",
+    "bytes": 9740,
+    "sha256": "40e178504f8ebc75bec31f95eaed3ca1cbf89e05581e25e5b03750b12390f67a",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/743313635/large.jpg"
+  },
+  "pectoral-sandpiper-inat-856300": {
+    "file": "pectoral-sandpiper-inat-856300-b44ab959.webp",
+    "bytes": 53616,
+    "sha256": "b44ab959ba875dac61dd98ac517220aff5bba42987444af921a8e3c9a2d653b8",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/856300/large.JPG"
+  },
+  "pectoral-sandpiper-inat-860826": {
+    "file": "pectoral-sandpiper-inat-860826-6b42cbaf.webp",
+    "bytes": 42306,
+    "sha256": "6b42cbaf8318cdf631e41283598e9fa99c87fd0db52e1895b1ea0c952149b47f",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/860826/large.JPG"
+  },
+  "pectoral-sandpiper-inat-94348539": {
+    "file": "pectoral-sandpiper-inat-94348539-93e5fc07.webp",
+    "bytes": 113114,
+    "sha256": "93e5fc074ce9547ade81c03df2955385363a55b3e531f3efa7d0b30a68b595be",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/94348539/large.jpeg"
+  },
+  "pectoral-sandpiper-inat-98885338": {
+    "file": "pectoral-sandpiper-inat-98885338-d19ab820.webp",
+    "bytes": 57046,
+    "sha256": "d19ab82087870e604375ca1b28578945e9595409e90777b7feef5c2c6778d31e",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/98885338/large.jpg"
+  },
+  "pectoral-sandpiper-inat-99256532": {
+    "file": "pectoral-sandpiper-inat-99256532-694776b6.webp",
+    "bytes": 21634,
+    "sha256": "694776b6f406fbc51fb56984f2ef11df5506ff48368c60e79df2ea6be7a82df0",
+    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/99256532/large.jpg"
   },
   "purple-gallinule-fws-purple-gallinules-chick": {
     "file": "purple-gallinule-fws-purple-gallinules-chick-a5796cbb.webp",

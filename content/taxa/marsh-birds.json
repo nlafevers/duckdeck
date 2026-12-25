@@ -230,7 +230,13 @@
     "hasEclipse": false,
     "bandingCode": "WISN",
     "inaturalistTaxonId": 144496,
-    "lookAlikes": ["american-woodcock", "short-billed-dowitcher", "long-billed-dowitcher"],
+    "lookAlikes": [
+      "american-woodcock",
+      "short-billed-dowitcher",
+      "long-billed-dowitcher",
+      "greater-yellowlegs",
+      "lesser-yellowlegs"
+    ],
     "confusion": {
       "breedingMale": "medium",
       "other": "medium"
@@ -245,7 +251,8 @@
       "usgs-common-snipe",
       "mdc-wilsons-snipe",
       "aab-wilsons-snipe",
-      "mdc-snipe-rail-hunting"
+      "mdc-snipe-rail-hunting",
+      "kdwp-snipe"
     ]
   },
   {
@@ -329,6 +336,93 @@
       "audubon-long-billed-dowitcher",
       "aab-wilsons-snipe",
       "usgs-common-snipe"
+    ]
+  },
+  {
+    "id": "greater-yellowlegs",
+    "commonName": "Greater Yellowlegs",
+    "otherNames": ["Yellowlegs", "Tattler", "Telltale"],
+    "scientificName": "Tringa melanoleuca",
+    "group": "shorebird",
+    "hasEclipse": false,
+    "bandingCode": "GRYE",
+    "inaturalistTaxonId": 3892,
+    "lookAlikes": ["lesser-yellowlegs", "wilsons-snipe"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Long, bright yellow legs and an upright stance",
+      "Bill much longer than the head, thick at the base, and often slightly turned up",
+      "In breeding plumage, heavy dark bars on the flanks",
+      "White rump in flight, unlike a snipe; the call is a loud series of three or more notes"
+    ],
+    "sources": [
+      "aab-greater-yellowlegs",
+      "aab-greater-yellowlegs-similar",
+      "audubon-greater-yellowlegs",
+      "usgs-greater-yellowlegs",
+      "mdc-greater-yellowlegs",
+      "kdwp-snipe",
+      "bird-observer-greater-yellowlegs"
+    ]
+  },
+  {
+    "id": "lesser-yellowlegs",
+    "commonName": "Lesser Yellowlegs",
+    "otherNames": ["Yellowlegs"],
+    "scientificName": "Tringa flavipes",
+    "group": "shorebird",
+    "hasEclipse": false,
+    "bandingCode": "LEYE",
+    "inaturalistTaxonId": 3893,
+    "lookAlikes": ["greater-yellowlegs", "pectoral-sandpiper", "wilsons-snipe"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Long, bright yellow legs on a slender, small-headed bird",
+      "Thin, straight bill, hardly longer than the head",
+      "In breeding plumage, only a few bars on the flanks",
+      "White rump in flight, unlike a snipe; the call is a soft single or double “tu”"
+    ],
+    "sources": [
+      "aab-lesser-yellowlegs",
+      "aab-greater-yellowlegs-similar",
+      "audubon-lesser-yellowlegs",
+      "usgs-greater-yellowlegs",
+      "mdc-greater-yellowlegs",
+      "kdwp-snipe",
+      "bird-observer-lesser-yellowlegs"
+    ]
+  },
+  {
+    "id": "pectoral-sandpiper",
+    "commonName": "Pectoral Sandpiper",
+    "otherNames": [],
+    "scientificName": "Calidris melanotos",
+    "group": "shorebird",
+    "hasEclipse": false,
+    "bandingCode": "PESA",
+    "inaturalistTaxonId": 3865,
+    "lookAlikes": ["lesser-yellowlegs"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Streaked brown breast that ends in a sharp line against the white belly",
+      "Yellowish legs, shorter than those of yellowlegs",
+      "Bill about as long as the head, paler at the base and slightly curved",
+      "Stripes on the back like a snipe, but a much shorter bill"
+    ],
+    "sources": [
+      "aab-pectoral-sandpiper",
+      "audubon-pectoral-sandpiper",
+      "usgs-pectoral-sandpiper",
+      "mdc-pectoral-sandpiper"
     ]
   }
 ]

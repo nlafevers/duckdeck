@@ -1013,5 +1013,124 @@
     "publisher": "National Audubon Society",
     "url": "https://www.audubon.org/birds/long-billed-dowitcher",
     "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-greater-yellowlegs",
+    "title": "Greater Yellowlegs: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Greater_Yellowlegs/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-greater-yellowlegs-similar",
+    "title": "Greater Yellowlegs: Similar Species Comparison",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Greater_Yellowlegs/species-compare/",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Lesser_Yellowlegs/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "aab-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper: Identification",
+    "publisher": "Cornell Lab of Ornithology",
+    "url": "https://www.allaboutbirds.org/guide/Pectoral_Sandpiper/id",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-greater-yellowlegs",
+    "title": "Greater Yellowlegs",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/greater-yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/lesser-yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "audubon-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/pectoral-sandpiper",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-greater-yellowlegs",
+    "title": "Greater Yellowlegs: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/framlst/Idtips/h2540id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "usgs-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper: Identification Tips",
+    "publisher": "U.S. Geological Survey",
+    "url": "https://www.mbr-pwrc.usgs.gov/id/htmid/h2390id.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-greater-yellowlegs",
+    "title": "Greater Yellowlegs",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/greater-yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "mdc-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper",
+    "publisher": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/pectoral-sandpiper",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "birdweb-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs",
+    "publisher": "BirdWeb, Birds Connect Seattle",
+    "url": "https://birdweb.org/birdweb/bird/lesser_yellowlegs",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "birdweb-pectoral-sandpiper",
+    "title": "Pectoral Sandpiper",
+    "publisher": "BirdWeb, Birds Connect Seattle",
+    "url": "https://www.birdweb.org/BIRDWEB/bird/pectoral_sandpiper",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "cosewic-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs: Assessment and Status Report, 2020",
+    "publisher": "Committee on the Status of Endangered Wildlife in Canada",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/lesser-yellowlegs-2020.html",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "bird-observer-greater-yellowlegs",
+    "title": "Greater Yellowlegs: Photographic Identification Guide",
+    "publisher": "Bird Observer",
+    "url": "https://www.birdobserver.org/Better-Birding/New-England-Shorebird-Guide/Greater-Yellowlegs-photographic-identification-guide",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "bird-observer-lesser-yellowlegs",
+    "title": "Lesser Yellowlegs: Photographic Identification Guide",
+    "publisher": "Bird Observer",
+    "url": "https://birdobserver.org/Better-Birding/New-England-Shorebird-Guide/Lesser-Yellowlegs-photographic-identification-guide",
+    "accessed": "2026-12-25"
+  },
+  {
+    "id": "kdwp-snipe",
+    "title": "Snipe",
+    "publisher": "Kansas Department of Wildlife and Parks",
+    "url": "https://www.ksoutdoors.gov/outdoor-activities/hunting-in-kansas/what-to-hunt/migratory-birds/snipe",
+    "accessed": "2026-12-25"
   }
 ]

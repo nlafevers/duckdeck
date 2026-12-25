@@ -306,5 +306,89 @@
     "abundance": "common",
     "sources": ["audubon-long-billed-dowitcher"],
     "note": "A common migrant, which also winters here."
+  },
+  {
+    "taxon": "greater-yellowlegs",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-greater-yellowlegs"],
+    "note": "A common migrant from coast to coast."
+  },
+  {
+    "taxon": "greater-yellowlegs",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["audubon-greater-yellowlegs", "mdc-greater-yellowlegs"],
+    "note": "A common migrant, which also winters along the Gulf Coast."
+  },
+  {
+    "taxon": "greater-yellowlegs",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-greater-yellowlegs", "mdc-greater-yellowlegs"],
+    "note": "A common migrant, which also winters along the Gulf Coast."
+  },
+  {
+    "taxon": "greater-yellowlegs",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-greater-yellowlegs"],
+    "note": "A common migrant from coast to coast."
+  },
+  {
+    "taxon": "lesser-yellowlegs",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["cosewic-lesser-yellowlegs"],
+    "note": "Fewer migrate along the coast than inland; some winter in Florida."
+  },
+  {
+    "taxon": "lesser-yellowlegs",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["cosewic-lesser-yellowlegs"],
+    "note": "Most migrate inland, and some winter along the Gulf Coast."
+  },
+  {
+    "taxon": "lesser-yellowlegs",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["cosewic-lesser-yellowlegs"],
+    "note": "Most migrate across the prairies and the Great Plains."
+  },
+  {
+    "taxon": "lesser-yellowlegs",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["birdweb-lesser-yellowlegs"],
+    "note": "A common migrant in Washington, mostly from July to September."
+  },
+  {
+    "taxon": "pectoral-sandpiper",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-pectoral-sandpiper"],
+    "note": "Smaller numbers than inland, mostly in fall."
+  },
+  {
+    "taxon": "pectoral-sandpiper",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["mdc-pectoral-sandpiper"],
+    "note": "A common migrant in Missouri."
+  },
+  {
+    "taxon": "pectoral-sandpiper",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pectoral-sandpiper"],
+    "note": "Most of them cross the Great Plains in spring."
+  },
+  {
+    "taxon": "pectoral-sandpiper",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-pectoral-sandpiper", "birdweb-pectoral-sandpiper"],
+    "note": "Scarcer in the West than elsewhere; mostly young birds in fall."
   }
 ]

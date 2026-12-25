@@ -864,7 +864,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-088: Tell the age of murres, Razorbills, and guillemots by plumage, and count them on the water (2026-12-25)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-086 and D-087 were written before these four birds joined the pack (D-085).
 - **Decision:**
   - A dark head and throat, or the all-dark body of a guillemot, shows an adult in breeding plumage. Dark marks on the white wing patch show a young Black Guillemot.

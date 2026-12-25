@@ -795,7 +795,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - The ducks and geese that they are taken for, as look-alikes on both sides
     - Their place in the federal list of birds that no state may open, because every bird of a pack needs a status (DD-2.3)
   - **Out of scope:** other seabirds, such as puffins and the Thick-billed Murre; the Arctic Loon, which reaches only western Alaska
-  - **Decisions needed:** the maintainer's confirmation of the age and mastery rules for murres, Razorbills, and guillemots (D-088). D-085, D-086, and D-087 are accepted.
+  - **Decisions needed:** none; D-085 to D-088 are accepted
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Before the merge: start the deploy workflow on the milestone's branch, so that the new photos are uploaded and checked

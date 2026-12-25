@@ -731,3 +731,37 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Replaces the part of D-063 on reporting mistakes.
 - **Alternatives considered:** An online form (another service that keeps players' data); GitHub only.
 - **Consequences:** The address will get some spam, and forwarding can be turned off at any time. A reply shows the maintainer's own address, unless they send it from another one.
+
+## D-076: Ask for the form of a species in a second question (2026-12-25)
+
+- **Status:** accepted
+- **Context:** Hunters need to tell some subspecies and populations apart, such as the Dusky Canada Goose. The first design had them as taxa of their own under a parent species, with partial credit for answering with the parent. But a species and its own subspecies cannot be offered for the same card, because both answers would be right. So a card could never ask players to tell a Dusky from other Canada Geese.
+- **Decision:**
+  - Each species lists its **forms**. They are not taxa, and have no rank or parent.
+  - Once the player has named the species right, a second question asks for the form, such as "Which kind of Canada Goose?". Each part has points of its own, so naming the species already counts. After a wrong species, the form is not asked.
+  - "Another kind" is one of the answers if a species has forms that are not listed. A photo whose form is not known gets no question about it.
+  - The Geese & Brant pack has seven species and five forms: Dusky Canada Goose, Aleutian and small Cackling Goose, and Atlantic and Black Brant.
+  - Learning Mode asks for forms once they suit the player's skill. ID Challenge Mode asks for them under "Everything".
+- **Changes:** Replaces the tree of taxa and the partial credit in `DESIGN.md` §3.1. Packs have format 6, and saved answers have format 5.
+- **Alternatives considered:** Forms as choices of their own, with half the points for the species (cannot separate a form from the rest of its species); the Dusky only (Brant and Cackling Geese have enough photos too); every form with any photo (most have too few photos that people agree on).
+- **Consequences:** Typed names such as "Dusky" count as the species, and the form is still asked. Difficulty for forms starts from a first guess, like everything else, until answers correct it.
+
+## D-077: Trust the form of a bird when two people agree on it (2026-12-25)
+
+- **Status:** proposed
+- **Context:** D-067 says how many people have to agree on a species. Fewer people name a form, and a form can be wrong even when the species is right.
+- **Decision:**
+  - A photo may be tagged with a form only if at least two people besides the photographer name that form on iNaturalist and nobody names another, or if a wildlife agency published the photo with that form.
+  - Two are enough for hard photos too. The species still needs three there.
+  - Naming only the species counts neither for nor against a form. Naming a hybrid or a mix of forms counts against it.
+  - Without that agreement, the photo stays in the pack for its species, and the game does not ask for its form.
+- **Alternatives considered:** The same rule as for the species, with three people for hard photos (would leave too few Dusky and Aleutian photos); trusting the photographer alone (mistakes in forms are common); going by where the bird was seen (Dusky and other Canada Geese winter together).
+- **Consequences:** 101 photos ask for a form, and the rarest listed form, the Dusky Canada Goose, has 12. Agencies tell Duskies by a color chart and by measuring the bill, which no photo can replace, so a few labels may still be wrong. Answers will show which ones (D-065).
+
+## D-078: Start new players with the core pack only (2026-12-25)
+
+- **Status:** proposed
+- **Context:** Until now, every pack was turned on for new players, and there was only one. With geese turned on, a player who came for ducks would get geese in the first round.
+- **Decision:** New players start with Ducks & Coots, and turn on other packs in the settings. The home screen names the packs and flyways that are turned on. Players who have saved settings keep them. The field journal lists the birds of all packs.
+- **Alternatives considered:** Every pack on (first rounds get mixed, and grow more so with each new pack); asking in the first start (one more question before the first card).
+- **Consequences:** Some players may not notice that there is a goose pack. The settings are one tap from the home screen.

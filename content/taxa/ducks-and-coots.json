@@ -365,7 +365,7 @@
     "group": "dabbler",
     "bandingCode": "GWTE",
     "inaturalistTaxonId": 6937,
-    "lookAlikes": ["northern-shoveler", "blue-winged-teal", "cinnamon-teal"],
+    "lookAlikes": ["northern-shoveler", "blue-winged-teal", "cinnamon-teal", "pied-billed-grebe"],
     "confusion": {
       "breedingMale": "low",
       "other": "medium"
@@ -377,7 +377,7 @@
       "Hen has a buff streak along the side of the tail"
     ],
     "hasEclipse": true,
-    "sources": ["waterfowl-in-iowa", "aab-green-winged-teal"]
+    "sources": ["waterfowl-in-iowa", "aab-green-winged-teal", "aab-pied-billed-grebe"]
   },
   {
     "id": "canvasback",
@@ -662,7 +662,7 @@
     "group": "sea-duck",
     "bandingCode": "WWSC",
     "inaturalistTaxonId": 144222,
-    "lookAlikes": ["surf-scoter", "black-scoter"],
+    "lookAlikes": ["surf-scoter", "black-scoter", "black-guillemot", "pigeon-guillemot"],
     "confusion": {
       "breedingMale": "medium",
       "other": "medium"
@@ -674,7 +674,12 @@
       "Hen is dark brown with two smudgy pale spots on the face"
     ],
     "hasEclipse": false,
-    "sources": ["du-white-winged-scoter", "aab-surf-scoter"]
+    "sources": [
+      "du-white-winged-scoter",
+      "aab-surf-scoter",
+      "usgs-black-guillemot",
+      "aab-pigeon-guillemot"
+    ]
   },
   {
     "id": "black-scoter",
@@ -823,7 +828,7 @@
     "group": "merganser",
     "bandingCode": "COME",
     "inaturalistTaxonId": 7004,
-    "lookAlikes": ["hooded-merganser", "red-breasted-merganser"],
+    "lookAlikes": ["hooded-merganser", "red-breasted-merganser", "common-loon"],
     "confusion": {
       "breedingMale": "medium",
       "other": "high"
@@ -835,7 +840,12 @@
       "Flies in a straight, level line with the neck stretched out"
     ],
     "hasEclipse": true,
-    "sources": ["montana-ducks-geese-swans", "tpwd-waterfowl-of-texas", "aab-common-merganser"]
+    "sources": [
+      "montana-ducks-geese-swans",
+      "tpwd-waterfowl-of-texas",
+      "aab-common-merganser",
+      "aab-common-loon"
+    ]
   },
   {
     "id": "red-breasted-merganser",
@@ -845,7 +855,12 @@
     "group": "merganser",
     "bandingCode": "RBME",
     "inaturalistTaxonId": 6996,
-    "lookAlikes": ["hooded-merganser", "common-merganser"],
+    "lookAlikes": [
+      "hooded-merganser",
+      "common-merganser",
+      "neotropic-cormorant",
+      "brandts-cormorant"
+    ],
     "confusion": {
       "breedingMale": "medium",
       "other": "high"
@@ -860,7 +875,9 @@
     "sources": [
       "montana-ducks-geese-swans",
       "tpwd-waterfowl-of-texas",
-      "aab-red-breasted-merganser"
+      "aab-red-breasted-merganser",
+      "aab-neotropic-cormorant",
+      "aab-brandts-cormorant"
     ]
   },
   {
@@ -871,7 +888,7 @@
     "group": "stiff-tail",
     "bandingCode": "RUDU",
     "inaturalistTaxonId": 850859,
-    "lookAlikes": ["black-scoter", "bufflehead"],
+    "lookAlikes": ["black-scoter", "bufflehead", "horned-grebe"],
     "confusion": {
       "breedingMale": "low",
       "other": "medium"
@@ -883,7 +900,12 @@
       "Hen has a dark line across a pale cheek"
     ],
     "hasEclipse": true,
-    "sources": ["montana-ducks-geese-swans", "tpwd-waterfowl-of-texas", "aab-ruddy-duck"]
+    "sources": [
+      "montana-ducks-geese-swans",
+      "tpwd-waterfowl-of-texas",
+      "aab-ruddy-duck",
+      "mdc-horned-grebe"
+    ]
   },
   {
     "id": "american-coot",

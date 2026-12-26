@@ -1,0 +1,1023 @@
+{
+  "taxon": "pelagic-cormorant",
+  "photos": [
+    {
+      "id": "pelagic-cormorant-inat-182201420",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108207625",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182201420/large.jpeg",
+      "bytes": 94384,
+      "author": "DeeF",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) DeeF, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy green and purple feathers", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-601627221",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331619208",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601627221/large.jpg",
+      "bytes": 105429,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy green and purple feathers", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.202,
+            "y": 0.028,
+            "width": 0.311,
+            "height": 0.957
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-553928164",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/307128564",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/553928164/large.jpg",
+      "bytes": 102282,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-580222477",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/320875447",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580222477/large.jpg",
+      "bytes": 105554,
+      "author": "Russ Namitz",
+      "license": "CC0-1.0",
+      "attribution": "Russ Namitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["small head and thin neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-165004",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115202",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165004/large.JPG",
+      "bytes": 28270,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-552955755",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/306613573",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/552955755/large.jpg",
+      "bytes": 430700,
+      "author": "Oscar Dove",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Oscar Dove, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark red skin on the face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-269044762",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/155631065",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/269044762/large.jpg",
+      "bytes": 135813,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tufts on the head", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-243191784",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141899238",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243191784/large.jpeg",
+      "bytes": 155839,
+      "author": "Will Kuhn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Will Kuhn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-588365154",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325119551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588365154/large.jpg",
+      "bytes": 244800,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.436,
+            "y": 0.398,
+            "width": 0.124,
+            "height": 0.311
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-588143101",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/324893347",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588143101/large.jpg",
+      "bytes": 472785,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain dark brown body", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-743549526",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/404856989",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/743549526/large.jpg",
+      "bytes": 849623,
+      "author": "Sunny Zhang 张迎新",
+      "license": "CC0-1.0",
+      "attribution": "Sunny Zhang 张迎新, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy green and purple feathers", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-615417742",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338410121",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/615417742/large.jpg",
+      "bytes": 473691,
+      "author": "Timothy McNitt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy McNitt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy green and purple feathers", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-263886178",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/152834599",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263886178/large.jpeg",
+      "bytes": 162975,
+      "author": "kclarksdnhmorg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kclarksdnhmorg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white patch on the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-412739136",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/232326792",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/412739136/large.png",
+      "bytes": 1105204,
+      "author": "Brooke J.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy green and purple feathers", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-691237412",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/377968397",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/691237412/large.jpg",
+      "bytes": 263206,
+      "author": "Timothy McNitt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy McNitt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-182521182",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108410752",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182521182/large.jpg",
+      "bytes": 83825,
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "glossy green and purple feathers",
+          "tufts on the head",
+          "thin neck and thin bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-326158176",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/186614816",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/326158176/large.jpeg",
+      "bytes": 233586,
+      "author": "agujaceratops",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) agujaceratops, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-232756660",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/136384580",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/232756660/large.jpg",
+      "bytes": 576736,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-388726963",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219611732",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/388726963/large.jpeg",
+      "bytes": 496169,
+      "author": "Guerric Haché",
+      "license": "CC0-1.0",
+      "attribution": "Guerric Haché, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white patch on the flank", "glossy green and purple feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-670281696",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/367052939",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/670281696/large.jpg",
+      "bytes": 105881,
+      "author": "Russ Namitz",
+      "license": "CC0-1.0",
+      "attribution": "Russ Namitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "tufts on the head",
+          "white patch on the flank",
+          "thin neck and thin bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-114995638",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70707696",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114995638/large.jpeg",
+      "bytes": 471743,
+      "author": "Steven Smethurst",
+      "license": "CC0-1.0",
+      "attribution": "Steven Smethurst, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark red skin on the face", "white patch on the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-347430379",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/197288556",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/347430379/large.jpg",
+      "bytes": 225440,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["small head and thin neck", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-5569248",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4605539",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5569248/large.jpg",
+      "bytes": 329234,
+      "author": "Mirko Schoenitz",
+      "license": "CC0-1.0",
+      "attribution": "Mirko Schoenitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy green and purple feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-466257043",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259707998",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466257043/large.jpeg",
+      "bytes": 401493,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy green and purple feathers", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-622338994",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341818443",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/622338994/large.jpg",
+      "bytes": 244115,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["plain dark brown body", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-187198043",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110926452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/187198043/large.jpeg",
+      "bytes": 174227,
+      "author": "Ellyne Geurts",
+      "license": "CC0-1.0",
+      "attribution": "Ellyne Geurts, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["glossy green and purple feathers"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-284662",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226063",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/284662/large.jpg",
+      "bytes": 171955,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy green and purple feathers", "white patch on the flank"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-256427344",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148865013",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256427344/large.png",
+      "bytes": 497454,
+      "author": "Sean Vanderluit",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-9851189",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7549338",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9851189/large.jpeg",
+      "bytes": 159807,
+      "author": "Thomas Koffel",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thomas Koffel, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-198711947",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/117649289",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/198711947/large.jpg",
+      "bytes": 301252,
+      "author": "Pål A. Olsvik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["glossy green and purple feathers", "thin neck and thin bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pelagic-cormorant-inat-259621491",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150549813",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259621491/large.jpeg",
+      "bytes": 202505,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark red skin on the face",
+          "white patch on the flank",
+          "thin neck and thin bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

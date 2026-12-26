@@ -214,7 +214,7 @@ test('points and known birds are kept after a reload', async ({ page }) => {
   await expect(page.getByText('1-day streak')).toBeVisible();
   await expect(page.getByText(/^Sharp \(you know them now\): /)).toBeVisible();
   await page.getByRole('button', { name: 'Field journal' }).click();
-  await expect(page.getByText('0 of 69 species mastered')).toBeVisible();
+  await expect(page.getByText('0 of 91 species mastered')).toBeVisible();
 });
 
 test('a player who says they know ducks well types many names', async ({ page }) => {
@@ -324,6 +324,12 @@ for (const { pack, id, group, birds } of [
     id: 'marsh-birds',
     group: 'Large Rails',
     birds: ['King Rail', 'Clapper Rail', "Ridgway's Rail"],
+  },
+  {
+    pack: 'Loons, Grebes & Cormorants',
+    id: 'loons-grebes-and-cormorants',
+    group: 'Loons',
+    birds: ['Common Loon', 'Red-throated Loon', 'Pacific Loon', 'Yellow-billed Loon'],
   },
 ]) {
   test(`a player turns on ${pack} and practices birds that look alike`, async ({ page }) => {

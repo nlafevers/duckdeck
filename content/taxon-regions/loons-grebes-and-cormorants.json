@@ -1,0 +1,387 @@
+[
+  {
+    "taxon": "common-loon",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-common-loon"],
+    "note": "Winters along the coast and rests on large lakes in migration."
+  },
+  {
+    "taxon": "common-loon",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["michigan-checklist", "minnesota-checklist"],
+    "note": "A common migrant in Michigan, and a breeding bird of the northern lakes."
+  },
+  {
+    "taxon": "common-loon",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["nebraska-common-loon"],
+    "note": "Common on large lakes in eastern and central Nebraska in migration, but uncommon farther west."
+  },
+  {
+    "taxon": "common-loon",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-common-loon"],
+    "note": "Winters along the coast and rests on large lakes in migration."
+  },
+  {
+    "taxon": "red-throated-loon",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-red-throated-loon"],
+    "note": "Winters along the coast."
+  },
+  {
+    "taxon": "red-throated-loon",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["michigan-checklist", "audubon-red-throated-loon"],
+    "note": "An uncommon migrant in Michigan. Large numbers sometimes stop on the Great Lakes."
+  },
+  {
+    "taxon": "red-throated-loon",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["nebraska-red-throated-loon"],
+    "note": "A rare but regular fall migrant in Nebraska."
+  },
+  {
+    "taxon": "red-throated-loon",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-red-throated-loon", "adfg-waterbirds"],
+    "note": "Breeds in Alaska and winters along the coast."
+  },
+  {
+    "taxon": "pacific-loon",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["minnesota-checklist"],
+    "note": "Regular but rare in Minnesota."
+  },
+  {
+    "taxon": "pacific-loon",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["nebraska-pacific-loon"],
+    "note": "A rare but regular fall migrant in Nebraska."
+  },
+  {
+    "taxon": "pacific-loon",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pacific-loon", "adfg-waterbirds"],
+    "note": "Breeds in Alaska, and migrates and winters along the coast."
+  },
+  {
+    "taxon": "yellow-billed-loon",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["adfg-waterbirds", "audubon-yellow-billed-loon"],
+    "note": "About 3,500 breed in Alaska. A few winter along the coast."
+  },
+  {
+    "taxon": "pied-billed-grebe",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pied-billed-grebe"],
+    "note": "The most widespread grebe of North America."
+  },
+  {
+    "taxon": "pied-billed-grebe",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["michigan-checklist", "mdc-pied-billed-grebe"],
+    "note": "The most widespread grebe of North America, and common in Michigan and Missouri."
+  },
+  {
+    "taxon": "pied-billed-grebe",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pied-billed-grebe"],
+    "note": "The most widespread grebe of North America."
+  },
+  {
+    "taxon": "pied-billed-grebe",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pied-billed-grebe"],
+    "note": "The most widespread grebe of North America."
+  },
+  {
+    "taxon": "horned-grebe",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-horned-grebe"],
+    "note": "Winters along the coast."
+  },
+  {
+    "taxon": "horned-grebe",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["michigan-checklist", "twra-horned-grebe"],
+    "note": "A common migrant in Michigan, and fairly common in Tennessee."
+  },
+  {
+    "taxon": "horned-grebe",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["north-dakota-checklist", "audubon-horned-grebe"],
+    "note": "Breeds in small numbers in North Dakota and passes through in migration."
+  },
+  {
+    "taxon": "horned-grebe",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-horned-grebe"],
+    "note": "Winters along the coast."
+  },
+  {
+    "taxon": "eared-grebe",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["chat-eared-grebe"],
+    "note": "A few winter in Florida and the Southeast every year."
+  },
+  {
+    "taxon": "eared-grebe",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["minnesota-checklist", "audubon-eared-grebe"],
+    "note": "Regular in Minnesota, and a few winter along the Gulf Coast."
+  },
+  {
+    "taxon": "eared-grebe",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["nebraska-eared-grebe"],
+    "note": "A common migrant and breeding bird in Nebraska."
+  },
+  {
+    "taxon": "eared-grebe",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-eared-grebe"],
+    "note": "The common small grebe of western lakes."
+  },
+  {
+    "taxon": "red-necked-grebe",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-red-necked-grebe"],
+    "note": "Winters along the coast, mostly in the north."
+  },
+  {
+    "taxon": "red-necked-grebe",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["minnesota-red-necked-grebe", "michigan-checklist"],
+    "note": "Breeds in Minnesota, and an uncommon migrant in Michigan."
+  },
+  {
+    "taxon": "red-necked-grebe",
+    "region": "central-flyway",
+    "abundance": "rare",
+    "sources": ["nebraska-red-necked-grebe", "north-dakota-checklist"],
+    "note": "A rare but regular fall migrant in Nebraska. Some breed in North Dakota."
+  },
+  {
+    "taxon": "red-necked-grebe",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-red-necked-grebe", "adfg-waterbirds"],
+    "note": "Breeds in Alaska and winters along the coast."
+  },
+  {
+    "taxon": "western-grebe",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["minnesota-checklist"],
+    "note": "Regular in western Minnesota."
+  },
+  {
+    "taxon": "western-grebe",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["north-dakota-western-grebe", "nebraska-western-grebe"],
+    "note": "Large numbers breed in North Dakota and gather on Nebraska’s reservoirs in fall."
+  },
+  {
+    "taxon": "western-grebe",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-western-grebe"],
+    "note": "Breeds on western lakes and winters along the coast."
+  },
+  {
+    "taxon": "clarks-grebe",
+    "region": "mississippi-flyway",
+    "abundance": "rare",
+    "sources": ["minnesota-checklist"],
+    "note": "Regular but rare in Minnesota."
+  },
+  {
+    "taxon": "clarks-grebe",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["north-dakota-checklist", "texas-atlas-western-grebe"],
+    "note": "Breeds in small numbers in North Dakota and West Texas."
+  },
+  {
+    "taxon": "clarks-grebe",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-clarks-grebe"],
+    "note": "Breeds on western lakes, often with Western Grebes."
+  },
+  {
+    "taxon": "least-grebe",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["texas-atlas-least-grebe", "audubon-least-grebe"],
+    "note": "Lives in South Texas all year, where it can be common locally."
+  },
+  {
+    "taxon": "double-crested-cormorant",
+    "region": "atlantic-flyway",
+    "abundance": "common",
+    "sources": ["audubon-double-crested-cormorant"],
+    "note": "The most widespread cormorant of North America."
+  },
+  {
+    "taxon": "double-crested-cormorant",
+    "region": "mississippi-flyway",
+    "abundance": "common",
+    "sources": ["audubon-double-crested-cormorant"],
+    "note": "The most widespread cormorant of North America."
+  },
+  {
+    "taxon": "double-crested-cormorant",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["nebraska-cormorants"],
+    "note": "An abundant migrant in Nebraska."
+  },
+  {
+    "taxon": "double-crested-cormorant",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-double-crested-cormorant"],
+    "note": "The most widespread cormorant of North America."
+  },
+  {
+    "taxon": "neotropic-cormorant",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["southeastern-naturalist-neotropic-cormorant"],
+    "note": "Nests in Louisiana and has reached Mississippi."
+  },
+  {
+    "taxon": "neotropic-cormorant",
+    "region": "central-flyway",
+    "abundance": "common",
+    "sources": ["texas-atlas-neotropic-cormorant", "nebraska-cormorants"],
+    "note": "Common in eastern and southern Texas, and rare but regular north to Nebraska."
+  },
+  {
+    "taxon": "neotropic-cormorant",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["arizona-neotropic-cormorant"],
+    "note": "Numbers have grown fast in southern Arizona."
+  },
+  {
+    "taxon": "great-cormorant",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-seabird-brochure", "mass-audubon-great-cormorant", "audubon-great-cormorant"],
+    "note": "Lives in Maine all year and winters along the coast farther south."
+  },
+  {
+    "taxon": "brandts-cormorant",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-brandts-cormorant"],
+    "note": "Common all year, but only along the Pacific Coast."
+  },
+  {
+    "taxon": "pelagic-cormorant",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pelagic-cormorant"],
+    "note": "Common all year, but only along the Pacific Coast."
+  },
+  {
+    "taxon": "red-faced-cormorant",
+    "region": "pacific-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-red-faced-cormorant"],
+    "note": "Lives only on the southern coast of Alaska and its islands."
+  },
+  {
+    "taxon": "common-murre",
+    "region": "atlantic-flyway",
+    "abundance": "rare",
+    "sources": ["fws-seabird-brochure", "audubon-common-murre"],
+    "note": "A few nest in Maine, and some reach New England waters in winter."
+  },
+  {
+    "taxon": "common-murre",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["fws-pacific-northwest-seabirds", "audubon-common-murre"],
+    "note": "Oregon’s most abundant nesting seabird, and widespread on the coast from Alaska to California."
+  },
+  {
+    "taxon": "razorbill",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["maine-razorbill", "fws-seabird-brochure", "audubon-razorbill"],
+    "note": "A few hundred pairs nest on islands in Maine. Winters at sea, mostly from New England north."
+  },
+  {
+    "taxon": "black-guillemot",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["fws-seabird-brochure", "audubon-black-guillemot"],
+    "note": "Lives along the coast of Maine all year. A few winter south to Massachusetts."
+  },
+  {
+    "taxon": "black-guillemot",
+    "region": "pacific-flyway",
+    "abundance": "rare",
+    "sources": ["audubon-black-guillemot"],
+    "note": "Lives only in northwestern Alaska in this flyway."
+  },
+  {
+    "taxon": "pigeon-guillemot",
+    "region": "pacific-flyway",
+    "abundance": "common",
+    "sources": ["audubon-pigeon-guillemot", "fws-pacific-northwest-seabirds"],
+    "note": "Lives near rocky shores from Alaska to California."
+  },
+  {
+    "taxon": "anhinga",
+    "region": "atlantic-flyway",
+    "abundance": "uncommon",
+    "sources": ["audubon-anhinga", "fwc-anhinga"],
+    "note": "Lives in Florida and in the swamps of the southern coast."
+  },
+  {
+    "taxon": "anhinga",
+    "region": "mississippi-flyway",
+    "abundance": "uncommon",
+    "sources": ["southeast-louisiana-checklist", "twra-anhinga"],
+    "note": "Uncommon in southeastern Louisiana, and rare but regular in western Tennessee."
+  },
+  {
+    "taxon": "anhinga",
+    "region": "central-flyway",
+    "abundance": "uncommon",
+    "sources": ["texas-atlas-anhinga"],
+    "note": "Breeds in eastern Texas. Many more pass through in migration."
+  }
+]

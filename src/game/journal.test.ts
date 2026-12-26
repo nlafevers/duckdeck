@@ -68,14 +68,17 @@ describe('categorize', () => {
     }
   });
 
-  it('does not ask for drakes and hens when they look alike', () => {
-    const goose = { group: 'goose', hasEclipse: false } as const;
-    expect(categoriesOf(goose)).toEqual(['adult-water', 'adult-flight', 'young']);
-    expect(categorize({ ...adultDrake, sex: 'unknown' }, goose)).toBe('adult-water');
-    expect(categorize({ ...adultDrake, sex: 'unknown', pose: 'standing' }, goose)).toBeNull();
-  });
+  it.each(['goose', 'loon', 'grebe', 'auk'] as const)(
+    'asks for adults on the water, but not for the sex, in the %s group',
+    (group) => {
+      const taxon = { group, hasEclipse: false };
+      expect(categoriesOf(taxon)).toEqual(['adult-water', 'adult-flight', 'young']);
+      expect(categorize({ ...adultDrake, sex: 'unknown' }, taxon)).toBe('adult-water');
+      expect(categorize({ ...adultDrake, sex: 'unknown', pose: 'standing' }, taxon)).toBeNull();
+    },
+  );
 
-  it.each(['crane', 'heron', 'pelican', 'rail', 'shorebird'] as const)(
+  it.each(['crane', 'heron', 'pelican', 'rail', 'shorebird', 'cormorant'] as const)(
     'counts land and water as one for the %s group',
     (group) => {
       const taxon = { group, hasEclipse: false };

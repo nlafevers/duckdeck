@@ -1,0 +1,1496 @@
+{
+  "taxon": "red-necked-grebe",
+  "photos": [
+    {
+      "id": "red-necked-grebe-inat-737962037",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402024922",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/737962037/large.jpg",
+      "bytes": 33035,
+      "author": "Charles Ai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charles Ai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-439900793",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/246418600",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/439900793/large.jpg",
+      "bytes": 751052,
+      "author": "elayc",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) elayc, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.234,
+            "y": 0.502,
+            "width": 0.233,
+            "height": 0.153
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-412749061",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/232343028",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/412749061/large.jpeg",
+      "bytes": 73691,
+      "author": "bogsuckers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) bogsuckers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "striped head of a young bird",
+          "rusty neck",
+          "yellow at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-766764949",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416351881",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766764949/large.jpg",
+      "bytes": 157687,
+      "author": "James Heal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James Heal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-710571073",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/388007101",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/710571073/large.jpg",
+      "bytes": 313289,
+      "author": "Charles Ai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charles Ai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-706660458",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/385981305",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/706660458/large.jpg",
+      "bytes": 97407,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped head of a young bird", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-710569549",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/388006323",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/710569549/large.jpg",
+      "bytes": 440148,
+      "author": "Charles Ai",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Charles Ai, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-729398534",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/397666520",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/729398534/large.jpg",
+      "bytes": 739488,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow at the base of the bill", "long, heavy bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-430044204",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/241323548",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/430044204/large.jpeg",
+      "bytes": 130857,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow at the base of the bill", "rusty neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-253317579",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147229959",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253317579/large.jpg",
+      "bytes": 208519,
+      "author": "Sean Vanderluit",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky neck and grayish face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-250508594",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145795396",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250508594/large.jpeg",
+      "bytes": 289495,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-53651747",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/34116093",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53651747/large.jpeg",
+      "bytes": 457103,
+      "author": "Stephen Matthews",
+      "license": "CC0-1.0",
+      "attribution": "Stephen Matthews, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-668665375",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/366206838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/668665375/large.jpg",
+      "bytes": 179731,
+      "author": "Ayden Valkenburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ayden Valkenburg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-496418844",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/276432854",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/496418844/large.jpg",
+      "bytes": 156535,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-200374704",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/118585996",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/200374704/large.jpeg",
+      "bytes": 140480,
+      "author": "Kim Selbee",
+      "license": "CC0-1.0",
+      "attribution": "Kim Selbee, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty neck",
+          "pale cheeks under a black cap",
+          "yellow at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-247732229",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144350833",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247732229/large.jpg",
+      "bytes": 117042,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-3070557",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2721703",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/3070557/large.jpg",
+      "bytes": 527510,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky neck and grayish face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-460199727",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256643323",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460199727/large.jpg",
+      "bytes": 243160,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-8369250",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6593229",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8369250/large.jpg",
+      "bytes": 684486,
+      "author": "Connie Taylor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Connie Taylor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-345053397",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196047481",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345053397/large.jpeg",
+      "bytes": 483889,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-755219227",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/410615734",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/755219227/large.jpg",
+      "bytes": 994057,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dusky neck and grayish face",
+          "yellow at the base of the bill",
+          "long, heavy bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-200012546",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/118390614",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/200012546/large.jpeg",
+      "bytes": 108602,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty neck",
+          "pale cheeks under a black cap",
+          "yellow at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.228,
+            "width": 0.56,
+            "height": 0.395
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-390708923",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/220664930",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390708923/large.jpg",
+      "bytes": 379004,
+      "author": "Richard Littauer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty neck",
+          "pale cheeks under a black cap",
+          "yellow at the base of the bill",
+          "long, heavy bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-462001184",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257530023",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/462001184/large.jpg",
+      "bytes": 450684,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-654135405",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/358569600",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/654135405/large.jpg",
+      "bytes": 116163,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-7693378",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6140284",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7693378/large.jpeg",
+      "bytes": 191784,
+      "author": "Henggang Cui",
+      "license": "CC0-1.0",
+      "attribution": "Henggang Cui, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-14824412",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10627329",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14824412/large.jpeg",
+      "bytes": 121250,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-18402901",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12709264",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/18402901/large.jpeg",
+      "bytes": 525811,
+      "author": "Connie Taylor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Connie Taylor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-2655709",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2382636",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2655709/large.jpg",
+      "bytes": 109265,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky neck and grayish face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-175856670",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104889138",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175856670/large.jpeg",
+      "bytes": 214155,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-259267915",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150368397",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259267915/large.jpg",
+      "bytes": 140196,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-89264992",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/56038392",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/89264992/large.jpeg",
+      "bytes": 176575,
+      "author": "Carter Dorscht",
+      "license": "CC0-1.0",
+      "attribution": "Carter Dorscht, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale cheeks under a black cap", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-870",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/870/large.jpg",
+      "bytes": 236113,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow at the base of the bill", "long, heavy bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-33773419",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21803791",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33773419/large.jpg",
+      "bytes": 134329,
+      "author": "Theo Rickert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-339981740",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193533183",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339981740/large.jpg",
+      "bytes": 167437,
+      "author": "Willem Span",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Willem Span, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dusky neck and grayish face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-370021396",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/209101371",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/370021396/large.jpg",
+      "bytes": 234527,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow at the base of the bill", "long, heavy bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-176414467",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105178273",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/176414467/large.jpeg",
+      "bytes": 160729,
+      "author": "ChrisMcV",
+      "license": "CC0-1.0",
+      "attribution": "ChrisMcV, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-197853936",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/117172357",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/197853936/large.jpg",
+      "bytes": 290586,
+      "author": "Anna Stalcup",
+      "license": "CC0-1.0",
+      "attribution": "Anna Stalcup, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty neck",
+          "pale cheeks under a black cap",
+          "yellow at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-80529312",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/50705659",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/80529312/large.jpeg",
+      "bytes": 491439,
+      "author": "Connie Taylor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Connie Taylor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty neck",
+          "pale cheeks under a black cap",
+          "yellow at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-49017349",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/31325150",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49017349/large.jpeg",
+      "bytes": 295547,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.421,
+            "y": 0.379,
+            "width": 0.264,
+            "height": 0.256
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-166221509",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/99680635",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/166221509/large.jpeg",
+      "bytes": 70517,
+      "author": "Laurel Meredyk",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laurel Meredyk, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky neck and grayish face", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-8114817",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6426757",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8114817/large.jpg",
+      "bytes": 672995,
+      "author": "Suzanne Carriere",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Suzanne Carriere, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty neck",
+          "pale cheeks under a black cap",
+          "yellow at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-210952207",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/124458259",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/210952207/large.jpeg",
+      "bytes": 181703,
+      "author": "Robert Blackmore",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Blackmore, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-inat-144790839",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/87797138",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/144790839/large.jpeg",
+      "bytes": 374035,
+      "author": "Brooke Smith",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brooke Smith, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "yellow at the base of the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "red-necked-grebe-fws-red-necked-grebe-3",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/red-necked-grebe-3",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/1999-12/6370.jpg",
+      "bytes": 233631,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheeks under a black cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

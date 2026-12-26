@@ -98,5 +98,35 @@
     "id": "yellowlegs",
     "name": "Yellowlegs and Pectoral Sandpiper",
     "taxa": ["greater-yellowlegs", "lesser-yellowlegs", "pectoral-sandpiper"]
+  },
+  {
+    "id": "loons",
+    "name": "Loons",
+    "taxa": ["common-loon", "red-throated-loon", "pacific-loon", "yellow-billed-loon"]
+  },
+  {
+    "id": "small-grebes",
+    "name": "Small Grebes",
+    "taxa": ["pied-billed-grebe", "horned-grebe", "eared-grebe", "least-grebe"]
+  },
+  {
+    "id": "large-grebes",
+    "name": "Large Grebes",
+    "taxa": ["western-grebe", "clarks-grebe", "red-necked-grebe"]
+  },
+  {
+    "id": "inland-cormorants",
+    "name": "Cormorants and Anhinga of Lakes and Rivers",
+    "taxa": ["double-crested-cormorant", "neotropic-cormorant", "anhinga"]
+  },
+  {
+    "id": "coastal-cormorants",
+    "name": "Cormorants of the Coasts",
+    "taxa": ["great-cormorant", "brandts-cormorant", "pelagic-cormorant", "red-faced-cormorant"]
+  },
+  {
+    "id": "auks",
+    "name": "Murres, Razorbill, and Guillemots",
+    "taxa": ["common-murre", "razorbill", "black-guillemot", "pigeon-guillemot"]
   }
 ]

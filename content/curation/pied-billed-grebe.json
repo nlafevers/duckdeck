@@ -1,0 +1,1048 @@
+{
+  "taxon": "pied-billed-grebe",
+  "photos": [
+    {
+      "id": "pied-billed-grebe-inat-392192960",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/221462192",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392192960/large.jpg",
+      "bytes": 683696,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["short, thick bill", "striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-750978028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/408530377",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/750978028/large.jpg",
+      "bytes": 1016335,
+      "author": "Alex",
+      "license": "CC0-1.0",
+      "attribution": "Alex, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-241855432",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141209097",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/241855432/large.jpeg",
+      "bytes": 174577,
+      "author": "ChrisMcV",
+      "license": "CC0-1.0",
+      "attribution": "ChrisMcV, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short, thick bill", "striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-10274816",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/7811104",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10274816/large.jpeg",
+      "bytes": 196700,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short, thick bill", "striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-45059174",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28889533",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45059174/large.jpeg",
+      "bytes": 76456,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-490502910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/272635913",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/490502910/large.jpg",
+      "bytes": 1241004,
+      "author": "Ai Yukino",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ai Yukino, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["short, thick bill", "plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-540380803",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/299937210",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/540380803/large.jpg",
+      "bytes": 268248,
+      "author": "Chris O'Donoghue",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Chris O'Donoghue, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped head of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-249989437",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145529777",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/249989437/large.jpeg",
+      "bytes": 513901,
+      "author": "Joseph Aubert",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Joseph Aubert, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-108814817",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67360926",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/108814817/large.jpg",
+      "bytes": 602980,
+      "author": "Andrew Hrycyna",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Hrycyna, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale throat", "short, thick bill", "plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-5942734",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4886945",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5942734/large.jpeg",
+      "bytes": 102716,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale throat", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-63521018",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40000847",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/63521018/large.jpg",
+      "bytes": 195717,
+      "author": "Laura Mae",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Mae, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black ring around the bill", "black throat", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-476782222",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265439027",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476782222/large.jpeg",
+      "bytes": 1012033,
+      "author": "Anna Hess",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anna Hess, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black ring around the bill", "black throat", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-302534918",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/174153143",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/302534918/large.jpeg",
+      "bytes": 420836,
+      "author": "laurelthrone",
+      "license": "CC0-1.0",
+      "attribution": "laurelthrone, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale throat", "short, thick bill", "plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-124823917",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/76306939",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/124823917/large.jpeg",
+      "bytes": 81580,
+      "author": "Tristan Jobin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-595141276",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/328433612",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/595141276/large.jpg",
+      "bytes": 490632,
+      "author": "k7hpn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) k7hpn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale throat", "short, thick bill", "white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-475062348",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264559995",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475062348/large.jpg",
+      "bytes": 272893,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black ring around the bill", "black throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-6061276",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4967803",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6061276/large.jpeg",
+      "bytes": 161238,
+      "author": "alicia penney",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) alicia penney, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale throat", "plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-300242400",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/172919488",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300242400/large.jpg",
+      "bytes": 353479,
+      "author": "Sandy Wolkenberg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandy Wolkenberg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black ring around the bill", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-379771550",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/214836684",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/379771550/large.jpg",
+      "bytes": 661170,
+      "author": "Marcel_Pepin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black ring around the bill", "black throat", "white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.389,
+            "y": 0.341,
+            "width": 0.529,
+            "height": 0.403
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-390918185",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/220778028",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/390918185/large.jpg",
+      "bytes": 624321,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black ring around the bill", "black throat", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-5320641",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4423920",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5320641/large.jpeg",
+      "bytes": 448697,
+      "author": "Shirley Zundell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shirley Zundell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-264655390",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153248381",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264655390/large.jpeg",
+      "bytes": 224536,
+      "author": "Laura Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black ring around the bill", "black throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-115371873",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70915791",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/115371873/large.jpeg",
+      "bytes": 455014,
+      "author": "sudomir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sudomir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black ring around the bill", "white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-185282416",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/109884674",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185282416/large.jpeg",
+      "bytes": 235023,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black ring around the bill", "black throat", "white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-203601985",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120384308",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203601985/large.jpg",
+      "bytes": 130818,
+      "author": "Kevin Krebs",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kevin Krebs, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black ring around the bill", "black throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-263389760",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/152567143",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263389760/large.jpeg",
+      "bytes": 318676,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["short, thick bill", "plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-531455513",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/295225181",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/531455513/large.jpg",
+      "bytes": 374477,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black ring around the bill", "black throat", "white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.017,
+            "y": 0.458,
+            "width": 0.503,
+            "height": 0.345
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-13200260",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9661142",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13200260/large.jpeg",
+      "bytes": 126601,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale throat", "short, thick bill", "plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-173919639",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/103852909",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/173919639/large.jpeg",
+      "bytes": 446757,
+      "author": "sudomir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sudomir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale throat", "plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-14603635",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10499378",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14603635/large.jpeg",
+      "bytes": 371029,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black ring around the bill", "short, thick bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-254253851",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147728964",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/254253851/large.jpg",
+      "bytes": 273002,
+      "author": "Daniel Patterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Patterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain bill without a ring"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pied-billed-grebe-inat-62458055",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39375316",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62458055/large.jpeg",
+      "bytes": 545429,
+      "author": "Eric Johnson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Johnson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black ring around the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.336,
+            "width": 0.326,
+            "height": 0.248
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

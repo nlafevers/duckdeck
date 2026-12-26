@@ -34,7 +34,12 @@
     "hasEclipse": false,
     "bandingCode": "CANG",
     "inaturalistTaxonId": 7089,
-    "lookAlikes": ["cackling-goose", "brant", "greater-white-fronted-goose"],
+    "lookAlikes": [
+      "cackling-goose",
+      "brant",
+      "greater-white-fronted-goose",
+      "double-crested-cormorant"
+    ],
     "confusion": {
       "breedingMale": "medium",
       "other": "medium"
@@ -50,7 +55,8 @@
       "aab-cackling-goose",
       "mdc-white-fronted-goose",
       "birding-world-folk-names",
-      "wdfw-dusky"
+      "wdfw-dusky",
+      "aab-double-crested-cormorant"
     ]
   },
   {

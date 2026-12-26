@@ -1,0 +1,681 @@
+{
+  "taxon": "common-murre",
+  "photos": [
+    {
+      "id": "common-murre-inat-355406811",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/201341691",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/355406811/large.jpeg",
+      "bytes": 443262,
+      "author": "Tom and T Herman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom and T Herman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white throat and cheek with a dark line behind the eye"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.386,
+            "y": 0.185,
+            "width": 0.314,
+            "height": 0.389
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-44378047",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/28467436",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/44378047/large.jpeg",
+      "bytes": 380939,
+      "author": "Subir B. Shakya",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head and throat"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-588697369",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325278916",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588697369/large.jpg",
+      "bytes": 449807,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.343,
+            "y": 0.295,
+            "width": 0.258,
+            "height": 0.509
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-95087056",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/59508343",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/95087056/large.jpg",
+      "bytes": 371523,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-593150639",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327404692",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/593150639/large.jpg",
+      "bytes": 428597,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "other",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white throat and cheek with a dark line behind the eye",
+          "long, thin, pointed bill",
+          "streaks on the flanks"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-475913217",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264996394",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475913217/large.jpeg",
+      "bytes": 62195,
+      "author": "Shearwaters",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shearwaters, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, thin, pointed bill", "streaks on the flanks"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-48423763",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30971207",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48423763/large.jpg",
+      "bytes": 595670,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.377,
+            "y": 0.222,
+            "width": 0.357,
+            "height": 0.363
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-406831991",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/229314999",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/406831991/large.jpeg",
+      "bytes": 158846,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.009,
+            "y": 0.551,
+            "width": 0.847,
+            "height": 0.444
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-48423494",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30971187",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48423494/large.jpg",
+      "bytes": 327018,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-207240085",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/122405197",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207240085/large.jpg",
+      "bytes": 204986,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark head and throat",
+          "long, thin, pointed bill",
+          "white ring and line around the eye"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-83517444",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/52533656",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/83517444/large.jpeg",
+      "bytes": 262671,
+      "author": "Robert Blackmore",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Blackmore, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark head and throat", "white ring and line around the eye"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-217754360",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128210292",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217754360/large.jpg",
+      "bytes": 192285,
+      "author": "sophia_herrmeyer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sophia_herrmeyer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-1670644",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1350094",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1670644/large.JPG",
+      "bytes": 429470,
+      "author": "Annika Lindqvist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-406834595",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/229316170",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/406834595/large.jpeg",
+      "bytes": 103339,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-739264386",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402682083",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/739264386/large.jpg",
+      "bytes": 15563,
+      "author": "Andrew Holle",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Holle, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-213882656",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/126079660",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/213882656/large.jpeg",
+      "bytes": 376679,
+      "author": "Scott Clark",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Scott Clark, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-728676403",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/397301201",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/728676403/large.jpg",
+      "bytes": 221859,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-423039854",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/237685512",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/423039854/large.jpeg",
+      "bytes": 158123,
+      "author": "Sean Vanderluit",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-316671130",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/181702594",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/316671130/large.jpeg",
+      "bytes": 122737,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-216939397",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/127763826",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/216939397/large.jpg",
+      "bytes": 363644,
+      "author": "peter-f",
+      "license": "CC0-1.0",
+      "attribution": "peter-f, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark head and throat", "long, thin, pointed bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

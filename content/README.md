@@ -87,7 +87,7 @@ To add a state, write a new file in the same way. The app offers it by itself.
 - **Other names** are what hunters call a bird, such as "Greenhead". A player who types one has named the bird, and the app shows the standard name (D-044). Species can share one: "Bluebill" is both scaup, so the app asks which. Misspellings do not belong here, because the app finds the closest name by itself (`src/game/names.ts`).
 - **Banding codes** follow the [Institute for Bird Populations alpha code list](https://www.birdpop.org/pages/birdSpeciesCodes.php).
 - **iNaturalist taxon IDs** come from the active species in the [iNaturalist open data](https://github.com/inaturalist/inaturalist-open-data) taxa file.
-- **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, and American Coot is with the rails.
+- **Groups** follow how hunters sort birds: Wood Duck and Muscovy Duck are with the dabblers, American Coot is with the rails, and the Anhinga is with the cormorants.
 - **Forms** are subspecies or populations that the game asks about in a second question (D-076). List a form only if hunters or agencies treat it differently and there are at least 10 photos whose form is agreed on. `shortName` is the answer that players see, and `hasOthers` adds "Another kind". The iNaturalist taxon ID of the form is used to count who agrees on it.
 - **Look-alikes** must be listed on both taxa.
 - **Eclipse**: `hasEclipse` says whether drakes change to a dull plumage much like a hen's after breeding. It is `false` where publications say that they look about the same all year (D-068). The game then never asks about eclipse plumage, and mastering the species does not need it.
@@ -204,11 +204,31 @@ In the Swans & Cranes and Marsh Birds packs, field marks show the age where they
 
 The date counts for rails from April 1 to May 15, for Wilson's Snipe from April 1 to May 31, and for dowitchers, yellowlegs, and the Pectoral Sandpiper from April 1 to June 30. Do not use it for the American Woodcock, which nests from late winter on and is full-grown within weeks, and not for gallinules, swans, cranes, herons, and pelicans. A bird with chicks is an adult at any time.
 
-The sexes of geese and of all birds in these two packs look alike, or nearly so, so `sex` is always `unknown`.
+In the Loons, Grebes & Cormorants pack, the marks are these (D-086, D-088):
+
+| Birds                                   | Adult                                                                          | Young                                                |
+| :-------------------------------------- | :----------------------------------------------------------------------------- | :--------------------------------------------------- |
+| Loons                                   | Breeding plumage, such as a checkered back or a red throat                     | Pale, scaly edges on the back in fall and winter     |
+| Horned, Eared, and Red-necked Grebes    | Breeding plumage, with a black, chestnut, or rusty neck                        | Striped head                                         |
+| Pied-billed Grebe                       | Black ring around the bill, or a black throat                                  | Striped head                                         |
+| Least Grebe                             | Black throat, or on the nest                                                   | Striped head                                         |
+| Western and Clark's Grebes              | With chicks, or full-grown in spring                                           | Gray or white down                                   |
+| Double-crested and Neotropic Cormorants | Black breast with tufts, a white-edged throat patch, or other breeding plumage | Pale or brown neck and breast, up to about two years |
+| Great Cormorant                         | White throat or flank patch                                                    | White belly                                          |
+| Brandt's Cormorant                      | Blue throat or white plumes                                                    | Brown, with a paler breast                           |
+| Pelagic Cormorant                       | Glossy, with a red face or white flank patches                                 | Plain dark brown                                     |
+| Red-faced Cormorant                     | Bright red face                                                                | Dark brown, without red                              |
+| Anhinga                                 | Black, with silvery plumes on the back                                         | Down, or on the nest                                 |
+| Common Murre and Razorbill              | Dark head and throat                                                           | Half-grown, with a parent                            |
+| Guillemots                              | All-dark body with a white wing patch                                          | Dark marks on the wing patch of a Black Guillemot    |
+
+For these birds, the date counts only for Western and Clark's Grebes, from April 1 to May 31. Other loons and grebes, murres, Razorbills, and guillemots in winter plumage have no known age, and neither do cormorants with a mottled breast, because many breeding adults turn mottled too. An Anhinga with a buff neck is a hen or a young male, so its age is unknown as well. If the photographer's note and the marks disagree, the age is `unknown`.
+
+The sexes of geese and of all birds in these three packs look alike, or nearly so, so `sex` is always `unknown`. The Anhinga is the exception: only adult males have a black neck. Its sex stays `unknown` all the same, because the game does not ask for the sex of any bird in its group.
 
 | Tag                 | Values and meaning                                                                                                                                                                                                                                 |
 | :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in geese, swans, cranes, rails, and whistling-ducks.                                                                                  |
+| `sex`               | `male`, `female`, `mixed` (both are in the photo), or `unknown`. Use `unknown` when the sexes look alike, as in geese, swans, cranes, rails, loons, grebes, cormorants, murres, guillemots, and whistling-ducks.                                   |
 | `age`               | `adult`, `juvenile` (including birds in their first winter), `mixed`, or `unknown`                                                                                                                                                                 |
 | `plumage`           | `breeding` (the usual plumage from late fall to spring, for both sexes), `eclipse` (the dull plumage of males after breeding, including the Ruddy Duck's winter plumage), `juvenile`, `other` (between plumages, or several at once), or `unknown` |
 | `pose`              | `swimming`, `standing` (on land, ice, or a perch), `flying` (including takeoff and landing), or `other`                                                                                                                                            |

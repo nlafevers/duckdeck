@@ -1,0 +1,890 @@
+{
+  "taxon": "black-guillemot",
+  "photos": [
+    {
+      "id": "black-guillemot-inat-93722393",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58691141",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/93722393/large.jpeg",
+      "bytes": 315943,
+      "author": "Janne Teivonen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Janne Teivonen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark marks on the wing patch of a young bird"]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-59515725",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37531593",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/59515725/large.jpeg",
+      "bytes": 191386,
+      "author": "Matt Schenck",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Schenck, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark marks on the wing patch of a young bird"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-256382282",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148840120",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256382282/large.jpeg",
+      "bytes": 137719,
+      "author": "scaup",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) scaup, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark marks on the wing patch of a young bird",
+          "pale, mottled head and body"
+        ]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-343220476",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195155024",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/343220476/large.jpg",
+      "bytes": 202875,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale, mottled head and body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-110391593",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68212219",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110391593/large.jpg",
+      "bytes": 75523,
+      "author": "Ken Carman",
+      "license": "CC0-1.0",
+      "attribution": "Ken Carman, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, mottled head and body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-565142025",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/312977558",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/565142025/large.jpg",
+      "bytes": 596975,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-2123896",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1750184",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2123896/large.JPG",
+      "bytes": 178009,
+      "author": "Paul Prior",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Prior, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 8,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-439817201",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/246374395",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/439817201/large.jpeg",
+      "bytes": 232436,
+      "author": "River Ahlquist",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) River Ahlquist, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "white underwing"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-614728128",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338076471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614728128/large.jpg",
+      "bytes": 40799,
+      "author": "Carlos Domínguez-Rodríguez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carlos Domínguez-Rodríguez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-614728334",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/338076475",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614728334/large.jpg",
+      "bytes": 17283,
+      "author": "Carlos Domínguez-Rodríguez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carlos Domínguez-Rodríguez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-588697521",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/325278934",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588697521/large.jpg",
+      "bytes": 581613,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-27230935",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17840378",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27230935/large.jpeg",
+      "bytes": 555635,
+      "author": "Dean Hester",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pure white wing patch", "white underwing"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-12315712",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9115210",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/12315712/large.jpg",
+      "bytes": 509416,
+      "author": "Kent P. McFarland",
+      "license": "CC0-1.0",
+      "attribution": "Kent P. McFarland, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale, mottled head and body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.209,
+            "y": 0.579,
+            "width": 0.211,
+            "height": 0.205
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-222809624",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/130971504",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/222809624/large.jpeg",
+      "bytes": 112775,
+      "author": "Jonas Kraft",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonas Kraft, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pure white wing patch", "black body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-398505272",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/224814710",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/398505272/large.jpeg",
+      "bytes": 526457,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-406625093",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/229097745",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/406625093/large.jpeg",
+      "bytes": 260951,
+      "author": "Kevin Achtmeyer",
+      "license": "CC0-1.0",
+      "attribution": "Kevin Achtmeyer, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pure white wing patch", "black body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-413267331",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/232606355",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/413267331/large.png",
+      "bytes": 381687,
+      "author": "Robbie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robbie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-608723535",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/335115686",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608723535/large.jpg",
+      "bytes": 122327,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-221518887",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/130272949",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221518887/large.jpg",
+      "bytes": 969760,
+      "author": "Christian Back",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christian Back, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-629598560",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/345469392",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629598560/large.jpg",
+      "bytes": 574849,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-13013526",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9541422",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13013526/large.jpeg",
+      "bytes": 427717,
+      "author": "Julien Renoult",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["pale, mottled head and body"]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.436,
+            "y": 0.274,
+            "width": 0.202,
+            "height": 0.174
+          }
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-67530670",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/42529671",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67530670/large.jpeg",
+      "bytes": 207046,
+      "author": "Guy Babineau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, mottled head and body", "pure white wing patch"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-62738291",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39538529",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62738291/large.jpeg",
+      "bytes": 228222,
+      "author": "Nathan Earley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan Earley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-142029777",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/86235048",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/142029777/large.jpg",
+      "bytes": 502881,
+      "author": "Forest Botial-Jarvis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-171047513",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102339285",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/171047513/large.jpeg",
+      "bytes": 231543,
+      "author": "J Straka",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) J Straka, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-215991959",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/127239382",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/215991959/large.jpg",
+      "bytes": 361750,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pure white wing patch", "black body", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-484691711",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269563853",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484691711/large.jpeg",
+      "bytes": 229934,
+      "author": "Russell Parsons",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Russell Parsons, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pure white wing patch", "black body"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    }
+  ]
+}

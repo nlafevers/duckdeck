@@ -1,0 +1,1406 @@
+{
+  "taxon": "horned-grebe",
+  "photos": [
+    {
+      "id": "horned-grebe-inat-474730089",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264282170",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/474730089/large.jpg",
+      "bytes": 604023,
+      "author": "Michael Newlon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael Newlon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-189274252",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112073140",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/189274252/large.jpg",
+      "bytes": 111330,
+      "author": "Marilynn Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marilynn Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-112463916",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/69318329",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/112463916/large.jpg",
+      "bytes": 444244,
+      "author": "Andrew Hrycyna",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Hrycyna, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-436238152",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/244553425",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/436238152/large.jpg",
+      "bytes": 539261,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.036,
+            "y": 0.342,
+            "width": 0.272,
+            "height": 0.152
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-512538638",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/285163483",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/512538638/large.jpg",
+      "bytes": 36511,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-339087482",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193067203",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339087482/large.jpeg",
+      "bytes": 93261,
+      "author": "Sean Golden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Golden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-730036910",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/397992563",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/730036910/large.jpg",
+      "bytes": 1385681,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-115151285",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70793893",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/115151285/large.jpeg",
+      "bytes": 485523,
+      "author": "moxostoma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) moxostoma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.234,
+            "y": 0.472,
+            "width": 0.497,
+            "height": 0.373
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-747541179",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406842483",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/747541179/large.jpg",
+      "bytes": 434123,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-2987339",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2657948",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2987339/large.jpg",
+      "bytes": 55447,
+      "author": "Shirley Zundell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) cornwallcen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-255330790",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148287881",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255330790/large.jpg",
+      "bytes": 232213,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-621748",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/491238",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/621748/large.JPG",
+      "bytes": 61098,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-14824757",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10627610",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/14824757/large.jpeg",
+      "bytes": 243574,
+      "author": "Paul Roots",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Paul Roots, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-359815442",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203636949",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359815442/large.jpg",
+      "bytes": 192128,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-33637350",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21722359",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33637350/large.jpeg",
+      "bytes": 375007,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-268931924",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/155568717",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268931924/large.jpg",
+      "bytes": 235606,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-660251794",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361772223",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/660251794/large.jpg",
+      "bytes": 99790,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-738168786",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402123536",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738168786/large.jpg",
+      "bytes": 171102,
+      "author": "Timothy McNitt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy McNitt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-663896608",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/363692118",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/663896608/large.jpg",
+      "bytes": 105595,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-270601890",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/156488074",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270601890/large.jpg",
+      "bytes": 91424,
+      "author": "Peter Abrahamsen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Abrahamsen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-463875329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/258532688",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/463875329/large.jpg",
+      "bytes": 492565,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-135201727",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/82381274",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/135201727/large.jpg",
+      "bytes": 99756,
+      "author": "Eric Lamb",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Eric Lamb, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-69867906",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/44064968",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/69867906/large.jpg",
+      "bytes": 123311,
+      "author": "Peter Chen 2.0",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Peter Chen 2.0, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "golden tufts behind the eyes",
+          "chestnut neck",
+          "red eye",
+          "pale tip on the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-402988539",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227181473",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/402988539/large.jpg",
+      "bytes": 247287,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.249,
+            "y": 0.117,
+            "width": 0.514,
+            "height": 0.61
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-263343650",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/152541127",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263343650/large.jpg",
+      "bytes": 220242,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-696744665",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/380825657",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/696744665/large.jpg",
+      "bytes": 87392,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.399,
+            "y": 0.332,
+            "width": 0.136,
+            "height": 0.326
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-357783105",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202571094",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357783105/large.jpg",
+      "bytes": 352407,
+      "author": "Timothy Whitehead",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-114200148",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/70269896",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/114200148/large.jpg",
+      "bytes": 312258,
+      "author": "Cody Delano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cody Delano, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-2854970",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2562485",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2854970/large.jpg",
+      "bytes": 43061,
+      "author": "Scott Loarie",
+      "license": "CC0-1.0",
+      "attribution": "Scott Loarie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-593011782",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327336870",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/593011782/large.jpg",
+      "bytes": 150767,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-353218620",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200225817",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353218620/large.jpg",
+      "bytes": 143743,
+      "author": "Jeremiah Degenhardt",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jeremiah Degenhardt, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-247732253",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144350838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/247732253/large.jpg",
+      "bytes": 140305,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-460289787",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256689573",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460289787/large.jpg",
+      "bytes": 208998,
+      "author": "Sean Haight",
+      "license": "CC0-1.0",
+      "attribution": "Sean Haight, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-357786287",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202572920",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357786287/large.jpg",
+      "bytes": 340827,
+      "author": "Timothy Whitehead",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Timothy Whitehead, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-683165863",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/373800242",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/683165863/large.jpg",
+      "bytes": 72501,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-32910860",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/21284838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32910860/large.jpeg",
+      "bytes": 177592,
+      "author": "Jonathan Layman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Layman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-546734047",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/303346687",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/546734047/large.jpg",
+      "bytes": 121385,
+      "author": "Foo Chuan Wei",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Foo Chuan Wei, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-460289915",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256689590",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460289915/large.jpg",
+      "bytes": 140496,
+      "author": "Sean Haight",
+      "license": "CC0-1.0",
+      "attribution": "Sean Haight, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap and clean white cheeks"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-316718147",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/181727335",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/316718147/large.jpg",
+      "bytes": 83298,
+      "author": "Jeff Davis",
+      "license": "CC0-1.0",
+      "attribution": "Jeff Davis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-683676017",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/374065475",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/683676017/large.jpg",
+      "bytes": 716914,
+      "author": "Sawyer Baran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sawyer Baran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-8382156",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/6601927",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/8382156/large.jpeg",
+      "bytes": 84987,
+      "author": "Suzanne Carriere",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Suzanne Carriere, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-inat-257701930",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149540731",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257701930/large.jpg",
+      "bytes": 311910,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap and clean white cheeks", "red eye", "pale tip on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "horned-grebe-fws-horned-grebe-young-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/horned-grebe-young-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2005-06/53.jpg",
+      "bytes": 3847273,
+      "author": "Donna A./USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A./USFWS",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["golden tufts behind the eyes", "chestnut neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.25,
+            "width": 0.36,
+            "height": 0.46
+          }
+        }
+      ]
+    }
+  ]
+}

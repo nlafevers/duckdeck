@@ -1,0 +1,555 @@
+[
+  {
+    "id": "common-loon",
+    "commonName": "Common Loon",
+    "otherNames": ["Great Northern Diver"],
+    "scientificName": "Gavia immer",
+    "group": "loon",
+    "hasEclipse": false,
+    "bandingCode": "COLO",
+    "inaturalistTaxonId": 4626,
+    "lookAlikes": [
+      "red-throated-loon",
+      "pacific-loon",
+      "yellow-billed-loon",
+      "double-crested-cormorant",
+      "western-grebe",
+      "common-merganser"
+    ],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Large and low in the water, with a heavy, pointed bill held level",
+      "In breeding plumage, a black head, a striped collar, and a checkered back",
+      "In winter, a jagged, broken border between the dark and white on the neck",
+      "In flight, the feet trail behind the body and the neck droops slightly"
+    ],
+    "sources": ["aab-common-loon", "audubon-common-loon", "mdc-common-loon"]
+  },
+  {
+    "id": "red-throated-loon",
+    "commonName": "Red-throated Loon",
+    "otherNames": [],
+    "scientificName": "Gavia stellata",
+    "group": "loon",
+    "hasEclipse": false,
+    "bandingCode": "RTLO",
+    "inaturalistTaxonId": 4627,
+    "lookAlikes": ["common-loon", "pacific-loon", "double-crested-cormorant"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Thin bill, usually held tilted up",
+      "In breeding plumage, a gray head, a dark red throat, and a plain brown back",
+      "In winter, a white face and front of the neck, and fine white spots on the back",
+      "Small and slender for a loon"
+    ],
+    "sources": ["aab-red-throated-loon", "audubon-red-throated-loon", "usgs-red-throated-loon"]
+  },
+  {
+    "id": "pacific-loon",
+    "commonName": "Pacific Loon",
+    "otherNames": [],
+    "scientificName": "Gavia pacifica",
+    "group": "loon",
+    "hasEclipse": false,
+    "bandingCode": "PALO",
+    "inaturalistTaxonId": 4621,
+    "lookAlikes": ["common-loon", "red-throated-loon", "double-crested-cormorant"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Straight, thin bill, held level",
+      "In breeding plumage, a pale gray head, a black throat, and white bars on the back",
+      "In winter, a straight, even line between the dark and white on the neck",
+      "Often a thin dark line across the throat in winter, like a chinstrap"
+    ],
+    "sources": ["aab-pacific-loon", "audubon-pacific-loon"]
+  },
+  {
+    "id": "yellow-billed-loon",
+    "commonName": "Yellow-billed Loon",
+    "otherNames": [],
+    "scientificName": "Gavia adamsii",
+    "group": "loon",
+    "hasEclipse": false,
+    "bandingCode": "YBLO",
+    "inaturalistTaxonId": 4622,
+    "lookAlikes": ["common-loon"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Largest loon, with a pale yellow or ivory bill",
+      "Straight upper edge on the bill, which makes it look turned up",
+      "In breeding plumage, larger and fewer white squares on the back than a Common Loon",
+      "In winter, a paler head and neck than a Common Loon, with a dark spot behind the eye"
+    ],
+    "sources": ["aab-yellow-billed-loon", "audubon-yellow-billed-loon"]
+  },
+  {
+    "id": "pied-billed-grebe",
+    "commonName": "Pied-billed Grebe",
+    "otherNames": ["Hell-diver", "Water Witch", "Devil-diver"],
+    "scientificName": "Podilymbus podiceps",
+    "group": "grebe",
+    "hasEclipse": false,
+    "bandingCode": "PBGR",
+    "inaturalistTaxonId": 4246,
+    "lookAlikes": ["least-grebe", "horned-grebe", "eared-grebe", "green-winged-teal"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Small, brown, and stocky, with a short, thick bill",
+      "In breeding plumage, a black ring around a pale bill, and a black throat",
+      "White under the short tail",
+      "No white patch on the wings, unlike the Horned and Eared Grebes"
+    ],
+    "sources": [
+      "aab-pied-billed-grebe",
+      "audubon-pied-billed-grebe",
+      "mdc-pied-billed-grebe",
+      "ct-pied-billed-grebe"
+    ]
+  },
+  {
+    "id": "horned-grebe",
+    "commonName": "Horned Grebe",
+    "otherNames": ["Hell-diver"],
+    "scientificName": "Podiceps auritus",
+    "group": "grebe",
+    "hasEclipse": false,
+    "bandingCode": "HOGR",
+    "inaturalistTaxonId": 4209,
+    "lookAlikes": ["eared-grebe", "red-necked-grebe", "pied-billed-grebe", "ruddy-duck"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Straight, short bill with a pale tip, and a flat crown",
+      "In breeding plumage, golden tufts behind the eyes and a chestnut neck",
+      "In winter, a black cap sharply set off from clean white cheeks",
+      "White patch on the back edge of the wings in flight"
+    ],
+    "sources": ["aab-horned-grebe", "audubon-horned-grebe", "mdc-horned-grebe", "twra-horned-grebe"]
+  },
+  {
+    "id": "eared-grebe",
+    "commonName": "Eared Grebe",
+    "otherNames": [],
+    "scientificName": "Podiceps nigricollis",
+    "group": "grebe",
+    "hasEclipse": false,
+    "bandingCode": "EAGR",
+    "inaturalistTaxonId": 4205,
+    "lookAlikes": ["horned-grebe", "red-necked-grebe", "pied-billed-grebe", "least-grebe"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Thin, dark bill that turns up slightly",
+      "Peaked crown, and often a fluffy rear end that rides high",
+      "In breeding plumage, a black neck and a fan of golden feathers behind the eye",
+      "In winter, dusky cheeks and a gray neck, not clean white like a Horned Grebe"
+    ],
+    "sources": ["aab-eared-grebe", "audubon-eared-grebe", "usgs-eared-grebe"]
+  },
+  {
+    "id": "red-necked-grebe",
+    "commonName": "Red-necked Grebe",
+    "otherNames": [],
+    "scientificName": "Podiceps grisegena",
+    "group": "grebe",
+    "hasEclipse": false,
+    "bandingCode": "RNGR",
+    "inaturalistTaxonId": 4224,
+    "lookAlikes": ["horned-grebe", "eared-grebe", "western-grebe", "clarks-grebe"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Long, heavy bill with yellow at the base",
+      "In breeding plumage, a rusty neck and whitish cheeks under a black cap",
+      "In winter, a dusky neck and a pale crescent behind the cheek",
+      "Larger and longer-necked than the Horned and Eared Grebes"
+    ],
+    "sources": [
+      "aab-red-necked-grebe",
+      "audubon-red-necked-grebe",
+      "usgs-red-necked-grebe",
+      "usgs-eared-grebe"
+    ]
+  },
+  {
+    "id": "western-grebe",
+    "commonName": "Western Grebe",
+    "otherNames": [],
+    "scientificName": "Aechmophorus occidentalis",
+    "group": "grebe",
+    "hasEclipse": false,
+    "bandingCode": "WEGR",
+    "inaturalistTaxonId": 4235,
+    "lookAlikes": ["clarks-grebe", "red-necked-grebe", "common-loon"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Large, with a long, thin neck that is black behind and white in front",
+      "The black cap reaches below the red eye",
+      "Long bill, greenish yellow",
+      "Darker gray sides than a Clark’s Grebe"
+    ],
+    "sources": ["aab-western-grebe", "audubon-western-grebe", "usgs-western-grebe"]
+  },
+  {
+    "id": "clarks-grebe",
+    "commonName": "Clark’s Grebe",
+    "otherNames": [],
+    "scientificName": "Aechmophorus clarkii",
+    "group": "grebe",
+    "hasEclipse": false,
+    "bandingCode": "CLGR",
+    "inaturalistTaxonId": 4234,
+    "lookAlikes": ["western-grebe", "red-necked-grebe"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Large, with a long, thin neck that is black behind and white in front",
+      "White around the red eye, because the black cap ends above it",
+      "Long bill, bright orange-yellow",
+      "Narrower dark line down the back of the neck than a Western Grebe"
+    ],
+    "sources": [
+      "aab-clarks-grebe",
+      "audubon-clarks-grebe",
+      "usgs-clarks-grebe",
+      "usgs-western-grebe"
+    ]
+  },
+  {
+    "id": "least-grebe",
+    "commonName": "Least Grebe",
+    "otherNames": [],
+    "scientificName": "Tachybaptus dominicus",
+    "group": "grebe",
+    "hasEclipse": false,
+    "bandingCode": "LEGR",
+    "inaturalistTaxonId": 4239,
+    "lookAlikes": ["pied-billed-grebe", "eared-grebe"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Tiny: the smallest North American grebe",
+      "Bright golden-yellow eye in a dark gray head",
+      "Thin, pointed, dark bill",
+      "In breeding plumage, a black throat"
+    ],
+    "sources": ["audubon-least-grebe", "usgs-least-grebe", "usgs-eared-grebe"]
+  },
+  {
+    "id": "double-crested-cormorant",
+    "commonName": "Double-crested Cormorant",
+    "otherNames": [],
+    "scientificName": "Nannopterum auritum",
+    "group": "cormorant",
+    "hasEclipse": false,
+    "bandingCode": "DCCO",
+    "inaturalistTaxonId": 1454382,
+    "lookAlikes": [
+      "neotropic-cormorant",
+      "great-cormorant",
+      "brandts-cormorant",
+      "pelagic-cormorant",
+      "red-faced-cormorant",
+      "anhinga",
+      "common-loon",
+      "red-throated-loon",
+      "pacific-loon",
+      "canada-goose"
+    ],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Bare orange-yellow skin on the face and throat, also in front of the eye",
+      "Hooked bill, and a long neck with a kink in flight",
+      "Young birds have a pale throat, neck, and breast",
+      "Flocks fly in lines and Vs like geese, but silently, with some gliding"
+    ],
+    "sources": [
+      "aab-double-crested-cormorant",
+      "audubon-double-crested-cormorant",
+      "mdc-double-crested-cormorant"
+    ]
+  },
+  {
+    "id": "neotropic-cormorant",
+    "commonName": "Neotropic Cormorant",
+    "otherNames": [],
+    "scientificName": "Nannopterum brasilianum",
+    "group": "cormorant",
+    "hasEclipse": false,
+    "bandingCode": "NECO",
+    "inaturalistTaxonId": 1289601,
+    "lookAlikes": ["double-crested-cormorant", "anhinga", "red-breasted-merganser"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Slender, with a long tail, about as long as the neck in flight",
+      "Small yellow throat patch that ends in a point",
+      "Thin white edge around the throat patch in breeding plumage",
+      "Dark feathers, not bare orange skin, in front of the eye"
+    ],
+    "sources": [
+      "aab-neotropic-cormorant",
+      "audubon-neotropic-cormorant",
+      "arizona-neotropic-cormorant"
+    ]
+  },
+  {
+    "id": "great-cormorant",
+    "commonName": "Great Cormorant",
+    "otherNames": [],
+    "scientificName": "Phalacrocorax carbo",
+    "group": "cormorant",
+    "hasEclipse": false,
+    "bandingCode": "GRCO",
+    "inaturalistTaxonId": 4270,
+    "lookAlikes": ["double-crested-cormorant"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Largest cormorant, with a thick neck and a heavy bill",
+      "White throat behind a small yellow chin",
+      "White patch on the flank in breeding plumage",
+      "Young birds have a dark neck and a white belly, the reverse of a young Double-crested Cormorant"
+    ],
+    "sources": ["aab-great-cormorant", "audubon-great-cormorant", "usgs-great-cormorant"]
+  },
+  {
+    "id": "brandts-cormorant",
+    "commonName": "Brandt’s Cormorant",
+    "otherNames": [],
+    "scientificName": "Urile penicillatus",
+    "group": "cormorant",
+    "hasEclipse": false,
+    "bandingCode": "BRAC",
+    "inaturalistTaxonId": 1289607,
+    "lookAlikes": ["double-crested-cormorant", "pelagic-cormorant", "red-breasted-merganser"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Dark bill and a pale, buffy patch on the throat",
+      "Bright blue throat and thin white plumes in breeding plumage",
+      "Short tail",
+      "Seen only along the Pacific Coast, on the sea and on rocks"
+    ],
+    "sources": ["aab-brandts-cormorant", "audubon-brandts-cormorant"]
+  },
+  {
+    "id": "pelagic-cormorant",
+    "commonName": "Pelagic Cormorant",
+    "otherNames": [],
+    "scientificName": "Urile pelagicus",
+    "group": "cormorant",
+    "hasEclipse": false,
+    "bandingCode": "PECO",
+    "inaturalistTaxonId": 1289605,
+    "lookAlikes": ["double-crested-cormorant", "brandts-cormorant", "red-faced-cormorant"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Small, with a thin neck, a small head, and a thin, dark bill",
+      "Glossy green and purple, with a little dark red skin on the face",
+      "White patches on the flanks in breeding plumage",
+      "Young birds are dark brown all over"
+    ],
+    "sources": ["aab-pelagic-cormorant", "audubon-pelagic-cormorant", "usgs-pelagic-cormorant"]
+  },
+  {
+    "id": "red-faced-cormorant",
+    "commonName": "Red-faced Cormorant",
+    "otherNames": [],
+    "scientificName": "Urile urile",
+    "group": "cormorant",
+    "hasEclipse": false,
+    "bandingCode": "RFCO",
+    "inaturalistTaxonId": 1289606,
+    "lookAlikes": ["pelagic-cormorant", "double-crested-cormorant"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Bright red skin on the face, reaching across the forehead",
+      "Pale bill with a blue base",
+      "Brownish wings that contrast with the glossy body",
+      "Lives only on the southern coast of Alaska and its islands"
+    ],
+    "sources": ["aab-red-faced-cormorant", "audubon-red-faced-cormorant"]
+  },
+  {
+    "id": "anhinga",
+    "commonName": "Anhinga",
+    "otherNames": ["Snakebird", "Water Turkey"],
+    "scientificName": "Anhinga anhinga",
+    "group": "cormorant",
+    "hasEclipse": false,
+    "bandingCode": "ANHI",
+    "inaturalistTaxonId": 5063,
+    "lookAlikes": ["double-crested-cormorant", "neotropic-cormorant"],
+    "confusion": {
+      "breedingMale": "medium",
+      "other": "medium"
+    },
+    "fieldMarks": [
+      "Long, snaky neck and a straight, pointed bill without a hook",
+      "Long, fan-shaped tail with a pale tip",
+      "Silvery patches on the wings and back",
+      "Often swims with only the neck above water, and soars with outstretched neck and tail"
+    ],
+    "sources": [
+      "aab-anhinga",
+      "audubon-anhinga",
+      "usgs-anhinga",
+      "twra-anhinga",
+      "fwc-anhinga",
+      "texas-atlas-anhinga"
+    ]
+  },
+  {
+    "id": "common-murre",
+    "commonName": "Common Murre",
+    "otherNames": [],
+    "scientificName": "Uria aalge",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "COMU",
+    "inaturalistTaxonId": 4519,
+    "lookAlikes": ["razorbill", "black-guillemot", "pigeon-guillemot"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Slim, with a long, thin, pointed bill",
+      "In breeding plumage, an all-dark head and throat above a white breast",
+      "In winter, a white throat and cheek with a dark line behind the eye",
+      "Some birds on the Atlantic have a white ring and line around the eye"
+    ],
+    "sources": [
+      "aab-common-murre",
+      "audubon-common-murre",
+      "usgs-common-murre",
+      "fws-seabird-brochure"
+    ]
+  },
+  {
+    "id": "razorbill",
+    "commonName": "Razorbill",
+    "otherNames": [],
+    "scientificName": "Alca torda",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "RAZO",
+    "inaturalistTaxonId": 4501,
+    "lookAlikes": ["common-murre"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "Thick, blunt, black bill, with a white line across it on adults",
+      "White line from the bill to the eye in breeding plumage",
+      "In winter, a white throat and cheek",
+      "Long, pointed tail, often held up when swimming"
+    ],
+    "sources": [
+      "aab-razorbill",
+      "audubon-razorbill",
+      "usgs-razorbill",
+      "fws-seabird-brochure",
+      "maine-razorbill"
+    ]
+  },
+  {
+    "id": "black-guillemot",
+    "commonName": "Black Guillemot",
+    "otherNames": [],
+    "scientificName": "Cepphus grylle",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "BLGU",
+    "inaturalistTaxonId": 4418,
+    "lookAlikes": ["pigeon-guillemot", "common-murre", "white-winged-scoter"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "In breeding plumage, all black with a large, pure white patch on the wing",
+      "Bright red feet",
+      "White underwings in flight",
+      "In winter, mostly pale gray and white, still with the white wing patch"
+    ],
+    "sources": [
+      "aab-black-guillemot",
+      "audubon-black-guillemot",
+      "usgs-black-guillemot",
+      "fws-seabird-brochure"
+    ]
+  },
+  {
+    "id": "pigeon-guillemot",
+    "commonName": "Pigeon Guillemot",
+    "otherNames": [],
+    "scientificName": "Cepphus columba",
+    "group": "auk",
+    "hasEclipse": false,
+    "bandingCode": "PIGU",
+    "inaturalistTaxonId": 4415,
+    "lookAlikes": ["black-guillemot", "common-murre", "white-winged-scoter"],
+    "confusion": {
+      "breedingMale": "high",
+      "other": "high"
+    },
+    "fieldMarks": [
+      "In breeding plumage, all dark with a white patch on the wing",
+      "A dark bar cuts into the white wing patch, unlike on a Black Guillemot",
+      "Dusky underwings in flight",
+      "Bright red-orange feet"
+    ],
+    "sources": [
+      "aab-pigeon-guillemot",
+      "audubon-pigeon-guillemot",
+      "usgs-black-guillemot",
+      "fws-pacific-northwest-seabirds"
+    ]
+  }
+]

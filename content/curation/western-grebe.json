@@ -1,0 +1,1728 @@
+{
+  "taxon": "western-grebe",
+  "photos": [
+    {
+      "id": "western-grebe-inat-47428863",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30359947",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47428863/large.jpeg",
+      "bytes": 199632,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front",
+          "gray chicks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-438457018",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245681099",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438457018/large.jpeg",
+      "bytes": 173424,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front",
+          "gray chicks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-470828134",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/262026337",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470828134/large.jpg",
+      "bytes": 762552,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-342407840",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194747541",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342407840/large.jpg",
+      "bytes": 536593,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.121,
+            "y": 0.095,
+            "width": 0.869,
+            "height": 0.617
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-405409165",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/228459668",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/405409165/large.jpeg",
+      "bytes": 403173,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front",
+          "gray chicks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-467227341",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260198441",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467227341/large.jpg",
+      "bytes": 338429,
+      "author": "Laura Liedtke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Liedtke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-252039589",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146581146",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252039589/large.jpg",
+      "bytes": 135718,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-192881",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/139067",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192881/large.JPG",
+      "bytes": 183995,
+      "author": "Zack Abbey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zack Abbey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-1573495",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1253556",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1573495/large.jpg",
+      "bytes": 107602,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-103083",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67917",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/103083/large.jpg",
+      "bytes": 73569,
+      "author": "Franco Folini",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 114397479669890378989, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-768798227",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/417365379",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/768798227/large.jpg",
+      "bytes": 495969,
+      "author": "Catherine 🧡",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Catherine 🧡, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-626484470",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/343876006",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/626484470/large.jpg",
+      "bytes": 732552,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-27914127",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18272452",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27914127/large.jpeg",
+      "bytes": 173224,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-303750136",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/174816889",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/303750136/large.jpg",
+      "bytes": 201439,
+      "author": "Albert Cardona",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Albert Cardona, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-766166807",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416052108",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/766166807/large.jpg",
+      "bytes": 1078914,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap that reaches below the eye", "greenish-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-523081531",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/290759000",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/523081531/large.jpg",
+      "bytes": 880873,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-377259930",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/213468939",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/377259930/large.jpg",
+      "bytes": 259473,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-760402743",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/413177537",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760402743/large.jpg",
+      "bytes": 1150017,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "front",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["black cap that reaches below the eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-351884204",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199527398",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351884204/large.jpeg",
+      "bytes": 382011,
+      "author": "Shearwaters",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Shearwaters, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-118363667",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/72582207",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118363667/large.jpg",
+      "bytes": 726532,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-6483547",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5241992",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6483547/large.jpg",
+      "bytes": 167753,
+      "author": "James M. Maley",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-765649099",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/415779631",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765649099/large.jpg",
+      "bytes": 1043144,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-664473000",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/363999179",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/664473000/large.jpg",
+      "bytes": 158038,
+      "author": "Jason Leduc",
+      "license": "CC0-1.0",
+      "attribution": "Jason Leduc, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-353357129",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200295606",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353357129/large.jpeg",
+      "bytes": 227086,
+      "author": "Brodie Cass Talbott",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-356869147",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202099352",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/356869147/large.jpg",
+      "bytes": 201498,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-776421947",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/421127381",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776421947/large.jpg",
+      "bytes": 809434,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-30338308",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19694502",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30338308/large.jpg",
+      "bytes": 160839,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long neck, black behind and white in front"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-1653214",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1335543",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1653214/large.JPG",
+      "bytes": 57689,
+      "author": "Justin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 101595408250610106310, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-257064687",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149203561",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/257064687/large.jpeg",
+      "bytes": 249188,
+      "author": "Daniel Levitis",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Levitis, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-60279902",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/37972524",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60279902/large.jpeg",
+      "bytes": 179240,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-344020842",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195534812",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344020842/large.jpeg",
+      "bytes": 138276,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-6135783",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5015783",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6135783/large.jpeg",
+      "bytes": 128395,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-2857655",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2564468",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2857655/large.jpg",
+      "bytes": 269948,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black cap that reaches below the eye", "greenish-yellow bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-628280617",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/344799582",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/628280617/large.jpg",
+      "bytes": 580666,
+      "author": "Zoe Denckla",
+      "license": "CC0-1.0",
+      "attribution": "Zoe Denckla, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.425,
+            "width": 0.233,
+            "height": 0.21
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-389282370",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/219910220",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/389282370/large.jpeg",
+      "bytes": 395847,
+      "author": "sudomir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sudomir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-29307215",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19097692",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29307215/large.jpg",
+      "bytes": 577853,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-20340936",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/13792317",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20340936/large.jpg",
+      "bytes": 345728,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-5660802",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4672935",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5660802/large.jpg",
+      "bytes": 1004085,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-642244901",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/351903533",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642244901/large.jpg",
+      "bytes": 443640,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-62396378",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/39338962",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/62396378/large.jpg",
+      "bytes": 273296,
+      "author": "Micah Carrick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Micah Carrick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-328395239",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/187740615",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328395239/large.jpg",
+      "bytes": 107964,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-346316848",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196733324",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/346316848/large.jpg",
+      "bytes": 595954,
+      "author": "Claude Lyneis",
+      "license": "CC0-1.0",
+      "attribution": "Claude Lyneis, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-116505803",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71549135",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/116505803/large.jpeg",
+      "bytes": 192043,
+      "author": "Jan Ebr &amp; Ivana Ebrová",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-217818843",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128245145",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217818843/large.jpg",
+      "bytes": 145494,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-527779982",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/293239129",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/527779982/large.jpg",
+      "bytes": 556682,
+      "author": "Bob Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-292730527",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/168887312",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/292730527/large.jpeg",
+      "bytes": 235922,
+      "author": "kendalloei",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) kendalloei, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-561621205",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/311133422",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/561621205/large.jpg",
+      "bytes": 448542,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "long neck, black behind and white in front",
+          "gray chicks"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.576,
+            "y": 0.215,
+            "width": 0.296,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "western-grebe-inat-144576902",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/87674838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/144576902/large.jpeg",
+      "bytes": 450313,
+      "author": "Zac Peterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "black cap that reaches below the eye",
+          "greenish-yellow bill",
+          "long neck, black behind and white in front"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

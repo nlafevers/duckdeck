@@ -72,6 +72,35 @@
       "status": "protected",
       "reason": "A protected bird, not a game bird.",
       "sources": ["fws-protected-birds"]
+    },
+    {
+      "taxa": [
+        "common-loon",
+        "red-throated-loon",
+        "pacific-loon",
+        "yellow-billed-loon",
+        "pied-billed-grebe",
+        "horned-grebe",
+        "eared-grebe",
+        "red-necked-grebe",
+        "western-grebe",
+        "clarks-grebe",
+        "least-grebe",
+        "double-crested-cormorant",
+        "neotropic-cormorant",
+        "great-cormorant",
+        "brandts-cormorant",
+        "pelagic-cormorant",
+        "red-faced-cormorant",
+        "anhinga",
+        "common-murre",
+        "razorbill",
+        "black-guillemot",
+        "pigeon-guillemot"
+      ],
+      "status": "protected",
+      "reason": "A protected bird. It is not a game bird, so no state may open a hunting season for it.",
+      "sources": ["fws-protected-birds"]
     }
   ]
 }

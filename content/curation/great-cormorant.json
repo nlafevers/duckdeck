@@ -1,0 +1,940 @@
+{
+  "taxon": "great-cormorant",
+  "photos": [
+    {
+      "id": "great-cormorant-inat-475070999",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/264564746",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/475070999/large.jpeg",
+      "bytes": 419196,
+      "author": "Kostas Zontanos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-10901190",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8223587",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10901190/large.jpeg",
+      "bytes": 647376,
+      "author": "Kostas Zontanos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kostas Zontanos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-251998544",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146560010",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251998544/large.jpg",
+      "bytes": 130056,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-256748329",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/149033575",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256748329/large.jpg",
+      "bytes": 621493,
+      "author": "Dave",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dave, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-461991945",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257525356",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461991945/large.jpg",
+      "bytes": 406208,
+      "author": "Frank Dietze",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Frank Dietze, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-355673569",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/201482191",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/355673569/large.jpg",
+      "bytes": 74648,
+      "author": "Tristo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tristo, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-359980652",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/203720729",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/359980652/large.jpg",
+      "bytes": 168179,
+      "author": "richyfourtytwo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) richyfourtytwo, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white belly of a young bird",
+          "white or pale throat behind the yellow chin"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-71925473",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45360234",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71925473/large.jpeg",
+      "bytes": 144860,
+      "author": "helmlingen.net",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) helmlingen.net, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-246517390",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143713440",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246517390/large.jpg",
+      "bytes": 899744,
+      "author": "euqirneto",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) euqirneto, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-182600219",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108453164",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182600219/large.jpeg",
+      "bytes": 629313,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white belly of a young bird", "wings spread to dry"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-251998709",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146560036",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251998709/large.jpg",
+      "bytes": 167203,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white or pale throat behind the yellow chin",
+          "white patch on the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-243040219",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141832283",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243040219/large.jpeg",
+      "bytes": 507330,
+      "author": "bitsnbirds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) bitsnbirds, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-11378315",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8522432",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11378315/large.jpg",
+      "bytes": 243593,
+      "author": "Alan Kneidel",
+      "license": "CC0-1.0",
+      "attribution": "Alan Kneidel, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white or pale throat behind the yellow chin"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-13017028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9542252",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13017028/large.jpg",
+      "bytes": 239621,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-101366440",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63186355",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101366440/large.jpg",
+      "bytes": 524850,
+      "author": "Richard Littauer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white or pale throat behind the yellow chin"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-229157023",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/134441572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/229157023/large.jpeg",
+      "bytes": 229740,
+      "author": "Andy Kleinhesselink",
+      "license": "CC0-1.0",
+      "attribution": "Andy Kleinhesselink, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.374,
+            "y": 0.481,
+            "width": 0.233,
+            "height": 0.249
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-30985451",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20066919",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/30985451/large.jpeg",
+      "bytes": 194921,
+      "author": "Elizabeth Green",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Elizabeth Green, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white or pale throat behind the yellow chin", "wings spread to dry"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-638690005",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/350079965",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/638690005/large.jpg",
+      "bytes": 99275,
+      "author": "Robbie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robbie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white or pale throat behind the yellow chin",
+          "white patch on the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-478688420",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/266424202",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/478688420/large.png",
+      "bytes": 679805,
+      "author": "Robbie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robbie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white or pale throat behind the yellow chin",
+          "white patch on the flank"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-638409643",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/349932842",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/638409643/large.jpg",
+      "bytes": 207727,
+      "author": "Tom Field",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white or pale throat behind the yellow chin"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-169244393",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101348499",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169244393/large.jpeg",
+      "bytes": 453562,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-169244384",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/101348499",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/169244384/large.jpeg",
+      "bytes": 454304,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.028,
+            "width": 0.28,
+            "height": 0.399
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-402607479",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226978891",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/402607479/large.jpg",
+      "bytes": 173467,
+      "author": "Matt Felperin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white or pale throat behind the yellow chin", "heavy bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-29443295",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19171913",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29443295/large.jpeg",
+      "bytes": 154159,
+      "author": "Tony Belejack",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tony Belejack, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white or pale throat behind the yellow chin",
+          "white patch on the flank",
+          "heavy bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-460670084",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256877535",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/460670084/large.jpeg",
+      "bytes": 71762,
+      "author": "Matt Pelikan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Pelikan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white or pale throat behind the yellow chin"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.358,
+            "y": 0.402,
+            "width": 0.28,
+            "height": 0.256
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-251998683",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146560036",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251998683/large.jpg",
+      "bytes": 232869,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white belly of a young bird"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-120300778",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73671277",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/120300778/large.jpeg",
+      "bytes": 130881,
+      "author": "Codrin Bucur",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Codrin Bucur, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "great-cormorant-inat-105372351",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/65463646",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105372351/large.jpg",
+      "bytes": 582134,
+      "author": "euqirneto",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) euqirneto, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

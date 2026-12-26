@@ -35,9 +35,17 @@ export const categoryNames: Record<Category, string> = {
 
 /**
  * Groups that players mostly meet on the water. The other birds whose sexes look alike, such as
- * cranes and rails, mostly stand or wade, so for them land and water count as one (D-079).
+ * cranes, rails, and cormorants, are often on land or on a perch, so for them land and water count
+ * as one (D-079, D-087, D-088).
  */
-const waterGroups: readonly SpeciesGroup[] = ['whistling-duck', 'goose', 'swan'];
+const waterGroups: readonly SpeciesGroup[] = [
+  'whistling-duck',
+  'goose',
+  'swan',
+  'loon',
+  'grebe',
+  'auk',
+];
 
 /** The kinds of photos that the player has to know to master a species. */
 export function categoriesOf(taxon: TraitTaxon): Category[] {

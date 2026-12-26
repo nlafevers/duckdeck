@@ -829,3 +829,47 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - Mute Swans have no bag anywhere. In California, licensed hunters may take them under a separate law, so they are `restricted` there.
 - **Alternatives considered:** A separate record for each bird and state (more than 400 records that repeat the limits).
 - **Consequences:** A player whose state opens a season that DuckDeck lists as closed cannot turn it on in that state's table, but can enter their own limits under "Somewhere else".
+
+## D-085: Give loons, grebes, and cormorants a pack of 22 birds (2026-12-25)
+
+- **Status:** accepted
+- **Context:** Hunters meet loons, grebes, and cormorants on the same water as ducks, and all of them are protected. D-081 left them for a pack of their own.
+- **Decision:**
+  - The pack is called Loons, Grebes & Cormorants. It has every species that is regular in a flyway (D-021): Common, Red-throated, Pacific, and Yellow-billed Loon; Pied-billed, Horned, Eared, Red-necked, Western, Clark's, and Least Grebe; Double-crested, Neotropic, Great, Brandt's, Pelagic, and Red-faced Cormorant; the Anhinga; and the Common Murre, Razorbill, Black Guillemot, and Pigeon Guillemot.
+  - The murre, the Razorbill, and the guillemots belong to the pack because sea duck hunters meet them on the coasts. The name of the pack does not mention them.
+  - The Anhinga is sorted with the cormorants, because people take one for the other.
+- **Alternatives considered:** Leaving out the murre, the Razorbill, and the guillemots (18 birds, the original recommendation); only the birds of inland waters (leaves out the birds that sea duck hunters meet); adding the Arctic Loon (reaches only western Alaska, and has hardly any photos with an accepted license); one more group just for the Anhinga.
+- **Consequences:** Four new species groups. The federal list of birds that no state may open grows by 22. Common and Red-breasted Mergansers, Ruddy Duck, Green-winged Teal, White-winged Scoter, and Canada Goose have new look-alikes.
+
+## D-086: Tell the age of loons, grebes, and cormorants by plumage (2026-12-25)
+
+- **Status:** accepted
+- **Context:** D-067 allows a tag for age only if the source gives it or a published field mark shows it. D-080 covers swans, cranes, and marsh birds.
+- **Decision:**
+  - The marks in the table in `content/README.md` show the age, for example the checkered back of an adult Common Loon, the striped head of a young grebe, or the pale breast of a young Double-crested Cormorant.
+  - The date counts only for Western and Clark's Grebes, which look the same all year: a full-grown bird is an adult from April 1 to May 31.
+  - Loons and grebes in winter plumage, cormorants with a mottled breast, and Anhingas with a buff neck have no known age, unless the photographer gives it. The game does not ask for it.
+- **Changes:** Extends D-080 to more birds.
+- **Alternatives considered:** Counting every cormorant that is not all black as young (a [study of breeding birds](https://digitalcommons.unl.edu/icwdm_usdanwrc/2189) found that many adults turn mottled); using the date for all of them (loons spend their first summer or two in plain plumage on the coast, and Least Grebes nest almost all year).
+- **Consequences:** Many winter photos have no known age, so they count toward no kind in the field journal. If a rule turns out to be wrong, the ages that rest on it become `unknown`.
+
+## D-087: Count loons and grebes on the water, and cormorants on land or water (2026-12-25)
+
+- **Status:** accepted
+- **Context:** To master a species whose sexes look alike, a player has to know adults on the water, adults in flight, and young birds (D-035). D-079 counts land and water as one for birds that mostly stand or wade.
+- **Decision:** Loons and grebes need photos of adults swimming, like geese and swans, because they hardly ever leave the water. For cormorants and the Anhinga, perched and swimming adults count toward one kind, "Adults on land or water".
+- **Changes:** Extends D-079 to the new groups.
+- **Alternatives considered:** Only swimming adults for cormorants too (most photos show them perched, as people often meet them).
+- **Consequences:** The Common Loon and the Great Cormorant can be mastered with the photos so far. For the others, photos in flight or of young birds are missing, and the journal says so.
+
+## D-088: Tell the age of murres, Razorbills, and guillemots by plumage, and count them on the water (2026-12-25)
+
+- **Status:** accepted
+- **Context:** D-086 and D-087 were written before these four birds joined the pack (D-085).
+- **Decision:**
+  - A dark head and throat, or the all-dark body of a guillemot, shows an adult in breeding plumage. Dark marks on the white wing patch show a young Black Guillemot.
+  - In winter plumage, young and adult birds look nearly the same, so their age is unknown unless the photographer gives it. The date never counts.
+  - To master one of these birds, a player needs photos of adults swimming, adults in flight, and young birds, as for loons.
+- **Changes:** Extends D-086 and D-087 to these birds.
+- **Alternatives considered:** Counting birds on land and water as one, as for cormorants (many photos show them at their nesting cliffs, but hunters meet them on the sea); using the size of a Razorbill's bill for its age (hard to judge from one photo).
+- **Consequences:** None of the four can be mastered with the photos so far, and the journal says what is missing. Photos of perched birds still count for practice.

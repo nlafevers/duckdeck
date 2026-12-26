@@ -1,0 +1,1177 @@
+{
+  "taxon": "brandts-cormorant",
+  "photos": [
+    {
+      "id": "brandts-cormorant-inat-603573365",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/332564893",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/603573365/large.jpg",
+      "bytes": 723632,
+      "author": "Bob Miller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bob Miller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "short tail"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.515,
+            "y": 0.058,
+            "width": 0.286,
+            "height": 0.909
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-621572787",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341458789",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/621572787/large.jpg",
+      "bytes": 436508,
+      "author": "Tory Bush",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tory Bush, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brown body with a paler breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-339608327",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193331758",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339608327/large.jpg",
+      "bytes": 80474,
+      "author": "Adam Jackson",
+      "license": "CC0-1.0",
+      "attribution": "Adam Jackson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright blue throat",
+          "thin white plumes",
+          "pale, buffy patch on the throat"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-767689841",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416815906",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767689841/large.jpg",
+      "bytes": 1326176,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, buffy patch on the throat", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-353068821",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200149490",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/353068821/large.jpeg",
+      "bytes": 339047,
+      "author": "Archer Silverman",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Archer Silverman, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright blue throat",
+          "thin white plumes",
+          "pale, buffy patch on the throat"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-611110840",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/336305653",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/611110840/large.jpg",
+      "bytes": 447926,
+      "author": "Lisa Biasillo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Biasillo, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-621085582",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341202599",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/621085582/large.jpg",
+      "bytes": 315208,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright blue throat",
+          "pale, buffy patch on the throat",
+          "thin white plumes"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-629115854",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/345224266",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629115854/large.jpg",
+      "bytes": 328501,
+      "author": "Lisa Biasillo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Biasillo, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-619157506",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340254746",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/619157506/large.jpg",
+      "bytes": 583279,
+      "author": "Lisa Biasillo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Biasillo, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-350930479",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199039762",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350930479/large.jpeg",
+      "bytes": 402181,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-590656183",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326154292",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590656183/large.jpg",
+      "bytes": 272278,
+      "author": "Rosario Douglas",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, buffy patch on the throat", "thin white plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-41776612",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/26886857",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41776612/large.jpg",
+      "bytes": 314268,
+      "author": "redrovertracy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) redrovertracy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["brown body with a paler breast", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-621080347",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341202571",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/621080347/large.jpg",
+      "bytes": 230034,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright blue throat",
+          "thin white plumes",
+          "pale, buffy patch on the throat"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-99897907",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/62357236",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/99897907/large.jpeg",
+      "bytes": 445597,
+      "author": "gabbieb",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) gabbieb, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark bill", "short tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-613268541",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337369069",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613268541/large.jpg",
+      "bytes": 592418,
+      "author": "Tory Bush",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tory Bush, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-111101208",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/68588875",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/111101208/large.jpg",
+      "bytes": 283287,
+      "author": "Madeleine Claire",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Madeleine Claire, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-133517280",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/81402237",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/133517280/large.jpg",
+      "bytes": 192426,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright blue throat",
+          "pale, buffy patch on the throat",
+          "thin white plumes"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-546451704",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/303192372",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/546451704/large.jpg",
+      "bytes": 725170,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright blue throat", "short tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-352823475",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200023195",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352823475/large.jpg",
+      "bytes": 421054,
+      "author": "Irina Mitine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Irina Mitine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-446922100",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/249955229",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446922100/large.jpeg",
+      "bytes": 297727,
+      "author": "Drew Baxter",
+      "license": "CC0-1.0",
+      "attribution": "Drew Baxter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright blue throat", "short tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-268932954",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/155569199",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/268932954/large.jpg",
+      "bytes": 259593,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, buffy patch on the throat", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-461209894",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/257137375",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/461209894/large.jpg",
+      "bytes": 236031,
+      "author": "Sean Vanderluit",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-466185907",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259671687",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466185907/large.jpg",
+      "bytes": 835794,
+      "author": "Corey Farwell",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Corey Farwell, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, buffy patch on the throat", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.273,
+            "y": 0.167,
+            "width": 0.417,
+            "height": 0.636
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-32282702",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20917193",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/32282702/large.jpeg",
+      "bytes": 254739,
+      "author": "Elizabeth",
+      "license": "CC0-1.0",
+      "attribution": "Elizabeth, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-248003483",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144492361",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248003483/large.jpg",
+      "bytes": 1241475,
+      "author": "Micah Carrick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Micah Carrick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown body with a paler breast"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.345,
+            "y": 0.331,
+            "width": 0.236,
+            "height": 0.472
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-590648008",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/326149996",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590648008/large.jpg",
+      "bytes": 291495,
+      "author": "Rosario Douglas",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright blue throat",
+          "thin white plumes",
+          "pale, buffy patch on the throat"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-767962757",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/416949631",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767962757/large.jpg",
+      "bytes": 221366,
+      "author": "sealgyu",
+      "license": "CC0-1.0",
+      "attribution": "sealgyu, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-622209828",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341752303",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/622209828/large.jpg",
+      "bytes": 216812,
+      "author": "Chris (CP) and Pamela (PP) Pipes",
+      "license": "CC0-1.0",
+      "attribution": "Chris (CP) and Pamela (PP) Pipes, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-352823220",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/200023088",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352823220/large.jpg",
+      "bytes": 369599,
+      "author": "Irina Mitine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Irina Mitine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "bright blue throat",
+          "thin white plumes",
+          "pale, buffy patch on the throat"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-320512684",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/183692676",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/320512684/large.jpg",
+      "bytes": 201184,
+      "author": "Jess Mullins",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jess Mullins, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.312,
+            "y": 0.379,
+            "width": 0.155,
+            "height": 0.139
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-255550463",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148401487",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255550463/large.jpg",
+      "bytes": 390638,
+      "author": "Mary Morrar",
+      "license": "CC0-1.0",
+      "attribution": "Mary Morrar, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright blue throat", "pale, buffy patch on the throat"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-166145488",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/99641366",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/166145488/large.jpeg",
+      "bytes": 196877,
+      "author": "Erin Springinotic",
+      "license": "CC0-1.0",
+      "attribution": "Erin Springinotic, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-622349904",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341822413",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/622349904/large.jpg",
+      "bytes": 670074,
+      "author": "Amelia Tauber",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Amelia Tauber, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-240163832",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/140311685",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/240163832/large.jpg",
+      "bytes": 561455,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-642276753",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/351923511",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642276753/large.jpg",
+      "bytes": 426404,
+      "author": "Collier Sparks",
+      "license": "CC0-1.0",
+      "attribution": "Collier Sparks, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, buffy patch on the throat", "thin white plumes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

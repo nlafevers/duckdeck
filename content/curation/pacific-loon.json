@@ -1,0 +1,1110 @@
+{
+  "taxon": "pacific-loon",
+  "photos": [
+    {
+      "id": "pacific-loon-inat-2959562",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/2638847",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/2959562/large.jpg",
+      "bytes": 552876,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale gray head",
+          "white bars on the back",
+          "black throat with white stripes beside it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-342653344",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194865881",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342653344/large.jpg",
+      "bytes": 491457,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "even border between dark and white on the neck",
+          "straight, thin bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.357,
+            "width": 0.404,
+            "height": 0.326
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-342653453",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194865880",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342653453/large.jpg",
+      "bytes": 453023,
+      "author": "MarvalPhotography19",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.483,
+            "y": 0.302,
+            "width": 0.311,
+            "height": 0.445
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-439390764",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/246158287",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/439390764/large.jpeg",
+      "bytes": 266342,
+      "author": "sprcrkwild",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) sprcrkwild, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray head", "white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-449716697",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/251346966",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449716697/large.jpeg",
+      "bytes": 150762,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-371513069",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/209991015",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/371513069/large.jpg",
+      "bytes": 154750,
+      "author": "Steph Brulot-Sawchyn",
+      "license": "CC0-1.0",
+      "attribution": "Steph Brulot-Sawchyn, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white bars on the back", "straight, thin bill held level"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-594020",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/471260",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/594020/large.jpg",
+      "bytes": 205787,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "even border between dark and white on the neck",
+          "straight, thin bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-333532776",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190285411",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333532776/large.jpg",
+      "bytes": 96562,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-72693430",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45835218",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72693430/large.jpeg",
+      "bytes": 114360,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray head"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-339981631",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193533155",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/339981631/large.jpg",
+      "bytes": 148407,
+      "author": "Willem Span",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Willem Span, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-185780798",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110155664",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185780798/large.jpg",
+      "bytes": 21079,
+      "author": "Victor Heng",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Victor Heng, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-201679231",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/119314477",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/201679231/large.jpeg",
+      "bytes": 52125,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-666202251",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/364915776",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/666202251/large.jpg",
+      "bytes": 231197,
+      "author": "Mirko Schoenitz",
+      "license": "CC0-1.0",
+      "attribution": "Mirko Schoenitz, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray head", "white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.405,
+            "y": 0.262,
+            "width": 0.202,
+            "height": 0.256
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-449171171",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/251074742",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/449171171/large.jpeg",
+      "bytes": 147518,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-770392098",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/418166305",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/770392098/large.jpg",
+      "bytes": 471340,
+      "author": "Bruno Frías Morales",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bruno Frías Morales, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "even border between dark and white on the neck",
+          "straight, thin bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-327422996",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/187253605",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327422996/large.jpg",
+      "bytes": 67927,
+      "author": "andygpos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) andygpos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": []
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.436,
+            "y": 0.332,
+            "width": 0.202,
+            "height": 0.172
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-21471703",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14430239",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21471703/large.jpg",
+      "bytes": 261131,
+      "author": "Dan MacNeal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["straight, thin bill held level"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-236108469",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/138171075",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/236108469/large.jpeg",
+      "bytes": 714219,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale gray head",
+          "white bars on the back",
+          "black throat with white stripes beside it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-403111953",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/227243684",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403111953/large.jpeg",
+      "bytes": 264462,
+      "author": "Barbara Banfield",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Barbara Banfield, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale gray head",
+          "white bars on the back",
+          "black throat with white stripes beside it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-448211474",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/250594779",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/448211474/large.jpeg",
+      "bytes": 125723,
+      "author": "dougbrown",
+      "license": "CC0-1.0",
+      "attribution": "dougbrown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-236110187",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/138171832",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/236110187/large.jpeg",
+      "bytes": 746606,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray head", "black throat with white stripes beside it"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-28036250",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/18345664",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/28036250/large.png",
+      "bytes": 706863,
+      "author": "Karen (with occasional help from Mike)",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Karen (with occasional help from Mike), some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.296,
+            "y": 0.29,
+            "width": 0.264,
+            "height": 0.233
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-185931207",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/110232455",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/185931207/large.jpeg",
+      "bytes": 114757,
+      "author": "DeeF",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) DeeF, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray head", "white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-282991799",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/163606547",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/282991799/large.jpeg",
+      "bytes": 228496,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale gray head",
+          "white bars on the back",
+          "black throat with white stripes beside it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-253351414",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/147253416",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/253351414/large.jpeg",
+      "bytes": 481470,
+      "author": "Ellyne Geurts",
+      "license": "CC0-1.0",
+      "attribution": "Ellyne Geurts, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "even border between dark and white on the neck",
+          "thin dark line across the throat"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-351673898",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/199417380",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/351673898/large.jpeg",
+      "bytes": 211946,
+      "author": "Jody Shugart",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jody Shugart, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.327,
+            "y": 0.355,
+            "width": 0.264,
+            "height": 0.21
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-340847661",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/193976194",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/340847661/large.jpeg",
+      "bytes": 97344,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "even border between dark and white on the neck",
+          "straight, thin bill held level"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-672540",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/528517",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/672540/large.jpg",
+      "bytes": 140686,
+      "author": "Scott Loarie",
+      "license": "CC0-1.0",
+      "attribution": "Scott Loarie, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "other",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["even border between dark and white on the neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-384643477",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/217424444",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/384643477/large.jpg",
+      "bytes": 177533,
+      "author": "Al Kordesch",
+      "license": "CC0-1.0",
+      "attribution": "Al Kordesch, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray head", "white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-131198010",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/80067596",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/131198010/large.jpeg",
+      "bytes": 244579,
+      "author": "emma reader-lee",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) emma reader-lee, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale gray head", "white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-392662835",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/221715822",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/392662835/large.jpeg",
+      "bytes": 546981,
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale gray head",
+          "white bars on the back",
+          "black throat with white stripes beside it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "pacific-loon-inat-658643825",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/360927910",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/658643825/large.jpg",
+      "bytes": 192478,
+      "author": "Seth G. Breeding",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Seth G. Breeding, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white bars on the back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}

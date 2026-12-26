@@ -77,7 +77,7 @@ export function createSavedHunt(
   };
 }
 
-/** The scores of hunts together. Bad hunts lower it, also below zero (D-090). */
-export function totalScore(hunts: readonly Pick<SavedHunt, 'score'>[]): number {
-  return sumPoints(hunts.map(({ score }) => ({ points: score })));
+/** The scores of hunts or surveys together. Bad hunts lower it, also below zero (D-090). */
+export function totalScore(scored: readonly { score: number }[]): number {
+  return sumPoints(scored.map(({ score }) => ({ points: score })));
 }

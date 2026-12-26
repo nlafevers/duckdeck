@@ -6,6 +6,7 @@ import type { Answer } from '../engine/answer';
 import type { Asked, Limits, SpeciesWay } from '../engine/difficulty';
 import { engineVersion } from '../engine/version';
 import type { HuntedCard } from './hunt';
+import { isMissed, toLimits as toSurveyLimits, wayOf, type FiledSurvey } from './survey';
 import { limitsOf, type AnsweredQuestion, type Question } from './question';
 
 /*
@@ -113,7 +114,8 @@ const attemptV3Schema = z.strictObject({
 const roundModes = ['learning', 'id-challenge'] as const;
 export type RoundMode = (typeof roundModes)[number];
 
-const modes = [...roundModes, 'hunt-challenge'] as const;
+const modesBeforeSurveys = [...roundModes, 'hunt-challenge'] as const;
+const modes = [...modesBeforeSurveys, 'survey-challenge'] as const;
 export type Mode = (typeof modes)[number];
 
 const modeFields = {
@@ -136,17 +138,27 @@ const attemptV5Schema = z.strictObject({
 });
 
 /**
- * Also holds what the player did in a hunt. The part about the harvest comes first: `fire` or
- * `hold`, or null when time ran out, which counts as holding. Hunts are scored as a whole, so their
- * parts have no points. The round is the ID of the hunt.
+ * Written from DD-2.4 until DD-2.5. Also holds what the player did in a hunt. The part about the
+ * harvest comes first: `fire` or `hold`, or null when time ran out, which counts as holding. Hunts
+ * are scored as a whole, so their parts have no points. The round is the ID of the hunt.
  */
 const attemptV6Schema = z.strictObject({
   formatVersion: z.literal(6),
   ...modeFields,
-  mode: z.enum(modes),
+  mode: z.enum(modesBeforeSurveys),
   parts: z
     .array(attemptPartSchema.extend({ subject: z.enum(['harvest', 'species', ...traits]) }))
     .min(1),
+});
+
+/**
+ * Also holds the photos of a survey. The report is about all of them together, so the answer to each
+ * one only says whether the player reported its species, and has no points. The round is the ID of
+ * the survey, whose own record has the numbers (D-094).
+ */
+const attemptV7Schema = attemptV6Schema.extend({
+  formatVersion: z.literal(7),
+  mode: z.enum(modes),
 });
 
 export const attemptSchema = z.discriminatedUnion('formatVersion', [
@@ -156,6 +168,7 @@ export const attemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV4Schema,
   attemptV5Schema,
   attemptV6Schema,
+  attemptV7Schema,
 ]);
 export type Attempt = z.infer<typeof attemptSchema>;
 type EarlierAttempt = Extract<Attempt, { formatVersion: 1 | 2 }>;
@@ -172,6 +185,7 @@ export const sharedAttemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV4Schema.omit(unshared).strip(),
   attemptV5Schema.omit(unshared).strip(),
   attemptV6Schema.omit(unshared).strip(),
+  attemptV7Schema.omit(unshared).strip(),
 ]);
 export type SharedAttempt = z.infer<typeof sharedAttemptSchema>;
 
@@ -203,7 +217,7 @@ function describeCard(
   { player, round, responseMs, answeredAt }: SharedContext,
 ) {
   return {
-    formatVersion: 6,
+    formatVersion: 7,
     id: crypto.randomUUID(),
     player,
     round,
@@ -286,6 +300,42 @@ export function createHuntAttempt(
     hints: [...(response?.hints ?? [])],
     comparedWith: null,
   };
+}
+
+/** Saves whether the player reported the species in each photo of a survey. */
+export function createSurveyAttempts(
+  { survey, seen, list, lines }: FiledSurvey,
+  {
+    responseMs,
+    ...context
+  }: Omit<SharedContext, 'round' | 'responseMs'> & {
+    /** How long each photo showed. */
+    responseMs: readonly number[];
+  },
+): Attempt[] {
+  const missed = new Set(lines.filter(isMissed).map(({ taxon }) => taxon.id));
+  return seen.map((photo, index) => ({
+    ...describeCard(photo, toSurveyLimits(survey.settings), {
+      ...context,
+      round: survey.id,
+      responseMs: responseMs[index] ?? 0,
+    }),
+    mode: 'survey-challenge',
+    birdSet: null,
+    parts: [
+      {
+        subject: 'species',
+        way: wayOf(survey),
+        choices: list.map(({ id }) => id),
+        expected: photo.taxon.id,
+        given: missed.has(photo.taxon.id) ? null : photo.taxon.id,
+        points: 0,
+      },
+    ],
+    typed: null,
+    hints: [],
+    comparedWith: null,
+  }));
 }
 
 /** Whether the species was right, even if another part of the answer was not. */

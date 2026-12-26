@@ -17,6 +17,8 @@ interface TypedAnswerProps {
   names: readonly Taxon[];
   /** Whether to suggest a name once the letters fit a single bird. */
   suggest: boolean;
+  /** What the button says. */
+  submitLabel?: string;
   disabled: boolean;
   onAnswer: (answer: TypedSpecies) => void;
 }
@@ -29,7 +31,13 @@ function describeProblem(match: NameMatch | null, text: string): string {
 }
 
 /** Lets the player type a name, and asks again when it does not fit exactly one bird (D-044). */
-export function TypedAnswer({ names, suggest, disabled, onAnswer }: TypedAnswerProps) {
+export function TypedAnswer({
+  names,
+  suggest,
+  submitLabel = 'Answer',
+  disabled,
+  onAnswer,
+}: TypedAnswerProps) {
   const [text, setText] = useState('');
   /** What the answer fits, when that is not a single bird. */
   const [problem, setProblem] = useState<NameMatch | null>(null);
@@ -95,7 +103,7 @@ export function TypedAnswer({ names, suggest, disabled, onAnswer }: TypedAnswerP
           }}
         />
         <button type="submit" className="button" disabled={disabled || typed === ''}>
-          Answer
+          {submitLabel}
         </button>
       </div>
       {/* Shown above the text box, where a phone's keyboard does not cover it. */}

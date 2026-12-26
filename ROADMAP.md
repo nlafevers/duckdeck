@@ -835,12 +835,12 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Done when:** a browser test plays a hunt to a full bag; tests show the scores in D-042, and that firing at every bird scores clearly below zero.
   - **Plan:**
     - [x] **DD-2.4.1** The judge: whether a bird is legal, given the table and the bag, and why not (Commit: 30f4487)
-    - [x] **DD-2.4.2** The hunt: drawing birds, the bag, the end of a hunt, and the score, with simulated players (Commits: 30f4487, f608eb3, 7b4e353)
+    - [x] **DD-2.4.2** The hunt: drawing birds, the bag, the end of a hunt, and the score, with simulated players (Commits: 30f4487, f608eb3, 7b4e353, 8e5e20d)
     - [x] **DD-2.4.3** Saved hunts: a new format of the answer log, and totals for the session and a lifetime (Commit: f608eb3)
     - [x] **DD-2.4.4** The screens: setup, hunt, and result, and the way there from the home screen and the bag limits (Commit: f608eb3)
     - [x] **DD-2.4.5** Browser tests, documentation, decisions, and a demo (Commits: f608eb3, 974693a)
   - **Notes:**
-    - A perfect hunt for 6 ducks is worth from 7.2 points with the easiest options to 29.7 with the hardest. With simulated players in Maine, firing at every bird scores about 1.7 perfect hunts below zero, and an average player who holds when in doubt earns about 60% of a perfect hunt.
+    - A perfect hunt for 6 ducks is worth from 7.2 points with the easiest options to 61.6 with the hardest. With simulated players in Maine, firing at every bird scores about 1.7 perfect hunts below zero, and an average player who holds when in doubt earns about 60% of a perfect hunt.
     - A test plays through the stored limits of all six states: every bag can be filled with the photos so far, except for Woodcock in Texas, because no source calls them regular in the Central Flyway (D-021).
   - **Follow-ups:**
     - Badges and streaks for hunts.

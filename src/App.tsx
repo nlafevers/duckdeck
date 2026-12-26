@@ -4,6 +4,9 @@ import { BagLimitsScreen } from './components/BagLimitsScreen';
 import { ChallengeScreen } from './components/ChallengeScreen';
 import { CreditsScreen } from './components/CreditsScreen';
 import { HomeScreen } from './components/HomeScreen';
+import { HuntResultScreen } from './components/HuntResultScreen';
+import { HuntScreen } from './components/HuntScreen';
+import { HuntSetupScreen } from './components/HuntSetupScreen';
 import { JournalScreen } from './components/JournalScreen';
 import { OutgrownScreen } from './components/OutgrownScreen';
 import { HomeNotices } from './components/HomeNotices';
@@ -15,8 +18,21 @@ import { StartingScreen } from './components/StartingScreen';
 import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest } from './content/schema';
 import { createPlayer, type StartingLevel } from './engine/player';
-import { createAttempt, modeOf, type Attempt, type Mode } from './game/attempt';
-import { emptyTable, fillTable, type BagLimits } from './game/bag-limits';
+import {
+  createAttempt,
+  createHuntAttempt,
+  modeOf,
+  type Attempt,
+  type RoundMode,
+} from './game/attempt';
+import {
+  elsewhere,
+  emptyTable,
+  fillTable,
+  hasNewerLimits,
+  isPastSeason,
+  type BagLimits,
+} from './game/bag-limits';
 import { createChallenge, listBirdSets } from './game/challenge';
 import { listSpecialStreaks, type SpecialStreak } from './game/challenge-awards';
 import { findComparison } from './game/comparison';
@@ -29,6 +45,19 @@ import {
   type Filters,
 } from './game/filters';
 import { listDownloads, onlyStored } from './game/downloads';
+import {
+  buildHuntDeck,
+  findFlyways,
+  listHuntChoices,
+  planHunt,
+  resolveBags,
+  toLimits,
+  type Hunt,
+  type HuntedCard,
+  type HuntEnd,
+} from './game/hunt';
+import type { HuntRules } from './game/hunt-judge';
+import { createSavedHunt, totalScore, type SavedHunt } from './game/hunt-log';
 import { listBadges, listJournal, streakStart } from './game/journal';
 import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
@@ -38,21 +67,23 @@ import { collection, lookAlikeGroups } from './packs/collection';
 import { canStorePhotos } from './offline/photo-store';
 import { useDownloads } from './offline/use-downloads';
 import { useOnline } from './offline/use-online';
-import { federalRegulations, stateRegulations, states } from './packs/regulations';
+import { federalRegulations, regions, stateRegulations, states } from './packs/regulations';
 import { usePacks } from './packs/use-packs';
 import { loadPlayerId } from './storage/player-id';
 import { loadAwards, saveAwards } from './storage/saved-awards';
 import { loadBagLimits, saveBagLimits, type SavedBagLimits } from './storage/saved-bag-limits';
 import { loadChallenge, saveChallenge } from './storage/saved-challenge';
 import { loadFilters, saveFilters } from './storage/saved-filters';
+import { loadHuntSettings, saveHuntSettings } from './storage/saved-hunt-settings';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
 import { loadTesterCode, saveTesterCode } from './storage/saved-tester';
 import { useAttempts } from './storage/use-attempts';
+import { useHunts } from './storage/use-hunts';
 
 type Screen =
   | { name: 'home' }
   | { name: 'settings' }
-  | { name: 'bag-limits' }
+  | { name: 'bag-limits'; from: 'settings' | 'hunt-setup' }
   | { name: 'journal' }
   | { name: 'downloads' }
   | { name: 'about' }
@@ -61,11 +92,14 @@ type Screen =
   | { name: 'starting-question' }
   | { name: 'outgrown' }
   | { name: 'challenge' }
+  | { name: 'hunt-setup' }
+  | { name: 'hunt'; hunt: Hunt; startedAt: Date }
+  | { name: 'hunt-result'; hunt: Hunt; past: readonly HuntedCard[]; end: HuntEnd }
   | ({ name: 'round'; id: string; questions: Question[] } & RoundContext)
   | ({ name: 'summary'; answers: AnsweredQuestion[] } & RoundContext);
 
 interface RoundContext {
-  mode: Mode;
+  mode: RoundMode;
   /** The birds that a challenge draws from. */
   birdSet: string | null;
   /** Whether learning mode has too little left to teach. */
@@ -76,6 +110,7 @@ interface RoundContext {
 
 const noManifests: PackManifest[] = [];
 const noAttempts: Attempt[] = [];
+const noHunts: SavedHunt[] = [];
 const neverLegal: ReadonlySet<string> = new Set(
   federalRegulations.noBag.flatMap(({ taxa }) => taxa),
 );
@@ -91,7 +126,7 @@ function describeSelection(options: FilterOptions, filters: Filters): string {
 }
 
 function describeRewards(
-  mode: Mode,
+  mode: RoundMode,
   answers: readonly AnsweredQuestion[],
   before: Stats,
   after: Stats,
@@ -150,6 +185,10 @@ export function App() {
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
   const filters = useMemo(() => resolveFilters(options, savedFilters), [options, savedFilters]);
   const { attempts, addAttempt } = useAttempts();
+  const { hunts, saveHunt } = useHunts();
+  /** Hunts since then belong to this session. */
+  const [openedAt] = useState(() => new Date().toISOString());
+  const [savedHunt, setSavedHunt] = useState(loadHuntSettings);
   const online = useOnline();
   const availableDownloads = useMemo(() => listDownloads(manifests), [manifests]);
   const downloads = useDownloads(availableDownloads);
@@ -169,8 +208,9 @@ export function App() {
         savedAwards,
         level: startingLevel,
         lookAlikeGroups,
+        hunts: hunts ?? noHunts,
       }),
-    [attempts, manifests, savedAwards, startingLevel],
+    [attempts, hunts, manifests, savedAwards, startingLevel],
   );
   const { awards } = stats;
   useEffect(() => {
@@ -186,7 +226,8 @@ export function App() {
     ? everyPhoto.filter(({ photo }) => usablePhotos.has(photo.imageUrl))
     : everyPhoto;
   /** Whether everything saved on the device has been read. */
-  const isReady = attempts !== null && (!usesDownloads || downloads.stored !== null);
+  const isReady =
+    attempts !== null && hunts !== null && (!usesDownloads || downloads.stored !== null);
   const now = new Date();
   const referenceDeck = useMemo(() => buildReferenceDeck(manifests), [manifests]);
   const knownBirds = listBirdStates(referenceDeck, stats, now.getTime());
@@ -194,6 +235,29 @@ export function App() {
   const birdSets = useMemo(() => listBirdSets(deck, lookAlikeGroups), [deck]);
   /** The first set when the player's flyways and packs no longer have the saved one. */
   const birdSet = birdSets.find(({ id }) => id === savedChallenge.birds) ?? birdSets[0];
+  /** The table of the place that the player chose last, once they have confirmed it. */
+  const table = bagLimits.tables.find(({ region }) => region === bagLimits.region);
+  const huntTable = table?.confirmed ? table : null;
+  const huntRegion = huntTable?.region ?? null;
+  const huntState = stateRegulations.find(({ region }) => region === huntRegion) ?? null;
+  const huntRules = useMemo(
+    (): HuntRules => ({
+      bags: huntTable?.bags ?? [],
+      closed: [...(huntState?.noBag ?? []), ...federalRegulations.noBag],
+    }),
+    [huntTable, huntState],
+  );
+  const huntDeck = useMemo(() => {
+    const flyways =
+      huntRegion === null || huntRegion === elsewhere
+        ? filters.flyways
+        : findFlyways(regions, huntRegion);
+    const full = buildHuntDeck(manifests, flyways, collection);
+    return usablePhotos ? onlyStored(full, usablePhotos) : full;
+  }, [manifests, filters.flyways, huntRegion, usablePhotos]);
+  const huntChoices = useMemo(() => listHuntChoices(huntDeck, huntRules), [huntDeck, huntRules]);
+  /** With bags that this place has. */
+  const huntSettings = { ...savedHunt, bags: resolveBags(huntChoices, savedHunt.bags) };
   const streak = practiceStreak(attempts ?? noAttempts, now);
   const specialStreaks = listSpecialStreaks(attempts ?? noAttempts, manifests, now);
 
@@ -218,6 +282,17 @@ export function App() {
     changeTable(stored ? fillTable(stored) : emptyTable(region, collection, neverLegal));
   }
 
+  /** What to know about the confirmed limits before a hunt. */
+  function describeLimitsWarning(): string | null {
+    if (!huntTable) return null;
+    if (huntTable.stored && isPastSeason(huntTable.stored.season, now)) {
+      return 'These limits are from a past season. Compare them with the current regulations.';
+    }
+    return huntState && hasNewerLimits(huntTable, huntState)
+      ? 'DuckDeck has newer limits for this place. You can switch to them on the page with the limits.'
+      : null;
+  }
+
   function goHome() {
     setScreen({ name: 'home' });
   }
@@ -236,6 +311,38 @@ export function App() {
 
   function openChallenge() {
     setScreen(birdSet ? { name: 'challenge' } : { name: 'home' });
+  }
+
+  function openHuntSetup() {
+    setScreen({ name: 'hunt-setup' });
+  }
+
+  function startHunt() {
+    if (!huntTable || huntChoices.length === 0) return;
+    const hunt = planHunt(huntDeck, huntRules, huntSettings, {
+      region: huntTable.region,
+      player: stats.player,
+      suggestNames,
+    });
+    setAnswersUnsaved(false);
+    setScreen({ name: 'hunt', hunt, startedAt: new Date() });
+  }
+
+  /** Saves a hunt as far as it went, so that it counts even when the app closes. */
+  function updateHunt(
+    hunt: Hunt,
+    startedAt: Date,
+    past: readonly HuntedCard[],
+    end: HuntEnd | null,
+  ): Promise<void> {
+    const season = huntTable?.stored?.season ?? null;
+    const context = { player: playerId, season, startedAt, updatedAt: new Date() };
+    return saveHunt(createSavedHunt(hunt, past, end, context));
+  }
+
+  function noteUnsaved(error: unknown) {
+    console.error(error);
+    setAnswersUnsaved(true);
   }
 
   function playRound(before: Stats, practiceAnyway = false) {
@@ -305,15 +412,18 @@ export function App() {
           usesDownloads={usesDownloads}
           notices={<HomeNotices onInstallHelp={openDownloads} />}
           challengeable={birdSet !== undefined}
+          huntable={huntDeck.photos.length > 0}
           points={{
             learning: stats.modes.learning.points,
             'id-challenge': stats.modes['id-challenge'].points,
+            'hunt-challenge': stats.modes['hunt-challenge'].points,
           }}
           knownBirds={knownBirds}
           streak={showRewards ? streak : 0}
           specialStreaks={showRewards ? specialStreaks : []}
           onLearn={startRound}
           onChallenge={openChallenge}
+          onHunt={openHuntSetup}
           onJournal={() => {
             setScreen({ name: 'journal' });
           }}
@@ -342,7 +452,7 @@ export function App() {
           }}
           onPreferencesChange={changePreferences}
           onBagLimits={() => {
-            setScreen({ name: 'bag-limits' });
+            setScreen({ name: 'bag-limits', from: 'settings' });
           }}
           onShare={() => {
             setScreen({ name: 'share' });
@@ -371,7 +481,7 @@ export function App() {
           onStartOver={() => {
             if (region !== null) startTable(region);
           }}
-          onDone={openSettings}
+          onDone={screen.from === 'settings' ? openSettings : openHuntSetup}
         />
       );
     }
@@ -465,6 +575,81 @@ export function App() {
         )
       );
 
+    case 'hunt-setup':
+      return (
+        <HuntSetupScreen
+          place={
+            huntTable && {
+              name: states.find(({ id }) => id === huntTable.region)?.name ?? 'your place',
+              choices: huntChoices,
+              warning: describeLimitsWarning(),
+            }
+          }
+          settings={huntSettings}
+          onChange={(changed) => {
+            setSavedHunt(changed);
+            saveHuntSettings(changed);
+          }}
+          onBagLimits={() => {
+            setScreen({ name: 'bag-limits', from: 'hunt-setup' });
+          }}
+          onStart={startHunt}
+          onBack={goHome}
+        />
+      );
+
+    case 'hunt': {
+      const { hunt, startedAt } = screen;
+      return (
+        <HuntScreen
+          key={hunt.id}
+          hunt={hunt}
+          names={collection}
+          onBird={(past, end, responseMs) => {
+            const hunted = past.at(-1);
+            if (!hunted) return;
+            const attempt = createHuntAttempt(hunted, toLimits(hunt.settings), {
+              player: playerId,
+              round: hunt.id,
+              responseMs,
+              answeredAt: new Date(),
+            });
+            // The hunt goes on when saving fails; the result tells the player.
+            Promise.all([addAttempt(attempt), updateHunt(hunt, startedAt, past, end)]).catch(
+              noteUnsaved,
+            );
+          }}
+          onFinish={(past, end) => {
+            if (past.length === 0) {
+              openHuntSetup();
+              return;
+            }
+            updateHunt(hunt, startedAt, past, end).catch(noteUnsaved);
+            setScreen({ name: 'hunt-result', hunt, past, end });
+          }}
+        />
+      );
+    }
+
+    case 'hunt-result': {
+      const { hunt, past, end } = screen;
+      const all = hunts ?? noHunts;
+      return (
+        <HuntResultScreen
+          hunt={hunt}
+          past={past}
+          end={end}
+          sessionScore={totalScore(all.filter(({ startedAt }) => startedAt >= openedAt))}
+          lifetimeScore={totalScore(all)}
+          saveFailed={answersUnsaved}
+          onHuntAgain={startHunt}
+          onChange={openHuntSetup}
+          onLearn={startRound}
+          onHome={goHome}
+        />
+      );
+    }
+
     case 'round':
       return (
         <RoundScreen
@@ -488,10 +673,7 @@ export function App() {
               answeredAt: new Date(),
             });
             // The round goes on when saving fails; the summary tells the player.
-            addAttempt(attempt).catch((error: unknown) => {
-              console.error(error);
-              setAnswersUnsaved(true);
-            });
+            addAttempt(attempt).catch(noteUnsaved);
           }}
           onFinish={(answers) => {
             const { mode, birdSet: played, outgrown, before } = screen;

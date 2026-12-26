@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import type { LookAlikeGroup, Taxon } from '../content/schema';
-import type { Mode } from '../game/attempt';
+import type { RoundMode } from '../game/attempt';
 import type { SpecialStreak } from '../game/challenge-awards';
 import { groupNames } from '../game/group-names';
 import type { Badge } from '../game/journal';
@@ -31,7 +31,7 @@ export interface RoundRewards {
 }
 
 interface SummaryScreenProps {
-  mode: Mode;
+  mode: RoundMode;
   answers: readonly AnsweredQuestion[];
   rewards: RoundRewards;
   /** Whether learning mode has too little left to teach with these birds. */

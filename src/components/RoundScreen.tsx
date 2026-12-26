@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Taxon } from '../content/schema';
-import type { Mode } from '../game/attempt';
+import type { RoundMode } from '../game/attempt';
 import type { ComparisonOptions } from '../game/comparison';
 import type { DeckPhoto } from '../game/deck';
 import { sumPoints, type AnsweredQuestion, type Question } from '../game/question';
@@ -8,7 +8,7 @@ import { formatPoints } from './describe-points';
 import { QuestionView } from './QuestionView';
 
 interface RoundScreenProps {
-  mode: Mode;
+  mode: RoundMode;
   questions: readonly Question[];
   /** Every bird in the collection, to judge typed names. */
   names: readonly Taxon[];

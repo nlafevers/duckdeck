@@ -24,8 +24,8 @@ export interface Player {
   /** By photo ID: every photo that the player has seen, in any mode. */
   photos: Map<string, Memory>;
   /**
-   * Taxon IDs of birds that the player could not name in a challenge, until they are asked about
-   * them in learning mode (D-053).
+   * Taxon IDs of birds that the player could not name in a challenge, or shot by mistake, until they
+   * are asked about them in learning mode (D-053).
    */
   toReview: Set<string>;
   /** How many answers the player gave in learning mode. */
@@ -142,7 +142,8 @@ export function learnFrom(
   const { photo, taxon } = card;
   const now = answer.answeredAt;
   const { overall, groups, subjects } = player.skill;
-  const remembered = answer.parts.every(({ right }) => right);
+  const { harvest = 'right' } = answer;
+  const remembered = harvest === 'right' && answer.parts.every(({ right }) => right);
   const photoMemory = player.photos.get(photo);
   let photoLeft = recallPhoto(player, card, now);
   const naming: AnsweredPart | undefined = answer.parts.find(isAbout('species'));
@@ -179,7 +180,7 @@ export function learnFrom(
       player.toReview.delete(taxon.id);
       player.birds.set(taxon.id, practice(player.birds.get(taxon.id), birdLeft, naming.right, now));
     }
-  } else if (naming && !naming.right) {
+  } else if (harvest === 'bad-shot' || (naming && !naming.right)) {
     player.toReview.add(taxon.id);
   }
   if (!photoMemory) photoLeft = recall(undefined, now);

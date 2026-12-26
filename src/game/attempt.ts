@@ -3,9 +3,10 @@ import { appVersion } from '../app-version';
 import { idSchema, type Taxon } from '../content/schema';
 import { traits } from '../content/traits';
 import type { Answer } from '../engine/answer';
-import type { Asked, SpeciesWay } from '../engine/difficulty';
+import type { Asked, Limits, SpeciesWay } from '../engine/difficulty';
 import { engineVersion } from '../engine/version';
-import { limitsOf, type AnsweredQuestion } from './question';
+import type { HuntedCard } from './hunt';
+import { limitsOf, type AnsweredQuestion, type Question } from './question';
 
 /*
  * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026, D-037). The Phase 3 server will
@@ -108,13 +109,17 @@ const attemptV3Schema = z.strictObject({
   mode: z.enum(['learning']),
 });
 
-export const modes = ['learning', 'id-challenge'] as const;
+/** Modes in which the player answers a round of questions. */
+const roundModes = ['learning', 'id-challenge'] as const;
+export type RoundMode = (typeof roundModes)[number];
+
+const modes = [...roundModes, 'hunt-challenge'] as const;
 export type Mode = (typeof modes)[number];
 
 const modeFields = {
   ...detailedFields,
-  mode: z.enum(modes),
-  /** The birds that a challenge drew from, which the player knew. Null in learning mode. */
+  mode: z.enum(roundModes),
+  /** The birds that a challenge drew from, which the player knew. Null in the other modes. */
   birdSet: idSchema.nullable(),
   /** The photo of another bird that was shown beside this one after a miss. */
   comparedWith: idSchema.nullable(),
@@ -123,11 +128,25 @@ const modeFields = {
 /** Written from DD-1.9 until DD-2.1. */
 const attemptV4Schema = z.strictObject({ formatVersion: z.literal(4), ...modeFields });
 
-/** Questions can also ask about the form of a species (D-076). */
+/** Written from DD-2.1 until DD-2.4. Questions can also ask about the form of a species (D-076). */
 const attemptV5Schema = z.strictObject({
   formatVersion: z.literal(5),
   ...modeFields,
   parts: z.array(attemptPartSchema.extend({ subject: z.enum(['species', ...traits]) })).min(1),
+});
+
+/**
+ * Also holds what the player did in a hunt. The part about the harvest comes first: `fire` or
+ * `hold`, or null when time ran out, which counts as holding. Hunts are scored as a whole, so their
+ * parts have no points. The round is the ID of the hunt.
+ */
+const attemptV6Schema = z.strictObject({
+  formatVersion: z.literal(6),
+  ...modeFields,
+  mode: z.enum(modes),
+  parts: z
+    .array(attemptPartSchema.extend({ subject: z.enum(['harvest', 'species', ...traits]) }))
+    .min(1),
 });
 
 export const attemptSchema = z.discriminatedUnion('formatVersion', [
@@ -136,6 +155,7 @@ export const attemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV3Schema,
   attemptV4Schema,
   attemptV5Schema,
+  attemptV6Schema,
 ]);
 export type Attempt = z.infer<typeof attemptSchema>;
 type EarlierAttempt = Extract<Attempt, { formatVersion: 1 | 2 }>;
@@ -151,6 +171,7 @@ export const sharedAttemptSchema = z.discriminatedUnion('formatVersion', [
   attemptV3Schema.omit(unshared).strip(),
   attemptV4Schema.omit(unshared).strip(),
   attemptV5Schema.omit(unshared).strip(),
+  attemptV6Schema.omit(unshared).strip(),
 ]);
 export type SharedAttempt = z.infer<typeof sharedAttemptSchema>;
 
@@ -168,34 +189,52 @@ export function listPoints(attempt: Attempt): { points: number }[] {
   return isEarlier(attempt) ? [] : attempt.parts;
 }
 
-export interface AttemptContext {
-  mode: Mode;
-  /** The birds that a challenge drew from. */
-  birdSet: string | null;
+interface SharedContext {
   player: string;
   round: string;
   responseMs: number;
   answeredAt: Date;
 }
 
-export function createAttempt(
-  { question, response, parts, comparedWith }: AnsweredQuestion,
-  { mode, birdSet, player, round, responseMs, answeredAt }: AttemptContext,
-): Attempt {
-  const { card, source, taxon } = question;
-  const { answerMs, photoMs } = limitsOf(question);
+/** What every answer says about its card and about when it was given. */
+function describeCard(
+  { card, source, taxon }: Pick<Question, 'card' | 'source' | 'taxon'>,
+  { answerMs, photoMs }: Limits,
+  { player, round, responseMs, answeredAt }: SharedContext,
+) {
   return {
-    formatVersion: 5,
+    formatVersion: 6,
     id: crypto.randomUUID(),
     player,
     round,
-    mode,
-    birdSet,
     pack: source.pack,
     packVersion: source.packVersion,
     card: card.id,
     photo: card.photo,
     taxon: taxon.id,
+    answerLimitMs: answerMs,
+    photoLimitMs: photoMs,
+    appVersion,
+    engineVersion,
+    answeredAt: answeredAt.toISOString(),
+    responseMs: Math.max(0, Math.round(responseMs)),
+  } as const;
+}
+
+export interface AttemptContext extends SharedContext {
+  mode: RoundMode;
+  /** The birds that a challenge drew from. */
+  birdSet: string | null;
+}
+
+export function createAttempt(
+  { question, response, parts, comparedWith }: AnsweredQuestion,
+  { mode, birdSet, ...context }: AttemptContext,
+): Attempt {
+  return {
+    ...describeCard(question, limitsOf(question), context),
+    mode,
+    birdSet,
     parts: parts.map(({ asked, choices, expected, given, points }) => ({
       subject: asked.subject,
       way: asked.way,
@@ -207,12 +246,45 @@ export function createAttempt(
     typed: response.typed,
     hints: [...response.hints],
     comparedWith: comparedWith?.photo.id ?? null,
-    answerLimitMs: answerMs,
-    photoLimitMs: photoMs,
-    appVersion,
-    engineVersion,
-    answeredAt: answeredAt.toISOString(),
-    responseMs: Math.max(0, Math.round(responseMs)),
+  };
+}
+
+/** Saves one bird of a hunt. The round is the ID of the hunt. */
+export function createHuntAttempt(
+  { question, violation, action, response }: HuntedCard,
+  limits: Limits,
+  context: SharedContext,
+): Attempt {
+  const [naming] = question.parts;
+  return {
+    ...describeCard(question, limits, context),
+    mode: 'hunt-challenge',
+    birdSet: null,
+    parts: [
+      {
+        subject: 'harvest',
+        way: 'both',
+        choices: ['fire', 'hold'],
+        expected: violation ? 'hold' : 'fire',
+        given: action,
+        points: 0,
+      },
+      ...(response && naming
+        ? [
+            {
+              subject: naming.asked.subject,
+              way: naming.asked.way,
+              choices: [...naming.choices],
+              expected: naming.expected,
+              given: response.species?.id ?? null,
+              points: 0,
+            },
+          ]
+        : []),
+    ],
+    typed: response?.typed ?? null,
+    hints: [...(response?.hints ?? [])],
+    comparedWith: null,
   };
 }
 
@@ -226,6 +298,16 @@ export function namedSpecies(attempt: Attempt): boolean {
 
 type KnownTaxa = ReadonlyMap<string, Pick<Taxon, 'id' | 'group' | 'lookAlikes'>>;
 
+function readHarvest(attempt: Attempt | SharedAttempt): Pick<Answer, 'harvest'> {
+  if (attempt.formatVersion < 6 || isEarlier(attempt)) return {};
+  const harvest = attempt.parts.find(({ subject }) => subject === 'harvest');
+  if (!harvest) return {};
+  // Holding and running out of time come down to the same.
+  const { expected, given } = harvest;
+  if (expected === 'fire') return { harvest: given === 'fire' ? 'right' : 'passed-up' };
+  return { harvest: given === 'fire' ? 'bad-shot' : 'right' };
+}
+
 /** Turns a saved answer in any format into what the engine learns from. */
 export function toAnswer(attempt: Attempt | SharedAttempt, taxa: KnownTaxa): Answer {
   return {
@@ -233,18 +315,16 @@ export function toAnswer(attempt: Attempt | SharedAttempt, taxa: KnownTaxa): Ans
     mode: modeOf(attempt) === 'learning' ? 'learning' : 'challenge',
     comparedWith: 'comparedWith' in attempt ? attempt.comparedWith : null,
     answeredAt: Date.parse(attempt.answeredAt),
+    ...readHarvest(attempt),
     parts: isEarlier(attempt)
       ? listEarlierParts(attempt, taxa)
-      : attempt.parts.map(({ subject, way, choices, expected, given }) => ({
-          asked: {
-            subject,
-            way,
-            ...readLimits(attempt.answerLimitMs, attempt.photoLimitMs),
-          },
-          choices,
-          given,
-          right: given === expected,
-        })),
+      : attempt.parts.flatMap(({ subject, way, choices, expected, given }) => {
+          if (subject === 'harvest') return [];
+          const limits = readLimits(attempt.answerLimitMs, attempt.photoLimitMs);
+          return [
+            { asked: { subject, way, ...limits }, choices, given, right: given === expected },
+          ];
+        }),
   };
 }
 

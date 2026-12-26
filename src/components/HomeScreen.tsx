@@ -20,7 +20,9 @@ interface HomeScreenProps {
   notices: ReactNode;
   /** Whether there are enough photos for a challenge. */
   challengeable: boolean;
-  /** Points earned in each mode, in total. */
+  /** Whether the birds for a hunt have been loaded. */
+  huntable: boolean;
+  /** Points earned in each mode, in total. Bad hunts can take theirs below zero. */
   points: Record<Mode, number>;
   knownBirds: readonly KnownBird[];
   /** Days of play in a row, in any mode. */
@@ -29,6 +31,7 @@ interface HomeScreenProps {
   specialStreaks: readonly SpecialStreak[];
   onLearn: () => void;
   onChallenge: () => void;
+  onHunt: () => void;
   onJournal: () => void;
   onSettings: () => void;
   onDownloads: () => void;
@@ -73,7 +76,7 @@ function ModeButton({ mode, hint, points, disabled, onStart }: ModeButtonProps) 
       <strong>{modeNames[mode]}</strong>
       <span id={`${mode}-hint`}>{hint}</span>
       <span id={`${mode}-points`} className="mode__points">
-        {points > 0 && describePoints(points)}
+        {points !== 0 && describePoints(points)}
       </span>
     </button>
   );
@@ -88,12 +91,14 @@ export function HomeScreen({
   usesDownloads,
   notices,
   challengeable,
+  huntable,
   points,
   knownBirds,
   streak,
   specialStreaks,
   onLearn,
   onChallenge,
+  onHunt,
   onJournal,
   onSettings,
   onDownloads,
@@ -137,6 +142,13 @@ export function HomeScreen({
             points={points['id-challenge']}
             disabled={status === 'loading' || !challengeable}
             onStart={onChallenge}
+          />
+          <ModeButton
+            mode="hunt-challenge"
+            hint="Fire or hold on each bird, and fill a legal bag."
+            points={points['hunt-challenge']}
+            disabled={status === 'loading' || !huntable}
+            onStart={onHunt}
           />
         </div>
       )}

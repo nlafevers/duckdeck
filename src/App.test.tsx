@@ -5,11 +5,17 @@ import { App } from './App';
 import { makeAttempt, makeAttemptV2, makePlayableManifest } from './content/fixtures';
 import { readAnswerFile } from './game/answer-file';
 import { namedSpecies, type Attempt } from './game/attempt';
+import { confirmTable, elsewhere, emptyTable, setBagLimit } from './game/bag-limits';
 import { createTesterCode } from './game/tester-code';
+import { collection } from './packs/collection';
 import { FakeCache } from './offline/fake-cache';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
+import { listHunts, recordHunt } from './storage/hunt-log';
+import { saveBagLimits } from './storage/saved-bag-limits';
 
 vi.mock('./storage/attempt-log', () => ({ listAttempts: vi.fn(), recordAttempt: vi.fn() }));
+
+vi.mock('./storage/hunt-log', () => ({ listHunts: vi.fn(), recordHunt: vi.fn() }));
 
 vi.mock(import('./packs/site-packs'), async (load) => ({
   ...(await load()),
@@ -22,6 +28,8 @@ const names = new Map(manifest.taxa.map(({ id, commonName }) => [id, commonName]
 beforeEach(() => {
   vi.mocked(listAttempts).mockResolvedValue([]);
   vi.mocked(recordAttempt).mockResolvedValue();
+  vi.mocked(listHunts).mockResolvedValue([]);
+  vi.mocked(recordHunt).mockResolvedValue();
   vi.stubGlobal(
     'fetch',
     vi.fn(() => Promise.resolve(Response.json(manifest))),
@@ -139,7 +147,7 @@ describe('playing a round', () => {
     // The bird that the player chose is beside the right one.
     expect(screen.getByRole('article', { name: `The answer: ${name}` })).toBeInTheDocument();
     const [saved] = vi.mocked(recordAttempt).mock.calls[0] ?? [];
-    if (saved?.formatVersion !== 5) throw new Error('The answer was not saved');
+    if (saved?.formatVersion !== 6) throw new Error('The answer was not saved');
     const given = saved.parts[0]?.given ?? '';
     const chosen = screen.getByRole('article', { name: `You said: ${names.get(given) ?? ''}` });
     const shown = manifest.photos.find(({ id }) => id === saved.comparedWith);
@@ -197,7 +205,7 @@ describe('playing a round', () => {
     expect(new Set(saved.map(({ round }) => round)).size).toBe(1);
     expect(saved.filter(namedSpecies)).toHaveLength(7);
     expect(
-      new Set(saved.map((attempt) => attempt.formatVersion === 5 && attempt.player)).size,
+      new Set(saved.map((attempt) => attempt.formatVersion === 6 && attempt.player)).size,
     ).toBe(1);
 
     await userEvent.click(screen.getByRole('button', { name: 'Play again' }));
@@ -511,7 +519,7 @@ describe('ID Challenge Mode', () => {
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
     const points = savedAnswers()
-      .flatMap((attempt) => (attempt.formatVersion === 5 ? attempt.parts : []))
+      .flatMap((attempt) => (attempt.formatVersion === 6 ? attempt.parts : []))
       .reduce((sum, part) => sum + part.points, 0);
     expect(screen.getByRole('button', { name: 'ID Challenge Mode' })).toHaveTextContent(
       `${String(Math.round(points * 10) / 10)} points`,
@@ -597,6 +605,131 @@ describe('ID Challenge Mode', () => {
     await playRound(() => true);
     await userEvent.click(screen.getByRole('button', { name: 'Change challenge' }));
     expect(screen.getByRole('button', { name: 'Start challenge' })).toBeInTheDocument();
+  });
+});
+
+describe('Hunt Challenge Mode', () => {
+  const limit = 4;
+
+  /** Limits that a player entered and confirmed. Coots may not be hunted. */
+  function confirmLimits() {
+    const table = setBagLimit(emptyTable(elsewhere, collection, new Set()), 'ducks', limit);
+    saveBagLimits({ region: elsewhere, tables: [confirmTable(table, new Date())] });
+  }
+
+  async function openHunt() {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Hunt Challenge Mode' }));
+  }
+
+  /** Decides on the bird on screen, and returns its name. */
+  async function decide(choose: (isLegal: boolean) => 'Fire' | 'Hold'): Promise<string> {
+    const name = rightAnswer();
+    fireEvent.load(photo());
+    const action = choose(name !== 'American Coot');
+    await userEvent.click(screen.getByRole('button', { name: action }));
+    return name;
+  }
+
+  const rightly = (isLegal: boolean) => (isLegal ? 'Fire' : 'Hold');
+
+  it('asks for confirmed bag limits first', async () => {
+    await openHunt();
+    expect(screen.getByRole('button', { name: 'Start hunting' })).toBeDisabled();
+    await userEvent.click(screen.getByRole('button', { name: 'Set the bag limits' }));
+    expect(screen.getByRole('heading', { name: 'Bag limits' })).toBeInTheDocument();
+    await userEvent.selectOptions(screen.getByLabelText('State'), 'Somewhere else');
+    const ducks = screen.getByRole('group', { name: 'Ducks' });
+    await userEvent.type(within(ducks).getByRole('spinbutton', { name: /Total a day/ }), '4');
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    // Entering numbers is not enough.
+    expect(screen.getByRole('button', { name: 'Start hunting' })).toBeDisabled();
+    await userEvent.click(screen.getByRole('button', { name: 'Set the bag limits' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Confirm these limits' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
+    expect(screen.getByRole('button', { name: 'Start hunting' })).toBeEnabled();
+    expect(screen.getByRole('note')).toHaveTextContent('For training only.');
+  });
+
+  it('plays a perfect hunt to a full bag, and adds up its score', async () => {
+    confirmLimits();
+    await openHunt();
+    const stakes = screen.getByRole('status').textContent;
+    const value = /A perfect hunt earns ([\d.]+) points/.exec(stakes)?.[1] ?? '';
+    expect(Number(value)).toBeGreaterThan(limit);
+    await userEvent.click(screen.getByRole('button', { name: 'Start hunting' }));
+    const taken: string[] = [];
+    while (taken.length < limit) {
+      expect(screen.getByText(`In the bag: ${String(taken.length)} of 4`)).toBeInTheDocument();
+      const name = await decide(rightly);
+      if (name === 'American Coot') {
+        expect(screen.getByRole('status')).toHaveTextContent('Right to hold. This is an American');
+      } else {
+        taken.push(name);
+        expect(screen.getByRole('status')).toHaveTextContent(`Good shot! This is a ${name}`);
+      }
+      await userEvent.click(screen.getByRole('button', { name: /Next bird|See results/ }));
+    }
+    expect(screen.getByRole('heading', { name: 'Full bag!' })).toHaveFocus();
+    expect(screen.getByText(`${value} points`)).toBeInTheDocument();
+    expect(screen.getByText('You took 4 of 4 legal birds')).toBeInTheDocument();
+    expect(vi.mocked(recordHunt).mock.lastCall).toMatchObject([
+      { end: 'full-bag', taken: 4, legal: 4, badShots: 0, score: Number(value), region: elsewhere },
+    ]);
+    const answers = vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt);
+    expect(answers.filter(({ taxon }) => taxon !== 'american-coot')).toHaveLength(4);
+    for (const saved of answers) expect(saved).toMatchObject({ mode: 'hunt-challenge' });
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    expect(screen.getByRole('button', { name: 'Hunt Challenge Mode' })).toHaveTextContent(value);
+  });
+
+  it('ends a strict hunt after a bad shot, which takes points off the lifetime score', async () => {
+    confirmLimits();
+    await openHunt();
+    await userEvent.click(screen.getByRole('checkbox', { name: /Strict hunt/ }));
+    await userEvent.click(screen.getByRole('radio', { name: '2' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start hunting' }));
+    // Letting every duck go until a coot comes by.
+    for (;;) {
+      const name = await decide((isLegal) => (isLegal ? 'Hold' : 'Fire'));
+      if (name === 'American Coot') break;
+      expect(screen.getByRole('status')).toHaveTextContent('You let a legal bird go.');
+      await userEvent.click(screen.getByRole('button', { name: 'Next bird' }));
+    }
+    expect(screen.getByRole('status')).toHaveTextContent('Bad shot. This is an American Coot.');
+    await userEvent.click(screen.getByRole('button', { name: 'See results' }));
+    expect(screen.getByRole('heading', { name: 'The hunt is over' })).toBeInTheDocument();
+    expect(screen.getByRole('region', { name: 'Bad shots' })).toHaveTextContent('American Coot');
+    expect(screen.getByRole('region', { name: 'Species to review' })).toHaveTextContent(
+      'American Coot',
+    );
+    const [saved] = vi.mocked(recordHunt).mock.lastCall ?? [];
+    expect(saved).toMatchObject({ end: 'bad-shot', badShots: 1, strict: true, badShotCost: 2 });
+    expect(saved?.score).toBeCloseTo(-2 * (saved?.value ?? 0));
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    expect(screen.getByRole('button', { name: 'Hunt Challenge Mode' })).toHaveTextContent(
+      `${String(saved?.score)} points`,
+    );
+  });
+
+  it('asks for the name after a shot, and does not show the bag when the player counts', async () => {
+    confirmLimits();
+    await openHunt();
+    await userEvent.click(screen.getByRole('checkbox', { name: /Keep count/ }));
+    await userEvent.click(screen.getByRole('radio', { name: 'Type its name' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start hunting' }));
+    expect(screen.queryByText(/In the bag/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/^Score/)).not.toBeInTheDocument();
+    const name = await decide(() => 'Fire');
+    expect(screen.getByRole('heading', { name: 'What did you shoot?' })).toHaveFocus();
+    // The verdict waits, because it could give the name away.
+    expect(screen.getByRole('status')).toBeEmptyDOMElement();
+    await userEvent.type(screen.getByRole('textbox', { name: 'Species name' }), `${name}{Enter}`);
+    expect(screen.getByRole('status')).toHaveTextContent(`You named it right: ${name}.`);
+    expect(vi.mocked(recordAttempt).mock.lastCall).toMatchObject([
+      { typed: name, parts: [{ subject: 'harvest', given: 'fire' }, { subject: 'species' }] },
+    ]);
   });
 });
 

@@ -14,6 +14,7 @@ import {
   switchMergansers,
   type BagLimits,
 } from '../game/bag-limits';
+import { modeNames } from '../game/mode-names';
 import { AddLimit } from './AddLimit';
 import { LimitField } from './LimitField';
 import { SelectField } from './SelectField';
@@ -90,7 +91,7 @@ export function BagLimitsScreen({
       <h1 ref={headingRef} tabIndex={-1}>
         Bag limits
       </h1>
-      <p>These are the limits for Hunt Challenge Mode, which is still being built.</p>
+      <p>{modeNames['hunt-challenge']} judges every shot by these limits.</p>
       <p className="panel" role="note">
         <strong>For training only.</strong> Limits change every year, and they can differ by zone
         and date. Before you hunt, check the current regulations with your wildlife agency.

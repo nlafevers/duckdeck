@@ -11,7 +11,7 @@ import {
 } from '../game/hunt';
 import { modeNames } from '../game/mode-names';
 import { describePoints, formatPoints } from './describe-points';
-import { describeBag, describeHunted, describeViolation } from './hunt-texts';
+import { describeBag, describeHunted, describeViolation, describeWrongName } from './hunt-texts';
 
 interface HuntResultScreenProps {
   hunt: Hunt;
@@ -54,10 +54,10 @@ export function HuntResultScreen({
     headingRef.current?.focus();
   }, []);
 
-  const { limit, value, badShotCost } = hunt;
-  const { legal, taken, misnamed, badShots } = tally(past);
-  const bad = past.filter(isBadShot);
-  const missed = past.filter((hunted) => isBadShot(hunted) || isMisnamed(hunted));
+  const { limit, value, badShotCost, settings } = hunt;
+  const { legal, taken, misnamed, badShots } = tally(past, settings);
+  const bad = past.filter((hunted) => isBadShot(hunted, settings));
+  const missed = past.filter((hunted) => isBadShot(hunted, settings) || isMisnamed(hunted));
   const toReview = [...new Set(missed.map(({ question }) => question.taxon.commonName))].sort();
   const bagText = describeBag(listBag(past));
 
@@ -76,7 +76,7 @@ export function HuntResultScreen({
         <li>
           You took {taken} of {legal} legal {legal === 1 ? 'bird' : 'birds'}
         </li>
-        {misnamed > 0 && <li>Named wrong: {misnamed}. They count half.</li>}
+        {misnamed > 0 && <li>Legal birds named wrong: {misnamed}, for no points</li>}
         <li>
           {badShots === 0
             ? 'No bad shots'
@@ -95,7 +95,9 @@ export function HuntResultScreen({
             {bad.map((hunted) => (
               <li key={hunted.question.card.photo}>
                 <strong>{describeHunted(hunted)}.</strong>{' '}
-                {hunted.violation && describeViolation(hunted.violation)}
+                {hunted.violation
+                  ? describeViolation(hunted.violation)
+                  : hunted.response && `${describeWrongName(hunted.response)}.`}
               </li>
             ))}
           </ul>

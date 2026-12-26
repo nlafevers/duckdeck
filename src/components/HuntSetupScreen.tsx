@@ -157,7 +157,7 @@ export function HuntSetupScreen({
           </fieldset>
           <RadioGroup
             legend="After you shoot a bird"
-            hint="A bird that you name wrong counts half."
+            hint="Naming birds makes a perfect hunt worth more, but a bird that you name wrong earns nothing."
             options={namingOptions}
             selected={settings.naming}
             onChange={(naming) => {
@@ -166,6 +166,20 @@ export function HuntSetupScreen({
           />
           <fieldset className="checkboxes">
             <legend>Make it harder</legend>
+            {settings.naming !== 'none' && (
+              <div className="checkboxes__option">
+                <label>
+                  <input
+                    type="checkbox"
+                    checked={settings.strictNaming}
+                    onChange={({ target }) => {
+                      onChange({ ...settings, strictNaming: target.checked });
+                    }}
+                  />
+                  A wrong name counts as a bad shot
+                </label>
+              </div>
+            )}
             <div className="checkboxes__option">
               <label>
                 <input

@@ -152,7 +152,7 @@ describe('a hunt', () => {
       const hunt = plan();
       const { past, end } = play(hunt, rightly, seed);
       expect(end).toBe('full-bag');
-      expect(tally(past)).toEqual({ legal: 4, taken: 4, misnamed: 0, badShots: 0 });
+      expect(tally(past, hunt.settings)).toEqual({ legal: 4, taken: 4, misnamed: 0, badShots: 0 });
       expect(scoreOf(hunt, past)).toBe(hunt.value);
       const photos = past.map(({ question }) => question.card.photo);
       expect(new Set(photos).size).toBe(photos.length);
@@ -184,10 +184,41 @@ describe('a hunt', () => {
 
   it('goes on after a bad shot, unless it is strict', () => {
     const wrongly: Choose = (isLegal) => (isLegal ? 'hold' : 'fire');
-    expect(tally(play(plan(), wrongly).past).badShots).toBeGreaterThan(1);
+    expect(tally(play(plan(), wrongly).past, defaultHunt).badShots).toBeGreaterThan(1);
     const { past, end } = play(plan({ strict: true }), wrongly);
     expect(end).toBe('bad-shot');
-    expect(tally(past).badShots).toBe(1);
+    expect(tally(past, defaultHunt).badShots).toBe(1);
+  });
+
+  describe('with a wrong name after every shot', () => {
+    const lost = { species: null, traits: {}, typed: null, hints: [] };
+    const misname = (hunt: Hunt, choose: Choose) => {
+      const { past } = play({ ...hunt, settings: { ...hunt.settings, strict: false } }, choose);
+      return past.map((hunted) => (hunted.response ? { ...hunted, response: lost } : hunted));
+    };
+
+    it('fills the bag for no points', () => {
+      const hunt = plan({ naming: 'choices' });
+      const past = misname(hunt, rightly);
+      expect(findEnd(hunt, past)).toBe('full-bag');
+      expect(tally(past, hunt.settings)).toMatchObject({ taken: 4, misnamed: 4, badShots: 0 });
+      expect(scoreOf(hunt, past)).toBe(0);
+    });
+
+    it('counts each as a bad shot when the player chose so', () => {
+      const hunt = plan({ naming: 'choices', strictNaming: true });
+      const past = misname(hunt, rightly);
+      expect(tally(past, hunt.settings)).toMatchObject({ taken: 4, misnamed: 4, badShots: 4 });
+      expect(scoreOf(hunt, past)).toBeCloseTo(-4 * hunt.value);
+      expect(findEnd(plan({ ...hunt.settings, strict: true }), past)).toBe('bad-shot');
+    });
+
+    it('counts a bird that was not legal only once', () => {
+      const hunt = plan({ naming: 'choices', strictNaming: true });
+      const past = misname(hunt, () => 'fire').filter(({ violation }) => violation !== null);
+      expect(past.length).toBeGreaterThan(0);
+      expect(tally(past, hunt.settings).badShots).toBe(past.length);
+    });
   });
 
   it('forgives holding on a bird that hardly anyone could name', () => {
@@ -199,9 +230,9 @@ describe('a hunt', () => {
     const held = { ...legal, action: 'hold', response: null } as const;
     expect(legal.isUnclear).toBe(false);
     expect(isPassedUp(held)).toBe(true);
-    expect(tally([{ ...held, isUnclear: true }]).legal).toBe(0);
+    expect(tally([{ ...held, isUnclear: true }], defaultHunt).legal).toBe(0);
     // Taking it still counts.
-    expect(tally([{ ...held, isUnclear: true, action: 'fire' }])).toMatchObject({
+    expect(tally([{ ...held, isUnclear: true, action: 'fire' }], defaultHunt)).toMatchObject({
       legal: 1,
       taken: 1,
     });

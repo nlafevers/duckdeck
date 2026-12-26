@@ -57,15 +57,15 @@ A species is answered by picking from three to six choices, by picking the right
 
 ### 2.4 Hunt Challenge Mode
 
-The goal is to fill a legal bag in the fewest cards (D-042). Birds come by one at a time, and the player fires or holds. Holding is also what happens when time runs out. The player builds the hunt from a menu: which birds to hunt, whether the bag count is shown, whether to name each bird after the shot, how long the photo shows, how long there is to decide, and how many cards there are (no end, or a lull of 5, a trickle of 10, or a peak migration of 20). A bad shot does not end the hunt unless the player turns on **strict hunt**. The app shows a score for the hunt, the session, and a lifetime.
+The goal is to fill a legal bag in the fewest cards (D-042). Birds come by one at a time, and the player fires or holds. Holding is also what happens when time runs out. The player builds the hunt from a menu: which birds to hunt, whether the bag count is shown, whether to name each bird after the shot, whether a wrong name counts as a bad shot, how long the photo shows, how long there is to decide, and how many cards there are (no end, or a lull of 5, a trickle of 10, or a peak migration of 20). A bad shot does not end the hunt unless the player turns on **strict hunt**. The app shows a score for the hunt, the session, and a lifetime.
 
 ```math
 \text{score} = V\left[\frac{h}{B}\cdot\frac{h}{n} - c\,w\right]
 ```
 
-- `V` is the value of a perfect hunt. It is `B` times the points for one bird, which follow from the chosen options (D-090): a right decision on the average bird is worth 1 divided by the chance that the typical player gets it right (§4.7), and so is naming it. Time limits, a hidden bag count, and strict hunts raise it.
+- `V` is the value of a perfect hunt. It is `B` times the points for one bird, which follow from the chosen options (D-090): a right decision on the average bird is worth 1 divided by the chance that the typical player gets it right (§4.7), and so is naming it. Time limits, a hidden bag count, strict hunts, and counting wrong names as bad shots raise it.
 - `h` of the `B` birds in the limit were taken, and `n` birds were legal at the moment they were shown. The score is how full the bag is, times the share of legal birds taken.
-- A bird that the player names wrong after the shot counts half in `h/B`. Letting go of a bird that hardly anyone could name from the photo does not count in `n`.
+- A legal bird that the player names wrong after the shot, or cannot name, goes into the bag but earns nothing: it does not count in `h/B`. As an extra-hard option, it also counts as a bad shot. Letting go of a bird that hardly anyone could name from the photo does not count in `n`.
 - Each of the `w` bad shots costs `c` perfect hunts. The player sets `c` to 1, 2, or 3. It does not change `V`, because a perfect hunt has no bad shots.
 
 On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 for a shot to pay off. With a 6-duck limit and `c` = 1, that means being 87.5% sure.
@@ -290,7 +290,7 @@ These are automatic tests with simulated players. A change to the engine must ke
 | About 30 answers before a new player counts                                | Choice, from simulation               |
 | Cost of a bad shot in hunting: 1, 2, or 3                                  | The player's choice                   |
 | 3 in 10 birds of a hunt may not be shot                                    | Choice, checked by simulation (D-089) |
-| A hidden bag count and a strict hunt: half a step each                     | Guess (D-090)                         |
+| A hidden bag count, a strict hunt, and strict names: half a step each      | Guess (D-090)                         |
 
 ---
 

@@ -57,6 +57,8 @@ export interface HuntSettings {
   /** Whether the player sees what is in the bag. */
   showBag: boolean;
   naming: HuntNaming;
+  /** Whether a wrong name counts as a bad shot. Only matters when the player names the birds. */
+  strictNaming: boolean;
   /** Whether a bad shot ends the hunt. */
   strict: boolean;
   badShotCost: BadShotCost;
@@ -69,6 +71,7 @@ export const defaultHunt: HuntSettings = {
   decisionTime: null,
   showBag: true,
   naming: 'none',
+  strictNaming: false,
   strict: false,
   badShotCost: 1,
 };
@@ -266,12 +269,15 @@ export function listBag(past: readonly HuntedCard[]): HuntedCard[] {
   return past.filter(({ action, violation }) => action === 'fire' && !violation);
 }
 
+type NamingRule = Pick<HuntSettings, 'strictNaming'>;
+
 export function isMisnamed({ question, response }: HuntedCard): boolean {
   return response !== null && response.species?.id !== question.taxon.id;
 }
 
-export function isBadShot({ action, violation }: HuntedCard): boolean {
-  return action === 'fire' && violation !== null;
+export function isBadShot(hunted: HuntedCard, { strictNaming }: NamingRule): boolean {
+  if (hunted.action !== 'fire') return false;
+  return hunted.violation !== null || (strictNaming && isMisnamed(hunted));
 }
 
 /** Whether the player let a bird go that they should have taken. */
@@ -279,18 +285,21 @@ export function isPassedUp({ action, violation, isUnclear }: HuntedCard): boolea
   return action !== 'fire' && violation === null && !isUnclear;
 }
 
-export function tally(past: readonly HuntedCard[]): HuntTally {
+export function tally(past: readonly HuntedCard[], naming: NamingRule): HuntTally {
   const bag = listBag(past);
   return {
     legal: bag.length + past.filter(isPassedUp).length,
     taken: bag.length,
     misnamed: bag.filter(isMisnamed).length,
-    badShots: past.filter(isBadShot).length,
+    badShots: past.filter((hunted) => isBadShot(hunted, naming)).length,
   };
 }
 
-export function scoreOf(hunt: HuntStakes, past: readonly HuntedCard[]): number {
-  return scoreHunt(tally(past), hunt);
+export function scoreOf(
+  hunt: HuntStakes & Pick<Hunt, 'settings'>,
+  past: readonly HuntedCard[],
+): number {
+  return scoreHunt(tally(past, hunt.settings), hunt);
 }
 
 /** How many of the birds that come by are not legal. */
@@ -377,7 +386,7 @@ export function findEnd(
   { rules, wanted, settings }: Hunt,
   past: readonly HuntedCard[],
 ): HuntEnd | null {
-  if (settings.strict && past.some(isBadShot)) return 'bad-shot';
+  if (settings.strict && past.some((hunted) => isBadShot(hunted, settings))) return 'bad-shot';
   const taken = listBag(past).map(({ bird }) => bird);
   if (isBagFull(rules, taken, wanted)) return 'full-bag';
   return settings.length !== null && past.length >= settings.length ? 'last-bird' : null;

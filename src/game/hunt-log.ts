@@ -67,7 +67,7 @@ export function createSavedHunt(
     limit,
     value,
     shown: past.length,
-    ...tally(past),
+    ...tally(past, settings),
     score: scoreOf(hunt, past),
     end,
     startedAt: startedAt.toISOString(),

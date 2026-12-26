@@ -731,6 +731,49 @@ describe('Hunt Challenge Mode', () => {
       { typed: name, parts: [{ subject: 'harvest', given: 'fire' }, { subject: 'species' }] },
     ]);
   });
+
+  /** Sets up a hunt with names, and shoots a legal bird without knowing its name. */
+  async function shootUnknownBird(isStrict: boolean): Promise<string> {
+    confirmLimits();
+    await openHunt();
+    const wrongNames = { name: 'A wrong name counts as a bad shot' };
+    expect(screen.queryByRole('checkbox', wrongNames)).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('radio', { name: 'Choose its name among look-alikes' }));
+    if (isStrict) await userEvent.click(screen.getByRole('checkbox', wrongNames));
+    await userEvent.click(screen.getByRole('button', { name: 'Start hunting' }));
+    let name = await decide(rightly);
+    while (name === 'American Coot') {
+      await userEvent.click(screen.getByRole('button', { name: 'Next bird' }));
+      name = await decide(rightly);
+    }
+    await userEvent.click(screen.getByRole('button', { name: 'I don’t know' }));
+    return name;
+  }
+
+  it('pays nothing for a legal bird that the player names wrong', async () => {
+    await shootUnknownBird(false);
+    expect(screen.getByRole('status')).toHaveTextContent(
+      /Good shot!.*You did not know its name, so it earns nothing\./,
+    );
+    await userEvent.click(screen.getByRole('button', { name: 'End hunt' }));
+    expect(screen.getByText('Legal birds named wrong: 1, for no points')).toBeInTheDocument();
+    expect(screen.getByText('No bad shots')).toBeInTheDocument();
+    expect(vi.mocked(recordHunt).mock.lastCall).toMatchObject([{ misnamed: 1, score: 0 }]);
+  });
+
+  it('counts a wrong name as a bad shot when the player chose so', async () => {
+    const name = await shootUnknownBird(true);
+    expect(screen.getByRole('status')).toHaveTextContent(
+      /Bad shot\..*It was legal, but you named it wrong\. It costs [\d.]+ points\./,
+    );
+    await userEvent.click(screen.getByRole('button', { name: 'End hunt' }));
+    const bad = screen.getByRole('region', { name: 'Bad shots' });
+    expect(bad).toHaveTextContent(name);
+    expect(bad).toHaveTextContent('You did not know its name.');
+    const [saved] = vi.mocked(recordHunt).mock.lastCall ?? [];
+    expect(saved).toMatchObject({ strictNaming: true, misnamed: 1, badShots: 1 });
+    expect(saved?.score).toBeCloseTo(-(saved?.value ?? 0));
+  });
 });
 
 describe('playing offline', () => {

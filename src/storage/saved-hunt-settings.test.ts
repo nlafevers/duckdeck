@@ -17,6 +17,7 @@ describe('the saved setup of a hunt', () => {
       decisionTime: 5,
       showBag: false,
       naming: 'typed',
+      strictNaming: true,
       strict: true,
       badShotCost: 3,
     } as const;

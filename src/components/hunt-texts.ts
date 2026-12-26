@@ -2,6 +2,7 @@ import { readTraits } from '../content/traits';
 import type { TableBag } from '../game/bag-limits';
 import type { HuntedCard } from '../game/hunt';
 import type { Violation } from '../game/hunt-judge';
+import type { Response } from '../game/question';
 import { describeBird } from './trait-texts';
 
 /** Why a bird is not legal, as a sentence. */
@@ -39,6 +40,11 @@ export function describeHunted({
 /** The name of a bird with "a" or "an" before it. */
 export function withArticle(name: string): string {
   return `${/^(?!Eu)[AEIOU]/.test(name) ? 'an' : 'a'} ${name}`;
+}
+
+/** What the player said about a bird that they named wrong, such as "You called it a Gadwall". */
+export function describeWrongName({ species }: Response): string {
+  return species ? `You called it ${withArticle(species.commonName)}` : 'You did not know its name';
 }
 
 /** The birds in the bag, such as "Gadwall (drake) × 2, Mallard (hen)". */

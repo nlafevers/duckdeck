@@ -20,6 +20,7 @@ const huntSchema = z.object({
   decisionTime: z.literal(decisionTimes),
   showBag: z.boolean(),
   naming: z.enum(huntNamings),
+  strictNaming: z.boolean(),
   strict: z.boolean(),
   badShotCost: z.literal(badShotCosts),
 });

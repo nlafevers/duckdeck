@@ -3,7 +3,7 @@ import { typicalChanceAt } from '../engine/points';
 
 /*
  * The score of a hunt (DESIGN.md §2.4, D-042): V · [(h/B) · (h/n) − c·w]. A bird that the player
- * named wrong counts half toward the share of the bag that is filled (h/B).
+ * named wrong does not count toward the share of the bag that is filled (h/B).
  */
 
 /** What happened in a hunt, in numbers. */
@@ -14,7 +14,7 @@ export interface HuntTally {
   taken: number;
   /** How many birds in the bag were named wrong after the shot. */
   misnamed: number;
-  /** Shots at birds that were not legal: w. */
+  /** Shots at birds that were not legal, or that were named wrong when that counts as one: w. */
   badShots: number;
 }
 
@@ -27,16 +27,13 @@ export interface HuntStakes {
   badShotCost: number;
 }
 
-/** What a bird in the bag is worth when the player named it wrong. */
-export const misnamedShare = 0.5;
-
 /** The share of the points for a perfect hunt that the birds in the bag earn, from 0 to 1. */
 export function shareEarned(
   { legal, taken, misnamed }: HuntTally,
   { limit }: Pick<HuntStakes, 'limit'>,
 ): number {
   if (legal === 0 || limit === 0) return 0;
-  return ((taken - (1 - misnamedShare) * misnamed) / limit) * (taken / legal);
+  return ((taken - misnamed) / limit) * (taken / legal);
 }
 
 /** In tenths. Bad shots can take it far below zero. */
@@ -57,6 +54,8 @@ export interface HuntDifficulty {
   /** Whether the player sees what is in the bag. */
   showBag: boolean;
   naming: HuntNaming;
+  /** Whether a wrong name counts as a bad shot. Only matters when the player names the birds. */
+  strictNaming: boolean;
   /** Whether a bad shot ends the hunt. */
   strict: boolean;
 }
@@ -73,7 +72,13 @@ export const nameChoices = 4;
  * often the typical player gets the average bird right (D-040). Firing or holding takes telling a
  * bird from its look-alikes. Naming the bird is a second question.
  */
-export function pointsPerBird({ limits, showBag, naming, strict }: HuntDifficulty): number {
+export function pointsPerBird({
+  limits,
+  showBag,
+  naming,
+  strictNaming,
+  strict,
+}: HuntDifficulty): number {
   const extra = (showBag ? 0 : extraStep) + (strict ? extraStep : 0);
   const decision = rateQuestion({ subject: 'species', way: 'look-alikes', limits }).value + extra;
   let worth = 1 / typicalChanceAt(decision, decisionChoices);
@@ -81,7 +86,8 @@ export function pointsPerBird({ limits, showBag, naming, strict }: HuntDifficult
     const way = naming === 'typed' ? 'typed' : 'look-alikes';
     // Only the decision has a time limit, but the photo may be gone.
     const asked = { subject: 'species', way, limits: { ...limits, answerMs: null } } as const;
-    worth += 1 / typicalChanceAt(rateQuestion(asked).value, naming === 'typed' ? 0 : nameChoices);
+    const difficulty = rateQuestion(asked).value + (strictNaming ? extraStep : 0);
+    worth += 1 / typicalChanceAt(difficulty, naming === 'typed' ? 0 : nameChoices);
   }
   return worth;
 }

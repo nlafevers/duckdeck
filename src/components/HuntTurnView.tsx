@@ -1,11 +1,18 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Taxon } from '../content/schema';
-import { isMisnamed, toLimits, type Hunt, type HuntedCard, type HuntTurn } from '../game/hunt';
+import {
+  isBadShot,
+  isMisnamed,
+  toLimits,
+  type Hunt,
+  type HuntedCard,
+  type HuntTurn,
+} from '../game/hunt';
 import type { Response } from '../game/question';
 import { CardPhoto } from './CardPhoto';
 import { Countdown } from './Countdown';
 import { describePoints } from './describe-points';
-import { describeHunted, describeViolation, withArticle } from './hunt-texts';
+import { describeHunted, describeViolation, describeWrongName, withArticle } from './hunt-texts';
 import { PhotoCredit } from './PhotoCredit';
 import { TypedAnswer } from './TypedAnswer';
 
@@ -22,24 +29,24 @@ interface HuntTurnViewProps {
 
 const unknown: Response = { species: null, traits: {}, typed: null, hints: [] };
 
-function describeNaming(hunted: HuntedCard): string | null {
+function describeNaming(hunted: HuntedCard, isBad: boolean): string | null {
   const { response, question } = hunted;
   if (!response) return null;
   if (!isMisnamed(hunted)) return `You named it right: ${question.taxon.commonName}.`;
-  const said = response.species
-    ? `You called it ${withArticle(response.species.commonName)}`
-    : 'You did not know its name';
-  return hunted.violation ? `${said}.` : `${said}, so it counts half.`;
+  const said = describeWrongName(response);
+  return isBad ? `${said}.` : `${said}, so it earns nothing.`;
 }
 
-function Feedback({ hunted, cost }: { hunted: HuntedCard; cost: number }) {
+function Feedback({ hunted, hunt }: { hunted: HuntedCard; hunt: Hunt }) {
   const { action, violation, isUnclear } = hunted;
+  const isBad = isBadShot(hunted, hunt.settings);
+  const cost = `It costs ${describePoints(hunt.badShotCost * hunt.value)}.`;
   const bird = withArticle(describeHunted(hunted));
-  const naming = describeNaming(hunted);
+  const naming = describeNaming(hunted, isBad);
   const [verdict, details] =
     action === 'fire'
-      ? violation
-        ? ['Bad shot.', `It costs ${describePoints(cost)}.`]
+      ? isBad
+        ? ['Bad shot.', violation ? cost : `It was legal, but you named it wrong. ${cost}`]
         : ['Good shot!', 'It goes in your bag.']
       : violation
         ? ['Right to hold.', null]
@@ -207,7 +214,7 @@ export function HuntTurnView({
       )}
 
       <div className="feedback" role="status">
-        {hunted && <Feedback hunted={hunted} cost={hunt.badShotCost * hunt.value} />}
+        {hunted && <Feedback hunted={hunted} hunt={hunt} />}
       </div>
       {hunted && (
         <div className="sticky-bar">

@@ -893,11 +893,12 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Context:** D-042 gives the formula, but not the value of a perfect hunt, or what a wrong name and the lifetime score do.
 - **Decision:**
   - The value of a perfect hunt is the limit times the points for one bird, so a bird is worth the same in a long hunt as in a short one. The points follow from fair odds, as in the other modes (D-040): for the decision to fire or hold on the average bird with the chosen time limits, and for its name, if the player has to give it. A hidden bag count and a strict hunt each count as half a step more difficulty.
-  - A bird that the player names wrong goes into the bag, but counts half.
+  - A legal bird that the player names wrong, or cannot name, goes into the bag and uses up the limit, but earns nothing. This is the price of the higher value that naming gives a hunt.
+  - As an extra-hard option, a wrong name also counts as a bad shot: it costs as much, and it ends a strict hunt. The option makes naming half a step more difficult. A bird that was not legal in the first place is still one bad shot.
   - The session and lifetime scores are the plain sums of all hunts, and can go below zero.
   - Letting a legal bird go costs nothing when the typical player would name the bird in the photo right less than half of the time. This is true for 1 or 2 photos in 100.
-- **Alternatives considered:** The same value for every perfect hunt (a hunt for one Brant would pay as much as one for six ducks, in a fraction of the time); full or no points for a bird named wrong; a lifetime score that stops at zero, or that only grows.
-- **Consequences:** Raising a limit in the table does not make a bird worth more. It makes the hunt longer, and a bad shot costs more, because its cost is counted in perfect hunts.
+- **Alternatives considered:** The same value for every perfect hunt (a hunt for one Brant would pay as much as one for six ducks, in a fraction of the time); half or full points for a bird named wrong (naming would raise the value of a hunt with little to lose); a lifetime score that stops at zero, or that only grows.
+- **Consequences:** Raising a limit in the table does not make a bird worth more. It makes the hunt longer, and a bad shot costs more, because its cost is counted in perfect hunts. A perfect hunt for 6 ducks is worth 7.2 points without naming, 15.1 with a choice of names, and 17.8 with typed names. When wrong names count as bad shots, the last two are 15.8 and 19.8.
 
 ## D-091: Save hunts beside the answers, and review birds that were shot by mistake (2026-12-26)
 

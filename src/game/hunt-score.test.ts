@@ -28,9 +28,9 @@ describe('the score of a hunt', () => {
     expect(scoreHunt({ ...perfect, badShots: 1 }, { ...stakes, badShotCost: 3 })).toBe(-200);
   });
 
-  it('counts a bird that was named wrong half', () => {
-    expect(scoreHunt({ ...perfect, misnamed: 6 }, stakes)).toBe(50);
-    expect(scoreHunt({ ...perfect, misnamed: 2 }, stakes)).toBe(83.3);
+  it('pays nothing for a bird that was named wrong', () => {
+    expect(scoreHunt({ ...perfect, misnamed: 6 }, stakes)).toBe(0);
+    expect(scoreHunt({ ...perfect, misnamed: 2 }, stakes)).toBe(66.7);
   });
 
   it('is zero when nothing was legal', () => {
@@ -43,6 +43,7 @@ describe('the value of a perfect hunt', () => {
     limits: { answerMs: null, photoMs: null },
     showBag: true,
     naming: 'none',
+    strictNaming: false,
     strict: false,
   };
 
@@ -60,6 +61,15 @@ describe('the value of a perfect hunt', () => {
     expect(perfectHunt(6, { ...easiest, naming: 'typed' })).toBeGreaterThan(
       perfectHunt(6, { ...easiest, naming: 'choices' }),
     );
+    for (const naming of ['choices', 'typed'] as const) {
+      expect(perfectHunt(6, { ...easiest, naming, strictNaming: true })).toBeGreaterThan(
+        perfectHunt(6, { ...easiest, naming }),
+      );
+    }
+  });
+
+  it('does not grow with a rule about names when the player names no birds', () => {
+    expect(perfectHunt(6, { ...easiest, strictNaming: true })).toBe(perfectHunt(6, easiest));
   });
 
   it('pays the same for each bird, however large the limit is', () => {

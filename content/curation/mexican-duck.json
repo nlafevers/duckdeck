@@ -29,7 +29,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         },
         {
           "id": "bird",
@@ -38,7 +39,8 @@
             "y": 0.42,
             "width": 0.18,
             "height": 0.22
-          }
+          },
+          "birds": 1
         }
       ]
     },
@@ -75,7 +77,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         }
       ]
     },
@@ -111,7 +114,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         }
       ]
     },
@@ -147,7 +151,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         }
       ]
     },
@@ -221,7 +226,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         },
         {
           "id": "bird",
@@ -230,7 +236,8 @@
             "y": 0.38,
             "width": 0.24,
             "height": 0.24
-          }
+          },
+          "birds": 1
         }
       ]
     },
@@ -266,7 +273,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         }
       ]
     },
@@ -372,7 +380,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 2
         },
         {
           "id": "bird",
@@ -413,7 +422,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         },
         {
           "id": "bird",
@@ -422,7 +432,8 @@
             "y": 0.45,
             "width": 0.34,
             "height": 0.24
-          }
+          },
+          "birds": 1
         }
       ]
     },
@@ -500,7 +511,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         }
       ]
     },
@@ -532,7 +544,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 2
         }
       ]
     },
@@ -564,7 +577,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 5
         }
       ]
     },
@@ -596,7 +610,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         },
         {
           "id": "bird",
@@ -605,7 +620,8 @@
             "y": 0.41,
             "width": 0.25,
             "height": 0.2
-          }
+          },
+          "birds": 1
         }
       ]
     },
@@ -683,7 +699,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 1
         }
       ]
     },
@@ -757,7 +774,8 @@
       "crops": [
         {
           "id": "full",
-          "crop": null
+          "crop": null,
+          "birds": 9
         }
       ]
     },

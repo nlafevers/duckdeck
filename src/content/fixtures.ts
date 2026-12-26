@@ -268,7 +268,7 @@ export function makePlayableManifest(): PackManifest {
     makeTaxon(id, { commonName, group, lookAlikes: lookAlike ? [lookAlike] : [] }),
   );
   return {
-    schemaVersion: 6,
+    schemaVersion: 7,
     version: '0.1.0',
     pack: {
       id: 'test-pack',
@@ -295,8 +295,9 @@ type AttemptV3 = Extract<Attempt, { formatVersion: 3 }>;
 type AttemptV4 = Extract<Attempt, { formatVersion: 4 }>;
 type AttemptV5 = Extract<Attempt, { formatVersion: 5 }>;
 type AttemptV6 = Extract<Attempt, { formatVersion: 6 }>;
+type AttemptV7 = Extract<Attempt, { formatVersion: 7 }>;
 
-interface AttemptOptions extends Partial<AttemptV6> {
+interface AttemptOptions extends Partial<AttemptV7> {
   /** The taxon ID that the player answered, or null for "I don't know". Right by default. */
   given?: string | null;
 }
@@ -306,9 +307,9 @@ export function makeAttempt({
   taxon = 'mallard',
   given = taxon,
   ...overrides
-}: AttemptOptions = {}): AttemptV6 {
+}: AttemptOptions = {}): AttemptV7 {
   return {
-    formatVersion: 6,
+    formatVersion: 7,
     id: crypto.randomUUID(),
     player: '00000000-0000-4000-8000-000000000000',
     round: crypto.randomUUID(),
@@ -342,6 +343,11 @@ export function makeAttempt({
   };
 }
 
+/** The same answer as saved from DD-2.4 until DD-2.5, when there were no surveys. */
+export function makeAttemptV6(options: AttemptOptions = {}): AttemptV6 {
+  return { ...(makeAttempt(options) as unknown as AttemptV6), formatVersion: 6 };
+}
+
 /** The same answer as saved from DD-2.1 until DD-2.4, when there were no hunts. */
 export function makeAttemptV5(options: AttemptOptions = {}): AttemptV5 {
   return { ...(makeAttempt(options) as unknown as AttemptV5), formatVersion: 5 };
@@ -354,7 +360,7 @@ export function makeAttemptV4(options: AttemptOptions = {}): AttemptV4 {
 
 /** The same answer as DD-1.15 saved it. */
 export function makeAttemptV3(options: AttemptOptions = {}): AttemptV3 {
-  const attempt: Partial<AttemptV6> = makeAttempt(options);
+  const attempt: Partial<AttemptV7> = makeAttempt(options);
   delete attempt.birdSet;
   delete attempt.comparedWith;
   return {

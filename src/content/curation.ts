@@ -29,7 +29,7 @@ export function toPhotos({ taxon, photos }: Curation): Photo[] {
 export function toCards(curations: readonly Curation[]): Card[] {
   return curations.flatMap(({ photos }) =>
     photos.flatMap((photo) =>
-      photo.crops.map(({ id, crop }) => ({ id: `${photo.id}-${id}`, photo: photo.id, crop })),
+      photo.crops.map((crop) => ({ ...crop, id: `${photo.id}-${crop.id}`, photo: photo.id })),
     ),
   );
 }

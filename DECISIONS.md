@@ -911,3 +911,52 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Extends D-037 and D-053.
 - **Alternatives considered:** Working out the scores again from the answers (a later change to the rules would change old scores).
 - **Consequences:** Answers hold the season and the limits only through the record of their hunt. Bad shots that come from losing count, and not from a wrong identification, send birds to review too.
+
+## D-092: Count every bird in a survey, and let common birds come by more often (2026-12-26)
+
+- **Status:** proposed. The maintainer has chosen that every bird counts, flocks too, and that common birds come by more often. The rest awaits confirmation.
+- **Context:** Survey Challenge Mode asks for numbers, but no photo said how many birds it shows. The design does not say which birds come by.
+- **Decision:**
+  - Every bird in a photo counts. The number is stored with each card, together with the number of drakes where both sexes are in the picture.
+  - Photos without a certain number are left out of surveys: birds that overlap too much or are cut off, more than 12 birds, several species, and birds in the hand. They still come up in the other modes.
+  - The birds are those of the player's flyways and packs, drawn by how common they are there.
+  - About half of the photos show a species that already came by, and about 4 in 10 show several birds, for species that have such photos.
+  - No photo is shown whose bird hardly anyone could name. When drakes and hens are counted apart, ducks whose sex is unknown stay away too.
+- **Alternatives considered:** One bird for each photo (no flocks, and little to count); all species equally often (rare birds would be as common as Mallards); drawing species without the half that comes back (nearly every number would be 1).
+- **Consequences:** 2,410 of the 2,791 photos can be used. In simulation, a survey of 5 photos shows about 3 species and 7 or 8 birds, one of 10 about 5 or 6 species and 15 birds, and one of 20 about 10 or 11 species and 30 birds. New photos need a count, or they never come up in surveys.
+
+## D-093: Score a survey by how close each species' number is (2026-12-26)
+
+- **Status:** proposed. The maintainer has chosen that every species counts the same. The point values await confirmation.
+- **Context:** A report can miss a species, name one that was not there, or give a number that is slightly off. The score has to weigh these against each other.
+- **Decision:**
+  - The closeness of a species is the smaller number divided by the larger one, so 5 for 4 and 4 for 5 are both 80% right. The score is the value of a perfect report times the average closeness of all species that were there or were reported.
+  - A species that was missed, and one that was not there, count as zero. The score is never below zero.
+  - When drakes and hens are counted apart, the numbers of both are added up before dividing. Three drakes reported as three hens are 0% right.
+  - The value of a perfect report is the points for each photo, added up. They follow from fair odds, as in the other modes (D-040): 1 divided by the chance that the typical player gets the average bird right with the chosen options. Keeping count adds half a step of difficulty, as in a hunt (D-090). When drakes and hens are counted apart, both the species and the sex must be right.
+- **Alternatives considered:** Every bird counts the same (a flock of geese would decide the score, and a missed Redhead would hardly matter); only exact numbers count (one bird off would be as bad as missing the species).
+- **Consequences:** A perfect report on 10 photos is worth these points. The first number is without counting drakes and hens apart, and the second is with it, when all birds are ducks:
+
+  | Time for each photo | Names from a list | Typed names |
+  | :------------------ | :---------------- | :---------- |
+  | No limit            | 14.4 / 15.9       | 21.0 / 23.3 |
+  | 10 seconds          | 14.9 / 16.7       | 22.7 / 25.4 |
+  | 5 seconds           | 15.5 / 17.6       | 24.5 / 27.9 |
+  | 3 seconds           | 16.4 / 19.0       | 27.5 / 31.9 |
+  | 2 seconds           | 17.6 / 21.0       | 32.0 / 38.2 |
+
+  Surveys of 5 and 20 photos are worth half and twice as much.
+
+## D-094: Save a survey once it is reported, and review only species missed altogether (2026-12-26)
+
+- **Status:** proposed
+- **Context:** Photos seen in any mode count as seen (D-037), and birds missed in a challenge come up for review (D-053). A report is about all photos together, so it does not say what the player made of a single one.
+- **Decision:**
+  - Every photo of a survey is saved as an answer, in format 7. It is right when the player reported its species, with any number. The survey is a record of its own, with its options, both numbers of each species, and its score.
+  - A species that was there and is not in the report comes up for review. A wrong number does not send a species to review, and neither does a species that was not there.
+  - The player can report early. The report is then about the photos that they saw, and is worth less.
+  - A survey that the player quits is not saved, because there is no report.
+  - As in the other challenges, nothing in a survey changes the player's skill (D-041).
+- **Changes:** Extends D-037 and D-053.
+- **Alternatives considered:** Sending species with a wrong number to review (it is often a counting mistake); saving abandoned surveys as zero points.
+- **Consequences:** Photos of an abandoned survey do not count as seen, so they can come by again soon.

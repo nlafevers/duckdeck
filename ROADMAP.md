@@ -824,7 +824,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Depends on:** DD-2.3
   - **Scope:**
     - A hunt (`DESIGN.md` §2.4): the player fires or holds on each bird. Every shot is judged against the confirmed table of bag limits and the birds already in the bag. A hunt refuses a table that is not confirmed.
-    - The options: which birds to hunt, whether the bag count is shown, whether and how to name each bird after the shot, how long the photo shows, how long there is to decide, how many cards there are, strict hunts, and the cost of a bad shot
+    - The options: which birds to hunt, whether the bag count is shown, whether and how to name each bird after the shot, how long the photo shows, how long there is to decide, how many cards there are, strict hunts, whether a wrong name counts as a bad shot, and the cost of a bad shot
     - The score of D-042 for the hunt, the session, and a lifetime
     - Hunts are saved on the device, so that seen photos and missed birds count as in ID Challenge Mode (D-037, D-053)
   - **Out of scope:** badges and streaks of its own for this mode; photos of several birds with a marked target; hunting zones and season dates
@@ -835,12 +835,12 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
   - **Done when:** a browser test plays a hunt to a full bag; tests show the scores in D-042, and that firing at every bird scores clearly below zero.
   - **Plan:**
     - [x] **DD-2.4.1** The judge: whether a bird is legal, given the table and the bag, and why not (Commit: 30f4487)
-    - [x] **DD-2.4.2** The hunt: drawing birds, the bag, the end of a hunt, and the score, with simulated players (Commits: 30f4487, f608eb3)
+    - [x] **DD-2.4.2** The hunt: drawing birds, the bag, the end of a hunt, and the score, with simulated players (Commits: 30f4487, f608eb3, 7b4e353)
     - [x] **DD-2.4.3** Saved hunts: a new format of the answer log, and totals for the session and a lifetime (Commit: f608eb3)
     - [x] **DD-2.4.4** The screens: setup, hunt, and result, and the way there from the home screen and the bag limits (Commit: f608eb3)
     - [x] **DD-2.4.5** Browser tests, documentation, decisions, and a demo (Commits: f608eb3, 974693a)
   - **Notes:**
-    - A perfect hunt for 6 ducks is worth from 7.2 points with the easiest options to 25.8 with the hardest. With simulated players in Maine, firing at every bird scores about 1.7 perfect hunts below zero, and an average player who holds when in doubt earns about 60% of a perfect hunt.
+    - A perfect hunt for 6 ducks is worth from 7.2 points with the easiest options to 29.7 with the hardest. With simulated players in Maine, firing at every bird scores about 1.7 perfect hunts below zero, and an average player who holds when in doubt earns about 60% of a perfect hunt.
     - A test plays through the stored limits of all six states: every bag can be filled with the photos so far, except for Woodcock in Texas, because no source calls them regular in the Central Flyway (D-021).
   - **Follow-ups:**
     - Badges and streaks for hunts.

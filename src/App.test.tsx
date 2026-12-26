@@ -157,9 +157,16 @@ describe('playing a round', () => {
 
   it('waits for the photo before accepting an answer', async () => {
     await startRound();
-    for (const choice of choices()) expect(choice).toBeDisabled();
+    // Now and then, the first question of a round asks for typing.
+    const listControls = () => [
+      ...(screen.queryByRole('group', { name: 'Choices' })
+        ? choices()
+        : [screen.getByRole('textbox', { name: 'Species name' })]),
+      screen.getByRole('button', { name: 'I don’t know' }),
+    ];
+    for (const control of listControls()) expect(control).toBeDisabled();
     fireEvent.load(photo());
-    for (const choice of choices()) expect(choice).toBeEnabled();
+    for (const control of listControls()) expect(control).toBeEnabled();
   });
 
   it('credits the photo, and links to its page only after the answer', async () => {

@@ -1,0 +1,76 @@
+// @vitest-environment node
+import { describe, expect, it } from 'vitest';
+import { buildPackManifest } from '../../src/content/manifest';
+import { createPlayer } from '../../src/engine/player';
+import { fillTable } from '../../src/game/bag-limits';
+import {
+  buildHuntDeck,
+  defaultHunt,
+  drawTurn,
+  findEnd,
+  findFlyways,
+  listHuntChoices,
+  planHunt,
+  scoreOf,
+  type HuntedCard,
+} from '../../src/game/hunt';
+import { seededRandom } from '../../src/game/random';
+import { loadContent } from './load';
+
+const { library } = await loadContent();
+const { federal, states } = library.regulations;
+const regions = library.regionSets.flatMap((set) => set.regions);
+const manifests = library.packs.map(({ id }) => buildPackManifest(library, id, '1.0.0'));
+const player = createPlayer();
+
+describe.each(states)('hunts in $region', (state) => {
+  const rules = {
+    bags: fillTable(state).bags,
+    closed: [...state.noBag, ...(federal?.noBag ?? [])],
+  };
+  const deck = buildHuntDeck(manifests, findFlyways(regions, state.region), library.taxa);
+  const choices = listHuntChoices(deck, rules);
+  const plan = (bags: string[]) =>
+    planHunt(deck, rules, { ...defaultHunt, bags }, { region: state.region, player });
+
+  it('have enough photos to fill every bag of birds that are regular there', () => {
+    // Woodcock are not regular in the Central Flyway (D-021), although Texas has a season.
+    const missing = rules.bags.filter(({ id }) => choices.every(({ bag }) => bag.id !== id));
+    expect(missing.map(({ id }) => id)).toEqual(state.region === 'us-tx' ? ['woodcock'] : []);
+    for (const { bag, limit } of choices) expect(limit, bag.name).toBe(bag.limit);
+  });
+
+  it('always have several birds that may not be shot', () => {
+    for (const { bag } of choices) {
+      const { cards, wanted } = plan([bag.id]);
+      const others = new Set(
+        cards.map(({ taxon }) => taxon.id).filter((id) => wanted.every((bird) => bird.id !== id)),
+      );
+      expect(others.size, bag.name).toBeGreaterThanOrEqual(5);
+    }
+  });
+
+  it('score clearly below zero for someone who fires at every bird', () => {
+    const hunt = plan(['ducks']);
+    const random = seededRandom(7);
+    const hunts = 40;
+    let total = 0;
+    let illegal = 0;
+    let shown = 0;
+    for (let count = 0; count < hunts; count++) {
+      const past: HuntedCard[] = [];
+      while (findEnd(hunt, past) === null) {
+        const turn = drawTurn(hunt, past, { random });
+        if (!turn) break;
+        past.push({ ...turn, action: 'fire', response: null });
+      }
+      total += scoreOf(hunt, past);
+      illegal += past.filter(({ violation }) => violation !== null).length;
+      shown += past.length;
+    }
+    // About 3 birds in 10 are not legal (D-089), so there are 2 or 3 bad shots in a hunt.
+    expect(illegal / shown).toBeGreaterThan(0.2);
+    expect(illegal / shown).toBeLessThan(0.4);
+    expect(total / hunts).toBeLessThan(-0.8 * hunt.value);
+  });
+});

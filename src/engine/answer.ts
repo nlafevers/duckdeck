@@ -22,7 +22,13 @@ export interface Answer {
   comparedWith?: string | null;
   /** Milliseconds since 1970. */
   answeredAt: number;
+  /** Empty for a bird in a hunt that the player did not have to name. */
   parts: readonly AnsweredPart[];
+  /**
+   * In a hunt, whether the player was right to fire or hold. A bad shot sends the bird to learning
+   * mode, but holding on a legal bird does not, because a careful hunter may do so.
+   */
+  harvest?: 'right' | 'passed-up' | 'bad-shot';
 }
 
 /** The chance that a blind guess was right. Players who say that they do not know did not guess. */

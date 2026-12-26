@@ -294,8 +294,9 @@ type AttemptV2 = Extract<Attempt, { formatVersion: 2 }>;
 type AttemptV3 = Extract<Attempt, { formatVersion: 3 }>;
 type AttemptV4 = Extract<Attempt, { formatVersion: 4 }>;
 type AttemptV5 = Extract<Attempt, { formatVersion: 5 }>;
+type AttemptV6 = Extract<Attempt, { formatVersion: 6 }>;
 
-interface AttemptOptions extends Partial<AttemptV5> {
+interface AttemptOptions extends Partial<AttemptV6> {
   /** The taxon ID that the player answered, or null for "I don't know". Right by default. */
   given?: string | null;
 }
@@ -305,9 +306,9 @@ export function makeAttempt({
   taxon = 'mallard',
   given = taxon,
   ...overrides
-}: AttemptOptions = {}): AttemptV5 {
+}: AttemptOptions = {}): AttemptV6 {
   return {
-    formatVersion: 5,
+    formatVersion: 6,
     id: crypto.randomUUID(),
     player: '00000000-0000-4000-8000-000000000000',
     round: crypto.randomUUID(),
@@ -341,14 +342,19 @@ export function makeAttempt({
   };
 }
 
+/** The same answer as saved from DD-2.1 until DD-2.4, when there were no hunts. */
+export function makeAttemptV5(options: AttemptOptions = {}): AttemptV5 {
+  return { ...(makeAttempt(options) as unknown as AttemptV5), formatVersion: 5 };
+}
+
 /** The same answer as saved from DD-1.9 until DD-2.1, when no question asked about a form. */
 export function makeAttemptV4(options: AttemptOptions = {}): AttemptV4 {
-  return { ...(makeAttempt(options) as Omit<AttemptV4, 'formatVersion'>), formatVersion: 4 };
+  return { ...(makeAttempt(options) as unknown as AttemptV4), formatVersion: 4 };
 }
 
 /** The same answer as DD-1.15 saved it. */
 export function makeAttemptV3(options: AttemptOptions = {}): AttemptV3 {
-  const attempt: Partial<AttemptV5> = makeAttempt(options);
+  const attempt: Partial<AttemptV6> = makeAttempt(options);
   delete attempt.birdSet;
   delete attempt.comparedWith;
   return {

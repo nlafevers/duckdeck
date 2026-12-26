@@ -57,17 +57,22 @@ A species is answered by picking from three to six choices, by picking the right
 
 ### 2.4 Hunt Challenge Mode
 
-The goal is to fill a legal bag in the fewest cards (D-042). The player builds the hunt from a menu: whether the bag count is shown, whether to name each bird after the shot, how long the photo shows, how long there is to decide, and how many cards there are (no end, or a lull of 5, a trickle of 10, or a peak migration of 20). A bad shot does not end the hunt unless the player turns on **strict hunt**. The app shows a score for the hunt, the session, and a lifetime.
+The goal is to fill a legal bag in the fewest cards (D-042). Birds come by one at a time, and the player fires or holds. Holding is also what happens when time runs out. The player builds the hunt from a menu: which birds to hunt, whether the bag count is shown, whether to name each bird after the shot, whether a wrong name counts as a bad shot, how long the photo shows, how long there is to decide, and how many cards there are (no end, or a lull of 5, a trickle of 10, or a peak migration of 20). A bad shot does not end the hunt unless the player turns on **strict hunt**. The app shows a score for the hunt, the session, and a lifetime.
 
 ```math
 \text{score} = V\left[\frac{h}{B}\cdot\frac{h}{n} - c\,w\right]
 ```
 
-- `V` is the value of a perfect hunt, and grows with the difficulty of the chosen options.
+- `V` is the value of a perfect hunt. It is `B` times the points for one bird, which follow from the chosen options (D-090): 1 divided by the chance that the typical player gets the average bird right (§4.7). When the player names the birds, that is the chance to get both the decision and the name right. Time limits, a hidden bag count, and strict hunts raise it.
 - `h` of the `B` birds in the limit were taken, and `n` birds were legal at the moment they were shown. The score is how full the bag is, times the share of legal birds taken.
+- A legal bird that the player names wrong after the shot, or cannot name, goes into the bag but earns nothing: it does not count in `h/B`. As an extra-hard option, it also counts as a bad shot, and `V` is twice as high. Letting go of a bird that hardly anyone could name from the photo does not count in `n`.
 - Each of the `w` bad shots costs `c` perfect hunts. The player sets `c` to 1, 2, or 3. It does not change `V`, because a perfect hunt has no bad shots.
 
 On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 for a shot to pay off. With a 6-duck limit and `c` = 1, that means being 87.5% sure.
+
+The session and lifetime scores are plain sums, so bad hunts lower them, also below zero (D-090). Birds that the player shot by mistake or named wrong come up for review in Learning Mode.
+
+**What comes by** (D-089). The player picks one or more bags of the table, such as ducks or snipe, and their limits together make a full bag. The birds are those of the state's flyways, from every pack, also the packs that are turned off. About 3 in 10 may not be shot: birds without a season, first of all look-alikes of the birds that the player hunts, and birds whose limit is reached. Legal birds that the player did not choose stay away. No bird is shown when its photo does not settle whether the shot is legal, such as a Mallard of unknown sex where hens have their own limit.
 
 **Bag limits** come from a table that the player confirms before the hunt (D-043). Picking a state fills it in, and every number can be changed, so states without stored limits are playable too. A limit is for a group of birds, for one species, or for its hens. Where zones or dates differ, the stored limit is the strictest one (D-083). DuckDeck keeps the table for each place on the device, and says when the stored limits come from a past season or have been checked again.
 
@@ -272,18 +277,21 @@ These are automatic tests with simulated players. A change to the engine must ke
 
 ### 4.9 Every number and where it comes from
 
-| Number                                                                     | Kind                               |
-| :------------------------------------------------------------------------- | :--------------------------------- |
-| One step = half the odds; zero = the average card of the core pack (D-072) | Definition                         |
-| The typical player's 80%                                                   | Definition                         |
-| Chance of a lucky guess                                                    | Follows from the question          |
-| Difficulty of birds, views, photos, and questions                          | Learned from all players           |
-| Skill, uncertainty, and strength and half-life of memory                   | Learned from this player           |
-| How fast memory grows and fades at first                                   | Guess, from simulation (D-046)     |
-| Target of 80% right                                                        | Choice, between published findings |
-| Spread of a round: one step                                                | Choice, to be tested for feel      |
-| About 30 answers before a new player counts                                | Choice, from simulation            |
-| Cost of a bad shot in hunting: 1, 2, or 3                                  | The player's choice                |
+| Number                                                                     | Kind                                  |
+| :------------------------------------------------------------------------- | :------------------------------------ |
+| One step = half the odds; zero = the average card of the core pack (D-072) | Definition                            |
+| The typical player's 80%                                                   | Definition                            |
+| Chance of a lucky guess                                                    | Follows from the question             |
+| Difficulty of birds, views, photos, and questions                          | Learned from all players              |
+| Skill, uncertainty, and strength and half-life of memory                   | Learned from this player              |
+| How fast memory grows and fades at first                                   | Guess, from simulation (D-046)        |
+| Target of 80% right                                                        | Choice, between published findings    |
+| Spread of a round: one step                                                | Choice, to be tested for feel         |
+| About 30 answers before a new player counts                                | Choice, from simulation               |
+| Cost of a bad shot in hunting: 1, 2, or 3                                  | The player's choice                   |
+| 3 in 10 birds of a hunt may not be shot                                    | Choice, checked by simulation (D-089) |
+| A hidden bag count and a strict hunt: half a step each                     | Guess (D-090)                         |
+| Twice the points when a wrong name is a bad shot                           | Choice, for players who know (D-090)  |
 
 ---
 
@@ -295,7 +303,7 @@ These are automatic tests with simulated players. A change to the engine must ke
 GitHub repo ──CI──▶ GitHub Pages            (app code: HTML, JS, CSS, pack manifests)
                     Cloudflare R2            (smaller copies of the photos)
 Player's phone ◀── browser loads app, installs to home screen, downloads packs
-                   IndexedDB: attempt log
+                   IndexedDB: attempt log, hunts
                    Service worker cache: app shell and downloaded packs
 ```
 
@@ -304,7 +312,7 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
 - **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed. Testers read what their answer file holds, who gets it, and what for, before they share it (D-064).
-- **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037).
+- **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037). Each bird of a hunt is an answer too. The hunt itself, with its options and its score, is a second record that is updated after every bird (D-091).
 - **Shared answers before Phase 3**: beta testers can send their answer file to the person who invited them, through their phone's share menu. The file holds a random tester code instead of a name (D-064). A script fits the difficulties for the next photo pack (D-065).
 
 ### 5.2 Content pipeline

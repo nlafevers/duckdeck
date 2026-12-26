@@ -873,3 +873,41 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Extends D-086 and D-087 to these birds.
 - **Alternatives considered:** Counting birds on land and water as one, as for cormorants (many photos show them at their nesting cliffs, but hunters meet them on the sea); using the size of a Razorbill's bill for its age (hard to judge from one photo).
 - **Consequences:** None of the four can be mastered with the photos so far, and the journal says what is missing. Photos of perched birds still count for practice.
+
+## D-089: Let the player pick the birds of a hunt, and make 3 in 10 not legal (2026-12-26)
+
+- **Status:** accepted
+- **Context:** States set a separate limit for each kind of bird. Together they add up to dozens of birds, such as 80 in Maine, and D-042 does not say which of them fill the bag, or what else comes by.
+- **Decision:**
+  - The player picks one or more bags of the confirmed table before each hunt, starting with ducks. A full bag is their limits together.
+  - About 3 in 10 birds may not be shot. Half of them have no season, and half are birds whose limit is reached, once there are some.
+  - Birds without a season are look-alikes of the birds that the player hunts, or belong to the same group. All of them are as likely, because the rare ones are the ones to know (D-002). When there are fewer than five such species, the other birds without a season come by too, a quarter as often each.
+  - Legal birds that the player did not pick stay away. Whether to shoot them would not be a question of identification.
+  - The birds are those of the state's flyways, from all packs, whatever the player's settings say.
+- **Alternatives considered:** Ducks only (the other packs would never be used); every legal bird at once (hardly anyone would fill the bag); 2 or 4 birds in 10 (fewer chances for a mistake, or longer hunts that feel less real).
+- **Consequences:** With simulated players in Maine, someone who fires at every bird scores about 1.7 perfect hunts below zero. An average player who holds when in doubt fills the bag in about 15 birds and stays above zero. Flyways are wide, so a bird can come by that hardly ever reaches the state, such as a Black-bellied Whistling-Duck in Maine.
+
+## D-090: Pay for each bird of a full bag, and let bad hunts lower the lifetime score (2026-12-26)
+
+- **Status:** accepted
+- **Context:** D-042 gives the formula, but not the value of a perfect hunt, or what a wrong name and the lifetime score do.
+- **Decision:**
+  - The value of a perfect hunt is the limit times the points for one bird, so a bird is worth the same in a long hunt as in a short one. The points follow from fair odds, as in the other modes (D-040): 1 divided by the chance that the typical player gets the average bird right with the chosen time limits. When the player has to name the bird, that is the chance to get both the decision and the name right. A player who knows the bird gets both, so the name does not count as a second question. A hidden bag count and a strict hunt each count as half a step more difficulty.
+  - A legal bird that the player names wrong, or cannot name, goes into the bag and uses up the limit, but earns nothing. This is the price of the higher value that naming gives a hunt.
+  - As an extra-hard option, a wrong name also counts as a bad shot: it costs as much, and it ends a strict hunt. A perfect hunt is then worth twice as much. A bird that was not legal in the first place is still one bad shot.
+  - The session and lifetime scores are the plain sums of all hunts, and can go below zero.
+  - Letting a legal bird go costs nothing when the typical player would name the bird in the photo right less than half of the time. This is true for 1 or 2 photos in 100.
+- **Alternatives considered:** The same value for every perfect hunt (a hunt for one Brant would pay as much as one for six ducks, in a fraction of the time); half or full points for a bird named wrong (naming would raise the value of a hunt with little to lose); adding points for the name to those for the decision (a hunt with names would pay twice as much, although the typical player gets both right nearly as often as the decision alone); rating wrong names as bad shots half a step harder (it adds about 5%, which pays off only for players who name more than 99 of 100 birds right); a lifetime score that stops at zero, or that only grows.
+- **Consequences:** Raising a limit in the table does not make a bird worth more. It makes the hunt longer, and a bad shot costs more, because its cost is counted in perfect hunts. A perfect hunt for 6 ducks is worth 7.2 points without naming, 8.4 with a choice of names, and 10.7 with typed names. When wrong names count as bad shots, the last two are 16.8 and 21.4. With a bad shot that costs one perfect hunt, that is worth the risk for a player who names at least 12 of 13 birds right. The larger the limit or the cost, the surer the player has to be.
+
+## D-091: Save hunts beside the answers, and review birds that were shot by mistake (2026-12-26)
+
+- **Status:** accepted
+- **Context:** Photos seen in any mode count as seen (D-037), and birds missed in a challenge come up for review (D-053). A hunt has a score as a whole, which no single answer can hold.
+- **Decision:**
+  - Every bird of a hunt is saved as an answer, in format 6, with what the player did and whether it was right. The hunt is a record of its own, with its options, its limits, and its score. It is saved again after every bird, so a hunt counts as far as it went when the app closes.
+  - A bad shot or a wrong name sends the bird to review. Letting a legal bird go does not, because a careful hunter does so when in doubt.
+  - As in the other challenges, nothing in a hunt changes the player's skill (D-041).
+- **Changes:** Extends D-037 and D-053.
+- **Alternatives considered:** Working out the scores again from the answers (a later change to the rules would change old scores).
+- **Consequences:** Answers hold the season and the limits only through the record of their hunt. Bad shots that come from losing count, and not from a wrong identification, send birds to review too.

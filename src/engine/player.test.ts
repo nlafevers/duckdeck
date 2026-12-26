@@ -94,6 +94,16 @@ describe('replayAnswers', () => {
     expect(replay([makeAnswer(first, { mode: 'challenge' })]).toReview.size).toBe(0);
   });
 
+  it('remembers a bird that was shot by mistake, but not one that was let go', () => {
+    const decided = (harvest: 'right' | 'passed-up' | 'bad-shot') =>
+      replay([{ ...makeAnswer(first, { mode: 'challenge' }), parts: [], harvest }]);
+    expect(decided('bad-shot').toReview).toEqual(new Set(['mallard']));
+    expect(decided('passed-up').toReview.size).toBe(0);
+    expect(decided('right').toReview.size).toBe(0);
+    expect(decided('right').photos.has(first.photo)).toBe(true);
+    expect(decided('right').skill).toEqual(createPlayer().skill);
+  });
+
   it('counts a photo shown for comparison as seen, but not as remembered', () => {
     const answer = makeAnswer(diver, { given: 'mallard' });
     const compared = replay([{ ...answer, comparedWith: first.photo }]);

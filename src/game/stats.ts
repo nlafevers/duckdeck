@@ -5,6 +5,7 @@ import { replayAnswers, type Player, type StartingLevel } from '../engine/player
 import { modeOf, toAnswer, type Attempt, type Mode } from './attempt';
 import { measureGroups, type GroupProgress } from './challenge-awards';
 import { listCorrections, listEngineCards } from './deck';
+import { totalScore, type SavedHunt } from './hunt-log';
 import { recordSpecies, updateAwards, type Awards, type SpeciesRecords } from './journal';
 import { totalPoints } from './rewards';
 
@@ -29,12 +30,14 @@ export interface MeasureOptions {
   level: StartingLevel | null;
   /** The groups that have a badge in ID Challenge Mode. */
   lookAlikeGroups?: readonly LookAlikeGroup[];
+  /** Hunts have a score as a whole, so their points are not in the answers. */
+  hunts?: readonly SavedHunt[];
 }
 
 export function measure(
   attempts: readonly Attempt[],
   manifests: readonly PackManifest[],
-  { savedAwards, level, lookAlikeGroups = [] }: MeasureOptions,
+  { savedAwards, level, lookAlikeGroups = [], hunts = [] }: MeasureOptions,
 ): Stats {
   const measureMode = (mode: Mode): ModeStats => {
     const own = attempts.filter((attempt) => modeOf(attempt) === mode);
@@ -53,7 +56,11 @@ export function measure(
       level: level ?? undefined,
       corrections: listCorrections(manifests),
     }),
-    modes: { learning, 'id-challenge': measureMode('id-challenge') },
+    modes: {
+      learning,
+      'id-challenge': measureMode('id-challenge'),
+      'hunt-challenge': { ...measureMode('hunt-challenge'), points: totalScore(hunts) },
+    },
     awards: {
       ...updateAwards(savedAwards, learning.records, manifests),
       lookAlikeGroups: groups.filter(({ earned }) => earned).map(({ group }) => group.id),

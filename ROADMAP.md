@@ -847,12 +847,37 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Abundance is set for flyways, so birds come by that hardly ever reach the state, such as a Black-bellied Whistling-Duck in Maine. Abundance by state would fix that.
     - Photos of several birds with one marked as the target.
 
-- [ ] **DD-2.5** Survey Challenge Mode
-  - **Detail:** sketch
+- [x] **DD-2.5** Survey Challenge Mode (Branch: milestone/dd-2.5-survey-challenge-mode, PR: #29)
+  - **Detail:** ready
   - **Goal:** Players watch several photos and report what was there.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.15
-  - **Decisions needed:** its options and how it awards points
+  - **Scope:**
+    - How many birds a photo shows, counted for every photo where that is certain, and how many drakes where both sexes are in it
+    - A survey: photos go by one after another, without questions, and then the player reports each species with its number
+    - The options: how many photos, how long each shows, naming from a list or by typing, and whether to count drakes and hens apart
+    - A score that compares the report with what was there, and a result that shows both
+    - Surveys are saved on the device, so that seen photos and missed birds count as in the other challenges (D-037, D-053)
+  - **Constraints:** D-040, D-041, D-053
+  - **Out of scope:** badges and streaks of its own for this mode; photos of several species
+  - **Decisions needed:** D-092 to D-094 are proposed. The maintainer has settled their main points: every bird counts, common birds come by more often, and every species counts the same in the score
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the setup, a photo, the report, and the result of a survey
   - **Done when:** a browser test plays a survey, files a report on species, sexes, and numbers, and gets a score.
+  - **Plan:**
+    - [x] **DD-2.5.1** The number of birds in each photo, with checks, in the content files and packs (Commit: fc7669e)
+    - [x] **DD-2.5.2** The survey: drawing photos, the report, and the score (Commit: fe13ff1)
+    - [x] **DD-2.5.3** Saved surveys: a new format of the answer log, and the total for the mode (Commit: fe13ff1)
+    - [x] **DD-2.5.4** The screens: setup, photos, report, and result, and the way there from the home screen (Commit: fe13ff1)
+    - [x] **DD-2.5.5** Browser tests, documentation, decisions, and a demo (Commits: fe13ff1, 24dde8b)
+  - **Notes:**
+    - 2,410 of the 2,791 photos have a number of birds. The numbers were counted by looking at every photo, and pictures with several birds were checked again in a larger size. A few could still be off by one.
+    - A perfect report on 10 photos is worth from 14.4 points with the easiest options to 38.2 with the hardest.
+    - Two browser tests from earlier milestones failed now and then, and no longer do (Commits: 425a058, b74b10d). One of them had turned the checks on `main` red after DD-2.4.
+  - **Follow-ups:**
+    - Badges and streaks for surveys.
+    - Photos of several species, which would need a number for each of them.
 
 Acceptance criteria for Phase 2:
 

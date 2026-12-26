@@ -22,6 +22,8 @@ interface HomeScreenProps {
   challengeable: boolean;
   /** Whether the birds for a hunt have been loaded. */
   huntable: boolean;
+  /** Whether there are enough photos for a survey. */
+  surveyable: boolean;
   /** Points earned in each mode, in total. Bad hunts can take theirs below zero. */
   points: Record<Mode, number>;
   knownBirds: readonly KnownBird[];
@@ -32,6 +34,7 @@ interface HomeScreenProps {
   onLearn: () => void;
   onChallenge: () => void;
   onHunt: () => void;
+  onSurvey: () => void;
   onJournal: () => void;
   onSettings: () => void;
   onDownloads: () => void;
@@ -92,6 +95,7 @@ export function HomeScreen({
   notices,
   challengeable,
   huntable,
+  surveyable,
   points,
   knownBirds,
   streak,
@@ -99,6 +103,7 @@ export function HomeScreen({
   onLearn,
   onChallenge,
   onHunt,
+  onSurvey,
   onJournal,
   onSettings,
   onDownloads,
@@ -149,6 +154,13 @@ export function HomeScreen({
             points={points['hunt-challenge']}
             disabled={status === 'loading' || !huntable}
             onStart={onHunt}
+          />
+          <ModeButton
+            mode="survey-challenge"
+            hint="Watch the birds go by, then report which ones and how many."
+            points={points['survey-challenge']}
+            disabled={status === 'loading' || !surveyable}
+            onStart={onSurvey}
           />
         </div>
       )}

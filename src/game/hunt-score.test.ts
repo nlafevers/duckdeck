@@ -1,0 +1,71 @@
+import { describe, expect, it } from 'vitest';
+import {
+  perfectHunt,
+  pointsPerBird,
+  scoreHunt,
+  type HuntDifficulty,
+  type HuntTally,
+} from './hunt-score';
+
+const stakes = { limit: 6, value: 100, badShotCost: 1 };
+const perfect: HuntTally = { legal: 6, taken: 6, misnamed: 0, badShots: 0 };
+
+describe('the score of a hunt', () => {
+  it('is the value of a perfect hunt for a full bag without a mistake', () => {
+    expect(scoreHunt(perfect, stakes)).toBe(100);
+  });
+
+  it('is how full the bag is, times the share of legal birds taken', () => {
+    // A full bag after three times the limit (D-042).
+    expect(scoreHunt({ ...perfect, legal: 18 }, stakes)).toBe(33.3);
+    expect(scoreHunt({ ...perfect, taken: 3 }, stakes)).toBe(25);
+    expect(scoreHunt({ ...perfect, legal: 3, taken: 3 }, stakes)).toBe(50);
+  });
+
+  it('loses as many perfect hunts for each bad shot as the player chose', () => {
+    expect(scoreHunt({ ...perfect, badShots: 1 }, stakes)).toBe(0);
+    expect(scoreHunt({ ...perfect, badShots: 2 }, stakes)).toBe(-100);
+    expect(scoreHunt({ ...perfect, badShots: 1 }, { ...stakes, badShotCost: 3 })).toBe(-200);
+  });
+
+  it('counts a bird that was named wrong half', () => {
+    expect(scoreHunt({ ...perfect, misnamed: 6 }, stakes)).toBe(50);
+    expect(scoreHunt({ ...perfect, misnamed: 2 }, stakes)).toBe(83.3);
+  });
+
+  it('is zero when nothing was legal', () => {
+    expect(scoreHunt({ legal: 0, taken: 0, misnamed: 0, badShots: 0 }, stakes)).toBe(0);
+  });
+});
+
+describe('the value of a perfect hunt', () => {
+  const easiest: HuntDifficulty = {
+    limits: { answerMs: null, photoMs: null },
+    showBag: true,
+    naming: 'none',
+    strict: false,
+  };
+
+  it('grows with everything that makes the hunt harder', () => {
+    const harder: Partial<HuntDifficulty>[] = [
+      { limits: { answerMs: 10_000, photoMs: null } },
+      { limits: { answerMs: null, photoMs: 2000 } },
+      { showBag: false },
+      { strict: true },
+      { naming: 'choices' },
+    ];
+    for (const change of harder) {
+      expect(perfectHunt(6, { ...easiest, ...change })).toBeGreaterThan(perfectHunt(6, easiest));
+    }
+    expect(perfectHunt(6, { ...easiest, naming: 'typed' })).toBeGreaterThan(
+      perfectHunt(6, { ...easiest, naming: 'choices' }),
+    );
+  });
+
+  it('pays the same for each bird, however large the limit is', () => {
+    // A right decision between two is worth from 1 point to 2, as in the other modes (D-040).
+    expect(pointsPerBird(easiest)).toBeGreaterThan(1);
+    expect(pointsPerBird(easiest)).toBeLessThan(2);
+    expect(perfectHunt(12, easiest)).toBeCloseTo(2 * perfectHunt(6, easiest), 0);
+  });
+});

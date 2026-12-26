@@ -33,17 +33,26 @@ export interface ScoredPart {
 /** The question that the typical player's 80% is defined by. */
 const typicalQuestion: Asked = { subject: 'species', way: 'same-group' };
 
+/** The chance that the typical player gets something of this difficulty right. */
+export function typicalChanceAt(
+  difficulty: number,
+  choiceCount: number,
+  corrections: Corrections = noCorrections,
+): number {
+  const skill =
+    gapForChance(typicalChance, luckyGuess(typicalChoices)) +
+    rateQuestion(typicalQuestion, corrections).value;
+  return chanceOfRight(skill - difficulty, luckyGuess(choiceCount));
+}
+
 /** What a right answer to one part of a question is worth. */
 export function worthOf(
   card: EngineCard,
   { asked, choiceCount }: Omit<ScoredPart, 'outcome'>,
   corrections: Corrections = noCorrections,
 ): number {
-  const skill =
-    gapForChance(typicalChance, luckyGuess(typicalChoices)) +
-    rateQuestion(typicalQuestion, corrections).value;
-  const gap = skill - rateDifficulty(card, asked, corrections).value;
-  return 1 / chanceOfRight(gap, luckyGuess(choiceCount));
+  const { value } = rateDifficulty(card, asked, corrections);
+  return 1 / typicalChanceAt(value, choiceCount, corrections);
 }
 
 /**

@@ -176,7 +176,7 @@ export function HuntSetupScreen({
                       onChange({ ...settings, strictNaming: target.checked });
                     }}
                   />
-                  A wrong name counts as a bad shot
+                  A wrong name counts as a bad shot, for twice the points
                 </label>
               </div>
             )}

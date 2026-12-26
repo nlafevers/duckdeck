@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  huntNamings,
   perfectHunt,
   pointsPerBird,
   scoreHunt,
@@ -53,19 +54,38 @@ describe('the value of a perfect hunt', () => {
       { limits: { answerMs: null, photoMs: 2000 } },
       { showBag: false },
       { strict: true },
-      { naming: 'choices' },
     ];
-    for (const change of harder) {
-      expect(perfectHunt(6, { ...easiest, ...change })).toBeGreaterThan(perfectHunt(6, easiest));
+    for (const naming of huntNamings) {
+      const hunt = { ...easiest, naming };
+      for (const change of harder) {
+        expect(perfectHunt(6, { ...hunt, ...change })).toBeGreaterThan(perfectHunt(6, hunt));
+      }
     }
+    expect(perfectHunt(6, { ...easiest, naming: 'choices' })).toBeGreaterThan(
+      perfectHunt(6, easiest),
+    );
     expect(perfectHunt(6, { ...easiest, naming: 'typed' })).toBeGreaterThan(
       perfectHunt(6, { ...easiest, naming: 'choices' }),
     );
+  });
+
+  it('does not pay for the name as if it were a second bird', () => {
     for (const naming of ['choices', 'typed'] as const) {
-      expect(perfectHunt(6, { ...easiest, naming, strictNaming: true })).toBeGreaterThan(
-        perfectHunt(6, { ...easiest, naming }),
-      );
+      expect(pointsPerBird({ ...easiest, naming })).toBeLessThan(1.5 * pointsPerBird(easiest));
     }
+  });
+
+  it('makes wrong names as bad shots worth the risk for players who know the names', () => {
+    const settings = { ...easiest, naming: 'choices' } as const;
+    /** The score of the average hunt, for a player who names this share of the birds right. */
+    const average = (share: number, strictNaming: boolean) => {
+      const value = perfectHunt(6, { ...settings, strictNaming });
+      const misnamed = 6 * (1 - share);
+      const tally = { legal: 6, taken: 6, misnamed, badShots: strictNaming ? misnamed : 0 };
+      return scoreHunt(tally, { limit: 6, value, badShotCost: 1 });
+    };
+    expect(average(0.95, true)).toBeGreaterThan(average(0.95, false));
+    expect(average(0.9, true)).toBeLessThan(average(0.9, false));
   });
 
   it('does not grow with a rule about names when the player names no birds', () => {

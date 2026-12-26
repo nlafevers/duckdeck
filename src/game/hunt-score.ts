@@ -1,3 +1,4 @@
+import { luckyGuess } from '../engine/chance';
 import { rateQuestion, type Limits } from '../engine/difficulty';
 import { typicalChanceAt } from '../engine/points';
 
@@ -66,11 +67,17 @@ const extraStep = 0.5;
 const decisionChoices = 2;
 /** How many names there are to choose from after a shot. */
 export const nameChoices = 4;
+/**
+ * How many times the points a hunt pays when a wrong name counts as a bad shot. With a limit of 6
+ * and a bad shot that costs one perfect hunt, that is worth the risk for a player who names at
+ * least 12 of 13 birds right.
+ */
+const strictNamingFactor = 2;
 
 /**
- * The points for each bird of a full bag. Like the points in the other modes, they follow from how
- * often the typical player gets the average bird right (D-040). Firing or holding takes telling a
- * bird from its look-alikes. Naming the bird is a second question.
+ * The points for each bird of a full bag. Like the points in the other modes, they are 1 divided by
+ * the chance that the typical player gets the average bird right (D-040). Firing or holding takes
+ * telling a bird from its look-alikes. When the player names the bird, both must be right.
  */
 export function pointsPerBird({
   limits,
@@ -81,15 +88,34 @@ export function pointsPerBird({
 }: HuntDifficulty): number {
   const extra = (showBag ? 0 : extraStep) + (strict ? extraStep : 0);
   const decision = rateQuestion({ subject: 'species', way: 'look-alikes', limits }).value + extra;
-  let worth = 1 / typicalChanceAt(decision, decisionChoices);
-  if (naming !== 'none') {
-    const way = naming === 'typed' ? 'typed' : 'look-alikes';
+  if (naming === 'none') return 1 / typicalChanceAt(decision, decisionChoices);
+  const isTyped = naming === 'typed';
+  const name = rateQuestion({
+    subject: 'species',
+    way: isTyped ? 'typed' : 'look-alikes',
     // Only the decision has a time limit, but the photo may be gone.
-    const asked = { subject: 'species', way, limits: { ...limits, answerMs: null } } as const;
-    const difficulty = rateQuestion(asked).value + (strictNaming ? extraStep : 0);
-    worth += 1 / typicalChanceAt(difficulty, naming === 'typed' ? 0 : nameChoices);
-  }
-  return worth;
+    limits: { ...limits, answerMs: null },
+  }).value;
+  const worth = 1 / chanceOfBoth(decision, name + extra, isTyped ? 0 : nameChoices);
+  return strictNaming ? strictNamingFactor * worth : worth;
+}
+
+/**
+ * The chance that the typical player gets both the decision and the name right. The name is no
+ * second question: whoever knows the answer to the harder of the two knows the other one too.
+ */
+function chanceOfBoth(decision: number, name: number, choiceCount: number): number {
+  const knowsDecision = typicalChanceAt(decision, 0);
+  const knowsName = typicalChanceAt(name, 0);
+  const knowsBoth = Math.min(knowsDecision, knowsName);
+  const guessedDecision = luckyGuess(decisionChoices);
+  const guessedName = luckyGuess(choiceCount);
+  return (
+    knowsBoth +
+    (knowsDecision - knowsBoth) * guessedName +
+    (knowsName - knowsBoth) * guessedDecision +
+    (1 - Math.max(knowsDecision, knowsName)) * guessedDecision * guessedName
+  );
 }
 
 /**

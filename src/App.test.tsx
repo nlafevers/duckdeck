@@ -736,7 +736,7 @@ describe('Hunt Challenge Mode', () => {
   async function shootUnknownBird(isStrict: boolean): Promise<string> {
     confirmLimits();
     await openHunt();
-    const wrongNames = { name: 'A wrong name counts as a bad shot' };
+    const wrongNames = { name: /A wrong name counts as a bad shot/ };
     expect(screen.queryByRole('checkbox', wrongNames)).not.toBeInTheDocument();
     await userEvent.click(screen.getByRole('radio', { name: 'Choose its name among look-alikes' }));
     if (isStrict) await userEvent.click(screen.getByRole('checkbox', wrongNames));

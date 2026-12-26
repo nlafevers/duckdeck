@@ -63,9 +63,9 @@ The goal is to fill a legal bag in the fewest cards (D-042). Birds come by one a
 \text{score} = V\left[\frac{h}{B}\cdot\frac{h}{n} - c\,w\right]
 ```
 
-- `V` is the value of a perfect hunt. It is `B` times the points for one bird, which follow from the chosen options (D-090): a right decision on the average bird is worth 1 divided by the chance that the typical player gets it right (§4.7), and so is naming it. Time limits, a hidden bag count, strict hunts, and counting wrong names as bad shots raise it.
+- `V` is the value of a perfect hunt. It is `B` times the points for one bird, which follow from the chosen options (D-090): 1 divided by the chance that the typical player gets the average bird right (§4.7). When the player names the birds, that is the chance to get both the decision and the name right. Time limits, a hidden bag count, and strict hunts raise it.
 - `h` of the `B` birds in the limit were taken, and `n` birds were legal at the moment they were shown. The score is how full the bag is, times the share of legal birds taken.
-- A legal bird that the player names wrong after the shot, or cannot name, goes into the bag but earns nothing: it does not count in `h/B`. As an extra-hard option, it also counts as a bad shot. Letting go of a bird that hardly anyone could name from the photo does not count in `n`.
+- A legal bird that the player names wrong after the shot, or cannot name, goes into the bag but earns nothing: it does not count in `h/B`. As an extra-hard option, it also counts as a bad shot, and `V` is twice as high. Letting go of a bird that hardly anyone could name from the photo does not count in `n`.
 - Each of the `w` bad shots costs `c` perfect hunts. The player sets `c` to 1, 2, or 3. It does not change `V`, because a perfect hunt has no bad shots.
 
 On the first bird, the odds that it is legal should be at least `c(B + 1)` to 1 for a shot to pay off. With a 6-duck limit and `c` = 1, that means being 87.5% sure.
@@ -290,7 +290,8 @@ These are automatic tests with simulated players. A change to the engine must ke
 | About 30 answers before a new player counts                                | Choice, from simulation               |
 | Cost of a bad shot in hunting: 1, 2, or 3                                  | The player's choice                   |
 | 3 in 10 birds of a hunt may not be shot                                    | Choice, checked by simulation (D-089) |
-| A hidden bag count, a strict hunt, and strict names: half a step each      | Guess (D-090)                         |
+| A hidden bag count and a strict hunt: half a step each                     | Guess (D-090)                         |
+| Twice the points when a wrong name is a bad shot                           | Choice, for players who know (D-090)  |
 
 ---
 

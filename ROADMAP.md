@@ -817,13 +817,28 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Photos of young birds are missing for the Pacific Loon, Western and Clark's Grebes, Red-faced Cormorant, Common Murre, Razorbill, and Pigeon Guillemot.
     - Not every bird has easy, medium, and hard photos. Sixteen have no easy ones, because they are easily taken for another bird at any distance, and Clark's Grebe has no hard ones.
 
-- [ ] **DD-2.4** Hunt Challenge Mode
-  - **Detail:** sketch
+- [-] **DD-2.4** Hunt Challenge Mode
+  - **Detail:** ready
   - **Goal:** Players fill a legal bag in the fewest cards.
+  - **Repos:** duckdeck
   - **Depends on:** DD-2.3
-  - **Scope:** The hunt, its options, and its score (`DESIGN.md` §2.4, D-042).
-  - **Decisions needed:** what a bird earns when the shot is legal but the name is wrong (recommended: part of its points); whether lifetime points can fall, and how far (recommended: yes, but never below zero); how many birds are not legal (recommended: about 3 in 10, to be tested); whether a larger limit makes a perfect hunt worth more (recommended: no)
+  - **Scope:**
+    - A hunt (`DESIGN.md` §2.4): the player fires or holds on each bird. Every shot is judged against the confirmed table of bag limits and the birds already in the bag. A hunt refuses a table that is not confirmed.
+    - The options: which birds to hunt, whether the bag count is shown, whether and how to name each bird after the shot, how long the photo shows, how long there is to decide, how many cards there are, strict hunts, and the cost of a bad shot
+    - The score of D-042 for the hunt, the session, and a lifetime
+    - Hunts are saved on the device, so that seen photos and missed birds count as in ID Challenge Mode (D-037, D-053)
+  - **Out of scope:** badges and streaks of its own for this mode; photos of several birds with a marked target; hunting zones and season dates
+  - **Decisions needed:** what a bird earns when the shot is legal but the name is wrong (recommended: half of its points); whether lifetime points can fall, and how far (recommended: yes, but never below zero); how many birds are not legal (recommended: about 3 in 10); whether a larger limit makes a perfect hunt worth more (recommended: no); which birds fill the bag when a state has a limit for each kind (recommended: the player chooses, starting with ducks)
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the setup, a bird, a good shot, a bad shot, and the result of a hunt
   - **Done when:** a browser test plays a hunt to a full bag; tests show the scores in D-042, and that firing at every bird scores clearly below zero.
+  - **Plan:**
+    - [ ] **DD-2.4.1** The judge: whether a bird is legal, given the table and the bag, and why not
+    - [ ] **DD-2.4.2** The hunt: drawing birds, the bag, the end of a hunt, and the score, with simulated players
+    - [ ] **DD-2.4.3** Saved hunts: a new format of the answer log, and totals for the session and a lifetime
+    - [ ] **DD-2.4.4** The screens: setup, hunt, and result, and the way there from the home screen and the bag limits
+    - [ ] **DD-2.4.5** Browser tests, documentation, decisions, and a demo
 
 - [ ] **DD-2.5** Survey Challenge Mode
   - **Detail:** sketch

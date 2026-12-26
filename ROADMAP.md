@@ -847,12 +847,30 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Abundance is set for flyways, so birds come by that hardly ever reach the state, such as a Black-bellied Whistling-Duck in Maine. Abundance by state would fix that.
     - Photos of several birds with one marked as the target.
 
-- [ ] **DD-2.5** Survey Challenge Mode
-  - **Detail:** sketch
+- [-] **DD-2.5** Survey Challenge Mode (Branch: milestone/dd-2.5-survey-challenge-mode)
+  - **Detail:** ready
   - **Goal:** Players watch several photos and report what was there.
+  - **Repos:** duckdeck
   - **Depends on:** DD-1.15
-  - **Decisions needed:** its options and how it awards points
+  - **Scope:**
+    - How many birds a photo shows, counted for every photo where that is certain, and how many drakes where both sexes are in it
+    - A survey: photos go by one after another, without questions, and then the player reports each species with its number
+    - The options: how many photos, how long each shows, naming from a list or by typing, and whether to count drakes and hens apart
+    - A score that compares the report with what was there, and a result that shows both
+    - Surveys are saved on the device, so that seen photos and missed birds count as in the other challenges (D-037, D-053)
+  - **Constraints:** D-040, D-041, D-053
+  - **Out of scope:** badges and streaks of its own for this mode; photos of several species
+  - **Decisions needed:** how a report is scored. Common birds come by more often, and every bird in a photo counts, flocks too
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the setup, a photo, the report, and the result of a survey
   - **Done when:** a browser test plays a survey, files a report on species, sexes, and numbers, and gets a score.
+  - **Plan:**
+    - [ ] **DD-2.5.1** The number of birds in each photo, with checks, in the content files and packs
+    - [ ] **DD-2.5.2** The survey: drawing photos, the report, and the score
+    - [ ] **DD-2.5.3** Saved surveys: a new format of the answer log, and the total for the mode
+    - [ ] **DD-2.5.4** The screens: setup, photos, report, and result, and the way there from the home screen
+    - [ ] **DD-2.5.5** Browser tests, documentation, decisions, and a demo
 
 Acceptance criteria for Phase 2:
 

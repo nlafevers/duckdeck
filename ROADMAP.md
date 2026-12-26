@@ -828,7 +828,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - The score of D-042 for the hunt, the session, and a lifetime
     - Hunts are saved on the device, so that seen photos and missed birds count as in ID Challenge Mode (D-037, D-053)
   - **Out of scope:** badges and streaks of its own for this mode; photos of several birds with a marked target; hunting zones and season dates
-  - **Decisions needed:** acceptance of D-090 (points) and D-091 (saved hunts). D-089 (which birds come by) is accepted.
+  - **Decisions needed:** none. D-089 (which birds come by), D-090 (points), and D-091 (saved hunts) are accepted.
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: screenshots of the setup, a bird, a good shot, a bad shot, and the result of a hunt

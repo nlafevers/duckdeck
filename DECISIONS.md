@@ -889,7 +889,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-090: Pay for each bird of a full bag, and let bad hunts lower the lifetime score (2026-12-26)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-042 gives the formula, but not the value of a perfect hunt, or what a wrong name and the lifetime score do.
 - **Decision:**
   - The value of a perfect hunt is the limit times the points for one bird, so a bird is worth the same in a long hunt as in a short one. The points follow from fair odds, as in the other modes (D-040): 1 divided by the chance that the typical player gets the average bird right with the chosen time limits. When the player has to name the bird, that is the chance to get both the decision and the name right. A player who knows the bird gets both, so the name does not count as a second question. A hidden bag count and a strict hunt each count as half a step more difficulty.
@@ -902,7 +902,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-091: Save hunts beside the answers, and review birds that were shot by mistake (2026-12-26)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Photos seen in any mode count as seen (D-037), and birds missed in a challenge come up for review (D-053). A hunt has a score as a whole, which no single answer can hold.
 - **Decision:**
   - Every bird of a hunt is saved as an answer, in format 6, with what the player did and whether it was right. The hunt is a record of its own, with its options, its limits, and its score. It is saved again after every bird, so a hunt counts as far as it went when the app closes.

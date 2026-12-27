@@ -924,7 +924,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - DD-3.2 has to unpack the stored batches to read the answers (D-097).
     - Leaderboards need made-up names from a list, because players must not type one (D-095, DD-3.3).
 
-- [-] **DD-3.2** Shared calibration and confusion-driven answer choices (Branch: milestone/dd-3.2-shared-calibration)
+- [x] **DD-3.2** Shared calibration and confusion-driven answer choices (Branch: milestone/dd-3.2-shared-calibration, PR: #32)
   - **Goal:** Photo difficulty and wrong answer choices come from all players' results, without answer files.
   - **Depends on:** DD-3.1
   - **Scope:**
@@ -945,12 +945,12 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - Tests read the answers from a local copy of the service's database, and find no player number in what comes back
     - Demo: the report from 150 simulated accounts, and the changed privacy note
   - **Tasks:**
-    - [ ] **DD-3.2.1** Reading all accounts' answers, and working out difficulty from them
-    - [ ] **DD-3.2.2** Look-alikes from the birds that players mix up
-    - [ ] **DD-3.2.3** Doubtful photos are held back, and the command that checks labels says when they can return
-    - [ ] **DD-3.2.4** The monthly run and its pull request
-    - [ ] **DD-3.2.5** The privacy note, and removing the answer files
-    - [ ] **DD-3.2.6** Documentation
+    - [x] **DD-3.2.1** Reading all accounts' answers, and working out difficulty from them (Commit: fe5bb02)
+    - [x] **DD-3.2.2** Look-alikes from the birds that players mix up (Commit: aeb3bb1)
+    - [x] **DD-3.2.3** Doubtful photos are held back, and the command that checks labels says when they can return (Commits: aeb3bb1, fe5bb02)
+    - [x] **DD-3.2.4** The monthly run and its pull request (Commit: a66f493)
+    - [x] **DD-3.2.5** The privacy note, and removing the answer files (Commit: 5fe4197)
+    - [x] **DD-3.2.6** Documentation (Commit: 830bb71)
   - **Notes:**
     - The new decisions are D-099 to D-102 (proposed).
     - `content/results.json` stays empty until ten players have about 30 answers each. Until then, difficulties are the first guesses.

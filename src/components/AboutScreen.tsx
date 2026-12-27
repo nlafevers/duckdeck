@@ -1,8 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { appVersion } from '../app-version';
-
-const repository = 'https://github.com/nlafevers/duckdeck';
-const reportAddress = 'duckdeck@obnubil8.click';
+import { reportAddress, repository } from './addresses';
 
 function OutsideLink({ href, children }: { href: string; children: string }) {
   return (
@@ -17,11 +15,12 @@ interface AboutScreenProps {
   hasUnchecked: boolean;
   /** Null until the packs are there. */
   onCredits: (() => void) | null;
+  onPrivacy: () => void;
   onDone: () => void;
 }
 
 /** What DuckDeck is and is not, and what happens to the player's data. */
-export function AboutScreen({ hasUnchecked, onCredits, onDone }: AboutScreenProps) {
+export function AboutScreen({ hasUnchecked, onCredits, onPrivacy, onDone }: AboutScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     headingRef.current?.focus();
@@ -68,25 +67,12 @@ export function AboutScreen({ hasUnchecked, onCredits, onDone }: AboutScreenProp
       <section className="panel" aria-labelledby="about-privacy">
         <h2 id="about-privacy">Your privacy</h2>
         <p>
-          DuckDeck has no accounts, no ads, and no tracking. Your answers, your settings, and the
-          photos you download stay on this device. DuckDeck does not send them to anyone, so nobody
-          can restore them for you either.
+          DuckDeck has no ads and no tracking. Your answers stay on this device, unless you create
+          an account to save them.
         </p>
-        <p>
-          Beta testers can choose to save their answers to a file and send it to the person who
-          invited them. It holds a random tester code and their answers, not their name. It is used
-          to work out how hard photos are, and to find wrong names. DuckDeck never sends it by
-          itself.
-        </p>
-        <p>
-          The app comes from GitHub, and the photos come from DuckDeck’s own storage at Cloudflare.
-          Like every website, they can see your internet address when your device loads something
-          from them.
-        </p>
-        <p>
-          To delete everything, clear the data of this site in your browser’s settings. Removing the
-          app from your home screen may not delete it.
-        </p>
+        <button type="button" className="button button--quiet" onClick={onPrivacy}>
+          Read the privacy note
+        </button>
       </section>
 
       <section className="panel" aria-labelledby="about-software">

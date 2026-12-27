@@ -1,5 +1,9 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { Profile } from './account/protocol';
+import { useAccount } from './account/use-account';
+import type { SyncResult } from './account/sync';
 import { AboutScreen } from './components/AboutScreen';
+import { AccountScreen } from './components/AccountScreen';
 import { BagLimitsScreen } from './components/BagLimitsScreen';
 import { ChallengeScreen } from './components/ChallengeScreen';
 import { CreditsScreen } from './components/CreditsScreen';
@@ -11,6 +15,7 @@ import { JournalScreen } from './components/JournalScreen';
 import { OutgrownScreen } from './components/OutgrownScreen';
 import { HomeNotices } from './components/HomeNotices';
 import { OfflineScreen } from './components/OfflineScreen';
+import { PrivacyScreen } from './components/PrivacyScreen';
 import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
 import { ShareScreen } from './components/ShareScreen';
@@ -63,7 +68,7 @@ import {
 } from './game/hunt';
 import type { HuntRules } from './game/hunt-judge';
 import { createSavedHunt, totalScore, type SavedHunt } from './game/hunt-log';
-import { listBadges, listJournal, streakStart } from './game/journal';
+import { listBadges, listJournal, noAwards, streakStart } from './game/journal';
 import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
@@ -101,12 +106,12 @@ import { useAttempts } from './storage/use-attempts';
 import { useRecords } from './storage/use-records';
 
 type Screen =
-  | { name: 'home' }
+  | { name: 'home' | 'about' | 'account' }
   | { name: 'settings' }
   | { name: 'bag-limits'; from: 'settings' | 'hunt-setup' }
   | { name: 'journal' }
   | { name: 'downloads' }
-  | { name: 'about' }
+  | { name: 'privacy'; from: 'home' | 'about' | 'account' }
   | { name: 'credits' }
   | { name: 'share' }
   | { name: 'starting-question' }
@@ -215,9 +220,19 @@ export function App() {
   const manifests = packs.status === 'ready' ? packs.manifests : noManifests;
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
   const filters = useMemo(() => resolveFilters(options, savedFilters), [options, savedFilters]);
-  const { attempts, addAttempt } = useAttempts();
-  const { records: hunts, saveRecord: saveHunt } = useRecords(listHunts, recordHunt);
-  const { records: surveys, saveRecord: saveSurvey } = useRecords(listSurveys, recordSurvey);
+  const { attempts, addAttempt, reloadAttempts, forgetAttempts } = useAttempts();
+  const {
+    records: hunts,
+    saveRecord: saveHunt,
+    reloadRecords: reloadHunts,
+    forgetRecords: forgetHunts,
+  } = useRecords(listHunts, recordHunt);
+  const {
+    records: surveys,
+    saveRecord: saveSurvey,
+    reloadRecords: reloadSurveys,
+    forgetRecords: forgetSurveys,
+  } = useRecords(listSurveys, recordSurvey);
   /** Hunts since then belong to this session. */
   const [openedAt] = useState(() => new Date().toISOString());
   const [savedHunt, setSavedHunt] = useState(loadHuntSettings);
@@ -232,7 +247,7 @@ export function App() {
     const full = buildDeck(manifests, filters);
     return usablePhotos ? onlyStored(full, usablePhotos) : full;
   }, [manifests, filters, usablePhotos]);
-  const [savedAwards] = useState(loadAwards);
+  const [savedAwards, setSavedAwards] = useState(loadAwards);
   const [playerId] = useState(loadPlayerId);
   const { roundLength, startingLevel, suggestNames, showRewards } = preferences;
   const stats = useMemo(
@@ -250,6 +265,46 @@ export function App() {
   useEffect(() => {
     if (awards.mastered.length > 0 || awards.lookAlikeGroups.length > 0) saveAwards(awards);
   }, [awards]);
+
+  /** Takes over what the player's other devices know. */
+  const onSynced = useCallback(
+    async ({ profile, received }: SyncResult) => {
+      setSavedAwards(profile.awards);
+      setPreferences((current) => {
+        if (current.startingLevel !== null || profile.startingLevel === null) return current;
+        const updated = { ...current, startingLevel: profile.startingLevel };
+        savePreferences(updated);
+        return updated;
+      });
+      if (received > 0) await Promise.all([reloadAttempts(), reloadHunts(), reloadSurveys()]);
+    },
+    [reloadAttempts, reloadHunts, reloadSurveys],
+  );
+  const onCleared = useCallback(() => {
+    saveAwards(noAwards);
+    setSavedAwards(noAwards);
+    setPreferences((current) => {
+      const updated = { ...current, startingLevel: null };
+      savePreferences(updated);
+      return updated;
+    });
+    forgetAttempts();
+    forgetHunts();
+    forgetSurveys();
+  }, [forgetAttempts, forgetHunts, forgetSurveys]);
+  const accountControl = useAccount({ player: playerId, onSynced, onCleared });
+  const profile = useMemo((): Profile => ({ startingLevel, awards }), [startingLevel, awards]);
+  const { account, syncNow } = accountControl;
+  const isSignedIn = account !== null;
+  /** Never during a round, so that nothing changes under the player's hands. */
+  const maySync = isSignedIn && online && ['home', 'account'].includes(screen.name);
+  const latestProfile = useRef(profile);
+  useEffect(() => {
+    latestProfile.current = profile;
+  }, [profile]);
+  useEffect(() => {
+    if (maySync) syncNow(latestProfile.current).catch(console.error);
+  }, [maySync, syncNow]);
 
   /** Also from outside the player's flyways, because typed names can be any bird. */
   const everyPhoto = useMemo(
@@ -505,6 +560,12 @@ export function App() {
           }}
           onSettings={openSettings}
           onDownloads={openDownloads}
+          onAccount={() => {
+            setScreen({ name: 'account' });
+          }}
+          onPrivacy={() => {
+            setScreen({ name: 'privacy', from: 'home' });
+          }}
           onAbout={() => {
             setScreen({ name: 'about' });
           }}
@@ -596,6 +657,31 @@ export function App() {
             photos.some(({ labelStatus }) => labelStatus !== 'verified'),
           )}
           onCredits={packs.status === 'ready' ? openCredits : null}
+          onPrivacy={() => {
+            setScreen({ name: 'privacy', from: 'about' });
+          }}
+          onDone={goHome}
+        />
+      );
+
+    case 'privacy':
+      return (
+        <PrivacyScreen
+          onDone={() => {
+            setScreen({ name: screen.from });
+          }}
+        />
+      );
+
+    case 'account':
+      return (
+        <AccountScreen
+          control={accountControl}
+          profile={profile}
+          answerCount={attempts?.length ?? 0}
+          onPrivacy={() => {
+            setScreen({ name: 'privacy', from: 'account' });
+          }}
           onDone={goHome}
         />
       );

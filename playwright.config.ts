@@ -21,9 +21,17 @@ export default defineConfig({
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
     { name: 'mobile', use: { ...devices['Pixel 7'] } },
   ],
-  webServer: {
-    command: `npm run build && npm run preview -- --port ${String(port)} --strictPort`,
-    url: `http://localhost:${String(port)}/duckdeck/`,
-    reuseExistingServer: !process.env.CI,
-  },
+  webServer: [
+    {
+      command: `npm run build && npm run preview -- --port ${String(port)} --strictPort`,
+      url: `http://localhost:${String(port)}/duckdeck/`,
+      reuseExistingServer: !process.env.CI,
+    },
+    {
+      // The results service, with a database on this computer.
+      command: 'npm run service:test',
+      url: 'http://localhost:8787/health',
+      reuseExistingServer: !process.env.CI,
+    },
+  ],
 });

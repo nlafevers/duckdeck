@@ -10,6 +10,10 @@ export function useAttempts(): {
   attempts: readonly Attempt[] | null;
   /** Adds an answer at once, and rejects when it could not be saved on the device. */
   addAttempt: (attempt: Attempt) => Promise<void>;
+  /** Reads them again, after some came from another device. */
+  reloadAttempts: () => Promise<void>;
+  /** After they were deleted from the device. */
+  forgetAttempts: () => void;
 } {
   const [attempts, setAttempts] = useState<readonly Attempt[] | null>(null);
 
@@ -34,5 +38,15 @@ export function useAttempts(): {
     return recordAttempt(attempt);
   }, []);
 
-  return { attempts, addAttempt };
+  const reloadAttempts = useCallback(async () => {
+    const saved = await listAttempts();
+    // An answer that is being saved right now is not among them yet.
+    const ids = new Set(saved.map(({ id }) => id));
+    setAttempts((earlier) => [...saved, ...(earlier ?? []).filter(({ id }) => !ids.has(id))]);
+  }, []);
+  const forgetAttempts = useCallback(() => {
+    setAttempts([]);
+  }, []);
+
+  return { attempts, addAttempt, reloadAttempts, forgetAttempts };
 }

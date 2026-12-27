@@ -13,6 +13,10 @@ export function useRecords<T extends { id: string }>(
   records: readonly T[] | null;
   /** Adds or updates one at once, and rejects when it could not be saved on the device. */
   saveRecord: (entry: T) => Promise<void>;
+  /** Reads them again, after some came from another device. */
+  reloadRecords: () => Promise<void>;
+  /** After they were deleted from the device. */
+  forgetRecords: () => void;
 } {
   const [records, setRecords] = useState<readonly T[] | null>(null);
 
@@ -40,5 +44,15 @@ export function useRecords<T extends { id: string }>(
     [record],
   );
 
-  return { records, saveRecord };
+  const reloadRecords = useCallback(async () => {
+    const saved = await list();
+    // One that is being saved right now is not among them yet.
+    const ids = new Set(saved.map(({ id }) => id));
+    setRecords((earlier) => [...saved, ...(earlier ?? []).filter(({ id }) => !ids.has(id))]);
+  }, [list]);
+  const forgetRecords = useCallback(() => {
+    setRecords([]);
+  }, []);
+
+  return { records, saveRecord, reloadRecords, forgetRecords };
 }

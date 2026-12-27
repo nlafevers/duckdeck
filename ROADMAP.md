@@ -952,7 +952,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - [x] **DD-3.2.5** The privacy note, and removing the answer files (Commit: 5fe4197)
     - [x] **DD-3.2.6** Documentation (Commit: 830bb71)
   - **Notes:**
-    - The new decisions are D-099 to D-102 (proposed).
+    - The new decisions are D-099 and D-102 (proposed), and D-100 and D-101 (accepted).
     - `content/results.json` stays empty until ten players have about 30 answers each. Until then, difficulties are the first guesses.
     - A trial with 150 simulated accounts first changed 18 look-alike pairs by mistake. Pairs now change only when the answers leave little doubt, typed names count only for birds that the player practices, and photos with a doubtful label are left out. After that, exactly the three pairs changed that should.
   - **Follow-ups:**

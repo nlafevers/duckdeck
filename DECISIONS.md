@@ -1025,7 +1025,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-100: Learn look-alikes from the birds that players mix up (2026-12-27)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Hard questions offer look-alikes as wrong choices. The lists come from publications (D-068), which say what looks alike to their authors, not what players mix up.
 - **Decision:** Each pair of birds has a weight, which starts at 1 for a listed look-alike, 0.3 within a group, and 0.05 otherwise. Players' wrong answers move it, whatever choices they were offered. An unlisted pair that is clearly above 0.6 is offered as look-alikes, if at least five players mixed it up. A listed pair that is clearly below 0.6 is no longer offered, if at least five players had the chance to mix it up. The hand-made lists stay unchanged as the starting point.
 - **Alternatives considered:** Counting how often each wrong answer is given (birds that are offered more often would seem more alike); changing the lists by hand from the report (it would need someone who knows waterfowl).
@@ -1033,7 +1033,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-101: Hold back photos that the stronger players doubt, without waiting for a person (2026-12-27)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** D-067 holds back a doubtful photo at once, and lets it return when more people agree. It does not say who does that, or how many answers make a doubt.
 - **Decision:** The monthly run (D-099) takes a photo out when more than half of the stronger half of its players named the same other bird, and at least five of them did. The curation file records the doubt. The photo can return when two more people on iNaturalist agree on its label than at that time, and nobody disagrees. The same answers do not take it out twice.
 - **Changes:** The details of the fourth point of D-067.

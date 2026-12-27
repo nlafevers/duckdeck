@@ -23,6 +23,10 @@ It needs two repository secrets: `R2_ACCOUNT_ID`, which the photos use too, and 
 2. Create a token from [this form](https://dash.cloudflare.com/profile/api-tokens?permissionGroupKeys=%5B%7B%22key%22%3A%22workers_scripts%22%2C%22type%22%3A%22edit%22%7D%2C%7B%22key%22%3A%22d1%22%2C%22type%22%3A%22edit%22%7D%2C%7B%22key%22%3A%22workers_routes%22%2C%22type%22%3A%22edit%22%7D%5D&accountId=%2A&zoneId=all&name=DuckDeck%20deploy), without an expiration date. The link fills in the permissions to edit **Workers Scripts** and **D1** in the account, and **Workers Routes** in the zone.
 3. Save it as the repository secret `CLOUDFLARE_API_TOKEN`. Cloudflare shows it only once.
 
+## Results of All Players
+
+The workflow **Results of all players** reads the answers once a month, with the same two secrets (D-099). It opens a pull request, which the repository has to allow once: under [Settings, Actions, General](https://github.com/nlafevers/duckdeck/settings/actions), check **Allow GitHub Actions to create and approve pull requests**. What to do with the pull request is in [`content/README.md`](../content/README.md).
+
 ## When a Player Writes
 
 Players, and parents of players, can write to the address in the privacy note to have an account deleted or to ask what is in it. They give the player number from the account screen, which is the start of the account's ID. Use the console of the database `duckdeck-accounts` in the Cloudflare dashboard, and replace `1234abcd` with the number in small letters.

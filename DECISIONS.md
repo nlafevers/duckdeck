@@ -604,7 +604,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-064: Let invited testers send their answers as a file (2026-12-22)
 
-- **Status:** accepted
+- **Status:** superseded by D-102
 - **Context:** Before there is a server (Phase 3), the difficulty of photos can only be corrected if testers send in their answers (D-037). Players were told that their answers stay on the device (D-063).
 - **Decision:**
   - Testers share a file through their phone's share menu, for example by text message or email, with the person who invited them. Where there is no share menu for files, the browser saves the file. The app sends nothing by itself. The maintainer chose this over an online form.
@@ -1009,3 +1009,42 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** The service is a Cloudflare Worker with a D1 database, on the free plan, at `duckdeck-accounts.obnubil8.click`. Its code is in `service/`, in the same repository and language as the app, and shares the app's schemas. The deploy workflow publishes it before the site.
 - **Alternatives considered:** Cloudflare's paid plan (from $5 a month, not needed yet); Supabase's free plan (another company, and it pauses projects that are hardly used); a server of our own (work and cost).
 - **Consequences:** The service costs nothing, and stops at its daily limits instead of charging. Players then see that their progress will be saved later, and go on playing. The free plan allows 100,000 requests a day, which is enough for a few thousand players a day. The service depends on Cloudflare, but its data is plain SQLite and JSON.
+
+## D-099: Work out the results of all players once a month, and publish them through a pull request (2026-12-27)
+
+- **Status:** proposed
+- **Context:** Accounts bring the answers of all players together (D-095). They can replace the first guesses for difficulty (D-037), but the repository is public, and anyone can make an account.
+- **Decision:**
+  - A workflow on GitHub reads the answers once a month, works out everything again from the first guesses (D-065), and writes `content/results.json`. It opens a pull request with a report, and the maintainer merges it. Without a noticeable change, at least a quarter of a step, it does nothing.
+  - Nothing changes before ten players with a known skill, about 30 answers each, have played. A bird, a view, a photo, or a way of asking changes only when at least five different players answered it.
+  - The workflow never reads a player's number, and it drops the answers when it ends. Logs, reports, and files hold only totals.
+  - The privacy note names these uses and GitHub's part in them. Its version becomes 2, so players with an account are asked to agree again. Until they do, their answers are not used.
+- **Changes:** D-065. The answers come from accounts, the command is `npm run results:fit`, and `difficulty.json` becomes `results.json`.
+- **Alternatives considered:** Publishing the results without a review (made-up answers from fake accounts would go live unseen); working them out in the service itself (the free plan allows 10 milliseconds of computing for each request); no smallest number of players (a single player's answers could be read from the results).
+- **Consequences:** With simulated players, the smallest numbers cost no accuracy. Without answers, difficulties are off by 0.91 steps on average, with 10 players by 0.78, and with 100 by 0.41. Thirty careless players among them hardly change that. The report takes about a minute a month. GitHub stops monthly runs after 60 days without a commit, and says so by email.
+
+## D-100: Learn look-alikes from the birds that players mix up (2026-12-27)
+
+- **Status:** proposed
+- **Context:** Hard questions offer look-alikes as wrong choices. The lists come from publications (D-068), which say what looks alike to their authors, not what players mix up.
+- **Decision:** Each pair of birds has a weight, which starts at 1 for a listed look-alike, 0.3 within a group, and 0.05 otherwise. Players' wrong answers move it, whatever choices they were offered. An unlisted pair that is clearly above 0.6 is offered as look-alikes, if at least five players mixed it up. A listed pair that is clearly below 0.6 is no longer offered, if at least five players had the chance to mix it up. The hand-made lists stay unchanged as the starting point.
+- **Alternatives considered:** Counting how often each wrong answer is given (birds that are offered more often would seem more alike); changing the lists by hand from the report (it would need someone who knows waterfowl).
+- **Consequences:** In a run with 150 simulated players, the one unlisted pair that they often mixed up was added, and the two listed pairs that they told apart were removed. Nothing changed by mistake. Photos whose label is in doubt (D-101) are left out, because a wrong label looks like a mix-up. Typed names count only for birds that the player practices, because hardly anyone types a bird from a pack they do not use. Learned pairs also count in ID Challenge Mode and wherever else the app uses look-alikes.
+
+## D-101: Hold back photos that the stronger players doubt, without waiting for a person (2026-12-27)
+
+- **Status:** proposed
+- **Context:** D-067 holds back a doubtful photo at once, and lets it return when more people agree. It does not say who does that, or how many answers make a doubt.
+- **Decision:** The monthly run (D-099) takes a photo out when more than half of the stronger half of its players named the same other bird, and at least five of them did. The curation file records the doubt. The photo can return when two more people on iNaturalist agree on its label than at that time, and nobody disagrees. The same answers do not take it out twice.
+- **Changes:** The details of the fourth point of D-067.
+- **Alternatives considered:** Only listing doubtful photos in the report (players would go on learning a wrong name until someone looks); moving the photo to the bird that players named (players can be wrong together).
+- **Consequences:** With 40 simulated players, 35 of 36 wrong labels were found, and with 60 all of them. None of 684 right labels was doubted. Real players mix up look-alikes more than simulated ones do, so a few good photos of hard birds may leave the game for a while.
+
+## D-102: Retire the beta testers' answer files (2026-12-27)
+
+- **Status:** proposed
+- **Context:** Testers sent their answers as files because there was no server (D-064). Now there are accounts (D-095).
+- **Decision:** The screen for testers, the tester codes, and the commands for answer files are removed. Beta testers create an account like everyone else, and their answers count by themselves.
+- **Changes:** Replaces D-064. A review mode (D-067, DD-4.2) sends its answers through accounts too.
+- **Alternatives considered:** Keeping both ways (the maintainer would go on collecting files and running a command for them).
+- **Consequences:** Answers in files that were already shared do not count, but the same answers do once the tester creates an account on that device. A tester code saved on a device is no longer used.

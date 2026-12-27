@@ -12,7 +12,7 @@ This document describes what DuckDeck is and why. Settled choices are recorded i
 - **Train the identifications hunters actually need.** Birds in flight and at a distance, hens as well as drakes, and protected or restricted look-alikes of legal game (D-002).
 - **Work in the field.** Installable on a phone and fully playable offline once content is downloaded (D-003).
 - **Be freely redistributable.** Open-source code (D-010) and only public domain, CC0, or CC BY photos (D-005), so anyone can use the app without sourcing photos themselves.
-- **Grow with its players.** Each player's skill is worked out on their own device, and the difficulty of photos comes from many players' answers (D-037), first from shared answer files and later through a server (Phase 3), with community-submitted cards after that (Phase 4).
+- **Grow with its players.** Each player's skill is worked out on their own device, and the difficulty of photos comes from the answers of all players with an account (D-037, D-099), with community-submitted cards after that (Phase 4).
 
 ### Non-goals (for now)
 
@@ -176,11 +176,11 @@ A **card** is a photo plus a crop. One photo can yield several cards: a tight cr
 
 Photos come only from approved sources under approved licenses (D-005; see `AGENTS.md`). The app's credits screen is generated from photo records, and lists every photo of the installed packs (D-063).
 
-Some photos can be **held back** from the packs, so that they are new to everyone, testers included, when they come out (D-066, D-069).
+Some photos can be **held back** from the packs, so that they are new to everyone when they come out (D-066, D-069).
 
 ### 3.6 Content packs as files
 
-Content ships as **versioned content packs**: a JSON manifest (taxa, regions, cards, photo metadata, and the difficulties worked out from testers' answers) plus image files (D-016). Packs are validated against a schema in CI. Images are referenced by URL and are not committed to the repository.
+Content ships as **versioned content packs**: a JSON manifest (taxa, regions, cards, photo metadata, and the difficulties and look-alikes worked out from players' answers) plus image files (D-016). Packs are validated against a schema in CI. Images are referenced by URL and are not committed to the repository.
 
 ---
 
@@ -237,7 +237,7 @@ Memory by bird decides which birds come back for review, when new ones are added
 
 ### 4.4 Label quality
 
-A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, the photo is flagged and held back until its label is settled. Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067). Forms need agreement of their own (D-077). The app tells players so.
+A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, and at least five of them do, the photo is flagged and held back until more people agree on its label (D-101). Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067). Forms need agreement of their own (D-077). The app tells players so.
 
 ### 4.5 How estimates learn
 
@@ -249,7 +249,7 @@ An answer counts toward a photo's difficulty only if all of these are true:
 - The player has never seen the photo before, in any mode.
 - The player's skill is known well enough, after about 30 answers. Their earlier first answers then count too.
 
-Photos never change on a player's own device, because one person cannot tell a hard photo from a personal weak spot. All counted answers from all players are fitted together from time to time, and the new difficulties ship with the next photo pack. Each fit starts again from the first guesses and uses every answer received so far (D-065). The app then uses them wherever difficulty matters: choosing cards, judging answers, and points.
+Photos never change on a player's own device, because one person cannot tell a hard photo from a personal weak spot. Once a month, all counted answers of all players with an account are fitted together, and the new difficulties ship with the next photo pack (D-099). Each fit starts again from the first guesses and uses every answer received so far (D-065). It needs ten players whose skill is known, and no bird or photo moves before five of them have answered it. The app then uses them wherever difficulty matters: choosing cards, judging answers, and points.
 
 ### 4.6 Learning rounds
 
@@ -267,6 +267,8 @@ The app aims for 80% right answers (D-039). It fills a round from three sources,
 - **Outgrowing Learning Mode:** a bird needs no practice while even its hardest card is predicted above the target. When too few other birds are left to fill a round, Learning Mode only brings back birds due for review, and points the player to the challenges. Players can also choose to practice anyway (D-049).
 
 Wrong choices come from hand-made look-alike lists at first. They stay within the player's flyways and packs, unless the player turns on look-alikes from other flyways (D-027). Every miss is logged as "answered X when the answer was Y"; later this confusion data drives the choices instead.
+
+Wrong choices for a hard question are look-alikes. The hand-made lists are the starting point, and players' answers correct them (D-100). Every pair of birds has a weight, and a player who misses a bird is taken to pick among the wrong choices in proportion to their weights. So it does not matter which birds were offered together. A pair that players clearly mix up joins the lists, and one that they clearly tell apart leaves them.
 
 ### 4.7 Points
 
@@ -296,6 +298,8 @@ These are automatic tests with simulated players. A change to the engine must ke
 | Someone guesses every answer                                      | Skill stays low, and points are no better than for "I don't know" |
 | A player's skill suddenly changes                                 | Rounds follow within a few rounds                                 |
 | A photo has the wrong label                                       | It is flagged, not just rated hard                                |
+| Players mix up two birds that no list names                       | The pair becomes a look-alike, but not because of a few players   |
+| Many careless players have accounts                               | Photo difficulties hardly change                                  |
 | Someone fires at every bird in a hunt                             | The score is clearly negative                                     |
 
 ### 4.9 Every number and where it comes from
@@ -336,9 +340,8 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2, at our own address (D-004, D-074). No server code in Phase 1.
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
-- **Privacy**: no ads or tracking, and no need for an account. The privacy note, linked from the home screen, tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed (D-095). Testers read what their answer file holds, who gets it, and what for, before they share it (D-064).
+- **Privacy**: no ads or tracking, and no need for an account. The privacy note, linked from the home screen, tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed (D-095).
 - **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037). Each bird of a hunt is an answer too. The hunt itself, with its options and its score, is a second record that is updated after every bird (D-091). Surveys work the same way, with one answer for each photo, but are saved only once the player reports (D-094).
-- **Shared answers before Phase 3**: beta testers can send their answer file to the person who invited them, through their phone's share menu. The file holds a random tester code instead of a name (D-064). A script fits the difficulties for the next photo pack (D-065).
 
 ### 5.2 Content pipeline
 
@@ -364,11 +367,12 @@ Player's phone ◀──▶ duckdeck-accounts.obnubil8.click    (Cloudflare Work
 - **Signing in**: with a passkey, or with the recovery code that comes with the account (D-096).
 - **Syncing**: the device stays the place where the game reads and writes. When there is a connection, each side gets the records that it lacks (D-097). The service checks every record against the app's own schemas (`src/account/`).
 - **Agreement**: the version of the privacy note that a player agreed to is stored with the account. The service refuses records of players who have not agreed to the current one.
+- **Shared results**: once a month, a workflow on GitHub reads the answers of all accounts without their player numbers, works out difficulties, look-alikes, and doubtful photos, and opens a pull request with `content/results.json` and a report. The maintainer merges it (D-099). Nothing about a single player leaves the workflow's computer.
 - **Hosting**: Cloudflare's free plan (D-098). The code is in `service/`, and [`service/README.md`](service/README.md) says how to run it.
 
 ### 5.4 Later phases
 
-- **Phase 3, shared results**: server-side fitting of photo and question difficulty, confusion data, leaderboards.
+- **Phase 3, leaderboards**: a daily challenge, and scores compared between accounts.
 - **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 

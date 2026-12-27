@@ -532,7 +532,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Installing works on a real Android phone. Downloading failed there for photos that a round had already shown, which PR #16 fixes. The browser tests missed it, because they stand in for the photos' site and that turns off the browser's cache.
     - Downloading and playing in airplane mode work on the Android phone since PR #16. Nobody has tried an iPhone yet.
     - The build tool behind the service worker (`workbox-build` 7.4.1) uses a version of `glob` with a moderate security notice. It runs only during the build, on the project's own files. Update it when there is a fixed version.
-    - Players on iPhones cannot move progress from the browser to the installed app. The answer file of DD-1.16 could become a way to do that.
+    - Players on iPhones cannot move progress from the browser to the installed app. An account moves it (DD-3.1).
 
 - [x] **DD-1.11** Credits, about, and disclaimers (Branch: milestone/dd-1.11-credits-about, PR: #17)
   - **Detail:** ready
@@ -925,23 +925,39 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - Leaderboards need made-up names from a list, because players must not type one (D-095, DD-3.3).
 
 - [-] **DD-3.2** Shared calibration and confusion-driven answer choices (Branch: milestone/dd-3.2-shared-calibration)
-  - **Detail:** sketch
   - **Goal:** Photo difficulty and wrong answer choices come from all players' results, without answer files.
   - **Depends on:** DD-3.1
+  - **Scope:**
+    - Reading the answers of all accounts from the service, without the player numbers
+    - Difficulty from all of them, with a smallest number of players, so that no single player's answers show and careless ones hardly count
+    - Wrong choices from the birds that players really mix up, with the look-alike lists as the starting point
+    - Photos whose label the stronger players doubt are held back until more people agree
+    - A monthly run on GitHub that opens a pull request with the changes and a report
+    - A privacy note that names the new use, and asks players to agree again
+    - Answer files, tester codes, and their screen are removed
   - **Constraints:** D-037, D-065, D-067, D-095. The repository is public, so no single player's answers may show up in it, in a pull request, or in the log of a workflow.
-  - **Decisions needed:** how new difficulties reach the players; what becomes of the testers' answer files
-  - **Done when:** a card most players miss rises in difficulty after recalculation, and suspected mislabels are flagged for review (`DESIGN.md` §4.4).
-  - **Plan** (proposed, built on the recommended options below):
-    - [ ] **DD-3.2.1** Reading all accounts' answers from the service, without the player numbers
-    - [ ] **DD-3.2.2** Working out difficulty from them, with a smallest number of players, and tests with simulated players, also careless ones
-    - [ ] **DD-3.2.3** Which birds players take for which others, and wrong choices drawn from that. The look-alike lists stay the starting point
-    - [ ] **DD-3.2.4** Photos whose label the stronger players doubt are held back, with a report
-    - [ ] **DD-3.2.5** A monthly run on GitHub that opens a pull request with the changes
-    - [ ] **DD-3.2.6** The privacy note names the new use and where the totals are worked out, and players agree again
-    - [ ] **DD-3.2.7** Answer files are retired, documentation, and a demo
-  - **Blocked:** 2026-12-27, unsettled decisions. The milestone is a sketch, so the plan needs approval too.
-    - New difficulties: (a) a monthly pull request with a report, which the maintainer merges; (b) straight to the players, without a review. Recommendation: (a). It shows which photos are held back, and stops made-up answers from fake accounts before they reach the game.
-    - Answer files (D-064): (a) retire them, because accounts do the same without sending files; (b) keep both ways. Recommendation: (a). Only the maintainer has tried them so far.
+  - **Decisions needed:** none. A monthly pull request (D-099) and retiring the answer files (D-102) are built as recommended, and wait for the maintainer's answer with this milestone's pull request.
+  - **Done when:**
+    - A test shows that a card most players miss rises in difficulty after recalculation
+    - A test shows that suspected mislabels are found and held back (`DESIGN.md` §4.4)
+    - A test shows that a pair that players mix up joins the look-alikes, and that a few players or chance cannot do that
+    - A test shows that nothing changes with fewer than ten players, and that no number rests on fewer than five
+    - Tests read the answers from a local copy of the service's database, and find no player number in what comes back
+    - Demo: the report from 150 simulated accounts, and the changed privacy note
+  - **Tasks:**
+    - [ ] **DD-3.2.1** Reading all accounts' answers, and working out difficulty from them
+    - [ ] **DD-3.2.2** Look-alikes from the birds that players mix up
+    - [ ] **DD-3.2.3** Doubtful photos are held back, and the command that checks labels says when they can return
+    - [ ] **DD-3.2.4** The monthly run and its pull request
+    - [ ] **DD-3.2.5** The privacy note, and removing the answer files
+    - [ ] **DD-3.2.6** Documentation
+  - **Notes:**
+    - The new decisions are D-099 to D-102 (proposed).
+    - `content/results.json` stays empty until ten players have about 30 answers each. Until then, difficulties are the first guesses.
+    - A trial with 150 simulated accounts first changed 18 look-alike pairs by mistake. Pairs now change only when the answers leave little doubt, typed names count only for birds that the player practices, and photos with a doubtful label are left out. After that, exactly the three pairs changed that should.
+  - **Follow-ups:**
+    - The maintainer has to allow GitHub's workflows to open pull requests once (`service/README.md`).
+    - The photos held back to check the difficulties later (D-069) can come out once enough players have answered the others.
 
 - [ ] **DD-3.3** Daily challenge and leaderboards
   - **Detail:** sketch

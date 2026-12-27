@@ -82,12 +82,20 @@ npm run content:photos # make smaller copies of new pack photos
 npm run content:publish    # upload missing copies and check them all (the deploy workflow runs this)
 npm run answers:codes -- <folder> [how many]  # make codes for beta testers
 npm run answers:fit -- <folder>               # work out difficulties from testers' answer files
+npm run service:test    # the results service on this computer, with a test database, at http://localhost:8787
+npm run service:deploy     # publish the results service (the deploy workflow runs this)
 npm run engine:report  # how the game engine handles simulated players
 ```
 
 Run `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e` before every commit that changes code or content. CI runs the same checks on every pull request.
 
 Browser tests need a Chromium build matching `@playwright/test` (pinned to an exact version). Install it with `npx playwright install chromium` if it is missing.
+
+## Player Data
+
+- Accounts hold no name, email address, age, or text that a player typed, and the app never asks for them (D-095). Do not add a field, log, or outside service that changes this without the maintainer's approval.
+- When what the service keeps or what it is used for changes, change the privacy note (`AccountPrivacy.tsx`, `PrivacyScreen.tsx`) and raise `privacyVersion` in `src/account/protocol.ts`, so that players are asked again.
+- Changes to the database go into a new file in `service/migrations/`. Never edit one that is on `main`.
 
 ## Content Rules
 

@@ -21,3 +21,7 @@ content/.cache/
 # Testers' answers and codes (never committed: the repository is public)
 /answers/
 duckdeck-answers-*.txt
+
+# The local database of the results service
+.wrangler/
+service/wrangler.deploy.jsonc

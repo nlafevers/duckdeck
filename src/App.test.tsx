@@ -9,6 +9,8 @@ import { confirmTable, elsewhere, emptyTable, setBagLimit } from './game/bag-lim
 import { createTesterCode } from './game/tester-code';
 import { collection } from './packs/collection';
 import { FakeCache } from './offline/fake-cache';
+import { savedHuntSchema } from './game/hunt-log';
+import { savedSurveySchema } from './game/survey-log';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 import { listHunts, recordHunt } from './storage/hunt-log';
 import { saveBagLimits } from './storage/saved-bag-limits';
@@ -45,6 +47,16 @@ afterEach(() => {
   localStorage.clear();
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
+});
+
+afterEach(() => {
+  // The results service takes only records that fit these.
+  for (const [hunt] of vi.mocked(recordHunt).mock.calls) {
+    expect(savedHuntSchema.parse(hunt)).toEqual(hunt);
+  }
+  for (const [survey] of vi.mocked(recordSurvey).mock.calls) {
+    expect(savedSurveySchema.parse(survey)).toEqual(survey);
+  }
 });
 
 const levels = {
@@ -927,6 +939,9 @@ describe('the about and credits screens', () => {
     expect(screen.getByRole('region', { name: 'Your privacy' })).toHaveTextContent(
       'stay on this device',
     );
+    await userEvent.click(screen.getByRole('button', { name: 'Read the privacy note' }));
+    expect(screen.getByRole('region', { name: 'For parents' })).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Done' }));
     expect(screen.getByRole('link', { name: 'duckdeck@obnubil8.click' })).toHaveAttribute(
       'href',
       expect.stringMatching(/^mailto:duckdeck@obnubil8\.click/),

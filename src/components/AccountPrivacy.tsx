@@ -1,0 +1,42 @@
+/**
+ * What an account keeps. The player reads it before they create one, so raise `privacyVersion`
+ * whenever it changes in a way that they should agree to again.
+ */
+export function AccountPrivacy() {
+  return (
+    <>
+      <p>
+        <strong>What it keeps:</strong>
+      </p>
+      <ul>
+        <li>a random player number, and the month in which you last used the account</li>
+        <li>
+          the public half of your passkey, and a scrambled form of your recovery code. Neither one
+          lets anybody sign in
+        </li>
+        <li>how well you said you know ducks, and the birds and badges in your field journal</li>
+        <li>
+          your answers, hunts, and surveys, with the time of each one, also those that are already
+          on this device
+        </li>
+      </ul>
+      <p>
+        <strong>What it does not keep:</strong> your name, your email address, your age, your
+        location, or the exact words you typed. DuckDeck never asks for the first three.
+      </p>
+      <p>
+        <strong>What it is for:</strong> your own progress on all of your devices, and working out
+        how hard each photo is. Nobody sells your answers or shows them to others. Only totals over
+        many players become part of the game.
+      </p>
+      <p>
+        <strong>Where it is:</strong> at Cloudflare, the company that also stores the photos. Like
+        every website, it can see your internet address. DuckDeck does not keep that.
+      </p>
+      <p>
+        <strong>For how long:</strong> until you delete the account, which you can do at any time,
+        or until nobody has used it for three years. Copies for emergencies are gone a week later.
+      </p>
+    </>
+  );
+}

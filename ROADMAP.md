@@ -889,12 +889,40 @@ Acceptance criteria for Phase 2:
 
 Goal: players can sync their results, and card difficulty is calibrated from everyone's play.
 
-- [ ] **DD-3.1** Results service and accounts
-  - **Detail:** sketch
+- [x] **DD-3.1** Results service and accounts (Branch: milestone/dd-3.1-accounts, PR: #30)
+  - **Detail:** ready
   - **Goal:** A hosted service accepts attempt logs from signed-in players.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-2.5
+  - **Scope:**
+    - Anonymous accounts, with a passkey and a recovery code to sign in
+    - Uploading answers, hunts, and surveys, also those already on the device, and bringing them to the player's other devices
+    - A new privacy note, which the player agrees to first, with a part for parents
+    - Signing out, and deleting the account with everything in it
+    - Publishing the service from GitHub
   - **Constraints:** D-063. Nothing is uploaded, including answers already saved, until the player has read the new privacy note and agreed. Players who do not agree can go on playing as before.
-  - **Decisions needed:** hosting provider and cost limits; sign-in method; privacy policy
+  - **Out of scope:** using the uploaded answers for difficulty (DD-3.2); names and leaderboards (DD-3.3)
+  - **Decisions needed:** none. The maintainer chose Cloudflare's free plan (D-098), accounts that save and move progress, accounts for everyone (D-095), and passkeys with a recovery code (D-096). The details in D-095, D-096, and D-097 (syncing) are accepted.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of the account screen, the agreement, the recovery code, and the privacy note
+    - After the merge: the deploy workflow publishes the service, and an account can be created on the live site
   - **Done when:** a player can sign in and upload their existing on-device attempt log; a test shows that nothing is uploaded before the player agrees.
+  - **Plan:**
+    - [x] **DD-3.1.1** Decisions, the privacy policy, and what the service stores (Commit: e98120d)
+    - [x] **DD-3.1.2** The service: accounts, sign-in, and sign-out, with tests that run without an internet connection (Commit: b4720e5)
+    - [x] **DD-3.1.3** Uploading answers, hunts, and surveys in batches. An answer that arrives twice counts once, and the service checks every one (Commit: b4720e5)
+    - [x] **DD-3.1.4** The app: the new privacy note and the player's agreement, the account screen, and sending answers when there is a connection (Commit: 93ad25a)
+    - [x] **DD-3.1.5** Getting the progress onto another device, and deleting the account with everything in it (Commit: 93ad25a)
+    - [x] **DD-3.1.6** Publishing the service from GitHub, with the steps for the maintainer to set up the key (Commits: df92b44, e98120d)
+    - [x] **DD-3.1.7** Browser tests, documentation, and a demo (Commits: 93ad25a, e98120d)
+  - **Notes:**
+    - The service was tested with a local copy of Cloudflare's database and a simulated fingerprint reader. It has not run at Cloudflare yet, and no real phone has made a passkey for it.
+    - The repository secret `CLOUDFLARE_API_TOKEN` has to be there before the merge. Without it, the deploy workflow stops, and the site stays as it was.
+    - `service/README.md` has the steps for making the token and for deleting the account of a player who writes.
+  - **Follow-ups:**
+    - DD-3.2 has to unpack the stored batches to read the answers (D-097).
+    - Leaderboards need made-up names from a list, because players must not type one (D-095, DD-3.3).
 
 - [ ] **DD-3.2** Shared calibration and confusion-driven answer choices
   - **Detail:** sketch
@@ -906,6 +934,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
   - **Detail:** sketch
   - **Goal:** Everyone can play the same daily round and compare scores.
   - **Depends on:** DD-3.1
+  - **Constraints:** D-095. Names on the leaderboard are made up and come from a list. Players never type one.
   - **Done when:** two accounts receive the same daily round and appear on the leaderboard.
 
 ---

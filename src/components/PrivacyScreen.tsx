@@ -1,0 +1,80 @@
+import { useEffect, useRef } from 'react';
+import { reportAddress } from './addresses';
+import { AccountPrivacy } from './AccountPrivacy';
+
+interface PrivacyScreenProps {
+  onDone: () => void;
+}
+
+/** What happens to the player's data. The home screen links here, for parents too (D-095). */
+export function PrivacyScreen({ onDone }: PrivacyScreenProps) {
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    headingRef.current?.focus();
+  }, []);
+
+  return (
+    <main className="screen about">
+      <h1 ref={headingRef} tabIndex={-1}>
+        Privacy
+      </h1>
+
+      <section className="panel" aria-labelledby="privacy-device">
+        <h2 id="privacy-device">Without an account</h2>
+        <p>
+          You do not need an account to play. DuckDeck has no ads and no tracking. Your answers,
+          your settings, and the photos you download stay on this device. DuckDeck does not send
+          them to anyone, so nobody can restore them for you either.
+        </p>
+        <p>
+          The app comes from GitHub, and the photos come from DuckDeck’s own storage at Cloudflare.
+          Like every website, they can see your internet address when your device loads something
+          from them.
+        </p>
+        <p>
+          To delete everything, clear the data of this site in your browser’s settings. Removing the
+          app from your home screen may not delete it.
+        </p>
+      </section>
+
+      <section className="panel" aria-labelledby="privacy-account">
+        <h2 id="privacy-account">With an account</h2>
+        <p>
+          An account saves your progress and brings it to your other devices. Nothing is sent before
+          you have read this and agreed.
+        </p>
+        <AccountPrivacy />
+      </section>
+
+      <section className="panel" aria-labelledby="privacy-parents">
+        <h2 id="privacy-parents">For parents</h2>
+        <p>
+          Children can play and have an account too, because an account does not say who somebody
+          is. Its random number is used only to run DuckDeck: to sign in, to keep the progress
+          together, and to rate the photos. It is never used to contact anyone, for ads, or to
+          describe a person, and nobody else gets it.
+        </p>
+        <p>
+          You can delete your child’s account under “Account” on their device, with everything in
+          it. You can also write to{' '}
+          <a href={`mailto:${reportAddress}?subject=DuckDeck`}>{reportAddress}</a> with the player
+          number that is shown there, to have it deleted or to ask what is in it.
+        </p>
+      </section>
+
+      <section className="panel" aria-labelledby="privacy-testers">
+        <h2 id="privacy-testers">Beta testers</h2>
+        <p>
+          Beta testers can choose to save their answers to a file and send it to the person who
+          invited them. It holds a random tester code and their answers, not their name. It is used
+          to work out how hard photos are, and to find wrong names. DuckDeck never sends it by
+          itself.
+        </p>
+      </section>
+
+      <button type="button" className="button" onClick={onDone}>
+        Done
+      </button>
+    </main>
+  );
+}

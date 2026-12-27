@@ -16,6 +16,6 @@
     "noEmit": true,
     "types": ["vite/client", "node", "vite-plugin-pwa/client"]
   },
-  "include": ["src", "scripts", "tests", "vite.config.ts", "playwright.config.ts"],
+  "include": ["src", "service", "scripts", "tests", "vite.config.ts", "playwright.config.ts"],
   "exclude": ["src/service-worker"]
 }

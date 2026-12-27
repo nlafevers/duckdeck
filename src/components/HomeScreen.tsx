@@ -38,6 +38,8 @@ interface HomeScreenProps {
   onJournal: () => void;
   onSettings: () => void;
   onDownloads: () => void;
+  onAccount: () => void;
+  onPrivacy: () => void;
   onAbout: () => void;
   onCredits: () => void;
   onRetry: () => void;
@@ -107,6 +109,8 @@ export function HomeScreen({
   onJournal,
   onSettings,
   onDownloads,
+  onAccount,
+  onPrivacy,
   onAbout,
   onCredits,
   onRetry,
@@ -189,6 +193,9 @@ export function HomeScreen({
             <button type="button" className="button button--quiet" onClick={onDownloads}>
               Play offline
             </button>
+            <button type="button" className="button button--quiet" onClick={onAccount}>
+              Account
+            </button>
           </div>
         </>
       )}
@@ -202,6 +209,9 @@ export function HomeScreen({
         <p>For training only. Check your current hunting regulations before you hunt.</p>
         <button type="button" className="link-button" onClick={onAbout}>
           About DuckDeck
+        </button>
+        <button type="button" className="link-button" onClick={onPrivacy}>
+          Privacy
         </button>
         {status === 'ready' && (
           <button type="button" className="link-button" onClick={onCredits}>

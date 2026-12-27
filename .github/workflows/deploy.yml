@@ -14,8 +14,8 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
-# Started by hand on another branch, this only publishes the photos, so that they can be checked
-# before the branch is merged.
+# Started by hand on another branch, this only publishes the photos and the results service, so that
+# they can be checked before the branch is merged.
 jobs:
   photos:
     name: Publish photos
@@ -41,6 +41,27 @@ jobs:
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 
+  # Before the site, so that the app never needs something that the service does not have yet.
+  service:
+    name: Publish results service
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run service:deploy
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+
   build:
     name: Build site
     if: github.ref == 'refs/heads/main'
@@ -64,7 +85,7 @@ jobs:
 
   deploy:
     name: Deploy
-    needs: [photos, build]
+    needs: [photos, service, build]
     runs-on: ubuntu-latest
     environment:
       name: github-pages

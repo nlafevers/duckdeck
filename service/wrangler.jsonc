@@ -1,0 +1,49 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "duckdeck-accounts",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "send_metrics": false,
+  "preview_urls": false,
+  // Nothing about requests is logged, such as internet addresses.
+  "observability": { "enabled": false },
+  "routes": [{ "pattern": "duckdeck-accounts.obnubil8.click", "custom_domain": true }],
+  // Once a day: old challenges, sessions, and accounts that nobody has used for years.
+  "triggers": { "crons": ["17 9 * * *"] },
+  "vars": { "APP_ORIGIN": "https://nlafevers.github.io" },
+  // `npm run service:deploy` fills in the ID of the database.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "duckdeck-accounts", "migrations_dir": "migrations" },
+  ],
+  "ratelimits": [
+    // Signing in and creating accounts, for each internet address.
+    { "name": "SIGN_IN_LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } },
+    // Everything else, for each account.
+    { "name": "ACCOUNT_LIMIT", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } },
+  ],
+  "env": {
+    // For the browser tests, on this computer only.
+    "test": {
+      "routes": [],
+      "triggers": { "crons": [] },
+      "vars": { "APP_ORIGIN": "http://localhost:4173" },
+      "d1_databases": [
+        { "binding": "DB", "database_name": "duckdeck-test", "migrations_dir": "migrations" },
+      ],
+      // All tests come from the same address at once.
+      "ratelimits": [
+        {
+          "name": "SIGN_IN_LIMIT",
+          "namespace_id": "1003",
+          "simple": { "limit": 9999, "period": 60 },
+        },
+        {
+          "name": "ACCOUNT_LIMIT",
+          "namespace_id": "1004",
+          "simple": { "limit": 9999, "period": 60 },
+        },
+      ],
+    },
+  },
+}

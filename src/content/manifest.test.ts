@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { makeCuratedPhoto, makeLibrary, makeTaxon } from './fixtures';
 import { buildPackManifest, findManifestProblems } from './manifest';
-import type { PackManifest, Photo } from './schema';
+import type { LookAlikeChanges, PackManifest, Photo } from './schema';
 
 function build(change: (library: ReturnType<typeof makeLibrary>) => void = () => undefined) {
   const library = makeLibrary();
@@ -44,6 +44,40 @@ describe('buildPackManifest', () => {
       'inat-2-full',
     ]);
     expect(findManifestProblems(manifest)).toEqual([]);
+  });
+
+  it('says nothing about a doubt when a photo is back', () => {
+    const doubt = {
+      pickedInstead: 'mottled-duck',
+      picked: 6,
+      asked: 7,
+      agreeing: 3,
+      found: '2027-02-01',
+    };
+    const manifest = build((library) => {
+      library.curations[0]?.photos.push(makeCuratedPhoto(3, { doubt }));
+    });
+    expect(manifest.photos.map(({ id }) => id)).toContain('inat-3');
+    expect(JSON.stringify(manifest)).not.toContain('doubt');
+    expect(findManifestProblems(manifest)).toEqual([]);
+  });
+
+  it('offers the look-alikes that players mix up, and not those that they tell apart', () => {
+    const lookAlikesAfter = (changes: LookAlikeChanges) =>
+      build((library) => {
+        library.lookAlikeChanges = changes;
+      }).taxa.map(({ lookAlikes }) => lookAlikes);
+    const pair: [string, string] = ['mallard', 'mottled-duck'];
+    expect(lookAlikesAfter({ added: [], removed: [] })).toEqual([['mottled-duck'], ['mallard']]);
+    expect(lookAlikesAfter({ added: [], removed: [pair] })).toEqual([[], []]);
+    const unlisted = build((library) => {
+      for (const taxon of library.taxa) taxon.lookAlikes = [];
+      library.lookAlikeChanges = { added: [pair], removed: [] };
+    });
+    expect(unlisted.taxa.map(({ lookAlikes }) => lookAlikes)).toEqual([
+      ['mottled-duck'],
+      ['mallard'],
+    ]);
   });
 
   it('leaves out taxa, photos, and look-alikes from outside the pack', () => {

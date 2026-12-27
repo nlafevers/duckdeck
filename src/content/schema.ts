@@ -359,8 +359,22 @@ export const identificationsSchema = z.strictObject({
 
 /** A photo accepted during curation, with the crops that become its cards. */
 export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
-  /** Left out of the packs, so that it is new to every beta tester later on (D-066). */
+  /** Left out of the packs, because of a doubt or to stay new to all players (D-066). */
   heldBack: z.literal(true).optional(),
+  /**
+   * The stronger players mostly named another bird. `npm run results:fit` writes this once and holds
+   * the photo back. It stays when the photo returns, so that the same answers do not count again.
+   */
+  doubt: z
+    .strictObject({
+      pickedInstead: idSchema,
+      picked: z.int().positive(),
+      asked: z.int().positive(),
+      /** How many people agreed on the label at the time. */
+      agreeing: z.int().nonnegative(),
+      found: dateSchema,
+    })
+    .optional(),
   /** About the species. */
   identifications: identificationsSchema.optional(),
   /** About the form, when it is tagged. */
@@ -393,14 +407,21 @@ export const difficultyRecordsSchema = z.strictObject({
 });
 export type DifficultyRecords = z.infer<typeof difficultyRecordsSchema>;
 
-/** The worked-out difficulties in the repository. `npm run answers:fit` writes them. */
-export const fittedDifficultySchema = z.strictObject({
-  /** How many testers' answers they come from, and how many answers counted. */
-  testers: z.int().nonnegative(),
+const pairsSchema = z.array(z.tuple([idSchema, idSchema]));
+
+/** How players' mix-ups change the look-alikes in the taxon files, in pairs of taxon IDs. */
+export const lookAlikeChangesSchema = z.strictObject({ added: pairsSchema, removed: pairsSchema });
+export type LookAlikeChanges = z.infer<typeof lookAlikeChangesSchema>;
+
+/** What all players' answers say about the game. `npm run results:fit` writes it (D-099). */
+export const playerResultsSchema = z.strictObject({
+  /** How many players' answers it comes from, and how many answers counted. */
+  players: z.int().nonnegative(),
   answers: z.int().nonnegative(),
   difficulty: difficultyRecordsSchema,
+  lookAlikes: lookAlikeChangesSchema,
 });
-export type FittedDifficulty = z.infer<typeof fittedDifficultySchema>;
+export type PlayerResults = z.infer<typeof playerResultsSchema>;
 
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({

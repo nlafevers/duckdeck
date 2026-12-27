@@ -12,13 +12,17 @@ export function toPhotos({ taxon, photos }: Curation): Photo[] {
   return photos.map((curated) => {
     const photo: Photo &
       Partial<
-        Pick<CuratedPhoto, 'crops' | 'heldBack' | 'identifications' | 'formIdentifications'>
+        Pick<
+          CuratedPhoto,
+          'crops' | 'heldBack' | 'doubt' | 'identifications' | 'formIdentifications'
+        >
       > = {
       ...curated,
       taxon,
     };
     delete photo.crops;
     delete photo.heldBack;
+    delete photo.doubt;
     delete photo.identifications;
     delete photo.formIdentifications;
     return photo;

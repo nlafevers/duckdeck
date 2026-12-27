@@ -2,18 +2,18 @@
 
 Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describes the content model, and `src/content/schema.ts` defines the exact fields. Image files are never stored here (D-016).
 
-| Path                     | Contents                                                                            |
-| :----------------------- | :---------------------------------------------------------------------------------- |
-| `sources.json`           | Publications and pages that other files cite by ID                                  |
-| `taxa/`                  | Taxa: names, group, codes, forms, look-alikes, confusion baselines, and field marks |
-| `look-alike-groups.json` | Groups of similar birds to choose from in ID Challenge Mode                         |
-| `packs/`                 | One file per pack, listing its taxa                                                 |
-| `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them |
-| `taxon-regions/`         | How common each taxon is in each flyway, with sources                               |
-| `curation/`              | Accepted photos, with their credits, tags, and crops                                |
-| `difficulty.json`        | Difficulties worked out from testers' answers. Written by a command, never by hand  |
-| `regulations/`           | Bag limits by state, and the birds without a season, with their official sources    |
-| `photo-files.json`       | Names, sizes, and hashes of the smaller photo copies. Written by a command          |
+| Path                     | Contents                                                                                |
+| :----------------------- | :-------------------------------------------------------------------------------------- |
+| `sources.json`           | Publications and pages that other files cite by ID                                      |
+| `taxa/`                  | Taxa: names, group, codes, forms, look-alikes, confusion baselines, and field marks     |
+| `look-alike-groups.json` | Groups of similar birds to choose from in ID Challenge Mode                             |
+| `packs/`                 | One file per pack, listing its taxa                                                     |
+| `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them     |
+| `taxon-regions/`         | How common each taxon is in each flyway, with sources                                   |
+| `curation/`              | Accepted photos, with their credits, tags, and crops                                    |
+| `results.json`           | Difficulties and look-alikes from players' answers. Written by a command, never by hand |
+| `regulations/`           | Bag limits by state, and the birds without a season, with their official sources        |
+| `photo-files.json`       | Names, sizes, and hashes of the smaller photo copies. Written by a command              |
 
 After any change, run:
 
@@ -149,14 +149,14 @@ The label status says who stands behind the species in a photo (D-067):
 
 The label status covers the species only. A tagged form needs agreement of its own (D-077): two people besides the photographer name it on iNaturalist and nobody names another, or an agency published the photo with it. The counts are in `formIdentifications`, and the command says which forms to remove. Validation refuses a form without that agreement.
 
-When an answer file or a player's report casts doubt on a photo, hold it back at once, and put another photo of the same bird in its place. It can return when more people agree on its name.
+When a player's report casts doubt on a photo, hold it back at once, and put another photo of the same bird in its place. When players' answers do, the monthly run holds it back (see **Results of All Players**).
 
 ### Held-Back Photos
 
 `"heldBack": true` keeps a photo out of the packs. There are two reasons for it:
 
 - Nobody stands behind its species yet, or there is a doubt.
-- It is new to every tester. Up to three photos of each species with at least 14 are kept for later, to see whether the difficulties also hold for photos that nobody has practiced (D-069).
+- It is new to every player. Up to three photos of each species with at least 14 are kept for later, to see whether the difficulties also hold for photos that nobody has practiced (D-069).
 
 ### Tags
 
@@ -258,31 +258,21 @@ The tags for sex, age, and plumage are also the right answers when a question as
 
 To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the guesses to fix a single card.
 
-#### Difficulty From Testers' Answers
+#### Results of All Players
 
-Beta testers send files with their answers (D-064). A command works out from them how hard the photos and questions really are (D-065):
+The answers of players with an account show how hard photos and questions really are (D-099), which birds get mixed up (D-100), and which photos may have the wrong label (D-101). On the first day of each month, the workflow **Results of all players** reads them and works everything out again from the start. If players would notice a difference, it opens a pull request with a report. To start it at another time, use **Run workflow** on [its page](https://github.com/nlafevers/duckdeck/actions/workflows/results.yml).
 
-1. Choose a folder outside this repository, for example `~/duckdeck-answers`. Answer files and the list of codes are never committed.
-2. Make a code for each tester, and send each person their own:
+- Nothing changes until ten players have about 30 answers each. A bird, a photo, or a pair changes only when at least five of them answered it.
+- `results.json` holds the numbers. Never edit it by hand. The next run would undo that.
+- `lookAlikes` in the taxa files stays the starting point, and still needs a source (D-068). `results.json` lists only the pairs that players added or removed.
+- The workflow opens no second pull request while the last one is open. Merge or close it first.
+- GitHub stops the monthly runs of a public repository after 60 days without a commit, and sends an email. The page of the workflow then has a button to start them again.
 
-   ```bash
-   npm run answers:codes -- ~/duckdeck-answers 10
-   ```
+**To check the report**, no knowledge of ducks is needed. Look for anything that seems out of proportion: many photos taken out at once, or far more players than expected. Then close the pull request instead of merging it.
 
-   The codes are added to `codes.txt` in that folder. Delete a line to stop accepting a code.
+**A photo that players doubt** gets `"heldBack": true` and a `doubt` entry: which bird the stronger players named, how many did, and how many people on iNaturalist agreed on the label at that time. `npm run content:labels` says when it can return, which is when two more people agree and nobody disagrees. Then remove `heldBack` and leave `doubt`, so that the same answers do not take it out again. To move the photo to another bird, more people have to agree on that bird first.
 
-3. Save every file that testers send in the same folder, under any name that ends in `.txt`. A file holds everything from that device, so a newer one can replace the older one, unless the tester cleared the browser's data in between. The command counts repeated answers once.
-4. Work out the difficulties:
-
-   ```bash
-   npm run answers:fit -- ~/duckdeck-answers
-   ```
-
-   It writes `difficulty.json`, and prints which photos changed most and which labels need a check. Hold those photos back (`"heldBack": true`) until their label is settled.
-
-5. Open a pull request with the new `difficulty.json`.
-
-A tester's answers count once they have about 30. Run step 4 again after changing tags or first guesses.
+Run the workflow again after changing many tags or the first guesses.
 
 #### Pack Version
 

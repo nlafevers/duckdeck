@@ -1,7 +1,7 @@
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import * as prettier from 'prettier';
-import { countPeopleNeeded, isFormAgreed, judgeLabel } from '../../src/content/labels';
+import { canReturn, countPeopleNeeded, isFormAgreed, judgeLabel } from '../../src/content/labels';
 import type { CuratedPhoto } from '../../src/content/schema';
 import { countFormIdentifications, countIdentifications, fetchObservations } from './inaturalist';
 import { contentDir, loadContent } from './load';
@@ -62,6 +62,10 @@ for (const { taxon: taxonId, photos } of curations) {
       identifications,
       ...(formIdentifications && { formIdentifications }),
     };
+    if (canReturn(judgedPhoto)) {
+      const before = String(judgedPhoto.doubt?.agreeing);
+      notes.push(`${photo.id}: can return (${count}, and ${before} did when players doubted it)`);
+    }
     if (formIdentifications && !isFormAgreed(judgedPhoto)) {
       const { agreeing, disagreeing } = formIdentifications;
       const count = `${String(agreeing)} agree, ${String(disagreeing)} disagree`;

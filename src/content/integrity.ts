@@ -4,6 +4,7 @@ import type {
   Curation,
   DifficultyRecords,
   FederalRegulations,
+  LookAlikeChanges,
   LookAlikeGroup,
   Pack,
   Region,
@@ -28,6 +29,7 @@ export interface ContentLibrary {
   taxonRegions: TaxonRegion[];
   curations: Curation[];
   difficulty: DifficultyRecords;
+  lookAlikeChanges: LookAlikeChanges;
   regulations: Regulations;
 }
 
@@ -54,6 +56,7 @@ export function findIntegrityProblems(library: ContentLibrary): string[] {
     ...findDuplicateProblems(library),
     ...findTaxonProblems(library.taxa),
     ...findLookAlikeGroupProblems(library),
+    ...findLookAlikeChangeProblems(library),
     ...library.regionSets.flatMap(findRegionProblems),
     ...findTaxonRegionProblems(library),
     ...findPackProblems(library),
@@ -125,6 +128,14 @@ function findTaxonProblems(taxa: readonly Taxon[]): string[] {
     }
   }
   return problems;
+}
+
+function findLookAlikeChangeProblems({ taxa, lookAlikeChanges }: ContentLibrary): string[] {
+  const { added, removed } = lookAlikeChanges;
+  const ids = new Set(taxa.map(({ id }) => id));
+  return [...added, ...removed].flatMap((pair) =>
+    pair.filter((id) => !ids.has(id)).map((id) => `Look-alike changes: taxon ${id} does not exist`),
+  );
 }
 
 function findRegionProblems({ regions }: RegionSet): string[] {

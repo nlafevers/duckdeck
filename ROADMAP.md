@@ -860,7 +860,7 @@ Goal: DuckDeck covers all huntable waterfowl plus optional marsh birds, and trai
     - Surveys are saved on the device, so that seen photos and missed birds count as in the other challenges (D-037, D-053)
   - **Constraints:** D-040, D-041, D-053
   - **Out of scope:** badges and streaks of its own for this mode; photos of several species
-  - **Decisions needed:** D-092 to D-094 are proposed. The maintainer has settled their main points: every bird counts, common birds come by more often, and every species counts the same in the score
+  - **Decisions needed:** none. D-092 (which birds come by), D-093 (score and points), and D-094 (saved surveys) are accepted
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: screenshots of the setup, a photo, the report, and the result of a survey

@@ -914,7 +914,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-092: Count every bird in a survey, and let common birds come by more often (2026-12-26)
 
-- **Status:** proposed. The maintainer has chosen that every bird counts, flocks too, and that common birds come by more often. The rest awaits confirmation.
+- **Status:** accepted
 - **Context:** Survey Challenge Mode asks for numbers, but no photo said how many birds it shows. The design does not say which birds come by.
 - **Decision:**
   - Every bird in a photo counts. The number is stored with each card, together with the number of drakes where both sexes are in the picture.
@@ -927,7 +927,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-093: Score a survey by how close each species' number is (2026-12-26)
 
-- **Status:** proposed. The maintainer has chosen that every species counts the same. The point values await confirmation.
+- **Status:** accepted
 - **Context:** A report can miss a species, name one that was not there, or give a number that is slightly off. The score has to weigh these against each other.
 - **Decision:**
   - The closeness of a species is the smaller number divided by the larger one, so 5 for 4 and 4 for 5 are both 80% right. The score is the value of a perfect report times the average closeness of all species that were there or were reported.
@@ -949,7 +949,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-094: Save a survey once it is reported, and review only species missed altogether (2026-12-26)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Photos seen in any mode count as seen (D-037), and birds missed in a challenge come up for review (D-053). A report is about all photos together, so it does not say what the player made of a single one.
 - **Decision:**
   - Every photo of a survey is saved as an answer, in format 7. It is right when the player reported its species, with any number. The survey is a record of its own, with its options, both numbers of each species, and its score.

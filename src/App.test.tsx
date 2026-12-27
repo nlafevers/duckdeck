@@ -12,10 +12,13 @@ import { FakeCache } from './offline/fake-cache';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 import { listHunts, recordHunt } from './storage/hunt-log';
 import { saveBagLimits } from './storage/saved-bag-limits';
+import { listSurveys, recordSurvey } from './storage/survey-log';
 
 vi.mock('./storage/attempt-log', () => ({ listAttempts: vi.fn(), recordAttempt: vi.fn() }));
 
 vi.mock('./storage/hunt-log', () => ({ listHunts: vi.fn(), recordHunt: vi.fn() }));
+
+vi.mock('./storage/survey-log', () => ({ listSurveys: vi.fn(), recordSurvey: vi.fn() }));
 
 vi.mock(import('./packs/site-packs'), async (load) => ({
   ...(await load()),
@@ -30,6 +33,8 @@ beforeEach(() => {
   vi.mocked(recordAttempt).mockResolvedValue();
   vi.mocked(listHunts).mockResolvedValue([]);
   vi.mocked(recordHunt).mockResolvedValue();
+  vi.mocked(listSurveys).mockResolvedValue([]);
+  vi.mocked(recordSurvey).mockResolvedValue();
   vi.stubGlobal(
     'fetch',
     vi.fn(() => Promise.resolve(Response.json(manifest))),
@@ -147,7 +152,7 @@ describe('playing a round', () => {
     // The bird that the player chose is beside the right one.
     expect(screen.getByRole('article', { name: `The answer: ${name}` })).toBeInTheDocument();
     const [saved] = vi.mocked(recordAttempt).mock.calls[0] ?? [];
-    if (saved?.formatVersion !== 6) throw new Error('The answer was not saved');
+    if (saved?.formatVersion !== 7) throw new Error('The answer was not saved');
     const given = saved.parts[0]?.given ?? '';
     const chosen = screen.getByRole('article', { name: `You said: ${names.get(given) ?? ''}` });
     const shown = manifest.photos.find(({ id }) => id === saved.comparedWith);
@@ -157,9 +162,16 @@ describe('playing a round', () => {
 
   it('waits for the photo before accepting an answer', async () => {
     await startRound();
-    for (const choice of choices()) expect(choice).toBeDisabled();
+    // Now and then, the first question of a round asks for typing.
+    const listControls = () => [
+      ...(screen.queryByRole('group', { name: 'Choices' })
+        ? choices()
+        : [screen.getByRole('textbox', { name: 'Species name' })]),
+      screen.getByRole('button', { name: 'I don’t know' }),
+    ];
+    for (const control of listControls()) expect(control).toBeDisabled();
     fireEvent.load(photo());
-    for (const choice of choices()) expect(choice).toBeEnabled();
+    for (const control of listControls()) expect(control).toBeEnabled();
   });
 
   it('credits the photo, and links to its page only after the answer', async () => {
@@ -205,7 +217,7 @@ describe('playing a round', () => {
     expect(new Set(saved.map(({ round }) => round)).size).toBe(1);
     expect(saved.filter(namedSpecies)).toHaveLength(7);
     expect(
-      new Set(saved.map((attempt) => attempt.formatVersion === 6 && attempt.player)).size,
+      new Set(saved.map((attempt) => attempt.formatVersion === 7 && attempt.player)).size,
     ).toBe(1);
 
     await userEvent.click(screen.getByRole('button', { name: 'Play again' }));
@@ -519,7 +531,7 @@ describe('ID Challenge Mode', () => {
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
     const points = savedAnswers()
-      .flatMap((attempt) => (attempt.formatVersion === 6 ? attempt.parts : []))
+      .flatMap((attempt) => (attempt.formatVersion === 7 ? attempt.parts : []))
       .reduce((sum, part) => sum + part.points, 0);
     expect(screen.getByRole('button', { name: 'ID Challenge Mode' })).toHaveTextContent(
       `${String(Math.round(points * 10) / 10)} points`,
@@ -1017,5 +1029,161 @@ describe('sharing answers as a beta tester', () => {
     await enterCode(code);
     await userEvent.click(screen.getByRole('button', { name: 'Share 1 answer' }));
     expect(await screen.findByText('Nothing was sent.')).toBeInTheDocument();
+  });
+});
+
+describe('Survey Challenge Mode', () => {
+  /** Every photo in the fixture shows drakes: one, or three on every third photo. */
+  const counted = {
+    ...manifest,
+    cards: manifest.cards.map((card) => ({
+      ...card,
+      birds: manifest.photos.findIndex(({ id }) => id === card.photo) % 3 === 0 ? 3 : 1,
+    })),
+  };
+
+  beforeEach(() => {
+    vi.mocked(fetch).mockImplementation(() => Promise.resolve(Response.json(counted)));
+  });
+
+  async function openSurvey() {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Survey Challenge Mode' }));
+    await userEvent.click(screen.getByRole('radio', { name: '5' }));
+  }
+
+  const surveyed = () => screen.getByAltText('The birds to count');
+
+  /** Adds the birds on screen to the numbers so far. */
+  function countBirds(totals: Map<string, number>) {
+    const image = counted.photos.find((p) => p.imageUrl === surveyed().getAttribute('src'));
+    const birds = counted.cards.find((card) => card.photo === image?.id)?.birds ?? 0;
+    const name = names.get(image?.taxon ?? '') ?? '';
+    totals.set(name, (totals.get(name) ?? 0) + birds);
+  }
+
+  /** Looks at five photos, and returns how many birds of each species there were. */
+  async function watch(): Promise<Map<string, number>> {
+    const totals = new Map<string, number>();
+    for (let number = 1; number <= 5; number++) {
+      expect(screen.getByText(`Photo ${String(number)} of 5`)).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /Next photo|Write the report/ })).toBeDisabled();
+      countBirds(totals);
+      fireEvent.load(surveyed());
+      await userEvent.click(screen.getByRole('button', { name: /Next photo|Write the report/ }));
+    }
+    expect(screen.getByRole('heading', { name: 'What was there?' })).toHaveFocus();
+    return totals;
+  }
+
+  it('says so when no photo has been counted', async () => {
+    vi.mocked(fetch).mockImplementation(() => Promise.resolve(Response.json(manifest)));
+    render(<App />);
+    const button = await screen.findByRole('button', { name: 'Survey Challenge Mode' });
+    await screen.findByRole('button', { name: 'Learning Mode' });
+    expect(button).toBeDisabled();
+  });
+
+  it('pays the full value for a right report, and saves it', async () => {
+    await openSurvey();
+    const text = screen.getByRole('status').textContent;
+    const value = /earns up to ([\d.]+) points/.exec(text)?.[1] ?? '';
+    await userEvent.click(screen.getByRole('button', { name: 'Start the survey' }));
+    const totals = await watch();
+    expect(screen.getAllByRole('listitem')).toHaveLength(6);
+    for (const [name, count] of totals) {
+      await userEvent.type(screen.getByRole('textbox', { name: `${name}: Birds` }), String(count));
+    }
+    await userEvent.click(screen.getByRole('button', { name: 'File the report' }));
+
+    expect(screen.getByRole('heading', { name: 'A perfect report!' })).toHaveFocus();
+    expect(screen.getByText(`${value} points`)).toBeInTheDocument();
+    for (const [name, count] of totals) {
+      const birds = `${String(count)} ${count === 1 ? 'bird' : 'birds'}`;
+      expect(screen.getByRole('row', { name: `${name} ${birds} ${birds} 100%` })).toBeVisible();
+    }
+    expect(screen.queryByRole('region', { name: 'Species to review' })).not.toBeInTheDocument();
+    expect(vi.mocked(recordSurvey).mock.lastCall).toMatchObject([
+      { length: 5, shown: 5, score: Number(value), value: Number(value) },
+    ]);
+    const answers = vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt);
+    expect(answers).toHaveLength(5);
+    for (const saved of answers) expect(saved).toMatchObject({ mode: 'survey-challenge' });
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    expect(screen.getByRole('button', { name: 'Survey Challenge Mode' })).toHaveTextContent(value);
+  });
+
+  it('takes typed names, drakes, and hens, and lists the species that were missed', async () => {
+    await openSurvey();
+    await userEvent.click(screen.getByRole('radio', { name: 'Type the names' }));
+    await userEvent.click(screen.getByRole('checkbox', { name: /Count drakes and hens apart/ }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start the survey' }));
+    const totals = await watch();
+    const isDuck = (name: string) => name !== 'American Coot';
+    const [first = '', ...missed] = [...totals.keys()].sort(
+      (a, b) => Number(isDuck(b)) - Number(isDuck(a)),
+    );
+
+    // A species that was not there, added by mistake.
+    const box = () => screen.getByRole('textbox', { name: 'Species name' });
+    await userEvent.type(box(), 'Mute Swan{Enter}');
+    await userEvent.click(screen.getByRole('button', { name: 'Remove Mute Swan' }));
+    await userEvent.type(box(), `${first}{Enter}`);
+    expect(box()).toHaveValue('');
+    expect(screen.queryByRole('textbox', { name: 'Mute Swan: Birds' })).not.toBeInTheDocument();
+    for (let bird = 0; bird < (totals.get(first) ?? 0); bird++) {
+      await userEvent.click(
+        screen.getByRole('button', {
+          name: `One more, ${first}: ${isDuck(first) ? 'drakes' : 'birds'}`,
+        }),
+      );
+    }
+    await userEvent.click(screen.getByRole('button', { name: 'File the report' }));
+
+    expect(screen.getByRole('heading', { name: 'Your survey' })).toBeInTheDocument();
+    expect(screen.getByRole('row', { name: new RegExp(`^${first}.*100%$`) })).toBeVisible();
+    const review = screen.getByRole('region', { name: 'Species to review' });
+    for (const name of missed) expect(review).toHaveTextContent(name);
+    expect(review).not.toHaveTextContent(first);
+  });
+
+  it('moves on by itself when the time for a photo is up, and can end early', async () => {
+    await openSurvey();
+    await userEvent.selectOptions(screen.getByLabelText('Time to see each photo'), '2 seconds');
+    vi.useFakeTimers({ shouldAdvanceTime: true });
+    try {
+      fireEvent.click(screen.getByRole('button', { name: 'Start the survey' }));
+      // The time starts when the photo shows.
+      act(() => {
+        vi.advanceTimersByTime(5000);
+      });
+      expect(screen.getByText('Photo 1 of 5')).toBeInTheDocument();
+      fireEvent.load(surveyed());
+      act(() => {
+        vi.advanceTimersByTime(2000);
+      });
+      expect(screen.getByText('Photo 2 of 5')).toBeInTheDocument();
+      fireEvent.load(surveyed());
+      fireEvent.click(screen.getByRole('button', { name: 'Report now' }));
+    } finally {
+      vi.useRealTimers();
+    }
+    expect(screen.getByText(/You saw 2 photos/)).toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Quit' }));
+    expect(screen.getByRole('button', { name: 'Start the survey' })).toBeInTheDocument();
+    expect(recordAttempt).not.toHaveBeenCalled();
+    expect(recordSurvey).not.toHaveBeenCalled();
+  });
+
+  it('skips photos that do not load', async () => {
+    await openSurvey();
+    await userEvent.click(screen.getByRole('button', { name: 'Start the survey' }));
+    fireEvent.error(surveyed());
+    await userEvent.click(screen.getByRole('button', { name: 'Skip this photo' }));
+    expect(screen.getByText('Photo 2 of 5')).toBeInTheDocument();
+    fireEvent.load(surveyed());
+    await userEvent.click(screen.getByRole('button', { name: 'Report now' }));
+    expect(screen.getByText(/You saw 1 photo\./)).toBeInTheDocument();
   });
 });

@@ -4,6 +4,7 @@ import {
   makeAttemptV2,
   makeAttemptV3,
   makeAttemptV5,
+  makeAttemptV6,
   makePlayableManifest,
 } from '../content/fixtures';
 import type { PackManifest } from '../content/schema';
@@ -49,6 +50,7 @@ describe('measure', () => {
       makeAttemptV2({ card }),
       makeAttemptV3({ card }),
       makeAttemptV5({ card }),
+      makeAttemptV6({ card }),
       makeAttempt({ card }),
     ]) {
       expect(attemptSchema.parse(attempt)).toEqual(attempt);

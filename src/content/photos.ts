@@ -63,11 +63,19 @@ export function findPhotoProblems(photos: readonly Photo[], taxa: readonly Taxon
 }
 
 export function findCardProblems(cards: readonly Card[], photos: readonly Photo[]): string[] {
-  const photoIds = new Set(photos.map((photo) => photo.id));
+  const sexes = new Map(photos.map((photo) => [photo.id, photo.tags.sex]));
   return [
     ...findDuplicates(cards.map((card) => card.id)).map((id) => `Duplicate card ID: ${String(id)}`),
     ...cards
-      .filter((card) => !photoIds.has(card.photo))
+      .filter((card) => !sexes.has(card.photo))
       .map((card) => `Card ${card.id}: photo ${card.photo} does not exist`),
+    ...cards.flatMap(({ id, photo, birds, drakes }) => {
+      const isMixed = sexes.get(photo) === 'mixed' && birds !== undefined;
+      if (isMixed && (drakes === undefined || drakes >= birds))
+        return [`Card ${id}: needs a number of drakes that leaves at least one hen`];
+      if (!isMixed && drakes !== undefined)
+        return [`Card ${id}: counts drakes, but its photo does not show both sexes`];
+      return [];
+    }),
   ];
 }

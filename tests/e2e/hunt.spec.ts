@@ -33,6 +33,19 @@ function isDuck({ taxon }: Answer): boolean {
   return duckGroups.includes(taxon.group);
 }
 
+/** Ducks that share a limit in Maine, which one of each kind could go over. */
+const sharedLimits = [
+  ['greater-scaup', 'lesser-scaup'],
+  ['common-eider', 'king-eider'],
+];
+
+function sharesLimit(a: Answer, b: Answer): boolean {
+  return (
+    a.taxon.id === b.taxon.id ||
+    sharedLimits.some((ids) => ids.includes(a.taxon.id) && ids.includes(b.taxon.id))
+  );
+}
+
 /** Decides on the bird on screen, and moves on. */
 async function decide(page: Page, action: 'Fire' | 'Hold', verdict: string | RegExp) {
   const button = page.getByRole('button', { name: action });
@@ -50,7 +63,7 @@ test('a player fills a bag of ducks in Maine', async ({ page }) => {
   await expect(page.getByRole('status')).toContainText('A full bag is 6 birds.');
   await page.getByRole('button', { name: 'Start hunting' }).click();
 
-  // One duck of each kind, and at most three sea ducks, is within every limit of Maine.
+  // One duck for each shared limit, and at most three sea ducks, is within every limit of Maine.
   const bag: Answer[] = [];
   while (bag.length < 6) {
     await expect(page.getByText(`In the bag: ${String(bag.length)} of 6`)).toBeVisible();
@@ -59,7 +72,7 @@ test('a player fills a bag of ducks in Maine', async ({ page }) => {
     const isSafe =
       isDuck(bird) &&
       !closedInMaine.includes(taxon.id) &&
-      bag.every((other) => other.taxon.id !== taxon.id) &&
+      !bag.some((other) => sharesLimit(other, bird)) &&
       (taxon.group !== 'sea-duck' ||
         bag.filter((other) => other.taxon.group === 'sea-duck').length < 3);
     if (isSafe) {

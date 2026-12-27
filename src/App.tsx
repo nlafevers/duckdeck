@@ -15,12 +15,17 @@ import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
 import { ShareScreen } from './components/ShareScreen';
 import { StartingScreen } from './components/StartingScreen';
+import { SurveyReportScreen } from './components/SurveyReportScreen';
+import { SurveyResultScreen } from './components/SurveyResultScreen';
+import { SurveyScreen, type SeenPhoto } from './components/SurveyScreen';
+import { SurveySetupScreen } from './components/SurveySetupScreen';
 import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
-import type { PackManifest } from './content/schema';
+import type { PackManifest, Taxon } from './content/schema';
 import { createPlayer, type StartingLevel } from './engine/player';
 import {
   createAttempt,
   createHuntAttempt,
+  createSurveyAttempts,
   modeOf,
   type Attempt,
   type RoundMode,
@@ -63,12 +68,25 @@ import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
 import { buildReferenceDeck, listBirdStates, measure, type Stats } from './game/stats';
+import {
+  drawList,
+  fileReport,
+  isSurveyable,
+  listSurveyPhotos,
+  planSurvey,
+  highestValue,
+  type FiledSurvey,
+  type Survey,
+  type SurveyReport,
+} from './game/survey';
+import { createSavedSurvey, type SavedSurvey } from './game/survey-log';
 import { collection, lookAlikeGroups } from './packs/collection';
 import { canStorePhotos } from './offline/photo-store';
 import { useDownloads } from './offline/use-downloads';
 import { useOnline } from './offline/use-online';
 import { federalRegulations, regions, stateRegulations, states } from './packs/regulations';
 import { usePacks } from './packs/use-packs';
+import { listHunts, recordHunt } from './storage/hunt-log';
 import { loadPlayerId } from './storage/player-id';
 import { loadAwards, saveAwards } from './storage/saved-awards';
 import { loadBagLimits, saveBagLimits, type SavedBagLimits } from './storage/saved-bag-limits';
@@ -76,9 +94,11 @@ import { loadChallenge, saveChallenge } from './storage/saved-challenge';
 import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadHuntSettings, saveHuntSettings } from './storage/saved-hunt-settings';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
+import { loadSurveySettings, saveSurveySettings } from './storage/saved-survey-settings';
 import { loadTesterCode, saveTesterCode } from './storage/saved-tester';
+import { listSurveys, recordSurvey } from './storage/survey-log';
 import { useAttempts } from './storage/use-attempts';
-import { useHunts } from './storage/use-hunts';
+import { useRecords } from './storage/use-records';
 
 type Screen =
   | { name: 'home' }
@@ -95,6 +115,16 @@ type Screen =
   | { name: 'hunt-setup' }
   | { name: 'hunt'; hunt: Hunt; startedAt: Date }
   | { name: 'hunt-result'; hunt: Hunt; past: readonly HuntedCard[]; end: HuntEnd }
+  | { name: 'survey-setup' }
+  | { name: 'survey'; survey: Survey; startedAt: Date }
+  | {
+      name: 'survey-report';
+      survey: Survey;
+      startedAt: Date;
+      seen: readonly SeenPhoto[];
+      list: readonly Taxon[];
+    }
+  | { name: 'survey-result'; filed: FiledSurvey }
   | ({ name: 'round'; id: string; questions: Question[] } & RoundContext)
   | ({ name: 'summary'; answers: AnsweredQuestion[] } & RoundContext);
 
@@ -111,6 +141,7 @@ interface RoundContext {
 const noManifests: PackManifest[] = [];
 const noAttempts: Attempt[] = [];
 const noHunts: SavedHunt[] = [];
+const noSurveys: SavedSurvey[] = [];
 const neverLegal: ReadonlySet<string> = new Set(
   federalRegulations.noBag.flatMap(({ taxa }) => taxa),
 );
@@ -185,10 +216,12 @@ export function App() {
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
   const filters = useMemo(() => resolveFilters(options, savedFilters), [options, savedFilters]);
   const { attempts, addAttempt } = useAttempts();
-  const { hunts, saveHunt } = useHunts();
+  const { records: hunts, saveRecord: saveHunt } = useRecords(listHunts, recordHunt);
+  const { records: surveys, saveRecord: saveSurvey } = useRecords(listSurveys, recordSurvey);
   /** Hunts since then belong to this session. */
   const [openedAt] = useState(() => new Date().toISOString());
   const [savedHunt, setSavedHunt] = useState(loadHuntSettings);
+  const [surveySettings, setSurveySettings] = useState(loadSurveySettings);
   const online = useOnline();
   const availableDownloads = useMemo(() => listDownloads(manifests), [manifests]);
   const downloads = useDownloads(availableDownloads);
@@ -209,8 +242,9 @@ export function App() {
         level: startingLevel,
         lookAlikeGroups,
         hunts: hunts ?? noHunts,
+        surveys: surveys ?? noSurveys,
       }),
-    [attempts, hunts, manifests, savedAwards, startingLevel],
+    [attempts, hunts, surveys, manifests, savedAwards, startingLevel],
   );
   const { awards } = stats;
   useEffect(() => {
@@ -227,7 +261,10 @@ export function App() {
     : everyPhoto;
   /** Whether everything saved on the device has been read. */
   const isReady =
-    attempts !== null && hunts !== null && (!usesDownloads || downloads.stored !== null);
+    attempts !== null &&
+    hunts !== null &&
+    surveys !== null &&
+    (!usesDownloads || downloads.stored !== null);
   const now = new Date();
   const referenceDeck = useMemo(() => buildReferenceDeck(manifests), [manifests]);
   const knownBirds = listBirdStates(referenceDeck, stats, now.getTime());
@@ -258,6 +295,11 @@ export function App() {
   const huntChoices = useMemo(() => listHuntChoices(huntDeck, huntRules), [huntDeck, huntRules]);
   /** With bags that this place has. */
   const huntSettings = { ...savedHunt, bags: resolveBags(huntChoices, savedHunt.bags) };
+  const surveyPhotos = useMemo(
+    () => listSurveyPhotos(deck, { sexes: surveySettings.sexes }),
+    [deck, surveySettings.sexes],
+  );
+  const surveyValue = highestValue({ settings: surveySettings, suggestNames }, surveyPhotos);
   const streak = practiceStreak(attempts ?? noAttempts, now);
   const specialStreaks = listSpecialStreaks(attempts ?? noAttempts, manifests, now);
 
@@ -340,6 +382,37 @@ export function App() {
     return saveHunt(createSavedHunt(hunt, past, end, context));
   }
 
+  function openSurveySetup() {
+    setScreen({ name: 'survey-setup' });
+  }
+
+  function startSurvey() {
+    const survey = planSurvey(deck, surveySettings, { player: stats.player, suggestNames });
+    if (survey.photos.length === 0) return;
+    setAnswersUnsaved(false);
+    setScreen({ name: 'survey', survey, startedAt: new Date() });
+  }
+
+  function finishSurvey(
+    survey: Survey,
+    startedAt: Date,
+    seen: readonly SeenPhoto[],
+    list: readonly Taxon[],
+    report: SurveyReport,
+  ) {
+    const photos = seen.map(({ photo }) => photo);
+    const filed = fileReport(survey, photos, list, report);
+    const reportedAt = new Date();
+    const answers = createSurveyAttempts(filed, {
+      player: playerId,
+      answeredAt: reportedAt,
+      responseMs: seen.map(({ shownMs }) => shownMs),
+    });
+    const saved = createSavedSurvey(filed, { player: playerId, startedAt, reportedAt });
+    Promise.all([...answers.map(addAttempt), saveSurvey(saved)]).catch(noteUnsaved);
+    setScreen({ name: 'survey-result', filed });
+  }
+
   function noteUnsaved(error: unknown) {
     console.error(error);
     setAnswersUnsaved(true);
@@ -413,10 +486,12 @@ export function App() {
           notices={<HomeNotices onInstallHelp={openDownloads} />}
           challengeable={birdSet !== undefined}
           huntable={huntDeck.photos.length > 0}
+          surveyable={isSurveyable(surveyPhotos) || surveySettings.sexes}
           points={{
             learning: stats.modes.learning.points,
             'id-challenge': stats.modes['id-challenge'].points,
             'hunt-challenge': stats.modes['hunt-challenge'].points,
+            'survey-challenge': stats.modes['survey-challenge'].points,
           }}
           knownBirds={knownBirds}
           streak={showRewards ? streak : 0}
@@ -424,6 +499,7 @@ export function App() {
           onLearn={startRound}
           onChallenge={openChallenge}
           onHunt={openHuntSetup}
+          onSurvey={openSurveySetup}
           onJournal={() => {
             setScreen({ name: 'journal' });
           }}
@@ -649,6 +725,69 @@ export function App() {
         />
       );
     }
+
+    case 'survey-setup':
+      return (
+        <SurveySetupScreen
+          settings={surveySettings}
+          value={surveyValue}
+          playable={isSurveyable(surveyPhotos)}
+          onChange={(changed) => {
+            setSurveySettings(changed);
+            saveSurveySettings(changed);
+          }}
+          onStart={startSurvey}
+          onBack={goHome}
+        />
+      );
+
+    case 'survey': {
+      const { survey, startedAt } = screen;
+      return (
+        <SurveyScreen
+          key={survey.id}
+          survey={survey}
+          onDone={(seen) => {
+            if (seen.length === 0) {
+              openSurveySetup();
+              return;
+            }
+            const photos = seen.map(({ photo }) => photo);
+            const list = survey.settings.naming === 'list' ? drawList(photos, deck) : [];
+            setScreen({ name: 'survey-report', survey, startedAt, seen, list });
+          }}
+        />
+      );
+    }
+
+    case 'survey-report': {
+      const { survey, startedAt, seen, list } = screen;
+      return (
+        <SurveyReportScreen
+          survey={survey}
+          photoCount={seen.length}
+          list={list}
+          names={collection}
+          onFile={(report) => {
+            finishSurvey(survey, startedAt, seen, list, report);
+          }}
+          onQuit={openSurveySetup}
+        />
+      );
+    }
+
+    case 'survey-result':
+      return (
+        <SurveyResultScreen
+          filed={screen.filed}
+          lifetimeScore={stats.modes['survey-challenge'].points}
+          saveFailed={answersUnsaved}
+          onAgain={startSurvey}
+          onChange={openSurveySetup}
+          onLearn={startRound}
+          onHome={goHome}
+        />
+      );
 
     case 'round':
       return (

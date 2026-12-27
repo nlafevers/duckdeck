@@ -78,6 +78,7 @@ body {
 .button:focus-visible,
 .choice:focus-visible,
 .mode:focus-visible,
+.number__button:focus-visible,
 .link-button:focus-visible,
 input:focus-visible,
 select:focus-visible,
@@ -617,6 +618,105 @@ a:focus-visible {
 .hunt__limits ul {
   margin: 0.25rem 0 0;
   padding-left: 1.25rem;
+}
+
+.number {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 0.125rem 0.25rem;
+}
+
+.number label {
+  grid-column: 1 / -1;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.number input {
+  width: 3rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 2px solid var(--color-reed);
+  border-radius: 0.75rem;
+  color: var(--color-ink);
+  background: #fff;
+  font: inherit;
+  text-align: center;
+}
+
+.number__button {
+  width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0.75rem;
+  color: var(--color-marsh);
+  background: var(--color-water);
+  font: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.number__button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.report {
+  width: 100%;
+  margin: 0;
+  padding: 0 1rem;
+  border: 2px solid var(--color-reed);
+  border-radius: 0.75rem;
+  background: #fff;
+  list-style: none;
+  text-align: left;
+}
+
+.report__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+  padding: 0.5rem 0;
+}
+
+.report__row + .report__row {
+  border-top: 1px solid var(--color-water);
+}
+
+.report__row strong {
+  flex: 1 1 9rem;
+}
+
+.report__numbers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+}
+
+.survey {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 0.9375rem;
+  text-align: left;
+}
+
+.survey th,
+.survey td {
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--color-water);
+  vertical-align: top;
+}
+
+.survey__photos {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
 }
 
 .choice--right:disabled {

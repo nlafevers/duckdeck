@@ -137,4 +137,25 @@ describe('findIntegrityProblems', () => {
     });
     expect(problems).toEqual(['Duplicate abundance record: mallard in east']);
   });
+
+  it('reports a number of drakes that does not fit the photo', () => {
+    const card = at(at(at(makeLibrary().curations, 0).photos, 0).crops, 0);
+    const problemsWith = (sex: 'male' | 'mixed', counts: { birds?: number; drakes?: number }) =>
+      problemsAfter((library) => {
+        const photo = at(at(library.curations, 0).photos, 0);
+        photo.tags = { ...photo.tags, sex };
+        photo.crops = [{ ...card, ...counts }];
+      });
+    expect(problemsWith('male', { birds: 2 })).toEqual([]);
+    expect(problemsWith('mixed', {})).toEqual([]);
+    expect(problemsWith('mixed', { birds: 3, drakes: 2 })).toEqual([]);
+    for (const counts of [{ birds: 3 }, { birds: 3, drakes: 3 }]) {
+      expect(problemsWith('mixed', counts)).toEqual([
+        expect.stringMatching(/needs a number of drakes that leaves at least one hen$/),
+      ]);
+    }
+    expect(problemsWith('male', { birds: 3, drakes: 2 })).toEqual([
+      expect.stringMatching(/does not show both sexes$/),
+    ]);
+  });
 });

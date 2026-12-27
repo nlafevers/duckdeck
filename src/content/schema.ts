@@ -333,13 +333,21 @@ export const cropSchema = z
   });
 export type Crop = z.infer<typeof cropSchema>;
 
-/** A photo plus a crop (DESIGN.md §3.5). */
-export const cardSchema = z.strictObject({
+/** More birds than this are not worth counting in a photo. */
+const mostBirds = 12;
+
+const cropFields = {
   id: idSchema,
-  photo: idSchema,
   /** Null shows the whole photo. */
   crop: cropSchema.nullable(),
-});
+  /** How many birds can be seen, all of the same species. Left out when that is not certain. */
+  birds: z.int().min(1).max(mostBirds).optional(),
+  /** How many of them are drakes, when both sexes are there. The others are hens. */
+  drakes: z.int().positive().optional(),
+};
+
+/** A photo plus a crop (DESIGN.md §3.5). */
+export const cardSchema = z.strictObject({ ...cropFields, photo: idSchema });
 export type Card = z.infer<typeof cardSchema>;
 
 /** What people besides the photographer say on iNaturalist. A command keeps it up to date. */
@@ -357,7 +365,7 @@ export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
   identifications: identificationsSchema.optional(),
   /** About the form, when it is tagged. */
   formIdentifications: identificationsSchema.optional(),
-  crops: z.array(z.strictObject({ id: idSchema, crop: cropSchema.nullable() })).min(1),
+  crops: z.array(z.strictObject(cropFields)).min(1),
 });
 export type CuratedPhoto = z.infer<typeof curatedPhotoSchema>;
 
@@ -396,7 +404,7 @@ export type FittedDifficulty = z.infer<typeof fittedDifficultySchema>;
 
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({
-  schemaVersion: z.literal(6),
+  schemaVersion: z.literal(7),
   /** The part after "+" is a mark of the content. The site build adds it (D-074). */
   version: z
     .string()

@@ -242,6 +242,14 @@ The sexes of geese and of all birds in these three packs look alike, or nearly s
 
 Each crop becomes one card, so one photo can give an easy card and a hard one. `"crop": null` uses the whole photo. Otherwise `x`, `y`, `width`, and `height` are fractions of the photo's size, measured from its top left corner. Crop out other species where possible.
 
+`birds` is how many birds the card shows, for Survey Challenge Mode (D-092). Count every bird, also ones in the distance or partly behind another. If the photo's `sex` is `mixed`, add `drakes`, the number of drakes. The others are hens. For any other photo, all birds are of the tagged sex, so leave the number out if one of them is not. A card without a number still comes up in the other modes. Leave the number out when:
+
+- birds overlap so much, or are so far away, that two people could count differently;
+- a bird is cut off at the edge so that players could argue about whether it counts;
+- other species are in the picture;
+- there are more than 12 birds;
+- or a person holds the bird.
+
 ### Difficulty
 
 Nobody rates cards by hand (D-006). The app works out a first guess from the photo's tags, the crop, and the taxon's confusion baseline: one each for telling the species, sex, age, and eclipse plumage. It is measured in steps: one step harder halves the odds of knowing the answer, and the average card is zero. The guesses are in `src/engine/first-guesses.ts` (D-045, D-050). A test fails when new photos move the average more than a quarter of a step from zero. Then change `averageCard` there and raise the engine's version (D-072).

@@ -104,6 +104,29 @@ The mode has rewards of its own (D-057):
 - **Look-alike badges**: one for each group whose birds the player can tell apart, with 9 of the last 10 cards right for every bird in it.
 - **Special streaks** for hens, drakes in eclipse, and young birds. A streak lasts while 9 of the last 10 such cards are right and the day streak goes on.
 
+### 2.7 Survey Challenge Mode
+
+Photos go by one after another, without questions, as when a surveyor scans a marsh (D-092). Then the player reports which species were there, and how many birds of each. The player chooses:
+
+| Choice              | Options                                                                       |
+| :------------------ | :---------------------------------------------------------------------------- |
+| How many photos     | 5, 10, or 20                                                                  |
+| Time for each photo | 2, 3, 5, or 10 seconds, after which the next one comes by itself; or no limit |
+| Naming              | From a list with as many look-alikes as species that were there, or by typing |
+| Drakes and hens     | Counted together, or apart where they look different                          |
+
+**What comes by.** The birds are those of the player's flyways and packs, and common birds come by more often. Every bird in a photo counts, so a photo of a flock adds several. About half of the photos show a species that already came by, so that there is something to add up: ten photos show about five species and 15 birds. Only photos whose birds have been counted are used (§3.5).
+
+```math
+\text{score} = V\cdot\frac{1}{k}\sum_{i=1}^{k}\frac{\min(s_i, r_i)}{\max(s_i, r_i)}
+```
+
+- `V` is the value of a report without a mistake: the points for each photo, added up (D-093). They follow from fair odds, like all points (§4.7), so shorter times, typed names, and counting drakes and hens apart raise them.
+- `s` birds of a species were there, and the player reported `r`. Every one of the `k` species that were there or were reported counts the same, however many birds it had. When drakes and hens are counted apart, the numbers of both are added up above and below the line.
+- A species that was missed counts as zero, and so does one that was not there. The score is never below zero.
+
+The result shows the report beside what was there, and all photos again. A species that the player did not report at all comes up for review in Learning Mode (D-094).
+
 ---
 
 ## 3. Content Model
@@ -277,21 +300,23 @@ These are automatic tests with simulated players. A change to the engine must ke
 
 ### 4.9 Every number and where it comes from
 
-| Number                                                                     | Kind                                  |
-| :------------------------------------------------------------------------- | :------------------------------------ |
-| One step = half the odds; zero = the average card of the core pack (D-072) | Definition                            |
-| The typical player's 80%                                                   | Definition                            |
-| Chance of a lucky guess                                                    | Follows from the question             |
-| Difficulty of birds, views, photos, and questions                          | Learned from all players              |
-| Skill, uncertainty, and strength and half-life of memory                   | Learned from this player              |
-| How fast memory grows and fades at first                                   | Guess, from simulation (D-046)        |
-| Target of 80% right                                                        | Choice, between published findings    |
-| Spread of a round: one step                                                | Choice, to be tested for feel         |
-| About 30 answers before a new player counts                                | Choice, from simulation               |
-| Cost of a bad shot in hunting: 1, 2, or 3                                  | The player's choice                   |
-| 3 in 10 birds of a hunt may not be shot                                    | Choice, checked by simulation (D-089) |
-| A hidden bag count and a strict hunt: half a step each                     | Guess (D-090)                         |
-| Twice the points when a wrong name is a bad shot                           | Choice, for players who know (D-090)  |
+| Number                                                                                               | Kind                                     |
+| :--------------------------------------------------------------------------------------------------- | :--------------------------------------- |
+| One step = half the odds; zero = the average card of the core pack (D-072)                           | Definition                               |
+| The typical player's 80%                                                                             | Definition                               |
+| Chance of a lucky guess                                                                              | Follows from the question                |
+| Difficulty of birds, views, photos, and questions                                                    | Learned from all players                 |
+| Skill, uncertainty, and strength and half-life of memory                                             | Learned from this player                 |
+| How fast memory grows and fades at first                                                             | Guess, from simulation (D-046)           |
+| Target of 80% right                                                                                  | Choice, between published findings       |
+| Spread of a round: one step                                                                          | Choice, to be tested for feel            |
+| About 30 answers before a new player counts                                                          | Choice, from simulation                  |
+| Cost of a bad shot in hunting: 1, 2, or 3                                                            | The player's choice                      |
+| In a survey, half the photos bring a species back, and 4 in 10 show several birds when there are any | Choice, checked by simulation (D-092)    |
+| 3 in 10 birds of a hunt may not be shot                                                              | Choice, checked by simulation (D-089)    |
+| Keeping count of a survey: half a step                                                               | Guess, as for a hidden bag count (D-093) |
+| A hidden bag count and a strict hunt: half a step each                                               | Guess (D-090)                            |
+| Twice the points when a wrong name is a bad shot                                                     | Choice, for players who know (D-090)     |
 
 ---
 
@@ -303,7 +328,7 @@ These are automatic tests with simulated players. A change to the engine must ke
 GitHub repo ──CI──▶ GitHub Pages            (app code: HTML, JS, CSS, pack manifests)
                     Cloudflare R2            (smaller copies of the photos)
 Player's phone ◀── browser loads app, installs to home screen, downloads packs
-                   IndexedDB: attempt log, hunts
+                   IndexedDB: attempt log, hunts, surveys
                    Service worker cache: app shell and downloaded packs
 ```
 
@@ -312,7 +337,7 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
 - **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed. Testers read what their answer file holds, who gets it, and what for, before they share it (D-064).
-- **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037). Each bird of a hunt is an answer too. The hunt itself, with its options and its score, is a second record that is updated after every bird (D-091).
+- **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037). Each bird of a hunt is an answer too. The hunt itself, with its options and its score, is a second record that is updated after every bird (D-091). Surveys work the same way, with one answer for each photo, but are saved only once the player reports (D-094).
 - **Shared answers before Phase 3**: beta testers can send their answer file to the person who invited them, through their phone's share menu. The file holds a random tester code instead of a name (D-064). A script fits the difficulties for the next photo pack (D-065).
 
 ### 5.2 Content pipeline

@@ -5,6 +5,7 @@ import {
   makeAttemptV3,
   makeAttemptV4,
   makeAttemptV5,
+  makeAttemptV6,
   makeTaxon,
 } from '../content/fixtures';
 import { mergeAnswerFiles, nameAnswerFile, readAnswerFile, writeAnswerFile } from './answer-file';
@@ -21,6 +22,7 @@ describe('the answer file', () => {
       makeAttemptV3({ player, typed: 'My name is Pat' }),
       makeAttemptV4({ player, typed: 'My name is Pat' }),
       makeAttemptV5({ player, typed: 'My name is Pat' }),
+      makeAttemptV6({ player, typed: 'My name is Pat' }),
       makeAttempt({ player, typed: 'My name is Pat' }),
     ];
     const text = writeAnswerFile(attempts, { tester, startingLevel: 'average' });

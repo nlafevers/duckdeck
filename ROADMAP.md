@@ -959,12 +959,24 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - The maintainer has to allow GitHub's workflows to open pull requests once (`service/README.md`).
     - The photos held back to check the difficulties later (D-069) can come out once enough players have answered the others.
 
-- [ ] **DD-3.3** Daily challenge and leaderboards
+- [-] **DD-3.3** Daily challenge and leaderboards (Branch: milestone/dd-3.3-daily-challenge)
   - **Detail:** sketch
   - **Goal:** Everyone can play the same daily round and compare scores.
   - **Depends on:** DD-3.1
   - **Constraints:** D-095. Names on the leaderboard are made up and come from a list. Players never type one.
+  - **Decisions needed:** which birds and which game the daily challenge has; who appears on the leaderboard; which rankings there are
   - **Done when:** two accounts receive the same daily round and appear on the leaderboard.
+  - **Plan** (proposed, built on the recommended options below):
+    - [ ] **DD-3.3.1** Questions that the daily challenge can draw from, made with the packs
+    - [ ] **DD-3.3.2** The service picks the round of each day once, gives everyone the same one, and scores the answers itself. Only a player's first try counts
+    - [ ] **DD-3.3.3** Made-up names from a list, and joining and leaving the leaderboard
+    - [ ] **DD-3.3.4** The daily challenge in the app, also for players without an account
+    - [ ] **DD-3.3.5** The leaderboard in the app
+    - [ ] **DD-3.3.6** The privacy note, documentation, and a demo
+  - **Blocked:** 2026-12-27, unsettled decisions. The milestone is a sketch, so the plan needs approval too.
+    - The round: (a) ten ducks and geese to name, from easy to hard, choosing among look-alikes, 20 seconds each; (b) the same with birds from all packs; (c) another mode every day. Recommendation: (a). Hunters know these birds, and everyone has them.
+    - The leaderboard: (a) only players who join it; (b) every player with an account. Recommendation: (a), because children have accounts too.
+    - Rankings: (a) today and this week; (b) only today; (c) today, this week, and all time. Recommendation: (a). New players get a fresh start every Monday.
 
 ---
 

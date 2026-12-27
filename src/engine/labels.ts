@@ -6,9 +6,9 @@ import type { CountedPart } from './shared-answers';
  * different birds. A wrong label makes the players who know birds best agree on another one.
  */
 
-/** Fewer answers than this, from the stronger half of the players, prove nothing. */
+/** Fewer players than this who name the same other bird prove nothing. With three, good photos were doubted. */
 const fewestVotes = 5;
-/** More than this share of them has to agree. */
+/** More than this share of the stronger half has to agree. */
 const majority = 0.5;
 
 export interface SuspectLabel {
@@ -50,7 +50,7 @@ function judgeLabel(answers: readonly CountedPart[]): SuspectLabel[] {
       const picked = able.filter(({ given }) => given === bird).length;
       return { pickedInstead: bird, asked: able.length, picked };
     })
-    .filter(({ asked, picked }) => asked >= fewestVotes && picked / asked > majority)
+    .filter(({ asked, picked }) => picked >= fewestVotes && picked / asked > majority)
     .sort((a, b) => b.picked - a.picked);
   return most ? [{ photo, label: taxon.id, ...most }] : [];
 }

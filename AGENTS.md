@@ -55,7 +55,7 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
 - **No AI attribution.** Commit messages, pull request titles, pull request descriptions, and branch names never mention or link to AI agents, models, coding tools, or agent sessions. No agent `Co-authored-by` trailers, no "Generated with" footers, no session URLs.
 - Never commit secrets, API keys, or credentials.
 - Never commit photos to this repository (see **Content Rules**).
-- Never commit beta testers' answer files or the list of tester codes (D-064).
+- Never commit or print a player's answers, not even without a name. The repository, pull requests, and workflow logs are public, so only totals over at least five players may appear there (D-099).
 
 ## Commands
 
@@ -80,8 +80,7 @@ npm run content:labels # count again how many people agree on each photo's speci
 npm run content:build -- <pack ID>            # build and validate a pack manifest
 npm run content:photos # make smaller copies of new pack photos
 npm run content:publish    # upload missing copies and check them all (the deploy workflow runs this)
-npm run answers:codes -- <folder> [how many]  # make codes for beta testers
-npm run answers:fit -- <folder>               # work out difficulties from testers' answer files
+npm run results:fit -- <report file>          # work out difficulties and look-alikes from all accounts (a monthly workflow runs this)
 npm run service:test    # the results service on this computer, with a test database, at http://localhost:8787
 npm run service:deploy     # publish the results service (the deploy workflow runs this)
 npm run engine:report  # how the game engine handles simulated players

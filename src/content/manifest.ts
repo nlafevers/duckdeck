@@ -1,3 +1,4 @@
+import { applyLookAlikeChanges } from '../engine/look-alikes';
 import { listReleased, toCards, toPhotos } from './curation';
 import { findIntegrityProblems, type ContentLibrary } from './integrity';
 import { findCardProblems, findPhotoProblems } from './photos';
@@ -26,6 +27,7 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       taxonRegions,
       curations: [],
       difficulty,
+      lookAlikeChanges: { added: [], removed: [] },
       regulations: { federal: null, states: [] },
     }),
     ...findPhotoProblems(photos, taxa),
@@ -86,7 +88,9 @@ export function buildPackManifest(
     regionSets: library.regionSets,
     taxa: ownTaxa.map((taxon) => ({
       ...taxon,
-      lookAlikes: taxon.lookAlikes.filter((id) => inPack.has(id)),
+      lookAlikes: applyLookAlikeChanges(taxon, library.lookAlikeChanges).filter((id) =>
+        inPack.has(id),
+      ),
     })),
     taxonRegions,
     photos,

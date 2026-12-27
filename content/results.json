@@ -1,10 +1,14 @@
 {
-  "testers": 0,
+  "players": 0,
   "answers": 0,
   "difficulty": {
     "bird": {},
     "view": {},
     "photo": {},
     "question": {}
+  },
+  "lookAlikes": {
+    "added": [],
+    "removed": []
   }
 }

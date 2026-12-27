@@ -18,7 +18,6 @@ import { OfflineScreen } from './components/OfflineScreen';
 import { PrivacyScreen } from './components/PrivacyScreen';
 import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
-import { ShareScreen } from './components/ShareScreen';
 import { StartingScreen } from './components/StartingScreen';
 import { SurveyReportScreen } from './components/SurveyReportScreen';
 import { SurveyResultScreen } from './components/SurveyResultScreen';
@@ -100,7 +99,6 @@ import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadHuntSettings, saveHuntSettings } from './storage/saved-hunt-settings';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
 import { loadSurveySettings, saveSurveySettings } from './storage/saved-survey-settings';
-import { loadTesterCode, saveTesterCode } from './storage/saved-tester';
 import { listSurveys, recordSurvey } from './storage/survey-log';
 import { useAttempts } from './storage/use-attempts';
 import { useRecords } from './storage/use-records';
@@ -113,7 +111,6 @@ type Screen =
   | { name: 'downloads' }
   | { name: 'privacy'; from: 'home' | 'about' | 'account' }
   | { name: 'credits' }
-  | { name: 'share' }
   | { name: 'starting-question' }
   | { name: 'outgrown' }
   | { name: 'challenge' }
@@ -214,8 +211,6 @@ export function App() {
   const [limitsUnsaved, setLimitsUnsaved] = useState(false);
   const [settingsUnsaved, setSettingsUnsaved] = useState(false);
   const [answersUnsaved, setAnswersUnsaved] = useState(false);
-  const [testerCode, setTesterCode] = useState(loadTesterCode);
-  const [testerUnsaved, setTesterUnsaved] = useState(false);
 
   const manifests = packs.status === 'ready' ? packs.manifests : noManifests;
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
@@ -591,9 +586,6 @@ export function App() {
           onBagLimits={() => {
             setScreen({ name: 'bag-limits', from: 'settings' });
           }}
-          onShare={() => {
-            setScreen({ name: 'share' });
-          }}
           onDone={goHome}
         />
       );
@@ -688,21 +680,6 @@ export function App() {
 
     case 'credits':
       return <CreditsScreen manifests={manifests} onDone={goHome} />;
-
-    case 'share':
-      return (
-        <ShareScreen
-          attempts={attempts ?? noAttempts}
-          startingLevel={startingLevel}
-          code={testerCode}
-          saveFailed={testerUnsaved}
-          onCodeChange={(code) => {
-            setTesterCode(code);
-            setTesterUnsaved(!saveTesterCode(code));
-          }}
-          onDone={goHome}
-        />
-      );
 
     case 'starting-question':
       return <StartingScreen onChoose={chooseLevel} onBack={goHome} />;

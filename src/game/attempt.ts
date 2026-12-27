@@ -174,8 +174,8 @@ export type Attempt = z.infer<typeof attemptSchema>;
 type EarlierAttempt = Extract<Attempt, { formatVersion: 1 | 2 }>;
 
 /**
- * An answer as testers share it (D-064). Reading one drops the device's random ID, which the tester
- * code replaces, and the exact text that the player typed, because people can type anything.
+ * An answer as a player's account keeps it (D-095). Reading one drops the device's random ID and the
+ * exact text that the player typed, because people can type anything.
  */
 const unshared = { player: true, typed: true } as const;
 export const sharedAttemptSchema = z.discriminatedUnion('formatVersion', [

@@ -206,6 +206,7 @@ export function makeLibrary(): ContentLibrary {
       { taxon: 'mottled-duck', photos: [makeCuratedPhoto(2)] },
     ],
     difficulty: noDifficulty,
+    lookAlikeChanges: { added: [], removed: [] },
     regulations: { federal: makeFederalRegulations(), states: [makeStateRegulations()] },
   };
 }

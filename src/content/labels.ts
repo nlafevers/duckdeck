@@ -42,6 +42,16 @@ export function judgeLabel(photo: CuratedPhoto, taxon: Taxon): CuratedPhoto['lab
   return disagreeing === 0 && agreeing >= needed ? 'agreed' : 'unverified';
 }
 
+/**
+ * Whether a photo that players doubted can come back: since then, as many people as a new photo
+ * needs have agreed on its label, and nobody disagrees.
+ */
+export function canReturn({ heldBack, doubt, identifications }: CuratedPhoto): boolean {
+  if (!heldBack || !doubt || !identifications) return false;
+  const { agreeing, disagreeing } = identifications;
+  return disagreeing === 0 && agreeing >= doubt.agreeing + peopleNeeded;
+}
+
 /** Photos whose label status does not fit the rule, and unverified ones that are not held back. */
 export function findLabelProblems(
   curations: readonly Curation[],

@@ -17,8 +17,6 @@ interface SettingsScreenProps {
   onChange: (filters: Filters) => void;
   onPreferencesChange: (preferences: Preferences) => void;
   onBagLimits: () => void;
-  /** Opens the screen for beta testers. */
-  onShare: () => void;
   onDone: () => void;
 }
 
@@ -32,7 +30,6 @@ export function SettingsScreen({
   onChange,
   onPreferencesChange,
   onBagLimits,
-  onShare,
   onDone,
 }: SettingsScreenProps) {
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -148,9 +145,6 @@ export function SettingsScreen({
       </button>
       <button type="button" className="link-button" onClick={onBagLimits}>
         Bag limits
-      </button>
-      <button type="button" className="link-button" onClick={onShare}>
-        I’m a beta tester
       </button>
     </main>
   );

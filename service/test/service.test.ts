@@ -16,6 +16,7 @@ import {
 } from '../../src/account/protocol';
 import { mostRecords, toShared, type SharedRecords } from '../../src/account/records';
 import { makeAttempt, makeAttemptV2 } from '../../src/content/fixtures';
+import { loadPlayers } from '../../scripts/results/accounts';
 import { cleanUp } from '../src/clean-up';
 import type { Env } from '../src/env';
 import service from '../src/index';
@@ -398,5 +399,78 @@ describe('the service', () => {
     await cleanUp(env, new Date(Date.now() + 1130 * day));
     expect(await countRows('accounts')).toBe(0);
     expect(await countRows('passkeys')).toBe(0);
+  });
+});
+
+describe('answers for working out the results', () => {
+  const load = (pageSize?: number) =>
+    loadPlayers(
+      async (sql, parameters) => {
+        const { results } = await env.DB.prepare(sql)
+          .bind(...parameters)
+          .all();
+        return results;
+      },
+      new Map(),
+      pageSize,
+    );
+  const answersOf = (players: Awaited<ReturnType<typeof load>>) =>
+    players.map(({ level, answers }) => ({ level, count: answers.length }));
+
+  it('hold everything that each player answered, and not who it was', async () => {
+    const [first, second] = [
+      (await signUp({ ...noProfile, startingLevel: 'expert' })).account,
+      (await signUp()).account,
+    ];
+    await send('POST /records?after=0', { session: first.session, body: makeRecords(3) });
+    await send('POST /records?after=0', { session: second.session, body: makeRecords(2) });
+    await send('POST /records?after=0', { session: first.session, body: makeRecords(4) });
+
+    const players = await load();
+    expect(answersOf(players)).toEqual([
+      { level: 'expert', count: 7 },
+      { level: undefined, count: 2 },
+    ]);
+    const { results } = await env.DB.prepare('SELECT id FROM accounts').all<{ id: string }>();
+    for (const { id } of results) expect(JSON.stringify(players)).not.toContain(id);
+  });
+
+  it('come from every page', async () => {
+    const { session } = (await signUp()).account;
+    for (let batch = 0; batch < 5; batch++) {
+      await send('POST /records?after=0', { session, body: makeRecords(1) });
+    }
+    expect(answersOf(await load(2))).toEqual([{ level: undefined, count: 5 }]);
+  });
+
+  it('count once when a second player goes on with the progress on a device', async () => {
+    const [first, second] = [(await signUp()).account, (await signUp()).account];
+    const { answers } = makeRecords(3);
+    const more = makeRecords(1).answers;
+    const body = { answers, hunts: [], surveys: [] };
+    await send('POST /records?after=0', { session: first.session, body });
+    await send('POST /records?after=0', {
+      session: second.session,
+      body: { ...body, answers: [...answers, ...more] },
+    });
+    expect(answersOf(await load()).map(({ count }) => count)).toEqual([3, 1]);
+  });
+
+  it('leave out players who have not agreed to the current privacy note', async () => {
+    const { session } = (await signUp()).account;
+    await send('POST /records?after=0', { session, body: makeRecords(3) });
+    await env.DB.prepare('UPDATE accounts SET agreed = ?')
+      .bind(privacyVersion - 1)
+      .run();
+    expect(await load()).toEqual([]);
+  });
+
+  it('are never part of an error message', async () => {
+    const { session } = (await signUp()).account;
+    await send('POST /records?after=0', { session, body: makeRecords(1) });
+    await env.DB.prepare('UPDATE batches SET body = ?')
+      .bind(new Uint8Array([1, 2, 3]))
+      .run();
+    await expect(load()).rejects.toThrow(/^Batch \d+ cannot be read$/);
   });
 });

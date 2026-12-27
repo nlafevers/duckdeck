@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { makeCuratedPhoto, makeForm, makeForms, makeTaxon } from './fixtures';
-import { findLabelProblems, isFormAgreed, isHardToName, judgeLabel } from './labels';
+import { canReturn, findLabelProblems, isFormAgreed, isHardToName, judgeLabel } from './labels';
 import type { CuratedPhoto } from './schema';
 
 const mallard = makeTaxon('mallard');
@@ -34,6 +34,22 @@ describe('judgeLabel', () => {
   it('accepts what a wildlife agency published, and keeps what an expert verified', () => {
     expect(judgeLabel(photoWith(0, 0, { source: 'usfws' }), mallard)).toBe('agreed');
     expect(judgeLabel(photoWith(0, 1, { labelStatus: 'verified' }), mallard)).toBe('verified');
+  });
+});
+
+describe('canReturn', () => {
+  const doubt = { pickedInstead: 'gadwall', picked: 6, asked: 7, agreeing: 3, found: '2027-02-01' };
+
+  it('needs two more people than when players doubted the photo, and nobody against', () => {
+    const doubted = { heldBack: true, doubt } as const;
+    expect(canReturn(photoWith(4, 0, doubted))).toBe(false);
+    expect(canReturn(photoWith(5, 0, doubted))).toBe(true);
+    expect(canReturn(photoWith(5, 1, doubted))).toBe(false);
+  });
+
+  it('is only about photos that are held back because of a doubt', () => {
+    expect(canReturn(photoWith(5, 0, { heldBack: true }))).toBe(false);
+    expect(canReturn(photoWith(5, 0, { doubt }))).toBe(false);
   });
 });
 

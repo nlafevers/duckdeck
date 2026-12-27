@@ -5,7 +5,7 @@ import type { ContentLibrary } from '../../src/content/integrity';
 import {
   curationSchema,
   federalRegulationsSchema,
-  fittedDifficultySchema,
+  playerResultsSchema,
   lookAlikeGroupSchema,
   packSchema,
   regionSetSchema,
@@ -72,7 +72,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     regionSets,
     taxonRegions,
     curations,
-    fitted,
+    results,
     federal,
     states,
   ] = await Promise.all([
@@ -83,7 +83,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     readFolder('region-sets', regionSetSchema),
     readFolder('taxon-regions', z.array(taxonRegionSchema)),
     readFolder('curation', curationSchema),
-    readRecords(path.join(dir, 'difficulty.json'), fittedDifficultySchema),
+    readRecords(path.join(dir, 'results.json'), playerResultsSchema),
     readRecords(path.join(dir, 'regulations/federal.json'), federalRegulationsSchema),
     readFolder('regulations/states', stateRegulationsSchema),
   ]);
@@ -97,7 +97,8 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
       regionSets,
       taxonRegions: taxonRegions.flat(),
       curations,
-      difficulty: fitted[0]?.difficulty ?? { bird: {}, view: {}, photo: {}, question: {} },
+      difficulty: results[0]?.difficulty ?? { bird: {}, view: {}, photo: {}, question: {} },
+      lookAlikeChanges: results[0]?.lookAlikes ?? { added: [], removed: [] },
       regulations: { federal: federal[0] ?? null, states },
     },
     problems,

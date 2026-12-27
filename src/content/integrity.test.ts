@@ -37,6 +37,14 @@ describe('findIntegrityProblems', () => {
     expect(problems).toEqual(['Taxon mallard: look-alike phantom-duck does not exist']);
   });
 
+  it('reports a learned look-alike that does not exist', () => {
+    const problems = problemsAfter((library) => {
+      library.lookAlikeChanges = { added: [['mallard', 'phantom-duck']], removed: [] };
+    });
+    expect(problems).toHaveLength(1);
+    expect(problems[0]).toContain('phantom-duck');
+  });
+
   it('reports a look-alike pair listed on one side only', () => {
     const problems = problemsAfter((library) => {
       at(library.taxa, 1).lookAlikes = [];

@@ -26,12 +26,15 @@ export function AccountPrivacy() {
       </p>
       <p>
         <strong>What it is for:</strong> your own progress on all of your devices, and working out
-        how hard each photo is. Nobody sells your answers or shows them to others. Only totals over
-        many players become part of the game.
+        how hard each photo is, which birds get mixed up, and which photos may show another bird.
+        Nobody sells your answers or shows them to others. Only totals over many players become part
+        of the game.
       </p>
       <p>
         <strong>Where it is:</strong> at Cloudflare, the company that also stores the photos. Like
-        every website, it can see your internet address. DuckDeck does not keep that.
+        every website, it can see your internet address. DuckDeck does not keep that. Once a month,
+        a computer at GitHub, the company that hosts the app, works out the totals. It gets the
+        answers without your player number, and keeps none of them.
       </p>
       <p>
         <strong>For how long:</strong> until you delete the account, which you can do at any time,

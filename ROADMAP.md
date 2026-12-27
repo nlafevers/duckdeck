@@ -532,7 +532,7 @@ Goal: anyone can open DuckDeck on a phone, install it, download the Ducks & Coot
     - Installing works on a real Android phone. Downloading failed there for photos that a round had already shown, which PR #16 fixes. The browser tests missed it, because they stand in for the photos' site and that turns off the browser's cache.
     - Downloading and playing in airplane mode work on the Android phone since PR #16. Nobody has tried an iPhone yet.
     - The build tool behind the service worker (`workbox-build` 7.4.1) uses a version of `glob` with a moderate security notice. It runs only during the build, on the project's own files. Update it when there is a fixed version.
-    - Players on iPhones cannot move progress from the browser to the installed app. The answer file of DD-1.16 could become a way to do that.
+    - Players on iPhones cannot move progress from the browser to the installed app. An account moves it (DD-3.1).
 
 - [x] **DD-1.11** Credits, about, and disclaimers (Branch: milestone/dd-1.11-credits-about, PR: #17)
   - **Detail:** ready
@@ -924,11 +924,40 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - DD-3.2 has to unpack the stored batches to read the answers (D-097).
     - Leaderboards need made-up names from a list, because players must not type one (D-095, DD-3.3).
 
-- [ ] **DD-3.2** Shared calibration and confusion-driven answer choices
-  - **Detail:** sketch
+- [x] **DD-3.2** Shared calibration and confusion-driven answer choices (Branch: milestone/dd-3.2-shared-calibration, PR: #32)
   - **Goal:** Photo difficulty and wrong answer choices come from all players' results, without answer files.
   - **Depends on:** DD-3.1
-  - **Done when:** a card most players miss rises in difficulty after recalculation, and suspected mislabels are flagged for review (`DESIGN.md` §4.4).
+  - **Scope:**
+    - Reading the answers of all accounts from the service, without the player numbers
+    - Difficulty from all of them, with a smallest number of players, so that no single player's answers show and careless ones hardly count
+    - Wrong choices from the birds that players really mix up, with the look-alike lists as the starting point
+    - Photos whose label the stronger players doubt are held back until more people agree
+    - A monthly run on GitHub that opens a pull request with the changes and a report
+    - A privacy note that names the new use, and asks players to agree again
+    - Answer files, tester codes, and their screen are removed
+  - **Constraints:** D-037, D-065, D-067, D-095. The repository is public, so no single player's answers may show up in it, in a pull request, or in the log of a workflow.
+  - **Decisions needed:** none. The maintainer chose a monthly pull request (D-099) and retiring the answer files (D-102).
+  - **Done when:**
+    - A test shows that a card most players miss rises in difficulty after recalculation
+    - A test shows that suspected mislabels are found and held back (`DESIGN.md` §4.4)
+    - A test shows that a pair that players mix up joins the look-alikes, and that a few players or chance cannot do that
+    - A test shows that nothing changes with fewer than ten players, and that no number rests on fewer than five
+    - Tests read the answers from a local copy of the service's database, and find no player number in what comes back
+    - Demo: the report from 150 simulated accounts, and the changed privacy note
+  - **Tasks:**
+    - [x] **DD-3.2.1** Reading all accounts' answers, and working out difficulty from them (Commit: fe5bb02)
+    - [x] **DD-3.2.2** Look-alikes from the birds that players mix up (Commit: aeb3bb1)
+    - [x] **DD-3.2.3** Doubtful photos are held back, and the command that checks labels says when they can return (Commits: aeb3bb1, fe5bb02)
+    - [x] **DD-3.2.4** The monthly run and its pull request (Commit: a66f493)
+    - [x] **DD-3.2.5** The privacy note, and removing the answer files (Commit: 5fe4197)
+    - [x] **DD-3.2.6** Documentation (Commit: 830bb71)
+  - **Notes:**
+    - The new decisions are D-099 to D-102 (accepted).
+    - `content/results.json` stays empty until ten players have about 30 answers each. Until then, difficulties are the first guesses.
+    - A trial with 150 simulated accounts first changed 18 look-alike pairs by mistake. Pairs now change only when the answers leave little doubt, typed names count only for birds that the player practices, and photos with a doubtful label are left out. After that, exactly the three pairs changed that should.
+  - **Follow-ups:**
+    - The maintainer has to allow GitHub's workflows to open pull requests once (`service/README.md`).
+    - The photos held back to check the difficulties later (D-069) can come out once enough players have answered the others.
 
 - [ ] **DD-3.3** Daily challenge and leaderboards
   - **Detail:** sketch

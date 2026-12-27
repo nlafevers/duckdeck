@@ -936,7 +936,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - A privacy note that names the new use, and asks players to agree again
     - Answer files, tester codes, and their screen are removed
   - **Constraints:** D-037, D-065, D-067, D-095. The repository is public, so no single player's answers may show up in it, in a pull request, or in the log of a workflow.
-  - **Decisions needed:** none. A monthly pull request (D-099) and retiring the answer files (D-102) are built as recommended, and wait for the maintainer's answer with this milestone's pull request.
+  - **Decisions needed:** none. The maintainer chose a monthly pull request (D-099) and retiring the answer files (D-102).
   - **Done when:**
     - A test shows that a card most players miss rises in difficulty after recalculation
     - A test shows that suspected mislabels are found and held back (`DESIGN.md` §4.4)
@@ -952,7 +952,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - [x] **DD-3.2.5** The privacy note, and removing the answer files (Commit: 5fe4197)
     - [x] **DD-3.2.6** Documentation (Commit: 830bb71)
   - **Notes:**
-    - The new decisions are D-099 (proposed), and D-100 to D-102 (accepted).
+    - The new decisions are D-099 to D-102 (accepted).
     - `content/results.json` stays empty until ten players have about 30 answers each. Until then, difficulties are the first guesses.
     - A trial with 150 simulated accounts first changed 18 look-alike pairs by mistake. Pairs now change only when the answers leave little doubt, typed names count only for birds that the player practices, and photos with a doubtful label are left out. After that, exactly the three pairs changed that should.
   - **Follow-ups:**

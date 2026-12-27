@@ -1012,7 +1012,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-099: Work out the results of all players once a month, and publish them through a pull request (2026-12-27)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Accounts bring the answers of all players together (D-095). They can replace the first guesses for difficulty (D-037), but the repository is public, and anyone can make an account.
 - **Decision:**
   - A workflow on GitHub reads the answers once a month, works out everything again from the first guesses (D-065), and writes `content/results.json`. It opens a pull request with a report, and the maintainer merges it. Without a noticeable change, at least a quarter of a step, it does nothing.

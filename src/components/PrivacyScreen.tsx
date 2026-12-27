@@ -62,16 +62,6 @@ export function PrivacyScreen({ onDone }: PrivacyScreenProps) {
         </p>
       </section>
 
-      <section className="panel" aria-labelledby="privacy-testers">
-        <h2 id="privacy-testers">Beta testers</h2>
-        <p>
-          Beta testers can choose to save their answers to a file and send it to the person who
-          invited them. It holds a random tester code and their answers, not their name. It is used
-          to work out how hard photos are, and to find wrong names. DuckDeck never sends it by
-          itself.
-        </p>
-      </section>
-
       <button type="button" className="button" onClick={onDone}>
         Done
       </button>

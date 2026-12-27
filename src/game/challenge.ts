@@ -112,7 +112,7 @@ export function listBirdSets(deck: Deck, groups: readonly LookAlikeGroup[]): Bir
  * Whether every bird of a set is shown as a choice. The player knows which birds a small set holds,
  * so typing would be no harder than choosing, and could not be paid fairly.
  */
-export function showsAllBirds({ taxa }: BirdSet): boolean {
+export function showsAllBirds({ taxa }: Pick<BirdSet, 'taxa'>): boolean {
   return taxa.length <= maxChoices;
 }
 
@@ -121,7 +121,7 @@ function isAlike(taxon: Taxon, other: Taxon): boolean {
 }
 
 /** The birds to choose from: only similar ones, unless there are none. */
-function drawSimilar(taxon: Taxon, set: BirdSet, random: Random): Taxon[] {
+export function drawSimilar(taxon: Taxon, set: Pick<BirdSet, 'taxa'>, random: Random): Taxon[] {
   if (showsAllBirds(set)) {
     return [...set.taxa].sort((a, b) => a.commonName.localeCompare(b.commonName));
   }
@@ -139,7 +139,7 @@ function drawSimilar(taxon: Taxon, set: BirdSet, random: Random): Taxon[] {
 }
 
 /** How similar the choices are, which decides how hard they make the question. */
-function describeWay(taxon: Taxon, choices: readonly Taxon[]): SpeciesWay {
+export function describeWay(taxon: Taxon, choices: readonly Taxon[]): SpeciesWay {
   if (choices.some(({ id }) => taxon.lookAlikes.includes(id))) return 'look-alikes';
   const others = choices.filter(({ id }) => id !== taxon.id);
   return others.some((other) => isAlike(taxon, other)) ? 'same-group' : 'unlike';

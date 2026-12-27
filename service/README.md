@@ -17,15 +17,11 @@ The service keeps players' accounts, so that they can take their progress to oth
 
 The deploy workflow publishes it on every push to `main`, before the site. It creates the database the first time, applies new migrations, and checks that the service answers. Started by hand on another branch, the workflow publishes only the photos and the service.
 
-It needs two repository secrets: `R2_ACCOUNT_ID`, which the photos use too, and `CLOUDFLARE_API_TOKEN`. To make the token, open **My Profile > API Tokens > Create Token > Create Custom Token** at Cloudflare, and give it these permissions:
+It needs two repository secrets: `R2_ACCOUNT_ID`, which the photos use too, and `CLOUDFLARE_API_TOKEN`. To set up a new Cloudflare account:
 
-| Scope   | Permission      | Access |
-| :------ | :-------------- | :----- |
-| Account | Workers Scripts | Edit   |
-| Account | D1              | Edit   |
-| Zone    | Workers Routes  | Edit   |
-
-Limit the token to the one account, and to the zone `obnubil8.click`.
+1. Open the [Workers page](https://dash.cloudflare.com/?to=/:account/workers-and-pages) once. This gives the account a `workers.dev` address. The service does not use it, but Cloudflare runs the daily clean-up only for accounts that have one.
+2. Create a token from [this form](https://dash.cloudflare.com/profile/api-tokens?permissionGroupKeys=%5B%7B%22key%22%3A%22workers_scripts%22%2C%22type%22%3A%22edit%22%7D%2C%7B%22key%22%3A%22d1%22%2C%22type%22%3A%22edit%22%7D%2C%7B%22key%22%3A%22workers_routes%22%2C%22type%22%3A%22edit%22%7D%5D&accountId=%2A&zoneId=all&name=DuckDeck%20deploy), without an expiration date. The link fills in the permissions to edit **Workers Scripts** and **D1** in the account, and **Workers Routes** in the zone.
+3. Save it as the repository secret `CLOUDFLARE_API_TOKEN`. Cloudflare shows it only once.
 
 ## When a Player Writes
 

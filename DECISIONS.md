@@ -1042,7 +1042,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-102: Retire the beta testers' answer files (2026-12-27)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Testers sent their answers as files because there was no server (D-064). Now there are accounts (D-095).
 - **Decision:** The screen for testers, the tester codes, and the commands for answer files are removed. Beta testers create an account like everyone else, and their answers count by themselves.
 - **Changes:** Replaces D-064. A review mode (D-067, DD-4.2) sends its answers through accounts too.

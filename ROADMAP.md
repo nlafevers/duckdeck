@@ -902,7 +902,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - Publishing the service from GitHub
   - **Constraints:** D-063. Nothing is uploaded, including answers already saved, until the player has read the new privacy note and agreed. Players who do not agree can go on playing as before.
   - **Out of scope:** using the uploaded answers for difficulty (DD-3.2); names and leaderboards (DD-3.3)
-  - **Decisions needed:** none. The maintainer chose Cloudflare's free plan (D-098), accounts that save and move progress, accounts for everyone (D-095), and passkeys with a recovery code (D-096). The details in D-095, D-096, and D-097 are proposed, for review with the pull request.
+  - **Decisions needed:** none. The maintainer chose Cloudflare's free plan (D-098), accounts that save and move progress, accounts for everyone (D-095), and passkeys with a recovery code (D-096). The details in D-095, D-096, and D-097 (syncing) are accepted.
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: screenshots of the account screen, the agreement, the recovery code, and the privacy note

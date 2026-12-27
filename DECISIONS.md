@@ -963,7 +963,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-095: Give everyone an anonymous account, and keep as little as possible (2026-12-27)
 
-- **Status:** proposed. The maintainer chose what an account does and who may have one. The rest is for review.
+- **Status:** accepted
 - **Context:** Players should be able to keep their progress and take it to other devices. The shared results of Phase 3 need answers from many players, but D-063 rules out uploading anything before the player has read a new privacy note and agreed. Many hunters are children, and U.S. law (COPPA, 16 CFR part 312) sets strict rules for services that know they collect personal information from children under 13.
 - **Decision:**
   - An account saves the player's answers, hunts, surveys, starting level, and awards, and brings them to their other devices. Playing without an account stays as it is.
@@ -979,7 +979,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-096: Sign in with a passkey, and keep a recovery code (2026-12-27)
 
-- **Status:** proposed. The maintainer chose passkeys with a recovery code. The rest is for review.
+- **Status:** accepted
 - **Context:** Anonymous accounts (D-095) rule out anything that needs an email address, and with it the usual way to replace a forgotten password.
 - **Decision:**
   - Players sign in with a passkey: their device keeps a secret key and uses it after a look at the fingerprint, the face, or the screen lock. The service gets only the public half.
@@ -991,7 +991,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-097: Send records in batches, and let each side add what it lacks (2026-12-27)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Players play offline and on several devices, connections break off, and the free plan of the service allows 100,000 written rows a day and 500 MB (D-098).
 - **Decision:**
   - The app syncs when the player is on the home screen or the account screen and has a connection. It first loads what the account has, and then sends what the account lacks.

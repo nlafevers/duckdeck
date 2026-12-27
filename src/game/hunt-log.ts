@@ -1,47 +1,67 @@
+import { z } from 'zod';
 import { appVersion } from '../app-version';
+import { idSchema } from '../content/schema';
 import { engineVersion } from '../engine/version';
 import {
+  badShotCosts,
+  decisionTimes,
+  huntEnds,
+  huntLengths,
+  huntNamings,
+  photoTimes,
   scoreOf,
   tally,
   type Hunt,
   type HuntedCard,
   type HuntEnd,
-  type HuntSettings,
 } from './hunt';
-import type { HuntTally } from './hunt-score';
 import { sumPoints } from './question';
 
 /*
  * One hunt, as kept on the device next to the answers. The answers say what the player did with
  * each bird. This says how the hunt was set up and what it earned (D-037, D-042).
  */
-export interface SavedHunt extends HuntTally, Omit<HuntSettings, 'bags'> {
-  formatVersion: 1;
+export const savedHuntSchema = z.strictObject({
+  formatVersion: z.literal(1),
   /** The answers of the hunt have this ID as their round. */
-  id: string;
+  id: z.uuid(),
   /** The same random ID as in the answers. */
-  player: string;
+  player: z.uuid(),
   /** The place whose limits counted, and the season of the stored ones, if there were any. */
-  region: string;
-  season: string | null;
+  region: idSchema,
+  season: z.string().nullable(),
   /** The IDs of the bags that the player wanted to fill. */
-  bags: readonly string[];
+  bags: z.array(idSchema).readonly(),
+  length: z.literal(huntLengths),
+  photoTime: z.literal(photoTimes),
+  decisionTime: z.literal(decisionTimes),
+  showBag: z.boolean(),
+  naming: z.enum(huntNamings),
+  strictNaming: z.boolean(),
+  strict: z.boolean(),
+  badShotCost: z.literal(badShotCosts),
   /** How many birds would have made a full bag. */
-  limit: number;
+  limit: z.int().nonnegative(),
   /** The points for a perfect hunt. */
-  value: number;
+  value: z.number(),
   /** How many birds came by. */
-  shown: number;
+  shown: z.int().nonnegative(),
+  /** What the hunter did with them (see `HuntTally`). */
+  legal: z.int().nonnegative(),
+  taken: z.int().nonnegative(),
+  misnamed: z.int().nonnegative(),
+  badShots: z.int().nonnegative(),
   /** What the hunt earned. It never changes afterward, even when the rules do. */
-  score: number;
+  score: z.number(),
   /** Null when the app closed before the end. Such a hunt counts as far as it went. */
-  end: HuntEnd | null;
-  startedAt: string;
+  end: z.enum(huntEnds).nullable(),
+  startedAt: z.iso.datetime(),
   /** When the last bird came by, or when the hunt ended. */
-  updatedAt: string;
-  appVersion: string;
-  engineVersion: number;
-}
+  updatedAt: z.iso.datetime(),
+  appVersion: z.string(),
+  engineVersion: z.int().positive(),
+});
+export type SavedHunt = z.infer<typeof savedHuntSchema>;
 
 interface HuntContext {
   player: string;

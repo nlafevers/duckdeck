@@ -1,31 +1,46 @@
+import { z } from 'zod';
 import { appVersion } from '../app-version';
+import { idSchema } from '../content/schema';
 import { engineVersion } from '../engine/version';
-import type { FiledSurvey, SurveySettings } from './survey';
-import type { Comparison } from './survey-score';
+import { photoTimes, surveyLengths, surveyNamings, type FiledSurvey } from './survey';
+
+const countSchema = z.int().nonnegative().optional();
+const countsSchema = z.strictObject({
+  birds: countSchema,
+  drakes: countSchema,
+  hens: countSchema,
+});
 
 /*
  * One survey, as kept on the device next to the answers. The answers say which species the player
  * recognized. This holds the numbers and what the report earned (D-094).
  */
-export interface SavedSurvey extends SurveySettings {
-  formatVersion: 1;
+export const savedSurveySchema = z.strictObject({
+  formatVersion: z.literal(1),
   /** The answers of the survey have this ID as their round. */
-  id: string;
+  id: z.uuid(),
   /** The same random ID as in the answers. */
-  player: string;
+  player: z.uuid(),
+  length: z.literal(surveyLengths),
+  photoTime: z.literal(photoTimes),
+  naming: z.enum(surveyNamings),
+  sexes: z.boolean(),
   /** How many photos went by before the report. */
-  shown: number;
+  shown: z.int().nonnegative(),
   /** Every species that was there or was reported, by taxon ID. */
-  species: readonly ({ taxon: string } & Comparison)[];
+  species: z
+    .array(z.strictObject({ taxon: idSchema, seen: countsSchema, reported: countsSchema }))
+    .readonly(),
   /** The points for a report without a mistake. */
-  value: number;
+  value: z.number(),
   /** What the report earned. It never changes afterward, even when the rules do. */
-  score: number;
-  startedAt: string;
-  reportedAt: string;
-  appVersion: string;
-  engineVersion: number;
-}
+  score: z.number(),
+  startedAt: z.iso.datetime(),
+  reportedAt: z.iso.datetime(),
+  appVersion: z.string(),
+  engineVersion: z.int().positive(),
+});
+export type SavedSurvey = z.infer<typeof savedSurveySchema>;
 
 interface SurveyContext {
   player: string;

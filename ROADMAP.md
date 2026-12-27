@@ -924,11 +924,24 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - DD-3.2 has to unpack the stored batches to read the answers (D-097).
     - Leaderboards need made-up names from a list, because players must not type one (D-095, DD-3.3).
 
-- [ ] **DD-3.2** Shared calibration and confusion-driven answer choices
+- [-] **DD-3.2** Shared calibration and confusion-driven answer choices (Branch: milestone/dd-3.2-shared-calibration)
   - **Detail:** sketch
   - **Goal:** Photo difficulty and wrong answer choices come from all players' results, without answer files.
   - **Depends on:** DD-3.1
+  - **Constraints:** D-037, D-065, D-067, D-095. The repository is public, so no single player's answers may show up in it, in a pull request, or in the log of a workflow.
+  - **Decisions needed:** how new difficulties reach the players; what becomes of the testers' answer files
   - **Done when:** a card most players miss rises in difficulty after recalculation, and suspected mislabels are flagged for review (`DESIGN.md` §4.4).
+  - **Plan** (proposed, built on the recommended options below):
+    - [ ] **DD-3.2.1** Reading all accounts' answers from the service, without the player numbers
+    - [ ] **DD-3.2.2** Working out difficulty from them, with a smallest number of players, and tests with simulated players, also careless ones
+    - [ ] **DD-3.2.3** Which birds players take for which others, and wrong choices drawn from that. The look-alike lists stay the starting point
+    - [ ] **DD-3.2.4** Photos whose label the stronger players doubt are held back, with a report
+    - [ ] **DD-3.2.5** A monthly run on GitHub that opens a pull request with the changes
+    - [ ] **DD-3.2.6** The privacy note names the new use and where the totals are worked out, and players agree again
+    - [ ] **DD-3.2.7** Answer files are retired, documentation, and a demo
+  - **Blocked:** 2026-12-27, unsettled decisions. The milestone is a sketch, so the plan needs approval too.
+    - New difficulties: (a) a monthly pull request with a report, which the maintainer merges; (b) straight to the players, without a review. Recommendation: (a). It shows which photos are held back, and stops made-up answers from fake accounts before they reach the game.
+    - Answer files (D-064): (a) retire them, because accounts do the same without sending files; (b) keep both ways. Recommendation: (a). Only the maintainer has tried them so far.
 
 - [ ] **DD-3.3** Daily challenge and leaderboards
   - **Detail:** sketch

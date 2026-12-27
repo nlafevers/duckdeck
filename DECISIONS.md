@@ -1051,7 +1051,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-103: Give everyone the same ten ducks and geese to name each day (2026-12-27)
 
-- **Status:** proposed. The maintainer chose the kind of round (ten ducks and geese, from easy to hard).
+- **Status:** accepted
 - **Context:** Players want to compare themselves with others. That is fair only when everyone gets the same birds, and most rounds adapt to the player.
 - **Decision:**
   - The daily challenge has ten photos of ducks, coots, geese, and brant, from easy to hard. The player names the species among look-alikes, with 20 seconds for each.
@@ -1064,7 +1064,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-104: Show only players who join on the leaderboard, for this week and this month (2026-12-27)
 
-- **Status:** proposed. The maintainer chose that players join, and the two rankings.
+- **Status:** accepted
 - **Context:** Accounts hold no name, and children have them too (D-095). A leaderboard shows something about players to everyone.
 - **Decision:**
   - Only players with an account who join are on the leaderboard. They pick one of five made-up names from a list, can ask for others, and can change it. Nobody can type a name, and each name exists once.

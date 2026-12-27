@@ -983,7 +983,7 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - [x] **DD-3.3.5** The leaderboard in the app (Commit: f7c137b)
     - [x] **DD-3.3.6** The privacy note, documentation, and a demo (Commits: f7c137b, c0ee367)
   - **Notes:**
-    - The new decisions are D-103 and D-104.
+    - The new decisions are D-103 and D-104 (accepted).
     - The first site build had 1,515 questions about 46 species to draw from.
   - **Follow-ups:**
     - A ranking for today, once there are more players (the maintainer's idea).

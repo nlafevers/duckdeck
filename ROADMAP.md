@@ -917,8 +917,8 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
     - [x] **DD-3.1.6** Publishing the service from GitHub, with the steps for the maintainer to set up the key (Commits: df92b44, e98120d)
     - [x] **DD-3.1.7** Browser tests, documentation, and a demo (Commits: 93ad25a, e98120d)
   - **Notes:**
-    - The service was tested with a local copy of Cloudflare's database and a simulated fingerprint reader. It has not run at Cloudflare yet, and no real phone has made a passkey for it.
-    - The repository secret `CLOUDFLARE_API_TOKEN` has to be there before the merge. Without it, the deploy workflow stops, and the site stays as it was.
+    - The service was tested with a local copy of Cloudflare's database and a simulated fingerprint reader. It runs at Cloudflare since 2026-12-27.
+    - The first publishing run stopped at the daily clean-up, because Cloudflare runs it only for accounts that have a `workers.dev` address (Commit: d71494c).
     - `service/README.md` has the steps for making the token and for deleting the account of a player who writes.
   - **Follow-ups:**
     - DD-3.2 has to unpack the stored batches to read the answers (D-097).

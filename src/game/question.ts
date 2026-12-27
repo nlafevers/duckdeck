@@ -140,7 +140,7 @@ export function drawChoices(
   return shuffle([taxon, ...wrong], random);
 }
 
-function toTenths(points: number): number {
+export function toTenths(points: number): number {
   return Math.round(points * 10) / 10;
 }
 

@@ -2,6 +2,8 @@
 
 The service keeps players' accounts, so that they can take their progress to other devices. It is a Cloudflare Worker with a D1 database, on the free plan (D-098). What an account holds and why is in D-095 to D-097 and in `DESIGN.md` §5.3.
 
+It also picks the round of the daily challenge, scores it, and keeps the leaderboard (D-103, D-104). For the questions it reads `daily/pool.json` from the live site.
+
 | Path             | Purpose                                                     |
 | :--------------- | :---------------------------------------------------------- |
 | `src/`           | The Worker. It shares `src/account/` with the app           |
@@ -43,9 +45,18 @@ Then delete it with its full ID. Everything else that belongs to the account goe
 DELETE FROM accounts WHERE id = '<full ID>';
 ```
 
+To take a player off the leaderboard without deleting the account:
+
+```sql
+DELETE FROM scores WHERE account = '<full ID>';
+DELETE FROM totals WHERE account = '<full ID>';
+UPDATE accounts SET name = NULL WHERE id = '<full ID>';
+```
+
 Anyone who knows the number could ask for this, but only the player's own device shows it. The answers are compressed, so this does not show them. The player can see their own results in the app.
 
 ## When Something Goes Wrong
 
+- **The daily challenge does not load:** open https://nlafevers.github.io/duckdeck/daily/pool.json. When it is missing, the site was not published completely, so run the deploy workflow again.
 - **The daily limit is reached:** the app says that it could not reach the account, and tries again later. Nothing is lost.
 - **The database is damaged:** D1 can go back to any minute of the last seven days: `npx wrangler d1 time-travel restore duckdeck-accounts --timestamp=<time>`. This also brings back accounts that were deleted since then, so delete those again.

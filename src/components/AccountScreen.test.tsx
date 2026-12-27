@@ -62,6 +62,7 @@ describe('AccountScreen', () => {
     const note = screen.getByRole('region', { name: 'Before you create an account' });
     expect(note).toHaveTextContent('your answers, hunts, and surveys');
     expect(note).toHaveTextContent('What it does not keep: your name, your email address');
+    expect(note).toHaveTextContent('nothing, unless you join the leaderboard');
     await press('I agree, create my account');
     expect(create).toHaveBeenCalledWith(profile);
     expect(screen.getByRole('region', { name: 'Your recovery code' })).toBeInTheDocument();

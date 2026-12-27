@@ -1048,3 +1048,29 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Replaces D-064. A review mode (D-067, DD-4.2) sends its answers through accounts too.
 - **Alternatives considered:** Keeping both ways (the maintainer would go on collecting files and running a command for them).
 - **Consequences:** Answers in files that were already shared do not count, but the same answers do once the tester creates an account on that device. A tester code saved on a device is no longer used.
+
+## D-103: Give everyone the same ten ducks and geese to name each day (2026-12-27)
+
+- **Status:** accepted
+- **Context:** Players want to compare themselves with others. That is fair only when everyone gets the same birds, and most rounds adapt to the player.
+- **Decision:**
+  - The daily challenge has ten photos of ducks, coots, geese, and brant, from easy to hard. The player names the species among look-alikes, with 20 seconds for each.
+  - The site build prepares all questions that can come up, with their points. Photos worth more than 5 points are left out, because they say more about luck. The service splits the list into ten steps by points and draws one question from each, never the same bird twice, and no photo from the 30 days before.
+  - There is one round for each date, and the player's own clock says which day it is. The service gives out a round only while its date is today somewhere on Earth.
+  - The first answer to each bird counts. A round that was started can be finished later that day.
+  - Answers are saved like those of ID Challenge Mode and count for its points. Players do not need an account.
+- **Alternatives considered:** Birds from all packs (harder for hunters who practice only ducks); another mode every day (more variety, but scores that cannot be compared); drawing the round in the app from the date (no connection needed, but every new version of the packs would change the round during the day).
+- **Consequences:** The challenge needs a connection to start. It also needs an app that has the day's photos, so an old version asks the player to update. A perfect round is worth about 14 to 16 points. Someone who looks up the answers cannot be stopped.
+
+## D-104: Show only players who join on the leaderboard, for this week and this month (2026-12-27)
+
+- **Status:** accepted
+- **Context:** Accounts hold no name, and children have them too (D-095). A leaderboard shows something about players to everyone.
+- **Decision:**
+  - Only players with an account who join are on the leaderboard. They pick one of five made-up names from a list, can ask for others, and can change it. Nobody can type a name, and each name exists once.
+  - The rankings add up the points of the daily challenges of this week, from Monday to Sunday, and of this month. A list for a single day can follow when there are more players.
+  - The service works out the points from the answers, and takes only the first ones of each day. Equal scores share a place.
+  - Leaving deletes the name and all scores at once. Scores and rounds are deleted after 62 days, which covers the longest month and the one after it.
+  - The privacy note says what others can see. Its version becomes 3, so players with an account are asked to agree again.
+- **Alternatives considered:** Everyone with an account (children would be shown without having asked for it); names that players type (they can say who somebody is, or hurt others); a list for all time (new players could never catch up).
+- **Consequences:** The list is short at first. Players can make several accounts, or play again on another device without signing in, so the leaderboard is for fun and not proof of skill. Until a player agrees to the new note, their progress is not sent.

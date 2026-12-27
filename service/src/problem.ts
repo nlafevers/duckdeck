@@ -5,6 +5,7 @@ const statuses: Record<Problem, number> = {
   unknown: 401,
   agreement: 403,
   missing: 404,
+  taken: 409,
   full: 413,
   busy: 429,
   failed: 500,

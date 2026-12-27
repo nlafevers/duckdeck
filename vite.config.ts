@@ -31,7 +31,11 @@ export default defineConfig({
       // The player decides when to move to a new version (D-061).
       registerType: 'prompt',
       injectRegister: false,
-      injectManifest: { globPatterns: ['**/*.{html,js,css,json,svg,png,txt}'] },
+      injectManifest: {
+        globPatterns: ['**/*.{html,js,css,json,svg,png,txt}'],
+        // Only the results service reads it.
+        globIgnores: ['daily/**'],
+      },
       manifest: {
         id: '/duckdeck/',
         name: 'DuckDeck',

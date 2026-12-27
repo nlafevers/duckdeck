@@ -45,7 +45,7 @@ There is one mode for learning and there are three challenges (D-041, D-053). Al
 - Every mode has points, badges, and streaks, and keeps its own total. The day streak is shared (D-057).
 - A bird that the player misses in a challenge comes up for review in Learning Mode. The miss itself does not change the player's skill (D-053).
 - **Photo review** is separate (Phase 4): reviewers answer the full question about photos without a confirmed label, and their answers are counted like a poll.
-- The **daily challenge** is the same short round for everyone (Phase 3).
+- The **daily challenge** is the same short round for everyone, with a leaderboard (§2.8).
 
 ### 2.3 Questions and answers
 
@@ -126,6 +126,16 @@ Photos go by one after another, without questions, as when a surveyor scans a ma
 - A species that was missed counts as zero, and so does one that was not there. The score is never below zero.
 
 The result shows the report beside what was there, and all photos again. A species that the player did not report at all comes up for review in Learning Mode (D-094).
+
+### 2.8 Daily challenge and leaderboard
+
+Ten ducks and geese to name, from easy to hard, the same for everyone that day (D-103). The player chooses among look-alikes and has 20 seconds for each bird. Points follow the same odds as everywhere (§4.7), so the last birds are worth about three times as much as the first ones.
+
+- **One try**: the first answer to each bird counts. A player who stops can go on later the same day. The day follows the player's own clock.
+- **Same birds for everyone**: the player's flyways, packs, and skill play no part. A photo does not come back for 30 days, and no bird comes up twice in a round.
+- **Part of the game**: the answers count like those of ID Challenge Mode, for its points and for the review of missed birds. No account is needed.
+
+The **leaderboard** adds up the points of this week, from Monday to Sunday, and of this month (D-104). Everyone can look at it, and only players with an account who join it are on it. They pick a made-up name from a list, such as "Quiet Pintail 42", and can leave at any time. Equal scores share a place. Players see the ten best and their own place.
 
 ---
 
@@ -340,7 +350,7 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2, at our own address (D-004, D-074). No server code in Phase 1.
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
-- **Privacy**: no ads or tracking, and no need for an account. The privacy note, linked from the home screen, tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed (D-095).
+- **Privacy**: no ads or tracking, and no need for an account. The privacy note, linked from the home screen, tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed (D-095). The daily challenge asks the results service for the round of a date, and nothing else goes with that question.
 - **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037). Each bird of a hunt is an answer too. The hunt itself, with its options and its score, is a second record that is updated after every bird (D-091). Surveys work the same way, with one answer for each photo, but are saved only once the player reports (D-094).
 
 ### 5.2 Content pipeline
@@ -368,11 +378,12 @@ Player's phone ◀──▶ duckdeck-accounts.obnubil8.click    (Cloudflare Work
 - **Syncing**: the device stays the place where the game reads and writes. When there is a connection, each side gets the records that it lacks (D-097). The service checks every record against the app's own schemas (`src/account/`).
 - **Agreement**: the version of the privacy note that a player agreed to is stored with the account. The service refuses records of players who have not agreed to the current one.
 - **Shared results**: once a month, a workflow on GitHub reads the answers of all accounts without their player numbers, works out difficulties, look-alikes, and doubtful photos, and opens a pull request with `content/results.json` and a report. The maintainer merges it (D-099). Nothing about a single player leaves the workflow's computer.
+- **Daily challenge**: the site build writes `daily/pool.json`, with every question that the challenge can ask and its points. The first request of a day makes the service pick ten of them and store the round, so that everyone gets the same one, also when the site changes during the day (D-103). The app gets the questions without the answers and shows the photos from its own packs.
+- **Leaderboard**: players who joined send their ten answers. The service works out the points itself, takes only the first answers of a day, and keeps the sums for the week and the month (D-104). Rounds, scores, and sums are deleted after 62 days, and a player's at once when they leave.
 - **Hosting**: Cloudflare's free plan (D-098). The code is in `service/`, and [`service/README.md`](service/README.md) says how to run it.
 
 ### 5.4 Later phases
 
-- **Phase 3, leaderboards**: a daily challenge, and scores compared between accounts.
 - **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 

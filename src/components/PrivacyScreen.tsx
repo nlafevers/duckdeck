@@ -32,6 +32,10 @@ export function PrivacyScreen({ onDone }: PrivacyScreenProps) {
           from them.
         </p>
         <p>
+          The daily challenge and its leaderboard come from DuckDeck’s own service, also at
+          Cloudflare. Your device only tells it which day it is for you. Your answers are not sent.
+        </p>
+        <p>
           To delete everything, clear the data of this site in your browser’s settings. Removing the
           app from your home screen may not delete it.
         </p>
@@ -53,6 +57,11 @@ export function PrivacyScreen({ onDone }: PrivacyScreenProps) {
           is. Its random number is used only to run DuckDeck: to sign in, to keep the progress
           together, and to rate the photos. It is never used to contact anyone, for ads, or to
           describe a person, and nobody else gets it.
+        </p>
+        <p>
+          The leaderboard of the daily challenge is public, and nobody is on it without joining. The
+          names on it come from a list, such as “Quiet Pintail 42”. Players cannot type a name, send
+          messages, or find out who somebody is.
         </p>
         <p>
           You can delete your child’s account under “Account” on their device, with everything in

@@ -9,6 +9,7 @@ export const troubleTexts: Record<AccountTrouble, string> = {
   agreement:
     'The privacy note has changed. Nothing is saved to your account until you agree to it.',
   full: 'Your account is full. New answers stay on this device.',
+  taken: 'Another player has just taken this name. Choose another one.',
   outdated:
     'Another device has a newer version of DuckDeck. Close this one everywhere and open it again to update.',
   canceled: 'Nothing happened, because your device did not confirm that it is you.',

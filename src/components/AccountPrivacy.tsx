@@ -19,6 +19,10 @@ export function AccountPrivacy() {
           your answers, hunts, and surveys, with the time of each one, also those that are already
           on this device
         </li>
+        <li>
+          only if you join the leaderboard of the daily challenge: a made-up name that you pick from
+          a list, and your points for each day
+        </li>
       </ul>
       <p>
         <strong>What it does not keep:</strong> your name, your email address, your age, your
@@ -31,6 +35,11 @@ export function AccountPrivacy() {
         of the game.
       </p>
       <p>
+        <strong>What others can see:</strong> nothing, unless you join the leaderboard. Then
+        everyone who opens DuckDeck can see your made-up name, your place, and your points for the
+        week and the month. When you leave it, your name and your points are deleted at once.
+      </p>
+      <p>
         <strong>Where it is:</strong> at Cloudflare, the company that also stores the photos. Like
         every website, it can see your internet address. DuckDeck does not keep that. Once a month,
         a computer at GitHub, the company that hosts the app, works out the totals. It gets the
@@ -38,7 +47,8 @@ export function AccountPrivacy() {
       </p>
       <p>
         <strong>For how long:</strong> until you delete the account, which you can do at any time,
-        or until nobody has used it for three years. Copies for emergencies are gone a week later.
+        or until nobody has used it for three years. Points for the leaderboard are deleted after
+        about two months. Copies for emergencies are gone a week later.
       </p>
     </>
   );

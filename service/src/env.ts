@@ -7,4 +7,5 @@ export interface Env {
   APP_ORIGIN: string;
   SIGN_IN_LIMIT: Pick<RateLimit, 'limit'>;
   ACCOUNT_LIMIT: Pick<RateLimit, 'limit'>;
+  DAILY_LIMIT: Pick<RateLimit, 'limit'>;
 }

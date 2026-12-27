@@ -1,6 +1,7 @@
 import type { ScheduledController } from '@cloudflare/workers-types';
 import { z } from 'zod';
 import { agreementSchema, profileSchema } from '../../src/account/protocol';
+import { dateSchema, nameSchema } from '../../src/daily/protocol';
 import {
   agree,
   createAccount,
@@ -16,7 +17,9 @@ import {
   type AccountRow,
 } from './accounts';
 import { cleanUp } from './clean-up';
+import { readDailyRound, saveScore } from './daily';
 import type { Env } from './env';
+import { joinBoard, leaveBoard, offerNames, readBoard } from './leaderboard';
 import { askForPasskey, offerPasskey, readNewPasskey, readPasskey } from './passkeys';
 import { ServiceProblem } from './problem';
 import { readRecords, saveRecords } from './records';
@@ -39,6 +42,11 @@ async function readBody(request: Request): Promise<unknown> {
 function readCursor(request: Request): number {
   const after = new URL(request.url).searchParams.get('after');
   return z.coerce.number().int().min(0).parse(after);
+}
+
+/** The day on the player's own clock. */
+function readDate(request: Request): string {
+  return dateSchema.parse(new URL(request.url).searchParams.get('date'));
 }
 
 type Handler = (env: Env, request: Request) => Promise<unknown>;
@@ -75,6 +83,15 @@ const signInRoutes: Record<string, Handler> = {
   },
 };
 
+/** For everybody, also without an account. */
+const dailyRoutes: Record<string, Handler> = {
+  'GET /daily': async (env, request) => readDailyRound(env, readDate(request), new Date()),
+  'GET /daily/board': async (env, request) => {
+    const player = request.headers.has('Authorization') ? await findAccount(env, request) : null;
+    return readBoard(env, readDate(request), player?.row ?? null);
+  },
+};
+
 const accountRoutes: Record<string, AccountHandler> = {
   'GET /account': (_env, _request, account) => Promise.resolve(describeAccount(account)),
   'DELETE /account': (env, _request, account) => deleteAccount(env, account),
@@ -93,6 +110,12 @@ const accountRoutes: Record<string, AccountHandler> = {
     if (made.account !== account.id) throw new ServiceProblem('unknown');
     await insertPasskey(env, account.id, made.passkey).run();
   },
+  'GET /account/names': (env) => offerNames(env),
+  'POST /account/name': async (env, request, account) =>
+    joinBoard(env, account, nameSchema.parse(await readBody(request)).name),
+  'DELETE /account/name': (env, _request, account) => leaveBoard(env, account),
+  'POST /daily/score': async (env, request, account) =>
+    saveScore(env, account, await readBody(request), new Date()),
   'DELETE /session': (env, _request, _account, session) => endSession(env, session),
   'POST /records': async (env, request, account) =>
     saveRecords(env, account, await readBody(request), readCursor(request)),
@@ -103,6 +126,7 @@ const accountRoutes: Record<string, AccountHandler> = {
 async function answer(env: Env, request: Request): Promise<Response> {
   const route = `${request.method} ${new URL(request.url).pathname}`;
   const signInRoute = signInRoutes[route];
+  const dailyRoute = dailyRoutes[route];
   const accountRoute = accountRoutes[route];
   let result: unknown;
   if (signInRoute) {
@@ -110,6 +134,11 @@ async function answer(env: Env, request: Request): Promise<Response> {
     const { success } = await env.SIGN_IN_LIMIT.limit({ key });
     if (!success) throw new ServiceProblem('busy');
     result = await signInRoute(env, request);
+  } else if (dailyRoute) {
+    const key = request.headers.get('CF-Connecting-IP') ?? '';
+    const { success } = await env.DAILY_LIMIT.limit({ key });
+    if (!success) throw new ServiceProblem('busy');
+    result = await dailyRoute(env, request);
   } else if (accountRoute) {
     const { row, session } = await findAccount(env, request);
     const { success } = await env.ACCOUNT_LIMIT.limit({ key: row.id });

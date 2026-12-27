@@ -1,6 +1,6 @@
 // @vitest-environment node
-import { readFile } from 'node:fs/promises';
-import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
+import { readdir, readFile } from 'node:fs/promises';
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { getPlatformProxy } from 'wrangler';
 import type { z } from 'zod';
 import {
@@ -14,6 +14,13 @@ import {
   type NewAccount,
   type Profile,
 } from '../../src/account/protocol';
+import {
+  boardSchema,
+  dailyRoundSchema,
+  nameChoicesSchema,
+  type DailyRound,
+} from '../../src/daily/protocol';
+import { makePool } from '../../src/daily/fixtures';
 import { mostRecords, toShared, type SharedRecords } from '../../src/account/records';
 import { makeAttempt, makeAttemptV2 } from '../../src/content/fixtures';
 import { loadPlayers } from '../../scripts/results/accounts';
@@ -39,11 +46,13 @@ beforeAll(async () => {
   });
   env = proxy.env;
   stop = proxy.dispose;
-  const schema = await readFile('service/migrations/0001_accounts.sql', 'utf8');
-  const statements = schema.replace(/--.*$/gm, '').split(';');
-  await env.DB.batch(
-    statements.filter((text) => text.trim() !== '').map((text) => env.DB.prepare(text)),
-  );
+  for (const file of (await readdir('service/migrations')).sort()) {
+    const schema = await readFile(`service/migrations/${file}`, 'utf8');
+    const statements = schema.replace(/--.*$/gm, '').split(';');
+    await env.DB.batch(
+      statements.filter((text) => text.trim() !== '').map((text) => env.DB.prepare(text)),
+    );
+  }
 });
 
 afterAll(() => stop());
@@ -51,8 +60,9 @@ afterAll(() => stop());
 beforeEach(async () => {
   const generous = { limit: () => Promise.resolve({ success: true }) };
   env = { ...env, DB: env.DB, SIGN_IN_LIMIT: generous, ACCOUNT_LIMIT: generous };
+  env.DAILY_LIMIT = generous;
   await env.DB.batch(
-    ['accounts', 'challenges'].map((table) => env.DB.prepare(`DELETE FROM ${table}`)),
+    ['accounts', 'challenges', 'rounds'].map((table) => env.DB.prepare(`DELETE FROM ${table}`)),
   );
 });
 
@@ -399,6 +409,197 @@ describe('the service', () => {
     await cleanUp(env, new Date(Date.now() + 1130 * day));
     expect(await countRows('accounts')).toBe(0);
     expect(await countRows('passkeys')).toBe(0);
+  });
+});
+
+describe('the daily challenge', () => {
+  const pool = makePool();
+  const today = '2026-12-31';
+  const loadPool = vi.fn(() => Promise.resolve(Response.json(pool)));
+
+  beforeEach(() => {
+    vi.useFakeTimers({ toFake: ['Date'], now: new Date(`${today}T18:00:00Z`) });
+    loadPool.mockReset();
+    vi.stubGlobal('fetch', loadPool);
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.unstubAllGlobals();
+  });
+
+  const readRound = (date = today) => ask(dailyRoundSchema, `GET /daily?date=${date}`);
+  const readBoard = (session?: string, date = today) =>
+    ask(boardSchema, `GET /daily/board?date=${date}`, session === undefined ? {} : { session });
+
+  /** Names the first birds right, and says "I don't know" to the others. */
+  function answer({ date, questions }: DailyRound, right: number) {
+    const answers = questions.map(({ card }, index) => {
+      const known = pool.find((question) => question.card === card);
+      return index < right ? (known?.taxon ?? null) : null;
+    });
+    return { body: { date, answers } };
+  }
+
+  async function join(): Promise<{ session: string; name: string }> {
+    const { session } = (await signUp()).account;
+    const { names } = await ask(nameChoicesSchema, 'GET /account/names', { session });
+    const [name = ''] = names;
+    expect((await send('POST /account/name', { session, body: { name } })).status).toBe(204);
+    return { session, name };
+  }
+
+  it('is the same for everyone, and does not give the answers away', async () => {
+    const [first, second] = await Promise.all([readRound(), readRound()]);
+    expect(second).toEqual(first);
+    expect(new Set(first.questions.map(({ card }) => card)).size).toBe(10);
+    const raw = await (await send(`GET /daily?date=${today}`)).text();
+    expect(raw).not.toMatch(/taxon|right/);
+
+    // Also when the site changes during the day.
+    loadPool.mockResolvedValue(Response.json(makePool(200).slice(100)));
+    expect(await readRound()).toEqual(first);
+  });
+
+  it('has other photos the next day', async () => {
+    const first = await readRound();
+    const second = await readRound('2027-01-01');
+    expect(second.id).not.toBe(first.id);
+    const cards = new Set(first.questions.map(({ card }) => card));
+    expect(second.questions.filter(({ card }) => cards.has(card))).toEqual([]);
+  });
+
+  it('is only there for days that it is somewhere', async () => {
+    for (const date of ['2026-12-29', '2027-01-02', 'today', '']) {
+      await expectProblem('invalid', `GET /daily?date=${date}`);
+    }
+    expect(await countRows('rounds')).toBe(0);
+  });
+
+  it('puts two players who joined on the leaderboard, and adds up their points itself', async () => {
+    const [ann, ben] = [await join(), await join()];
+    const round = await readRound();
+    for (const [player, right] of [
+      [ann, 10],
+      [ben, 5],
+    ] as const) {
+      const sent = { session: player.session, ...answer(round, right) };
+      expect((await send('POST /daily/score', sent)).status).toBe(204);
+    }
+    const board = await readBoard(ben.session);
+    expect(board.name).toBe(ben.name);
+    expect(board.week).toEqual(board.month);
+    expect(board.week.players).toBe(2);
+    expect(board.week.top.map(({ name, place }) => [name, place])).toEqual([
+      [ann.name, 1],
+      [ben.name, 2],
+    ]);
+    expect(board.week.own).toEqual({ place: 2, points: board.week.top[1]?.points });
+    const perfect = round.questions.reduce(
+      (sum, { card }) => sum + (pool.find((question) => question.card === card)?.right ?? 0),
+      0,
+    );
+    expect(board.week.top[0]?.points).toBe(perfect);
+
+    // Players without an account can look at it too.
+    expect(await readBoard()).toMatchObject({ name: null, week: { players: 2, own: null } });
+  });
+
+  it('lets equal scores share a place', async () => {
+    const round = await readRound();
+    const players = [await join(), await join(), await join()];
+    for (const [index, { session }] of players.entries()) {
+      await send('POST /daily/score', { session, ...answer(round, index === 2 ? 0 : 10) });
+    }
+    const { week } = await readBoard(players[2]?.session);
+    expect(week.top.map(({ place }) => place)).toEqual([1, 1, 3]);
+    expect(week.own?.place).toBe(3);
+  });
+
+  it('counts only the first try', async () => {
+    const { session } = await join();
+    const round = await readRound();
+    await send('POST /daily/score', { session, ...answer(round, 3) });
+    const before = await readBoard(session);
+    expect((await send('POST /daily/score', { session, ...answer(round, 10) })).status).toBe(204);
+    expect(await readBoard(session)).toEqual(before);
+  });
+
+  it('adds up a week from Monday to Sunday, and a month', async () => {
+    const { session } = await join();
+    const pointsAfter = async (date: string) => {
+      vi.setSystemTime(new Date(`${date}T18:00:00Z`));
+      await send('POST /daily/score', { session, ...answer(await readRound(date), 0) });
+      const { week, month } = await readBoard(session, date);
+      return [week.own?.points, month.own?.points];
+    };
+    const each = 20;
+    // A Thursday, the last day of the year; then Friday, Sunday, and Monday.
+    expect(await pointsAfter('2026-12-31')).toEqual([each, each]);
+    expect(await pointsAfter('2027-01-01')).toEqual([2 * each, each]);
+    expect(await pointsAfter('2027-01-03')).toEqual([3 * each, 2 * each]);
+    expect(await pointsAfter('2027-01-04')).toEqual([each, 3 * each]);
+  });
+
+  it('keeps players off the leaderboard who have not joined', async () => {
+    const { session } = (await signUp()).account;
+    await expectProblem('invalid', 'POST /daily/score', {
+      session,
+      ...answer(await readRound(), 10),
+    });
+    expect(await readBoard(session)).toMatchObject({ name: null, week: { players: 0, top: [] } });
+  });
+
+  it('takes only names from the list, and each one once', async () => {
+    const { session, name } = await join();
+    const other = (await signUp()).account.session;
+    await expectProblem('taken', 'POST /account/name', { session: other, body: { name } });
+    for (const typed of ['Pat Smith', 'Quiet Pintail', 'quiet pintail 42', '']) {
+      await expectProblem('invalid', 'POST /account/name', { session, body: { name: typed } });
+    }
+    // Choosing the same name again is fine.
+    expect((await send('POST /account/name', { session, body: { name } })).status).toBe(204);
+  });
+
+  it('forgets the name and the scores of a player who leaves, or deletes the account', async () => {
+    const round = await readRound();
+    for (const route of ['DELETE /account/name', 'DELETE /account']) {
+      const { session } = await join();
+      await send('POST /daily/score', { session, ...answer(round, 10) });
+      expect(await countRows('totals')).toBe(2);
+      expect((await send(route, { session })).status).toBe(204);
+      expect(await countRows('scores')).toBe(0);
+      expect(await countRows('totals')).toBe(0);
+      expect((await readBoard()).week.top).toEqual([]);
+    }
+  });
+
+  it('needs the agreement to the current privacy note', async () => {
+    const { session, name } = await join();
+    await env.DB.prepare('UPDATE accounts SET agreed = 2').run();
+    await expectProblem('agreement', 'POST /daily/score', {
+      session,
+      ...answer(await readRound(), 10),
+    });
+    await expectProblem('agreement', 'POST /account/name', { session, body: { name } });
+  });
+
+  it('forgets old rounds and scores', async () => {
+    const { session } = await join();
+    await send('POST /daily/score', { session, ...answer(await readRound(), 10) });
+    await cleanUp(env, new Date('2027-02-28T09:00:00Z'));
+    expect(await countRows('scores')).toBe(1);
+    await cleanUp(env, new Date('2027-03-10T09:00:00Z'));
+    expect(await countRows('rounds')).toBe(0);
+    expect(await countRows('scores')).toBe(0);
+    expect(await countRows('totals')).toBe(0);
+  });
+
+  it('is not saved when the questions cannot be loaded', async () => {
+    loadPool.mockResolvedValueOnce(new Response(null, { status: 404 }));
+    const report = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    await expectProblem('failed', `GET /daily?date=${today}`);
+    report.mockRestore();
+    expect((await readRound()).questions).toHaveLength(10);
   });
 });
 

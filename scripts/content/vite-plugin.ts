@@ -2,6 +2,8 @@ import type { Plugin } from 'vite';
 import { buildPackManifest, PackBuildError } from '../../src/content/manifest';
 import { findPhotosWithoutCopy, hostPhotos } from '../../src/content/photo-files';
 import type { PackManifest } from '../../src/content/schema';
+import { buildDailyPool } from '../../src/daily/pool';
+import { dailyPacks } from '../../src/daily/protocol';
 import { photoSite, sitePackVersion } from '../../src/packs/site-packs';
 import { loadPhotoFiles } from '../photos/photo-files';
 import { loadContent } from './load';
@@ -35,13 +37,21 @@ export function contentPacks(packIds: readonly string[]): Plugin {
     name: 'duckdeck-content-packs',
 
     async generateBundle() {
-      for (const id of packIds) {
+      const manifests = await Promise.all(packIds.map(buildHostedPack));
+      for (const manifest of manifests) {
         this.emitFile({
           type: 'asset',
-          fileName: `packs/${id}.json`,
-          source: JSON.stringify(await buildHostedPack(id)),
+          fileName: `packs/${manifest.pack.id}.json`,
+          source: JSON.stringify(manifest),
         });
       }
+      // The results service draws the daily challenge from this file, so that both know its photos.
+      const daily = manifests.filter(({ pack }) => dailyPacks.includes(pack.id));
+      this.emitFile({
+        type: 'asset',
+        fileName: 'daily/pool.json',
+        source: JSON.stringify(buildDailyPool(daily)),
+      });
     },
 
     configureServer(server) {

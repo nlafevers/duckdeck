@@ -21,6 +21,8 @@
     { "name": "SIGN_IN_LIMIT", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } },
     // Everything else, for each account.
     { "name": "ACCOUNT_LIMIT", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } },
+    // The daily challenge and the leaderboard, for each internet address, also without an account.
+    { "name": "DAILY_LIMIT", "namespace_id": "1005", "simple": { "limit": 60, "period": 60 } },
   ],
   "env": {
     // For the browser tests, on this computer only.
@@ -41,6 +43,11 @@
         {
           "name": "ACCOUNT_LIMIT",
           "namespace_id": "1004",
+          "simple": { "limit": 9999, "period": 60 },
+        },
+        {
+          "name": "DAILY_LIMIT",
+          "namespace_id": "1006",
           "simple": { "limit": 9999, "period": 60 },
         },
       ],

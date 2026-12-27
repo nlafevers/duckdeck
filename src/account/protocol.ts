@@ -10,7 +10,7 @@ import { recordsSchema } from './records';
  * Raise this whenever the privacy note about accounts changes in a way that players should agree
  * to again. Until they have, the service takes no more of their answers (D-063).
  */
-export const privacyVersion = 2;
+export const privacyVersion = 3;
 
 /** Why the service refused a request. */
 export const problems = [
@@ -24,6 +24,8 @@ export const problems = [
   'busy',
   /** The account holds as much as it can. */
   'full',
+  /** Another player has the name. */
+  'taken',
   'missing',
   'failed',
 ] as const;

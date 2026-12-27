@@ -19,7 +19,7 @@ function CodeForm({ busy, onEnter, onCancel }: CodeFormProps) {
   const [isWrong, setIsWrong] = useState(false);
   return (
     <form
-      className="share__form"
+      className="code-form"
       onSubmit={(event) => {
         event.preventDefault();
         const code = readRecoveryCode(text);

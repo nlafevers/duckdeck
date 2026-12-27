@@ -18,9 +18,11 @@ export interface AccountRow {
   profile: string;
   records: number;
   used_month: string;
+  /** The made-up name on the leaderboard, for players who have joined it. */
+  name: string | null;
 }
 
-const columns = 'accounts.id, agreed, profile, records, accounts.used_month';
+const columns = 'accounts.id, agreed, profile, records, accounts.used_month, name';
 
 /** Such as "2026-12". */
 export function toMonth(date: Date): string {
@@ -62,6 +64,7 @@ export async function createAccount(
     profile: JSON.stringify(profile),
     records: 0,
     used_month: month,
+    name: null,
   };
   await env.DB.batch([
     env.DB.prepare(

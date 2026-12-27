@@ -23,6 +23,14 @@ import {
   type RecordPage,
   type Session,
 } from './protocol';
+import {
+  boardSchema,
+  dailyRoundSchema,
+  nameChoicesSchema,
+  type Board,
+  type DailyAnswers,
+  type DailyRound,
+} from '../daily/protocol';
 import type { SharedRecords } from './records';
 
 /* The app's side of the results service. Nothing else in the app contacts it. */
@@ -171,4 +179,33 @@ export async function saveRecords(
 ): Promise<number> {
   const route = `POST /records?after=${String(after)}`;
   return (await ask(savedSchema, route, { session, body: records })).cursor;
+}
+
+/** The daily challenge of a day. Players do not need an account for it. */
+export function loadDailyRound(date: string): Promise<DailyRound> {
+  return ask(dailyRoundSchema, `GET /daily?date=${date}`);
+}
+
+/** Null without an account. */
+export function loadBoard(date: string, session: string | null): Promise<Board> {
+  return ask(boardSchema, `GET /daily/board?date=${date}`, session === null ? {} : { session });
+}
+
+/** For players on the leaderboard. Only the first answers of a day count. */
+export async function sendDailyAnswers(session: string, answers: DailyAnswers): Promise<void> {
+  await send('POST /daily/score', { session, body: answers });
+}
+
+export async function loadNameChoices(session: string): Promise<string[]> {
+  return (await ask(nameChoicesSchema, 'GET /account/names', { session })).names;
+}
+
+/** Puts the player on the leaderboard, or changes their name on it. */
+export async function joinBoard(session: string, name: string): Promise<void> {
+  await send('POST /account/name', { session, body: { name } });
+}
+
+/** Deletes the player's name and scores. */
+export async function leaveBoard(session: string): Promise<void> {
+  await send('DELETE /account/name', { session });
 }

@@ -12,6 +12,8 @@ interface RoundScreenProps {
   questions: readonly Question[];
   /** Every bird in the collection, to judge typed names. */
   names: readonly Taxon[];
+  /** What the player already did in this round, when they go on with it. */
+  earlier?: { cards: number; points: number };
   /** Right answers in a row for a species, including the latest answer. Zero to not show them. */
   streakOf: (taxon: Taxon) => number;
   /** Finds a photo of a bird that the player took the one in question for. */
@@ -26,6 +28,7 @@ export function RoundScreen({
   mode,
   questions,
   names,
+  earlier = { cards: 0, points: 0 },
   streakOf,
   findPhoto,
   onAnswer,
@@ -44,14 +47,15 @@ export function RoundScreen({
 
   if (!question) return null;
   const isLast = index === questions.length - 1;
+  const points = sumPoints([earlier, ...answers.flatMap(({ parts }) => parts)]);
 
   return (
     <main className="screen round">
       <div className="round__bar">
         <p>
-          Card {index + 1} of {questions.length}
+          Card {earlier.cards + index + 1} of {earlier.cards + questions.length}
         </p>
-        <p>Points: {formatPoints(sumPoints(answers.flatMap(({ parts }) => parts)))}</p>
+        <p>Points: {formatPoints(points)}</p>
         <button type="button" className="button button--quiet" onClick={onQuit}>
           {mode === 'learning' ? 'End round' : 'End challenge'}
         </button>

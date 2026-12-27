@@ -7,6 +7,7 @@ import { AccountScreen } from './components/AccountScreen';
 import { BagLimitsScreen } from './components/BagLimitsScreen';
 import { ChallengeScreen } from './components/ChallengeScreen';
 import { CreditsScreen } from './components/CreditsScreen';
+import { DailyScreen } from './components/DailyScreen';
 import { HomeScreen } from './components/HomeScreen';
 import { HuntResultScreen } from './components/HuntResultScreen';
 import { HuntScreen } from './components/HuntScreen';
@@ -25,6 +26,9 @@ import { SurveyScreen, type SeenPhoto } from './components/SurveyScreen';
 import { SurveySetupScreen } from './components/SurveySetupScreen';
 import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
 import type { PackManifest, Taxon } from './content/schema';
+import { toLocalDate } from './daily/dates';
+import { isDaily, measureDaily, toQuestions } from './daily/play';
+import { dailyBirdSet } from './daily/protocol';
 import { createPlayer, type StartingLevel } from './engine/player';
 import {
   createAttempt,
@@ -95,6 +99,7 @@ import { loadPlayerId } from './storage/player-id';
 import { loadAwards, saveAwards } from './storage/saved-awards';
 import { loadBagLimits, saveBagLimits, type SavedBagLimits } from './storage/saved-bag-limits';
 import { loadChallenge, saveChallenge } from './storage/saved-challenge';
+import { loadDaily, saveDaily, type SavedDaily } from './storage/saved-daily';
 import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadHuntSettings, saveHuntSettings } from './storage/saved-hunt-settings';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
@@ -105,6 +110,7 @@ import { useRecords } from './storage/use-records';
 
 type Screen =
   | { name: 'home' | 'about' | 'account' }
+  | { name: 'daily'; date: string }
   | { name: 'settings' }
   | { name: 'bag-limits'; from: 'settings' | 'hunt-setup' }
   | { name: 'journal' }
@@ -127,7 +133,12 @@ type Screen =
       list: readonly Taxon[];
     }
   | { name: 'survey-result'; filed: FiledSurvey }
-  | ({ name: 'round'; id: string; questions: Question[] } & RoundContext)
+  | ({
+      name: 'round';
+      id: string;
+      questions: Question[];
+      earlier?: { cards: number; points: number };
+    } & RoundContext)
   | ({ name: 'summary'; answers: AnsweredQuestion[] } & RoundContext);
 
 interface RoundContext {
@@ -211,6 +222,7 @@ export function App() {
   const [limitsUnsaved, setLimitsUnsaved] = useState(false);
   const [settingsUnsaved, setSettingsUnsaved] = useState(false);
   const [answersUnsaved, setAnswersUnsaved] = useState(false);
+  const [savedDaily, setSavedDaily] = useState(loadDaily);
 
   const manifests = packs.status === 'ready' ? packs.manifests : noManifests;
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
@@ -302,10 +314,8 @@ export function App() {
   }, [maySync, syncNow]);
 
   /** Also from outside the player's flyways, because typed names can be any bird. */
-  const everyPhoto = useMemo(
-    () => buildDeck(manifests, selectAll(options)).photos,
-    [manifests, options],
-  );
+  const fullDeck = useMemo(() => buildDeck(manifests, selectAll(options)), [manifests, options]);
+  const everyPhoto = fullDeck.photos;
   const usableForComparison = usablePhotos
     ? everyPhoto.filter(({ photo }) => usablePhotos.has(photo.imageUrl))
     : everyPhoto;
@@ -318,6 +328,13 @@ export function App() {
   const now = new Date();
   const referenceDeck = useMemo(() => buildReferenceDeck(manifests), [manifests]);
   const knownBirds = listBirdStates(referenceDeck, stats, now.getTime());
+  const today = toLocalDate(now);
+  /** Everyone plays the same photos, whatever flyways and packs they turned on. */
+  // A challenge that was started before midnight can be finished after it.
+  const dailyDate = screen.name === 'daily' ? screen.date : today;
+  const daily = savedDaily?.round.date === dailyDate ? savedDaily : null;
+  const dailyProgress = daily && measureDaily(daily.round, attempts ?? noAttempts);
+  const dailyQuestions = daily && toQuestions(daily.round, fullDeck, fullDeck.corrections);
   const playable = isPlayable(deck, roundLength);
   const birdSets = useMemo(() => listBirdSets(deck, lookAlikeGroups), [deck]);
   /** The first set when the player's flyways and packs no longer have the saved one. */
@@ -510,6 +527,30 @@ export function App() {
     });
   }
 
+  function changeDaily(changed: SavedDaily) {
+    setSavedDaily(changed);
+    saveDaily(changed);
+  }
+
+  function playDaily() {
+    if (!daily || !dailyProgress || !dailyQuestions) return;
+    setAnswersUnsaved(false);
+    setScreen({
+      name: 'round',
+      id: daily.round.id,
+      questions: dailyQuestions.filter((_, index) => !dailyProgress.answers[index]),
+      earlier: { cards: dailyProgress.answered, points: dailyProgress.points },
+      mode: 'id-challenge',
+      birdSet: dailyBirdSet,
+      outgrown: false,
+      before: stats,
+    });
+  }
+
+  function openDaily(date: string) {
+    setScreen({ name: 'daily', date });
+  }
+
   function startRound() {
     if (!attempts) return;
     const isNew = attempts.every((attempt) => modeOf(attempt) !== 'learning');
@@ -546,6 +587,10 @@ export function App() {
           knownBirds={knownBirds}
           streak={showRewards ? streak : 0}
           specialStreaks={showRewards ? specialStreaks : []}
+          dailyPoints={dailyProgress?.isDone ? dailyProgress.points : null}
+          onDaily={() => {
+            openDaily(today);
+          }}
           onLearn={startRound}
           onChallenge={openChallenge}
           onHunt={openHuntSetup}
@@ -673,6 +718,31 @@ export function App() {
           answerCount={attempts?.length ?? 0}
           onPrivacy={() => {
             setScreen({ name: 'privacy', from: 'account' });
+          }}
+          onDone={goHome}
+        />
+      );
+
+    case 'daily':
+      return (
+        <DailyScreen
+          key={screen.date}
+          date={screen.date}
+          daily={daily}
+          progress={dailyProgress}
+          isPlayable={dailyQuestions !== null}
+          birds={collection}
+          session={account?.session ?? null}
+          saveFailed={answersUnsaved}
+          onLoaded={(round) => {
+            changeDaily({ round, sentAs: null });
+          }}
+          onSent={(sentAs) => {
+            if (daily) changeDaily({ ...daily, sentAs });
+          }}
+          onPlay={playDaily}
+          onAccount={() => {
+            setScreen({ name: 'account' });
           }}
           onDone={goHome}
         />
@@ -859,6 +929,7 @@ export function App() {
           mode={screen.mode}
           questions={screen.questions}
           names={collection}
+          {...(screen.earlier && { earlier: screen.earlier })}
           streakOf={({ id }) =>
             showRewards ? (stats.modes[screen.mode].records.get(id)?.streak ?? 0) : 0
           }
@@ -879,9 +950,16 @@ export function App() {
           }}
           onFinish={(answers) => {
             const { mode, birdSet: played, outgrown, before } = screen;
+            if (isDaily(played)) {
+              openDaily(savedDaily?.round.date ?? today);
+              return;
+            }
             setScreen({ name: 'summary', answers, mode, birdSet: played, outgrown, before });
           }}
-          onQuit={goHome}
+          onQuit={() => {
+            if (isDaily(screen.birdSet)) openDaily(savedDaily?.round.date ?? today);
+            else goHome();
+          }}
         />
       );
 

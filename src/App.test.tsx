@@ -4,6 +4,10 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
 import { makeAttempt, makeAttemptV2, makePlayableManifest } from './content/fixtures';
 import { namedSpecies, type Attempt } from './game/attempt';
+import { serviceUrl } from './account/service';
+import { toLocalDate } from './daily/dates';
+import { buildDailyPool } from './daily/pool';
+import { nameSchema, type DailyRound } from './daily/protocol';
 import { confirmTable, elsewhere, emptyTable, setBagLimit } from './game/bag-limits';
 import { collection } from './packs/collection';
 import { FakeCache } from './offline/fake-cache';
@@ -11,6 +15,8 @@ import { savedHuntSchema } from './game/hunt-log';
 import { savedSurveySchema } from './game/survey-log';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 import { listHunts, recordHunt } from './storage/hunt-log';
+import { saveAccount } from './storage/saved-account';
+import { saveDaily } from './storage/saved-daily';
 import { saveBagLimits } from './storage/saved-bag-limits';
 import { listSurveys, recordSurvey } from './storage/survey-log';
 
@@ -627,6 +633,176 @@ describe('ID Challenge Mode', () => {
     await playRound(() => true);
     await userEvent.click(screen.getByRole('button', { name: 'Change challenge' }));
     expect(screen.getByRole('button', { name: 'Start challenge' })).toBeInTheDocument();
+  });
+});
+
+describe('the daily challenge', () => {
+  const pool = buildDailyPool([manifest]);
+  const today = toLocalDate(new Date());
+  const round: DailyRound = {
+    date: today,
+    id: '11111111-1111-4111-8111-111111111111',
+    questions: pool.slice(0, 10).map(({ card, way, choices }) => ({ card, way, choices })),
+  };
+  const other = { place: 1, points: 200, name: 'Quiet Pintail 42' };
+  /** What the results service was asked, and what it got. */
+  let calls: [route: string, body?: unknown][];
+  let name: string | null;
+  let hasScore: boolean;
+  let isDown: boolean;
+
+  function answerAs(route: string): Response {
+    const ranking = {
+      players: hasScore ? 2 : 1,
+      top: hasScore && name !== null ? [other, { place: 2, points: 90, name }] : [other],
+      own: hasScore ? { place: 2, points: 90 } : null,
+    };
+    if (route.startsWith('GET /daily/board')) {
+      return Response.json({ name, week: ranking, month: ranking });
+    }
+    if (route.startsWith('GET /daily')) return Response.json(round);
+    if (route === 'GET /account/names') {
+      return Response.json({ names: ['Misty Teal 17', 'Brave Coot 23'] });
+    }
+    return new Response(null, { status: 204 });
+  }
+
+  beforeEach(() => {
+    calls = [];
+    name = null;
+    hasScore = false;
+    isDown = false;
+    vi.mocked(fetch).mockImplementation((input, init) => {
+      const url = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
+      if (!url.startsWith(serviceUrl)) return Promise.resolve(Response.json(manifest));
+      if (isDown) return Promise.reject(new TypeError('Failed to fetch'));
+      const route = `${init?.method ?? 'GET'} ${url.slice(serviceUrl.length)}`;
+      const body: unknown = typeof init?.body === 'string' ? JSON.parse(init.body) : undefined;
+      calls.push(body === undefined ? [route] : [route, body]);
+      if (route === 'POST /account/name') name = nameSchema.parse(body).name;
+      if (route === 'POST /daily/score') hasScore = true;
+      if (route === 'DELETE /account/name') [name, hasScore] = [null, false];
+      return Promise.resolve(answerAs(route));
+    });
+  });
+
+  async function openDaily() {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Daily Challenge' }));
+    expect(screen.getByRole('heading', { name: 'Daily Challenge' })).toHaveFocus();
+  }
+
+  const press = async (label: string) =>
+    userEvent.click(await screen.findByRole('button', { name: label }));
+
+  it('is played once, and can be finished later', async () => {
+    await openDaily();
+    await press('Start the challenge');
+    expect(photo().getAttribute('src')).toBe(
+      manifest.photos.find(({ id }) => id === pool[0]?.photo)?.imageUrl,
+    );
+    await answer(true);
+    await userEvent.click(screen.getByRole('button', { name: 'Next card' }));
+    await answer(false);
+    await userEvent.click(screen.getByRole('button', { name: 'End challenge' }));
+
+    await press('Go on with card 3');
+    for (let card = 3; card <= 10; card++) {
+      expect(screen.getByText(`Card ${String(card)} of 10`)).toBeInTheDocument();
+      await answer(true);
+      await userEvent.click(screen.getByRole('button', { name: /Next card|See results/ }));
+    }
+    const result = screen.getByRole('region', { name: 'Your result' });
+    expect(result).toHaveTextContent('9 of 10 correct');
+    expect(within(result).getAllByRole('listitem')).toHaveLength(10);
+    expect(within(result).getAllByRole('listitem')[1]).toHaveTextContent('you said');
+    expect(screen.queryByRole('button', { name: /Start|Go on/ })).not.toBeInTheDocument();
+
+    const saved = vi.mocked(recordAttempt).mock.calls.map(([attempt]) => attempt);
+    expect(saved).toHaveLength(10);
+    for (const attempt of saved) {
+      expect(attempt).toMatchObject({
+        mode: 'id-challenge',
+        birdSet: 'daily',
+        round: round.id,
+        answerLimitMs: 20_000,
+      });
+    }
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    expect(screen.getByRole('button', { name: 'Daily Challenge' })).toHaveAccessibleDescription(
+      /Today: [\d.]+ points/,
+    );
+    // Without an account, the service learns nothing but the day.
+    expect(new Set(calls.map(([route]) => route))).toEqual(
+      new Set([`GET /daily?date=${today}`, `GET /daily/board?date=${today}`]),
+    );
+  });
+
+  it('shows the leaderboard to everyone, and asks for an account to join it', async () => {
+    await openDaily();
+    const board = screen.getByRole('region', { name: 'Leaderboard' });
+    expect(await within(board).findAllByText('Quiet Pintail 42')).toHaveLength(2);
+    expect(board).toHaveTextContent('you need an account');
+    expect(within(board).queryByRole('button', { name: /Join/ })).not.toBeInTheDocument();
+  });
+
+  it('puts players on the leaderboard after they join, and takes them off again', async () => {
+    saveAccount({ session: 'secret', number: '1234ABCD', cursor: 0 });
+    saveDaily({ round, sentAs: null });
+    vi.mocked(listAttempts).mockResolvedValue(
+      pool
+        .slice(0, 10)
+        .map(({ card, taxon }) => makeAttempt({ card, taxon, round: round.id, birdSet: 'daily' })),
+    );
+    await openDaily();
+    await press('Join the leaderboard');
+    expect(screen.getByText(/Everyone who opens DuckDeck can see the name/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Join the leaderboard' })).toBeDisabled();
+    await userEvent.click(await screen.findByRole('radio', { name: 'Brave Coot 23' }));
+    expect(calls.some(([route]) => route.startsWith('POST /daily'))).toBe(false);
+    await press('Join the leaderboard');
+
+    const week = await screen.findByRole('table', { name: /This week/ });
+    await waitFor(() => {
+      expect(within(week).getByRole('row', { name: /Brave Coot 23/ })).toHaveTextContent('(you)9');
+    });
+    expect(calls).toContainEqual(['POST /account/name', { name: 'Brave Coot 23' }]);
+    expect(calls).toContainEqual([
+      'POST /daily/score',
+      { date: today, answers: pool.slice(0, 10).map(({ taxon }) => taxon) },
+    ]);
+
+    await press('Leave the leaderboard');
+    expect(calls.some(([route]) => route.startsWith('DELETE'))).toBe(false);
+    await press('Leave and delete');
+    expect(await screen.findByRole('button', { name: 'Join the leaderboard' })).toBeEnabled();
+    expect(screen.queryByText(/Brave Coot 23/)).not.toBeInTheDocument();
+  });
+
+  it('says so without a connection, and tries again', async () => {
+    isDown = true;
+    await openDaily();
+    expect(await screen.findByText(/The daily challenge needs a connection/)).toBeInTheDocument();
+    expect(await screen.findByText(/leaderboard cannot be reached/)).toBeInTheDocument();
+    isDown = false;
+    for (const button of screen.getAllByRole('button', { name: 'Try again' })) {
+      await userEvent.click(button);
+    }
+    expect(await screen.findByRole('button', { name: 'Start the challenge' })).toBeEnabled();
+    expect(await screen.findAllByRole('table')).toHaveLength(2);
+  });
+
+  it('asks for an update when the app lacks some of the photos', async () => {
+    const [first, ...rest] = round.questions;
+    if (!first) throw new Error('There are questions');
+    saveDaily({
+      round: { ...round, questions: [{ ...first, card: 'new-photo-full' }, ...rest] },
+      sentAs: null,
+    });
+    await openDaily();
+    expect(screen.getByRole('alert')).toHaveTextContent('open it again to update');
+    expect(screen.queryByRole('button', { name: /Start/ })).not.toBeInTheDocument();
   });
 });
 

@@ -31,6 +31,9 @@ interface HomeScreenProps {
   streak: number;
   /** From ID Challenge Mode. */
   specialStreaks: readonly SpecialStreak[];
+  /** The points of today's daily challenge, or null while the player has not finished it. */
+  dailyPoints: number | null;
+  onDaily: () => void;
   onLearn: () => void;
   onChallenge: () => void;
   onHunt: () => void;
@@ -102,6 +105,8 @@ export function HomeScreen({
   knownBirds,
   streak,
   specialStreaks,
+  dailyPoints,
+  onDaily,
   onLearn,
   onChallenge,
   onHunt,
@@ -145,6 +150,20 @@ export function HomeScreen({
             disabled={status === 'loading' || !playable}
             onStart={onLearn}
           />
+          <button
+            type="button"
+            className="mode"
+            aria-label="Daily Challenge"
+            aria-describedby="daily-hint daily-points"
+            disabled={status === 'loading'}
+            onClick={onDaily}
+          >
+            <strong>Daily Challenge</strong>
+            <span id="daily-hint">Ten birds, the same for everyone today. See who is ahead.</span>
+            <span id="daily-points" className="mode__points">
+              {dailyPoints !== null && `Today: ${describePoints(dailyPoints)}`}
+            </span>
+          </button>
           <ModeButton
             mode="id-challenge"
             hint="You set the difficulty: the birds, how much to name, and the time."

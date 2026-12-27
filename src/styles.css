@@ -196,6 +196,56 @@ a:focus-visible {
   font-size: 1.75rem;
 }
 
+.code-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  width: 100%;
+}
+
+.code-form label {
+  width: 100%;
+  font-weight: 700;
+}
+
+.ranking {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ranking caption {
+  padding-bottom: 0.25rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.ranking th,
+.ranking td {
+  padding: 0.375rem 0.5rem;
+  border-bottom: 1px solid var(--color-muted);
+  text-align: left;
+}
+
+.ranking th {
+  font-size: 0.875rem;
+}
+
+.ranking th:last-child,
+.ranking td:last-child {
+  text-align: right;
+}
+
+.ranking__own {
+  font-weight: 700;
+  background: #fff;
+}
+
+.daily__birds {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
 .credits__note {
   color: var(--color-muted);
   font-size: 0.875rem;

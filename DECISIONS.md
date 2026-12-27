@@ -960,3 +960,52 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** Extends D-037 and D-053.
 - **Alternatives considered:** Sending species with a wrong number to review (it is often a counting mistake); saving abandoned surveys as zero points.
 - **Consequences:** Photos of an abandoned survey do not count as seen, so they can come by again soon.
+
+## D-095: Give everyone an anonymous account, and keep as little as possible (2026-12-27)
+
+- **Status:** proposed. The maintainer chose what an account does and who may have one. The rest is for review.
+- **Context:** Players should be able to keep their progress and take it to other devices. The shared results of Phase 3 need answers from many players, but D-063 rules out uploading anything before the player has read a new privacy note and agreed. Many hunters are children, and U.S. law (COPPA, 16 CFR part 312) sets strict rules for services that know they collect personal information from children under 13.
+- **Decision:**
+  - An account saves the player's answers, hunts, surveys, starting level, and awards, and brings them to their other devices. Playing without an account stays as it is.
+  - Everyone may have an account, children too. DuckDeck therefore never asks for a name, an email address, or an age, and has no field in which a player could write one. An account is a random number.
+  - The random number is used only to run DuckDeck: to sign in, to keep the progress together, and to work out how hard each photo is. Nobody sells the answers or shows them to others, and only totals over many players become part of the game.
+  - What a player typed as an answer is not uploaded, only the bird that the app understood. Times are kept to order the answers. The service logs no requests, and it does not store internet addresses.
+  - The player reads the privacy note and agrees when creating the account. Signing in to an existing account says beforehand that the answers on the device become part of it. When the note changes in a way that matters, its version goes up, and nothing is uploaded until the player has agreed again.
+  - The home screen links to the privacy note. It has a part for parents, who can delete an account on the device, or ask for it by email with the player number.
+  - Players can delete their account at any time, with everything in it. Accounts that nobody has used for three years are deleted, and devices that were not used for a year are signed out. The database's own backups are gone after seven days.
+- **Changes:** Extends D-063.
+- **Alternatives considered:** Accounts from 13 years on (needs a question about age, and shuts out young hunters); accounts with an email address or a Google account (personal information, so children would need a parent's consent); uploading only, without bringing the progress back (of no use to the player); keeping accounts forever.
+- **Consequences:** This is a reading of the rules, and not legal advice. COPPA counts a lasting number as personal information too, but asks for no parental consent when it is used only for running the service and nothing else is collected. Nothing may be added that breaks this: no names that players type themselves (leaderboards need made-up names from a list), no messages, no ads, no analytics by others. A pack or a version made for children, or one in an app store, needs a new look at the rules. Without a name or address, DuckDeck cannot help a player who has lost both the passkey and the recovery code.
+
+## D-096: Sign in with a passkey, and keep a recovery code (2026-12-27)
+
+- **Status:** proposed. The maintainer chose passkeys with a recovery code. The rest is for review.
+- **Context:** Anonymous accounts (D-095) rule out anything that needs an email address, and with it the usual way to replace a forgotten password.
+- **Decision:**
+  - Players sign in with a passkey: their device keeps a secret key and uses it after a look at the fingerprint, the face, or the screen lock. The service gets only the public half.
+  - A new account comes with a recovery code of 20 letters and digits, which the app shows once. It opens the account without the passkey, for example on a device of another brand, where the player can then add a passkey. The player can get a new code, which replaces the old one.
+  - The service keeps recovery codes and the keys of signed-in devices only as hashes, so a copy of the database lets nobody sign in. It limits how often an internet address can try.
+  - `@simplewebauthn` (MIT) checks and creates passkeys on both sides.
+- **Alternatives considered:** A user name and a password (people use the same one in many places, it can be stolen, and it cannot be replaced without an email address); signing in with Google or by email (D-095); a recovery code alone (easy to lose, and every sign-in means typing it).
+- **Consequences:** Passkeys belong to the address of the app, `nlafevers.github.io`. If DuckDeck moves to another address, players need their recovery code once and then a new passkey. Browsers without passkeys can open an account with the code, but not create one.
+
+## D-097: Send records in batches, and let each side add what it lacks (2026-12-27)
+
+- **Status:** proposed
+- **Context:** Players play offline and on several devices, connections break off, and the free plan of the service allows 100,000 written rows a day and 500 MB (D-098).
+- **Decision:**
+  - The app syncs when the player is on the home screen or the account screen and has a connection. It first loads what the account has, and then sends what the account lacks.
+  - Records never change, except for a hunt that goes on, which is sent again with the later state. So there are no conflicts to solve. Starting level and awards are united: nothing that a player has earned gets lost.
+  - Records travel in batches of at most 100, and the service checks each one against the same schema as the app. It stores a batch compressed in one row. A batch that arrives twice is stored once, and an answer that arrives in two different batches counts once, by its ID.
+  - An account holds at most 100,000 records.
+  - When the player signs out, the app asks whether the progress stays on the device. When it does, it becomes part of the next account that signs in there, and the app says so.
+- **Alternatives considered:** One row for each answer (easier to query, but it uses up the allowance many times faster); syncing after every answer (many more requests, and they get in the way of the game).
+- **Consequences:** The service cannot search answers with SQL. DD-3.2 has to unpack the batches, outside the service, to fit the difficulties. New formats of the answer log have to be published in the service before the app, which the deploy workflow does.
+
+## D-098: Run the service on Cloudflare's free plan (2026-12-27)
+
+- **Status:** accepted
+- **Context:** Accounts need a server and a database. The photos are already at Cloudflare (D-074).
+- **Decision:** The service is a Cloudflare Worker with a D1 database, on the free plan, at `duckdeck-accounts.obnubil8.click`. Its code is in `service/`, in the same repository and language as the app, and shares the app's schemas. The deploy workflow publishes it before the site.
+- **Alternatives considered:** Cloudflare's paid plan (from $5 a month, not needed yet); Supabase's free plan (another company, and it pauses projects that are hardly used); a server of our own (work and cost).
+- **Consequences:** The service costs nothing, and stops at its daily limits instead of charging. Players then see that their progress will be saved later, and go on playing. The free plan allows 100,000 requests a day, which is enough for a few thousand players a day. The service depends on Cloudflare, but its data is plain SQLite and JSON.

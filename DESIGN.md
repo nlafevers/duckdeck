@@ -336,7 +336,7 @@ Player's phone ◀── browser loads app, installs to home screen, downloads p
 - **Hosting**: app on GitHub Pages, photos on Cloudflare R2, at our own address (D-004, D-074). No server code in Phase 1.
 - **Offline**: a service worker keeps the app and the pack manifests on the device. Players download the photos of a pack by flyway, and without a connection, rounds draw only from those (D-060). A new version waits until the player accepts it (D-061).
 - **Storage**: all player data stays on the device in Phase 1. The home screen offers to install the app (D-061), because some browsers clear data for sites that are not installed and not used for several weeks.
-- **Privacy**: no accounts, ads, or tracking in Phase 1. The about screen tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed. Testers read what their answer file holds, who gets it, and what for, before they share it (D-064).
+- **Privacy**: no ads or tracking, and no need for an account. The privacy note, linked from the home screen, tells players what stays on the device and which servers their device contacts (D-063). It has to change whenever that does, and answers are never uploaded before the player has agreed (D-095). Testers read what their answer file holds, who gets it, and what for, before they share it (D-064).
 - **Attempt log**: every answer is recorded on the device in the same format the Phase 3 server will accept, so syncing later is an upload of the existing log. The app replays the log to work out skill and memory (D-031), so a better engine can replace an older one without losing anyone's progress. That only works if each answer is saved in full (D-037). Each bird of a hunt is an answer too. The hunt itself, with its options and its score, is a second record that is updated after every bird (D-091). Surveys work the same way, with one answer for each photo, but are saved only once the player reports (D-094).
 - **Shared answers before Phase 3**: beta testers can send their answer file to the person who invited them, through their phone's share menu. The file holds a random tester code instead of a name (D-064). A script fits the difficulties for the next photo pack (D-065).
 
@@ -352,9 +352,23 @@ Source APIs (iNaturalist, USFWS, Wikimedia) ──▶ candidate list with licens
 
 The pipeline is scripts in the same repository. Candidates that fail the license policy are dropped automatically.
 
-### 5.3 Later phases
+### 5.3 Accounts and the results service
 
-- **Phase 3, shared results**: accounts, attempt-log sync for players who agreed to it (D-063), server-side fitting of photo and question difficulty, confusion data, leaderboards.
+```
+Player's phone ◀──▶ duckdeck-accounts.obnubil8.click    (Cloudflare Worker)
+  records, passkey          │
+                            └──▶ D1 database: accounts, public keys, compressed batches of records
+```
+
+- **What an account is**: a random number with the player's answers, hunts, surveys, starting level, and awards. It has no name, email address, or age, so that everyone may have one (D-095). The app works in full without one.
+- **Signing in**: with a passkey, or with the recovery code that comes with the account (D-096).
+- **Syncing**: the device stays the place where the game reads and writes. When there is a connection, each side gets the records that it lacks (D-097). The service checks every record against the app's own schemas (`src/account/`).
+- **Agreement**: the version of the privacy note that a player agreed to is stored with the account. The service refuses records of players who have not agreed to the current one.
+- **Hosting**: Cloudflare's free plan (D-098). The code is in `service/`, and [`service/README.md`](service/README.md) says how to run it.
+
+### 5.4 Later phases
+
+- **Phase 3, shared results**: server-side fitting of photo and question difficulty, confusion data, leaderboards.
 - **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 

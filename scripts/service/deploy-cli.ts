@@ -11,6 +11,8 @@ import { databaseName, fillInDatabase, findDatabase } from './config';
 
 /** Not in the repository (see .gitignore). Next to the original, because it names other files. */
 const configFile = 'service/wrangler.deploy.jsonc';
+/** The empty name stands for the real service, not the one for the browser tests. */
+const configuration = ['-c', configFile, '--env', ''];
 
 function wrangler(...args: string[]): string {
   return execFileSync('npx', ['wrangler', ...args], {
@@ -43,7 +45,7 @@ async function waitUntilHealthy(): Promise<void> {
 
 const id = findOrCreateDatabase();
 await writeFile(configFile, fillInDatabase(await readFile('service/wrangler.jsonc', 'utf8'), id));
-console.log(wrangler('d1', 'migrations', 'apply', 'DB', '--remote', '-c', configFile));
-console.log(wrangler('deploy', '-c', configFile));
+console.log(wrangler('d1', 'migrations', 'apply', 'DB', '--remote', ...configuration));
+console.log(wrangler('deploy', ...configuration));
 await waitUntilHealthy();
 console.log(`The service answers at ${serviceUrl}`);

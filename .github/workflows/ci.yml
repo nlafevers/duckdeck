@@ -4,6 +4,8 @@ on:
   pull_request:
   push:
     branches: [main]
+  # For pull requests that a workflow opened, which do not start this by themselves.
+  workflow_dispatch:
 
 permissions:
   contents: read

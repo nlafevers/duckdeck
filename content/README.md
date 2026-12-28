@@ -153,6 +153,8 @@ The label status says who stands behind the species in a photo (D-067):
 | `agreed`     | At least two people besides the photographer name the species on iNaturalist, and nobody names another. Photos that are hard to name need three. Photos that a wildlife agency published count too |
 | `unverified` | Neither. The photo has to be held back                                                                                                                                                             |
 
+Players can confirm a label too (D-106). The monthly run then sets `agreed` and adds a `review` entry with how many players agreed. Never write that entry by hand.
+
 `npm run content:labels` counts the people again for every iNaturalist photo, writes the counts and the status that follows from them, and prints what changed. Validation refuses a photo that claims more agreement than it has, and packs refuse `unverified` photos.
 
 The label status covers the species only. A tagged form needs agreement of its own (D-077): two people besides the photographer name it on iNaturalist and nobody names another, or an agency published the photo with it. The counts are in `formIdentifications`, and the command says which forms to remove. Validation refuses a form without that agreement.
@@ -163,14 +165,18 @@ When a player's report casts doubt on a photo, hold it back at once, and put ano
 
 `"heldBack": true` keeps a photo out of the packs. There are two reasons for it:
 
-- Nobody stands behind its species yet, or there is a doubt.
+- Nobody stands behind its species yet, or there is a doubt. Players then see the photo under “Help name photos”, and it needs a copy on the photo site like the photos in the packs.
 - It is new to every player. Up to three photos of each species with at least 14 are kept for later, to see whether the difficulties also hold for photos that nobody has practiced (D-069).
+
+### New Photos
+
+`"isNew": true` marks a photo that joined the game not long ago. It appears only in Learning Mode until five players have answered it, and the monthly run then takes the mark away (D-107). Add the mark to every photo that you add to a pack on the site, and to held-back photos that come out. Leave it out for a whole new pack, which would otherwise have no photos for the challenges.
 
 ### Tags
 
 Tags describe the bird the photo is about, as it appears in the full photo. When a tag cannot be judged, use `unknown`.
 
-Tag sex, age, and plumage only when the source says so, or when a published field mark for them can be seen in the photo (D-067). For the `eclipse` tag, the source has to say that the bird is an adult male, unless the photo shows it. If it is unclear whether a hen is an adult, both her age and plumage are `unknown`.
+Tag sex, age, and plumage only when the source says so, or when a published field mark for them can be seen in the photo (D-067). The monthly run also fills in what players clearly agree on (D-106). For the `eclipse` tag, the source has to say that the bird is an adult male, unless the photo shows it. If it is unclear whether a hen is an adult, both her age and plumage are `unknown`.
 
 The date can also show that a bird is an adult (D-071). Last year's young are no longer in their first winter in spring, and this year's cannot fly yet. So in North America, Europe, and northern Asia, count a bird that can fly or is full-grown as an adult:
 
@@ -268,7 +274,7 @@ To judge whether a tag is right, run `npm run content:build -- <pack ID>` and lo
 
 #### Results of All Players
 
-The answers of players with an account show how hard photos and questions really are (D-099), which birds get mixed up (D-100), and which photos may have the wrong label (D-101). On the first day of each month, the workflow **Results of all players** reads them and works everything out again from the start. If players would notice a difference, it opens a pull request with a report. To start it at another time, use **Run workflow** on [its page](https://github.com/nlafevers/duckdeck/actions/workflows/results.yml).
+The answers of players with an account show how hard photos and questions really are (D-099), which birds get mixed up (D-100), and which photos may have the wrong label (D-101). It also counts what players say about uncertain photos (D-106), and takes the mark off new photos (D-107). On the first day of each month, the workflow **Results of all players** reads them and works everything out again from the start. If players would notice a difference, it opens a pull request with a report. To start it at another time, use **Run workflow** on [its page](https://github.com/nlafevers/duckdeck/actions/workflows/results.yml).
 
 - Nothing changes until ten players have about 30 answers each. A bird, a photo, or a pair changes only when at least five of them answered it.
 - `results.json` holds the numbers. Never edit it by hand. The next run would undo that.
@@ -278,7 +284,9 @@ The answers of players with an account show how hard photos and questions really
 
 **To check the report**, no knowledge of ducks is needed. Look for anything that seems out of proportion: many photos taken out at once, or far more players than expected. Then close the pull request instead of merging it.
 
-**A photo that players doubt** gets `"heldBack": true` and a `doubt` entry: which bird the stronger players named, how many did, and how many people on iNaturalist agreed on the label at that time. `npm run content:labels` says when it can return, which is when two more people agree and nobody disagrees. Then remove `heldBack` and leave `doubt`, so that the same answers do not take it out again. To move the photo to another bird, more people have to agree on that bird first.
+**A photo that players doubt** gets `"heldBack": true` and a `doubt` entry: which bird the stronger players named, how many did, and how many people on iNaturalist agreed on the label at that time. `npm run content:labels` says when it can return, which is when two more people agree and nobody disagrees. Then remove `heldBack`, add `isNew`, and leave `doubt`, so that the same answers do not take it out again. To move the photo to another bird, more people have to agree on that bird first.
+
+**An uncertain photo that players name** joins the packs when they confirm its label. The report also lists photos for which they clearly name another bird. These stay out, and players keep seeing them. A new label needs more people on iNaturalist first.
 
 Run the workflow again after changing many tags or the first guesses.
 

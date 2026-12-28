@@ -177,9 +177,9 @@ export function ReviewScreen({
       ) : next ? (
         <>
           <p>
-            Answers count more the better a player knows birds.{' '}
-            {!isSkillKnown &&
-              `Yours start to count once you have answered about 30 cards in ${modeNames.learning}.`}
+            An answer counts more if the player knows such birds well. DuckDeck works that out from
+            the player’s answers in {modeNames.learning}, not from points.{' '}
+            {!isSkillKnown && 'Yours start to count once you have answered about 30 cards there.'}
           </p>
           <button
             type="button"

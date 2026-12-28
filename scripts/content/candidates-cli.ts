@@ -1,6 +1,5 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { setTimeout as wait } from 'node:timers/promises';
 import { parseArgs } from 'node:util';
 import { z } from 'zod';
 import { sharedPhotosSchema } from '../../src/sharing/protocol';
@@ -10,26 +9,52 @@ import { contentDir, loadContent } from './load';
 const usage = `Usage: npm run content:candidates -- <taxon ID>... [options]
        npm run content:candidates -- --shared
 
-  --limit <1-200>       observations to read per taxon (default 30)
+  --limit <1-200>       observations to read on each page (default 30)
+  --page <number>       the first page to read (default 1)
+  --pages <number>      how many pages to read (default 1)
   --order <order>       votes, random, or created_at (default votes)
   --sex <female|male>   only observations marked with this sex
+  --stage <adult|juvenile>  only observations marked with this age, not together with --sex
+  --months <1-12,...>   only birds seen in these months, such as 7,8,9
+  --text <word>         only observations with this word in their notes, tags, or place
   --place <place ID>    only observations from this iNaturalist place
   --shared              the photos that players shared, instead of a search
 
-Example: npm run content:candidates -- greater-scaup lesser-scaup --limit 50`;
+Photos that are already in the content are left out.
 
-const optionsSchema = z.object({
-  limit: z.coerce.number().int().min(1).max(200).default(30),
-  order: z.enum(['votes', 'random', 'created_at']).default('votes'),
-  sex: z.enum(['female', 'male']).optional(),
-  place: z.coerce.number().int().positive().optional(),
-});
+Example: npm run content:candidates -- greater-scaup lesser-scaup --sex male --months 7,8,9`;
+
+const monthsSchema = z
+  .string()
+  .transform((list) => list.split(',').map(Number))
+  .pipe(z.array(z.int().min(1).max(12)));
+
+const optionsSchema = z
+  .object({
+    limit: z.coerce.number().int().min(1).max(200).default(30),
+    page: z.coerce.number().int().positive().default(1),
+    pages: z.coerce.number().int().positive().default(1),
+    order: z.enum(['votes', 'random', 'created_at']).default('votes'),
+    sex: z.enum(['female', 'male']).optional(),
+    stage: z.enum(['adult', 'juvenile']).optional(),
+    months: monthsSchema.optional(),
+    text: z.string().optional(),
+    place: z.coerce.number().int().positive().optional(),
+  })
+  .refine(({ sex, stage }) => sex === undefined || stage === undefined, {
+    error: 'iNaturalist cannot search for a sex and an age at once',
+  });
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
   options: {
     limit: { type: 'string' },
+    page: { type: 'string' },
+    pages: { type: 'string' },
     order: { type: 'string' },
+    stage: { type: 'string' },
+    months: { type: 'string' },
+    text: { type: 'string' },
     sex: { type: 'string' },
     place: { type: 'string' },
     shared: { type: 'boolean', default: false },
@@ -46,6 +71,12 @@ if (!options.success || (positionals.length === 0) !== values.shared || unknown.
   process.exit(1);
 }
 
+const known = new Set(
+  library.curations
+    .flatMap(({ photos }) => photos)
+    .filter(({ source }) => source === 'inaturalist')
+    .map(({ imageUrl }) => Number(new URL(imageUrl).pathname.split('/')[2])),
+);
 const outputDir = path.join(contentDir, '.cache/candidates');
 await mkdir(outputDir, { recursive: true });
 
@@ -79,10 +110,7 @@ async function listShared(): Promise<void> {
 
 if (values.shared) await listShared();
 
-for (const [index, id] of positionals.entries()) {
-  // iNaturalist asks for no more than about one request per second.
-  if (index > 0) await wait(1000);
-
+for (const id of positionals) {
   const inaturalistTaxonId = library.taxa.find((taxon) => taxon.id === id)?.inaturalistTaxonId;
   if (!inaturalistTaxonId) {
     console.error(`${id}: has no iNaturalist taxon ID`);
@@ -90,7 +118,8 @@ for (const [index, id] of positionals.entries()) {
     continue;
   }
 
-  const result = await fetchCandidates({ taxon: id, inaturalistTaxonId, ...options.data });
+  const { pages, ...query } = options.data;
+  const result = await fetchCandidates({ taxon: id, inaturalistTaxonId, ...query }, pages, known);
   const file = path.join(outputDir, `${id}.json`);
   await writeFile(file, `${JSON.stringify(result.candidates, null, 2)}\n`);
 

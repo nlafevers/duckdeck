@@ -50,6 +50,16 @@ export function PrivacyScreen({ onDone }: PrivacyScreenProps) {
         <AccountPrivacy />
       </section>
 
+      <section className="panel" aria-labelledby="privacy-photos">
+        <h2 id="privacy-photos">When you share photos</h2>
+        <p>
+          Your photos go to iNaturalist, not to DuckDeck, and iNaturalist’s own rules apply there.
+          Everyone can see them, with the name you use there. DuckDeck gets only the link, and asks
+          iNaturalist about the photo. It does not keep which player shared it. When a photo joins
+          the game, the credits show the name from iNaturalist, as its license asks.
+        </p>
+      </section>
+
       <section className="panel" aria-labelledby="privacy-parents">
         <h2 id="privacy-parents">For parents</h2>
         <p>
@@ -62,6 +72,10 @@ export function PrivacyScreen({ onDone }: PrivacyScreenProps) {
           The leaderboard of the daily challenge is public, and nobody is on it without joining. The
           names on it come from a list, such as “Quiet Pintail 42”. Players cannot type a name, send
           messages, or find out who somebody is.
+        </p>
+        <p>
+          Sharing photos needs an account at iNaturalist, which is for people from 13 years on. A
+          parent can create one for a younger child.
         </p>
         <p>
           You can delete your child’s account under “Account” on their device, with everything in

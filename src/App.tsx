@@ -19,6 +19,7 @@ import { OfflineScreen } from './components/OfflineScreen';
 import { PrivacyScreen } from './components/PrivacyScreen';
 import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
+import { SharePhotoScreen } from './components/SharePhotoScreen';
 import { StartingScreen } from './components/StartingScreen';
 import { SurveyReportScreen } from './components/SurveyReportScreen';
 import { SurveyResultScreen } from './components/SurveyResultScreen';
@@ -103,13 +104,14 @@ import { loadDaily, saveDaily, type SavedDaily } from './storage/saved-daily';
 import { loadFilters, saveFilters } from './storage/saved-filters';
 import { loadHuntSettings, saveHuntSettings } from './storage/saved-hunt-settings';
 import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
+import { loadSharedPhotos, saveSharedPhotos } from './storage/saved-shared-photos';
 import { loadSurveySettings, saveSurveySettings } from './storage/saved-survey-settings';
 import { listSurveys, recordSurvey } from './storage/survey-log';
 import { useAttempts } from './storage/use-attempts';
 import { useRecords } from './storage/use-records';
 
 type Screen =
-  | { name: 'home' | 'about' | 'account' }
+  | { name: 'home' | 'about' | 'account' | 'share-photo' }
   | { name: 'daily'; date: string }
   | { name: 'settings' }
   | { name: 'bag-limits'; from: 'settings' | 'hunt-setup' }
@@ -223,6 +225,7 @@ export function App() {
   const [settingsUnsaved, setSettingsUnsaved] = useState(false);
   const [answersUnsaved, setAnswersUnsaved] = useState(false);
   const [savedDaily, setSavedDaily] = useState(loadDaily);
+  const [sharedPhotos, setSharedPhotos] = useState(loadSharedPhotos);
 
   const manifests = packs.status === 'ready' ? packs.manifests : noManifests;
   const options = useMemo(() => listFilterOptions(manifests), [manifests]);
@@ -298,6 +301,8 @@ export function App() {
     forgetAttempts();
     forgetHunts();
     forgetSurveys();
+    setSharedPhotos([]);
+    saveSharedPhotos([]);
   }, [forgetAttempts, forgetHunts, forgetSurveys]);
   const accountControl = useAccount({ player: playerId, onSynced, onCleared });
   const profile = useMemo((): Profile => ({ startingLevel, awards }), [startingLevel, awards]);
@@ -603,6 +608,9 @@ export function App() {
           onAccount={() => {
             setScreen({ name: 'account' });
           }}
+          onSharePhoto={() => {
+            setScreen({ name: 'share-photo' });
+          }}
           onPrivacy={() => {
             setScreen({ name: 'privacy', from: 'home' });
           }}
@@ -741,6 +749,28 @@ export function App() {
             if (daily) changeDaily({ ...daily, sentAs });
           }}
           onPlay={playDaily}
+          onAccount={() => {
+            setScreen({ name: 'account' });
+          }}
+          onDone={goHome}
+        />
+      );
+
+    case 'share-photo':
+      return (
+        <SharePhotoScreen
+          birds={collection}
+          session={account?.session ?? null}
+          shared={sharedPhotos}
+          inGame={new Set(everyPhoto.map(({ photo }) => photo.sourceUrl))}
+          onShared={(photo) => {
+            const others = sharedPhotos.filter(
+              ({ observation }) => observation !== photo.observation,
+            );
+            const changed = [photo, ...others];
+            setSharedPhotos(changed);
+            saveSharedPhotos(changed);
+          }}
           onAccount={() => {
             setScreen({ name: 'account' });
           }}

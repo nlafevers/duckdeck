@@ -2,7 +2,7 @@ import type { PackManifest } from '../content/schema';
 import { luckyGuess } from '../engine/chance';
 import { worthOf } from '../engine/points';
 import { describeWay, drawSimilar } from '../game/challenge';
-import { buildDeck, listDeckCards } from '../game/deck';
+import { buildDeck, listDeckCards, onlyTested } from '../game/deck';
 import { listFilterOptions, selectAll } from '../game/filters';
 import { toTenths } from '../game/question';
 import { randomFor } from '../game/random';
@@ -16,7 +16,7 @@ const highestWorth = 5;
  * ID Challenge Mode, and the points follow the same rule (D-053).
  */
 export function buildDailyPool(manifests: readonly PackManifest[]): PoolQuestion[] {
-  const deck = buildDeck(manifests, selectAll(listFilterOptions(manifests)));
+  const deck = onlyTested(buildDeck(manifests, selectAll(listFilterOptions(manifests))));
   const birds = { taxa: deck.taxa.map(({ taxon }) => taxon) };
   const limits = { answerMs: dailyAnswerMs, photoMs: null };
   return listDeckCards(deck)

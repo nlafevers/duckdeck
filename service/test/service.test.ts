@@ -23,14 +23,17 @@ import {
 import { makePool } from '../../src/daily/fixtures';
 import { mostRecords, toShared, type SharedRecords } from '../../src/account/records';
 import { makeAttempt, makeAttemptV2 } from '../../src/content/fixtures';
-import { loadPlayers } from '../../scripts/results/accounts';
+import { loadPlayers, type Query } from '../../scripts/results/accounts';
+import { loadReviews } from '../../scripts/results/reviews';
 import { collection } from '../../src/packs/collection';
+import { reviewedSchema } from '../../src/review/protocol';
 import { makeObservation } from '../../src/sharing/fixtures';
 import { verdictSchema } from '../../src/sharing/protocol';
 import { cleanUp } from '../src/clean-up';
 import type { Env } from '../src/env';
 import service from '../src/index';
 import { sharedTaxa } from '../src/photos';
+import { mostReviews } from '../src/reviews';
 import { mostSavedRecords } from '../src/records';
 import { createPasskey, type TestPasskey } from './authenticator';
 
@@ -701,6 +704,97 @@ describe('sharing photos', () => {
     expect(new Set(sharedTaxa.map(({ id }) => id))).toEqual(
       new Set(collection.map(({ id }) => id)),
     );
+  });
+});
+
+describe('naming uncertain photos', () => {
+  const review = { photo: 'mallard-inat-1', species: 'mallard', sex: 'hen', age: null };
+  const readAll = async () => (await env.DB.prepare('SELECT * FROM reviews').all()).results;
+
+  it('keeps one answer for each player and photo, the last one', async () => {
+    const [first, second] = [(await signUp()).account, (await signUp()).account];
+    const answers = [
+      { session: first.session, body: review },
+      { session: first.session, body: { ...review, species: 'gadwall' } },
+      { session: second.session, body: { photo: review.photo, species: null } },
+    ];
+    for (const answer of answers) {
+      expect((await send('POST /reviews', answer)).status).toBe(204);
+    }
+    const rows = await readAll();
+    expect(rows).toHaveLength(2);
+    expect(rows).toContainEqual({
+      account: expect.any(String) as string,
+      photo: 'mallard-inat-1',
+      species: 'gadwall',
+      sex: 'hen',
+      age: null,
+      eclipse: null,
+    });
+    const { session } = first;
+    expect(await ask(reviewedSchema, 'GET /reviews', { session })).toEqual({
+      photos: ['mallard-inat-1'],
+    });
+  });
+
+  it('deletes them with the account', async () => {
+    const { session } = (await signUp()).account;
+    await send('POST /reviews', { session, body: review });
+    await send('DELETE /account', { session });
+    expect(await readAll()).toEqual([]);
+  });
+
+  it('takes nothing else, and only from players who agreed to the privacy note', async () => {
+    const { session } = (await signUp()).account;
+    await expectProblem('unknown', 'POST /reviews', { body: review });
+    for (const change of [
+      { species: 'Some text that a player typed' },
+      { species: 'a'.repeat(101) },
+      { sex: 'both' },
+      { note: 'Hi' },
+    ]) {
+      await expectProblem('invalid', 'POST /reviews', { session, body: { ...review, ...change } });
+    }
+    await env.DB.prepare('UPDATE accounts SET agreed = ?')
+      .bind(privacyVersion - 1)
+      .run();
+    await expectProblem('agreement', 'POST /reviews', { session, body: review });
+    expect(await readAll()).toEqual([]);
+  });
+
+  it('stops when an account holds far more than there are photos', async () => {
+    const { session } = (await signUp()).account;
+    await env.DB.prepare(
+      `WITH RECURSIVE numbers (n) AS (SELECT 1 UNION ALL SELECT n + 1 FROM numbers WHERE n < ?)
+       INSERT INTO reviews (account, photo) SELECT accounts.id, 'photo-' || n FROM accounts, numbers`,
+    )
+      .bind(mostReviews)
+      .run();
+    await expectProblem('full', 'POST /reviews', { session, body: review });
+  });
+
+  it('reach the monthly results with the number that the answers have, not the account', async () => {
+    const [first, second] = [(await signUp()).account, (await signUp()).account];
+    await send('POST /records?after=0', { session: second.session, body: makeRecords(1) });
+    // The first player has not practiced yet, so nobody knows how good they are.
+    for (const { session } of [first, second]) {
+      await send('POST /reviews', { session, body: review });
+    }
+    const query: Query = async (sql, parameters) =>
+      (
+        await env.DB.prepare(sql)
+          .bind(...parameters)
+          .all()
+      ).results;
+    const [player] = await loadPlayers(query, new Map());
+    expect(await loadReviews(query)).toEqual([
+      { player: player?.player, photo: 'mallard-inat-1', species: 'mallard', sex: 'hen' },
+    ]);
+
+    await env.DB.prepare('UPDATE accounts SET agreed = ?')
+      .bind(privacyVersion - 1)
+      .run();
+    expect(await loadReviews(query)).toEqual([]);
   });
 });
 

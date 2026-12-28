@@ -5,6 +5,7 @@ import type { CuratedPhoto, Curation, Taxon } from './schema';
 /*
  * When a photo's label can be trusted (D-067): when a person who knows waterfowl confirmed it, when
  * a wildlife agency published it, or when enough people agree on the species and nobody disagrees.
+ * Players count too, when they named the bird without being told what is right (D-106).
  */
 
 /** How many people besides the photographer have to agree. */
@@ -39,7 +40,8 @@ export function judgeLabel(photo: CuratedPhoto, taxon: Taxon): CuratedPhoto['lab
   const needed = countPeopleNeeded(photo, taxon);
   if (needed === null) return 'agreed';
   const { agreeing, disagreeing } = photo.identifications ?? { agreeing: 0, disagreeing: 0 };
-  return disagreeing === 0 && agreeing >= needed ? 'agreed' : 'unverified';
+  const isConfirmed = agreeing >= needed || photo.review !== undefined;
+  return disagreeing === 0 && isConfirmed ? 'agreed' : 'unverified';
 }
 
 /**

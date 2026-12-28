@@ -24,13 +24,18 @@ export function listHosted(curations: readonly Curation[]): Curation[] {
   }));
 }
 
-/** What the tags leave open, as far as it can be seen in birds of this species. */
+/**
+ * What the tags leave open, as far as it can be seen in birds of this species. A photo of a pair
+ * leaves nothing open, because there is no single answer.
+ */
 export function listOpenTraits({ tags }: Pick<CuratedPhoto, 'tags'>, taxon: Taxon): ReviewTrait[] {
   const known = readTraits(tags, taxon);
   return reviewTraits.filter((trait) => {
     if (known[trait] !== undefined) return false;
-    if (trait === 'age') return true;
-    return !sexesLookAlike(taxon) && (trait === 'sex' || taxon.hasEclipse);
+    if (trait === 'age') return tags.age === 'unknown';
+    if (sexesLookAlike(taxon)) return false;
+    if (trait === 'sex') return tags.sex === 'unknown';
+    return taxon.hasEclipse && tags.plumage === 'unknown' && tags.sex !== 'mixed';
   });
 }
 

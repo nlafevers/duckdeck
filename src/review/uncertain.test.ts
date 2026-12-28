@@ -45,6 +45,11 @@ describe('listOpenTraits', () => {
     expect(listOpenTraits({ tags: { ...unknown, sex: 'female' } }, scaup)).toEqual(['age']);
   });
 
+  it('asks nothing about the sex of a pair', () => {
+    const pair = { ...tags, sex: 'mixed', plumage: 'unknown' } as const;
+    expect(listOpenTraits({ tags: pair }, scaup)).toEqual([]);
+  });
+
   it('does not ask about what nobody can see', () => {
     const goose = makeTaxon('snow-goose', { group: 'goose' });
     const unknown = { ...tags, sex: 'unknown', age: 'unknown', plumage: 'unknown' } as const;

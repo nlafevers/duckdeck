@@ -81,7 +81,7 @@ export function buildPackManifest(
   );
 
   const result = packManifestSchema.safeParse({
-    schemaVersion: 7,
+    schemaVersion: 8,
     version,
     pack,
     sources: library.sources.filter(({ id }) => cited.has(id)),

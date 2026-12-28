@@ -314,6 +314,8 @@ export const photoSchema = z.strictObject({
   license: photoLicenseSchema,
   attribution: textSchema,
   labelStatus: labelStatusSchema,
+  /** Joined the game not long ago, and fewer than five players have answered it (D-107). */
+  isNew: z.literal(true).optional(),
   tags: photoTagsSchema,
 });
 export type Photo = z.infer<typeof photoSchema>;
@@ -375,6 +377,14 @@ export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
       found: dateSchema,
     })
     .optional(),
+  /** Players confirmed the species without being told what is right (D-106). */
+  review: z
+    .strictObject({
+      agreeing: z.int().positive(),
+      voted: z.int().positive(),
+      found: dateSchema,
+    })
+    .optional(),
   /** About the species. */
   identifications: identificationsSchema.optional(),
   /** About the form, when it is tagged. */
@@ -425,7 +435,7 @@ export type PlayerResults = z.infer<typeof playerResultsSchema>;
 
 /** A built content pack: everything the app needs to play it (DESIGN.md §3.6). */
 export const packManifestSchema = z.strictObject({
-  schemaVersion: z.literal(7),
+  schemaVersion: z.literal(8),
   /** The part after "+" is a mark of the content. The site build adds it (D-074). */
   version: z
     .string()

@@ -11,15 +11,21 @@ import { traits } from '../content/traits';
 export const reviewTraits = traits.filter((trait) => trait !== 'form');
 export type ReviewTrait = (typeof reviewTraits)[number];
 
+const shortIdSchema = idSchema.max(100);
+
 /** What a player says about one photo. Null means that they cannot tell. */
 export const reviewSchema = z.strictObject({
-  photo: idSchema,
-  species: idSchema.nullable(),
+  photo: shortIdSchema,
+  species: shortIdSchema.nullable(),
   sex: z.enum(['drake', 'hen']).nullable().optional(),
   age: z.enum(['adult', 'young']).nullable().optional(),
   eclipse: z.enum(['yes', 'no']).nullable().optional(),
 });
 export type Review = z.infer<typeof reviewSchema>;
+
+/** The photos that a player has already answered. */
+export const reviewedSchema = z.object({ photos: z.array(idSchema) });
+export type Reviewed = z.infer<typeof reviewedSchema>;
 
 const uncertainPhotoSchema = photoSchema
   .pick({ id: true, sourceUrl: true, imageUrl: true, attribution: true, license: true })

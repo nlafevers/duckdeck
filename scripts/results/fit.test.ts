@@ -159,7 +159,7 @@ describe('photos that the stronger players doubt', () => {
   it('are held back, with the reason', () => {
     expect(findNewDoubts([doubt], curate())).toEqual([doubt]);
     const changed = holdBack(curate(), [doubt], '2027-02-01');
-    expect(changed.map(({ taxon }) => taxon)).toEqual(['mallard']);
+    expect(changed[1]).toEqual(curate()[1]);
     expect(changed[0]?.photos[0]).toMatchObject({
       heldBack: true,
       doubt: { pickedInstead: 'gadwall', picked: 6, asked: 7, agreeing: 3, found: '2027-02-01' },

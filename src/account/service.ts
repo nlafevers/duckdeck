@@ -32,6 +32,7 @@ import {
   type DailyRound,
 } from '../daily/protocol';
 import { verdictSchema, type Verdict } from '../sharing/protocol';
+import { reviewedSchema, type Review } from '../review/protocol';
 import type { SharedRecords } from './records';
 
 /* The app's side of the results service. Nothing else in the app contacts it. */
@@ -214,4 +215,14 @@ export async function leaveBoard(session: string): Promise<void> {
 /** Tells DuckDeck about a photo on iNaturalist. The service checks it first (D-105). */
 export function sharePhoto(session: string, observation: number): Promise<Verdict> {
   return ask(verdictSchema, 'POST /photos', { session, body: { observation } });
+}
+
+/** The uncertain photos that the player has already answered, on any device. */
+export async function loadReviewed(session: string): Promise<string[]> {
+  return (await ask(reviewedSchema, 'GET /reviews', { session })).photos;
+}
+
+/** Sends what the player says about an uncertain photo (D-106). */
+export async function sendReview(session: string, review: Review): Promise<void> {
+  await send('POST /reviews', { session, body: review });
 }

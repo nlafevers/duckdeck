@@ -1109,7 +1109,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - [x] **DD-5.2.2** The federal limits of the flyway, and the limits and closed birds of the 16 states, with their sources (Commit: 80a9a0b)
     - [x] **DD-5.2.3** Tests with the real content, documentation, and a demo (Commit: 80a9a0b)
   - **Notes:**
-    - The new decision is D-109.
+    - The new decision is D-109 (accepted).
     - All limits equal those of the federal seasons memorandum, except where a state is stricter. Georgia allows 2 Mallards with 1 hen, 1 Northern Pintail, 1 American Black Duck or Mottled Duck, and 5 light geese. Massachusetts allows 1 Northern Pintail and 15 light geese. New York allows 8 gallinules. South Carolina allows 5 Black-bellied Whistling-Ducks. New Hampshire counts Buffleheads and Common Goldeneyes toward the 4 sea ducks.
     - Maryland's pocket guide still names 1 Canada Goose a day for the Atlantic Population zone. Its hunting guide, its announcement of November 2026, and the federal table say 2, so 2 is stored.
     - Mute Swans have rules of their own in Delaware and Virginia, so they are `restricted` there, as in California (D-084).

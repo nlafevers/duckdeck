@@ -1125,7 +1125,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-109: Accept the yearly guides that states publish through eRegulations (2026-12-28)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Only pages of government agencies count as sources for limits (D-009, D-084). Many states let a company, eRegulations, publish the full text of their official yearly guide. For some of them, it is the only place where the guide can be opened as text. Georgia's own site has the bag limits of the year before, and New Hampshire's website still shows 2024–25.
 - **Decision:**
   - The guide of a state agency counts as an official source, also when its file is on `www.eregulations.com/assets/docs/`. The agency has to be named in the guide as its publisher.

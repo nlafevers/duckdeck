@@ -1,0 +1,184 @@
+{
+  "region": "us-or",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "odfw-guide",
+      "title": "2026–27 Oregon game bird regulations",
+      "publisher": "Oregon Department of Fish and Wildlife",
+      "url": "https://www.eregulations.com/assets/docs/guides/26ORGB_LR_2026-07-08-181026_easr.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 7,
+      "note": "Sea ducks need a state permit.",
+      "rules": [
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["odfw-guide"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["odfw-guide"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["odfw-guide"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["odfw-guide"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 2,
+          "sources": ["odfw-guide"]
+        },
+        {
+          "label": "Harlequin Ducks",
+          "taxa": ["harlequin-duck"],
+          "limit": 1,
+          "sources": ["odfw-guide"]
+        }
+      ],
+      "sources": ["odfw-guide"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["odfw-guide"]
+    },
+    {
+      "id": "canada-geese",
+      "name": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 2,
+      "rules": [],
+      "sources": ["odfw-guide"],
+      "note": "In the Northwest Permit Zone, where Dusky Canada Geese are closed and every hunter needs a permit. Other zones allow 4 or 6."
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 1,
+      "rules": [],
+      "sources": ["odfw-guide"],
+      "note": "In Lake County. The rest of the state allows 6."
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["odfw-guide"]
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 2,
+      "permit": true,
+      "note": "Only with a state permit.",
+      "rules": [],
+      "sources": ["odfw-guide"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["odfw-guide"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "Oregon lists no season for gallinules.",
+      "sources": ["odfw-guide"]
+    },
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail", "american-woodcock"],
+      "status": "closed",
+      "reason": "No season for rails or woodcock is open in Oregon.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["sandhill-crane"],
+      "status": "closed",
+      "reason": "No crane season is open in Oregon.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in Oregon.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

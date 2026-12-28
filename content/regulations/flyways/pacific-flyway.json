@@ -1,0 +1,169 @@
+{
+  "region": "pacific-flyway",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "ceilings": [
+    {
+      "label": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 7,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Hen Mallards",
+      "taxa": ["mallard"],
+      "hensOnly": true,
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Northern Pintails",
+      "taxa": ["northern-pintail"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canvasbacks",
+      "taxa": ["canvasback"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Scaup, both kinds together",
+      "taxa": ["greater-scaup", "lesser-scaup"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Redheads",
+      "taxa": ["redhead"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Coots and gallinules",
+      "taxa": ["american-coot", "common-gallinule", "purple-gallinule"],
+      "limit": 25,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canada and Cackling Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "brant"],
+      "limit": 5,
+      "states": ["us-az", "us-co", "us-id", "us-mt", "us-nm", "us-nv", "us-ut", "us-wy"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 6,
+      "states": ["us-or"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 4,
+      "states": ["us-wa"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 10,
+      "states": ["us-ca"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Brant",
+      "taxa": ["brant"],
+      "limit": 2,
+      "states": ["us-ca", "us-or", "us-wa"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Swans",
+      "taxa": ["tundra-swan", "trumpeter-swan"],
+      "limit": 1,
+      "states": ["us-id", "us-mt", "us-nv", "us-ut"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "states": ["us-az", "us-co", "us-id", "us-mt", "us-nm", "us-ut", "us-wy"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "states": ["us-co", "us-mt", "us-nm", "us-wy"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

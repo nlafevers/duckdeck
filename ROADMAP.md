@@ -1147,7 +1147,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
   - **Follow-ups:**
     - `content/region-sets/north-american-flyways.json` says that Montana is divided at the Continental Divide. Correct it with the next change to the packs. The app does not show this text.
 
-- [ ] **DD-5.4** Bag limits for the rest of the Pacific Flyway
+- [x] **DD-5.4** Bag limits for the rest of the Pacific Flyway (Branch: milestone/dd-5.4-pacific-flyway-limits, PR: #39)
   - **Detail:** ready
   - **Goal:** Every state in the game has stored limits.
   - **Repos:** duckdeck
@@ -1163,6 +1163,20 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: a table of the main limits of all eight states with links to their sources, and screenshots of Alaska
   - **Done when:** a test shows that every state of the four flyways has stored limits; the federal check covers all of them.
+  - **Plan:**
+    - [x] **DD-5.4.1** The federal limits of the flyway and of Alaska, and the limits and closed birds of the seven states, with their sources (Commit: 8ccb003)
+    - [x] **DD-5.4.2** Tests with the real content, the yearly update for 49 states, and a demo (Commit: 8ccb003)
+  - **Notes:**
+    - Alaska's website refuses automatic downloads. Its booklet for 2026–27 was read through a web reader that summarizes, and the numbers agree with the federal conditions for Alaska. They have not been compared with the text of the booklet itself yet.
+    - Alaska limits sea ducks more strictly for nonresidents than for residents, and most strictly on Kodiak. The strictest limit is stored there too (D-083), and the notes give the others. Its swan permit is good for 3 Tundra Swans in the season, so 3 is stored.
+    - Swan permits in Idaho and Nevada are for any swan, so the Trumpeter Swan shares a bag with the Tundra Swan there. In Utah, taking one is illegal.
+    - Washington closes the Harlequin Duck, except for 52 hunters with a permit for 1 bird each, so it belongs to no bag and is `restricted`.
+    - Idaho's booklet names no season for Brant, although the federal conditions allow one, so they are closed there.
+    - Dusky Canada Geese are a subspecies and not a bird of the packs. The notes of Oregon and Washington name their closure, and the limit of the permit zones is stored.
+    - Arizona's page links to files on a storage site, so the page is the source.
+  - **Follow-ups:**
+    - Compare Alaska's limits with the text of its booklet.
+    - Idaho, Oregon, Utah, and Washington allow 25 coots a day, but there are only 23 photos of coots, so no hunt offers a bag of coots there. Two more photos (DD-5.5) solve this.
 
 - [ ] **DD-5.5** More photos of ducks and coots
   - **Detail:** ready

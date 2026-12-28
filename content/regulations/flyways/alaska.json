@@ -1,0 +1,125 @@
+{
+  "region": "us-ak",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "ceilings": [
+    {
+      "label": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 10,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canvasbacks",
+      "taxa": ["canvasback"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Sea ducks and mergansers",
+      "taxa": [
+        "harlequin-duck",
+        "long-tailed-duck",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 10,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Harlequin Ducks",
+      "taxa": ["harlequin-duck"],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Long-tailed Ducks",
+      "taxa": ["long-tailed-duck"],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Brant",
+      "taxa": ["brant"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Tundra Swans",
+      "taxa": ["tundra-swan"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

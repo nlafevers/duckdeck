@@ -6,7 +6,10 @@ import type { Bag, Ceiling, FederalCeilings, StateRegulations } from './schema';
  * stored limit above the federal one was misread or is out of date (D-108).
  */
 
-/** Compares the limits of every state with the federal ones of its flyways. */
+/**
+ * Compares the limits of every state with the federal ones of its flyways. A state with federal
+ * limits of its own, like Alaska, is compared only with those.
+ */
 export function findCeilingProblems({ regionSets, regulations }: ContentLibrary): string[] {
   const { states, ceilings } = regulations;
   const regions = regionSets.flatMap((set) => set.regions);
@@ -20,22 +23,23 @@ export function findCeilingProblems({ regionSets, regulations }: ContentLibrary)
     ),
     ...states.flatMap((state) => {
       const parents = regions.find(({ id }) => id === state.region)?.parents ?? [];
-      const areas = [state.region, ...parents.map(({ region }) => region)];
-      return ceilings
-        .filter(({ region }) => areas.includes(region))
-        .flatMap((flyway) => compare(state, flyway));
+      const own = ceilings.filter(({ region }) => region === state.region);
+      const shared = ceilings.filter(({ region }) =>
+        parents.some((parent) => parent.region === region),
+      );
+      return (own.length > 0 ? own : shared).flatMap((area) => compare(state, area));
     }),
   ];
 }
 
-function compare(state: StateRegulations, flyway: FederalCeilings): string[] {
+function compare(state: StateRegulations, area: FederalCeilings): string[] {
   const label = `Regulations of ${state.region}`;
-  if (state.season !== flyway.season) {
+  if (state.season !== area.season) {
     return [
-      `${label}: are for ${state.season}, but the federal limits of ${flyway.region} are for ${flyway.season}`,
+      `${label}: are for ${state.season}, but the federal limits of ${area.region} are for ${area.season}`,
     ];
   }
-  const limits = flyway.ceilings.filter(({ states }) => states?.includes(state.region) ?? true);
+  const limits = area.ceilings.filter(({ states }) => states?.includes(state.region) ?? true);
   return [
     ...state.bags
       .flatMap(({ taxa }) => taxa)

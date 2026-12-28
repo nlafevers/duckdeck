@@ -16,6 +16,7 @@ describe('isOfficial', () => {
   it.each([
     'https://www.maine.gov/rules.pdf',
     'https://www.agfc.com/hunting',
+    'https://www.ndow.org/limits.pdf',
     'https://files.dnr.state.mn.us/regs.pdf',
     'https://www.sos.state.co.us/CCR/rule.pdf',
     'https://www.eregulations.com/assets/docs/guides/guide.pdf',

@@ -23,8 +23,15 @@ const regions = library.regionSets.flatMap((set) => set.regions);
 const manifests = library.packs.map(({ id }) => buildPackManifest(library, id, '1.0.0'));
 const player = createPlayer();
 
-/** Bags whose birds are not regular in the flyway (D-021), although the state has a season. */
+/**
+ * Bags that no hunt offers, although the state has a season: their birds are not regular in the
+ * flyway (D-021), or there are fewer photos of coots than the 25 a hunter may take there.
+ */
 const withoutCards: Partial<Record<string, string[]>> = {
+  'us-id': ['coots'],
+  'us-or': ['coots'],
+  'us-ut': ['coots'],
+  'us-wa': ['coots'],
   'us-ks': ['woodcock'],
   'us-nd': ['woodcock'],
   'us-ne': ['woodcock'],

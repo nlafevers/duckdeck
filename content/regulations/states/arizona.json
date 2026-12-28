@@ -1,0 +1,168 @@
+{
+  "region": "us-az",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "azgfd-orders",
+      "title": "2026–27 regulations: waterfowl and snipe (Commission Orders 21 and 22), and hunting (Order 24, Sandhill Cranes)",
+      "publisher": "Arizona Game and Fish Department",
+      "url": "https://www.azgfd.com/hunting/regulations/",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 7,
+      "rules": [
+        {
+          "label": "Hen Mallards and Mexican Ducks together",
+          "taxa": ["mallard", "mexican-duck"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["azgfd-orders"]
+        },
+        {
+          "label": "Mexican Ducks",
+          "taxa": ["mexican-duck"],
+          "note": "Drakes count too, and share this limit with hen Mallards.",
+          "limit": 2,
+          "sources": ["azgfd-orders"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["azgfd-orders"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["azgfd-orders"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["azgfd-orders"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 2,
+          "sources": ["azgfd-orders"]
+        },
+        {
+          "label": "Black-bellied Whistling-Ducks",
+          "taxa": ["black-bellied-whistling-duck"],
+          "limit": 1,
+          "sources": ["azgfd-orders"]
+        }
+      ],
+      "sources": ["azgfd-orders"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots and gallinules",
+      "taxa": ["american-coot", "common-gallinule", "purple-gallinule"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["azgfd-orders"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["azgfd-orders"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["azgfd-orders"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["azgfd-orders"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "permit": true,
+      "note": "Only in some areas, and with a permit from a drawing, good for 3 cranes in a hunt of three days.",
+      "rules": [],
+      "sources": ["azgfd-orders"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail", "american-woodcock"],
+      "status": "closed",
+      "reason": "No season for rails or woodcock is open in Arizona.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in Arizona.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

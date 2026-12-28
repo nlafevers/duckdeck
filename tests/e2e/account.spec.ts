@@ -1,5 +1,5 @@
-import { expect, test, type Page } from '@playwright/test';
-import { createAccount, useDevice } from './device';
+import { expect, type Page } from '@playwright/test';
+import { createAccount, test } from './device';
 import { loadAnswers, playPerfectRound, startAs } from './play';
 
 /** Plays a round without a mistake. Returns the points that the home screen shows afterward. */
@@ -21,8 +21,9 @@ const allSaved = 'All of your progress is saved to your account.';
 test('a player agrees, saves their answers, and finds them on another device', async ({
   browser,
   context,
+  openDevice,
 }) => {
-  const { page, sent } = await useDevice(context);
+  const { page, sent } = await openDevice(context);
   const points = await play(page);
   await page.getByRole('button', { name: 'Account', exact: true }).click();
   await page.getByRole('button', { name: 'Create an account' }).click();
@@ -39,7 +40,7 @@ test('a player agrees, saves their answers, and finds them on another device', a
   expect(sent).toContainEqual(expect.stringMatching(/^POST \/records/));
 
   const otherContext = await browser.newContext();
-  const other = await useDevice(otherContext);
+  const other = await openDevice(otherContext);
   await other.page.getByRole('button', { name: 'Account', exact: true }).click();
   await other.page.getByRole('button', { name: 'Use a recovery code' }).click();
   await other.page.getByRole('textbox', { name: 'Recovery code' }).fill(code.toLowerCase());
@@ -54,8 +55,9 @@ test('a player agrees, saves their answers, and finds them on another device', a
 
 test('a player deletes their progress from a device, and gets it back with a passkey', async ({
   context,
+  openDevice,
 }) => {
-  const { page } = await useDevice(context);
+  const { page } = await openDevice(context);
   const points = await play(page);
   await createAccount(page);
   await expect(page.getByText(allSaved)).toBeVisible();
@@ -72,8 +74,8 @@ test('a player deletes their progress from a device, and gets it back with a pas
   expect(await readPoints(page)).toBe(points);
 });
 
-test('a player deletes their account and keeps playing', async ({ context }) => {
-  const { page, sent } = await useDevice(context);
+test('a player deletes their account and keeps playing', async ({ context, openDevice }) => {
+  const { page, sent } = await openDevice(context);
   await createAccount(page);
   await page.getByRole('button', { name: 'Delete my account' }).click();
   await page.getByRole('button', { name: 'Delete my account' }).click();

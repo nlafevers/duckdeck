@@ -1,10 +1,13 @@
-import { expect, test } from '@playwright/test';
+import { expect } from '@playwright/test';
 import { serviceUrl } from '../../src/account/service';
 import type { Verdict } from '../../src/sharing/protocol';
-import { createAccount, useDevice } from './device';
+import { createAccount, test } from './device';
 
-test('a player shares a photo only after it has a license that fits', async ({ context }) => {
-  const { page } = await useDevice(context);
+test('a player shares a photo only after it has a license that fits', async ({
+  context,
+  openDevice,
+}) => {
+  const { page } = await openDevice(context);
   // Stands in for the service, which would ask iNaturalist.
   let verdict: Verdict = { result: 'license' };
   await page.route(`${serviceUrl}/photos`, (route) => route.fulfill({ json: verdict }));

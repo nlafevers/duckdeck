@@ -1,13 +1,16 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 import { serviceUrl } from '../../src/account/service';
 import { reviewFile, uncertainPhotosSchema } from '../../src/review/protocol';
-import { createAccount, useDevice } from './device';
+import { createAccount, test } from './device';
 
 const openReview = (page: Page) => page.getByRole('button', { name: 'Help name photos' }).click();
 const photo = (page: Page) => page.getByRole('img', { name: 'The bird to name' });
 
-test('players with an account name photos whose bird is not certain', async ({ context }) => {
-  const { page, sent } = await useDevice(context);
+test('players with an account name photos whose bird is not certain', async ({
+  context,
+  openDevice,
+}) => {
+  const { page, sent } = await openDevice(context);
   const list = await page.request.get(reviewFile);
   const photos = uncertainPhotosSchema.parse(await list.json());
   const [first, second] = photos;
@@ -47,8 +50,8 @@ test('players with an account name photos whose bird is not certain', async ({ c
   await expect(photo(page)).toHaveAttribute('src', photos[2]?.imageUrl ?? '');
 });
 
-test('says when every photo has a name', async ({ context }) => {
-  const { page } = await useDevice(context);
+test('says when every photo has a name', async ({ context, openDevice }) => {
+  const { page } = await openDevice(context);
   await createAccount(page);
   await page.getByRole('button', { name: 'Done' }).click();
   const list = await page.request.get(reviewFile);

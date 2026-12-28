@@ -1,5 +1,5 @@
-import { expect, test, type Page } from '@playwright/test';
-import { createAccount, useDevice } from './device';
+import { expect, type Page } from '@playwright/test';
+import { createAccount, test } from './device';
 import { answerCorrectly, loadAnswers, rightAnswer, type Answer } from './play';
 
 /** Every bird that the daily challenge can ask about. */
@@ -52,9 +52,10 @@ async function joinBoard(page: Page): Promise<string> {
 test('two players get the same daily challenge, and meet on the leaderboard', async ({
   browser,
   context,
+  openDevice,
 }) => {
   // The first player joins before playing.
-  const { page } = await useDevice(context);
+  const { page } = await openDevice(context);
   await createAccount(page);
   await page.getByRole('button', { name: 'Done' }).click();
   await openDaily(page);
@@ -65,7 +66,7 @@ test('two players get the same daily challenge, and meet on the leaderboard', as
 
   // The second one plays first, and gets an account later.
   const otherContext = await browser.newContext();
-  const { page: other, sent } = await useDevice(otherContext);
+  const { page: other, sent } = await openDevice(otherContext);
   await openDaily(other);
   expect(await playDaily(other, 8)).toEqual(photos);
   expect(sent.every((request) => request.startsWith('GET /daily'))).toBe(true);

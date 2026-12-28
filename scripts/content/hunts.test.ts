@@ -23,6 +23,15 @@ const regions = library.regionSets.flatMap((set) => set.regions);
 const manifests = library.packs.map(({ id }) => buildPackManifest(library, id, '1.0.0'));
 const player = createPlayer();
 
+/** Bags whose birds are not regular in the flyway (D-021), although the state has a season. */
+const withoutCards: Partial<Record<string, string[]>> = {
+  'us-tx': ['woodcock'],
+  'us-il': ['brant'],
+  'us-ms': ['brant'],
+  'us-tn': ['brant'],
+  'us-wi': ['brant'],
+};
+
 describe.each(states)('hunts in $region', (state) => {
   const rules = {
     bags: fillTable(state).bags,
@@ -34,9 +43,8 @@ describe.each(states)('hunts in $region', (state) => {
     planHunt(deck, rules, { ...defaultHunt, bags }, { region: state.region, player });
 
   it('have enough photos to fill every bag of birds that are regular there', () => {
-    // Woodcock are not regular in the Central Flyway (D-021), although Texas has a season.
     const missing = rules.bags.filter(({ id }) => choices.every(({ bag }) => bag.id !== id));
-    expect(missing.map(({ id }) => id)).toEqual(state.region === 'us-tx' ? ['woodcock'] : []);
+    expect(missing.map(({ id }) => id)).toEqual(withoutCards[state.region] ?? []);
     for (const { bag, limit } of choices) expect(limit, bag.name).toBe(bag.limit);
   });
 

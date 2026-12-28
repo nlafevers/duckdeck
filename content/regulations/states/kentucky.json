@@ -1,0 +1,242 @@
+{
+  "region": "us-ky",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "kdfwr-guide",
+      "title": "Kentucky hunting guide for waterfowl and other migratory birds, 2026–27",
+      "publisher": "Kentucky Department of Fish and Wildlife Resources",
+      "url": "https://fw.ky.gov/Hunt/Documents/waterfowlguide.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 4,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "American Black Ducks",
+          "taxa": ["american-black-duck"],
+          "limit": 2,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "For 15 days of the season. On the other days, 2 are allowed.",
+          "limit": 1,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Mottled Ducks",
+          "taxa": ["mottled-duck"],
+          "limit": 1,
+          "sources": ["fws-conditions"]
+        }
+      ],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "mergansers",
+      "name": "Mergansers",
+      "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"],
+      "limit": 5,
+      "note": "In addition to the ducks.",
+      "rules": [
+        {
+          "label": "Hooded Mergansers",
+          "taxa": ["hooded-merganser"],
+          "limit": 2,
+          "sources": ["kdfwr-guide"]
+        }
+      ],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "rules": [
+        {
+          "label": "Canada and Cackling Geese",
+          "taxa": ["canada-goose", "cackling-goose"],
+          "limit": 3,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "White-fronted Geese",
+          "taxa": ["greater-white-fronted-goose"],
+          "limit": 2,
+          "sources": ["kdfwr-guide"]
+        },
+        {
+          "label": "Brant",
+          "taxa": ["brant"],
+          "limit": 1,
+          "sources": ["kdfwr-guide"]
+        }
+      ],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "gallinules",
+      "name": "Gallinules",
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 2,
+      "permit": true,
+      "note": "Only with a state permit, which allows 1 to 3 cranes in the whole season.",
+      "rules": [],
+      "sources": ["kdfwr-guide"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["king-rail"],
+      "status": "protected",
+      "reason": "Kentucky protects King Rails.",
+      "sources": ["kdfwr-guide"]
+    },
+    {
+      "taxa": ["clapper-rail"],
+      "status": "closed",
+      "reason": "No season for this rail is open in Kentucky.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in Kentucky.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

@@ -176,7 +176,7 @@ A **taxon–region** record gives each taxon's abundance (common, uncommon, rare
 
 Regulation status is stored per **taxon × state × hunting season** (e.g. 2026–27), with a link to the official source for every entry (D-009). Statuses are broad: `huntable`, `restricted` (special bag limits or permits), `closed`, or `protected`. Example: Maine lists Barrow's Goldeneye with a closed season while Common Goldeneye is legal.
 
-The status follows from the bag limits, so the two cannot disagree (D-084). A state's file lists its bags, the limits within them, and the birds without a season, with the reasons. A federal file lists the birds that no state may open. Together they cover every bird of every pack. Six states have a file so far: Maine, Arkansas, Texas, Louisiana, California, and Minnesota. They are compared with the official sources every September (D-082), as data, not code.
+The status follows from the bag limits, so the two cannot disagree (D-084). A state's file lists its bags, the limits within them, and the birds without a season, with the reasons. A federal file lists the birds that no state may open. Together they cover every bird of every pack. So far, all 14 states of the Mississippi Flyway have a file, and so do Maine, Texas, and California. The other states follow one flyway at a time (Phase 5). They are compared with the official sources every September (D-082), as data, not code. The federal limits of a flyway are stored too, and validation refuses a state that allows more (D-108).
 
 ### 3.5 Photos and cards
 

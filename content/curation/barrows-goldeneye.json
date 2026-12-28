@@ -1248,6 +1248,54 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "barrows-goldeneye-inat-319469293",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/183146556",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/319469293/large.jpeg",
+      "bytes": 226841,
+      "author": "Justine",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justine, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "steep forehead and short bill",
+          "faint white crescent at the bill",
+          "yellow eye"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.28,
+            "width": 0.5,
+            "height": 0.44
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

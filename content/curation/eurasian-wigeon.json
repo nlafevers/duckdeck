@@ -1324,6 +1324,122 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "eurasian-wigeon-inat-556002001",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/308199022",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/556002001/large.jpg",
+      "bytes": 93336,
+      "author": "andygpos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) andygpos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty head and sides", "blue-gray bill with a black tip"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-64975479",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/40978034",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64975479/large.jpg",
+      "bytes": 205891,
+      "author": "Yves Bas",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Yves Bas, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty head and sides", "small bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.43,
+            "width": 0.55,
+            "height": 0.29
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "eurasian-wigeon-inat-231924843",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135935169",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/231924843/large.jpeg",
+      "bytes": 156593,
+      "author": "Phil James",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Phil James, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "rusty head and sides",
+          "white shoulder patch",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

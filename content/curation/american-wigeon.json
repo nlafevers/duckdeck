@@ -1035,6 +1035,408 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "american-wigeon-inat-13615994",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/9924313",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13615994/large.jpeg",
+      "bytes": 424765,
+      "author": "Martin Havran",
+      "license": "CC0-1.0",
+      "attribution": "Martin Havran, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white shoulder patch", "dark smudge around the eye", "rusty sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.24,
+            "width": 0.36,
+            "height": 0.34
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-315191882",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/180898248",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/315191882/large.jpg",
+      "bytes": 291515,
+      "author": "Steve Taylor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Steve Taylor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white shoulder patch",
+          "blue-gray bill with a black tip",
+          "rusty sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.18,
+            "width": 0.62,
+            "height": 0.54
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-562509884",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/311599213",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/562509884/large.jpg",
+      "bytes": 245246,
+      "author": "Daniel Patterson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Patterson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white shoulder patch",
+          "dark smudge around the eye",
+          "blue-gray bill with a black tip"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.33,
+            "width": 0.6,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-38781576",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/25063382",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/38781576/large.jpg",
+      "bytes": 40016,
+      "author": "earl woolsey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) earl woolsey, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["small bill", "gray head against browner sides", "pointed tail"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.08,
+            "y": 0.05,
+            "width": 0.22,
+            "height": 0.25
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-1003212",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/796925",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1003212/large.JPG",
+      "bytes": 64008,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark smudge around the eye", "small blue-gray bill", "bits of down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 3
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-85511999",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/53759862",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/85511999/large.jpg",
+      "bytes": 182835,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body", "dark back and paler sides"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0.44,
+            "width": 0.2,
+            "height": 0.18
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-302346875",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/174058316",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/302346875/large.jpeg",
+      "bytes": 353392,
+      "author": "Jason Grant",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Grant, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["half-grown body", "small bill", "dark smudge around the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.38,
+            "width": 0.47,
+            "height": 0.4
+          },
+          "birds": 3
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-656176075",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/359634009",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/656176075/large.jpg",
+      "bytes": 26272,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "small bill",
+          "grayish head without white",
+          "brown sides and white belly"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.68,
+            "y": 0.2,
+            "width": 0.25,
+            "height": 0.35
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-1007033",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/799787",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1007033/large.JPG",
+      "bytes": 62412,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["downy body", "small gray bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.42,
+            "width": 0.26,
+            "height": 0.23
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-wigeon-inat-1003213",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/796925",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1003213/large.JPG",
+      "bytes": 40019,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["fluffy half-grown body", "small bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.55,
+            "y": 0.6,
+            "width": 0.28,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

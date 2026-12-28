@@ -813,6 +813,196 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-9142",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4726",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9142/large.jpg",
+      "bytes": 108772,
+      "author": "John Proctor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) John Proctor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["tawny head", "white stripes along the side", "dark barred back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.4,
+            "width": 0.46,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 6,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-102419682",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63779058",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/102419682/large.jpg",
+      "bytes": 34701,
+      "author": "Dave Brown",
+      "license": "CC0-1.0",
+      "attribution": "Dave Brown, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tawny head", "white stripes along the side", "gray bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-322789031",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/184885557",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/322789031/large.jpeg",
+      "bytes": 148621,
+      "author": "Júlio Castellain",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Júlio Castellain, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["tawny head and breast", "white stripes along the side", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-747608121",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/406883446",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/747608121/large.jpg",
+      "bytes": 87809,
+      "author": "Miguel A. Paixão",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Miguel A. Paixão, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["dark wings", "tawny body", "long neck"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.37,
+            "width": 0.33,
+            "height": 0.2
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "fulvous-whistling-duck-inat-252514589",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/146821484",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/252514589/large.jpeg",
+      "bytes": 187885,
+      "author": "Jacobus Retief",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["gray and white down", "pale stripe around the head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.6,
+            "y": 0.43,
+            "width": 0.15,
+            "height": 0.19
+          },
+          "birds": 2
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

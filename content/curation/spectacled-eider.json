@@ -546,6 +546,349 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "spectacled-eider-fws-spectacled-eider-takes-flight-yukon-delta-national-wildlife-refugejpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/spectacled-eider-takes-flight-yukon-delta-national-wildlife-refugejpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2024-02/spectacled-eider-takes-flight-at-yukon-delta-national-wildlife-refuge.jpg",
+      "bytes": 1019187,
+      "author": "Mark Lindberg/USFWS",
+      "license": "public-domain",
+      "attribution": "Mark Lindberg/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white circle around the eye",
+          "orange bill",
+          "black breast and belly",
+          "white upper back and front of the wings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.6,
+            "y": 0.12,
+            "width": 0.35,
+            "height": 0.72
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162468707",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hen_spectacled_eider_in_flight_(53703693821).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Hen_spectacled_eider_in_flight_%2853703693821%29.jpg/1280px-Hen_spectacled_eider_in_flight_%2853703693821%29.jpg",
+      "bytes": 164641,
+      "author": "Mark Lindberg/USFWS",
+      "license": "public-domain",
+      "attribution": "Mark Lindberg/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale tan circle around the eye",
+          "tawny head with a darker forehead",
+          "rusty body with dark bars"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.4,
+            "width": 0.44,
+            "height": 0.38
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162478840",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_spectacled_eider_in_flight_(51294689051).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Male_spectacled_eider_in_flight_%2851294689051%29.jpg/1280px-Male_spectacled_eider_in_flight_%2851294689051%29.jpg",
+      "bytes": 73716,
+      "author": "AGB/USFWS",
+      "license": "public-domain",
+      "attribution": "AGB/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "large white circle around the eye",
+          "orange bill",
+          "white front of the wings and white back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.42,
+            "width": 0.27,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162587515",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_in_Flight_(8683456985).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Spectacled_Eider_in_Flight_%288683456985%29.jpg/1280px-Spectacled_Eider_in_Flight_%288683456985%29.jpg",
+      "bytes": 65078,
+      "author": "Casey Setash/USFWS",
+      "license": "public-domain",
+      "attribution": "Casey Setash/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "large white circle around the eye",
+          "orange bill",
+          "black breast",
+          "white front of the wings and white back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.36,
+            "width": 0.47,
+            "height": 0.56
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-31316142",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eider_(6383864943).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Eider_%286383864943%29.jpg/1280px-Eider_%286383864943%29.jpg",
+      "bytes": 110764,
+      "author": "Chris Dau/USFWS",
+      "license": "public-domain",
+      "attribution": "Chris Dau/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white back and front of the wings",
+          "black breast and belly",
+          "orange bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.44,
+            "width": 0.23,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162467307",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_spectacled_eider_on_a_tundra_pond_(53708148715).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Female_spectacled_eider_on_a_tundra_pond_%2853708148715%29.jpg/1280px-Female_spectacled_eider_on_a_tundra_pond_%2853708148715%29.jpg",
+      "bytes": 163455,
+      "author": "Lisa Hupp/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa Hupp/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale tan circle around the eye",
+          "feathering that reaches far down the bill",
+          "rusty back with dark centers"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.18,
+            "width": 0.44,
+            "height": 0.57
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162467586",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_spectacled_eider_on_a_tundra_pond_(53706794862).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Female_spectacled_eider_on_a_tundra_pond_%2853706794862%29.jpg/1280px-Female_spectacled_eider_on_a_tundra_pond_%2853706794862%29.jpg",
+      "bytes": 159086,
+      "author": "Lisa Hupp/USFWS",
+      "license": "public-domain",
+      "attribution": "Lisa Hupp/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale tan circle around the eye",
+          "feathering that reaches far down the bill",
+          "rusty body with dark bars"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.28,
+            "width": 0.4,
+            "height": 0.38
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162521069",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectacled_eider_brood_(20711481335).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Spectacled_eider_brood_%2820711481335%29.jpg/1280px-Spectacled_eider_brood_%2820711481335%29.jpg",
+      "bytes": 331244,
+      "author": "Kristine Sowl/USFWS",
+      "license": "public-domain",
+      "attribution": "Kristine Sowl/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "dark brown down",
+          "pale stripe over the eye",
+          "feathering that reaches far down the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.49,
+            "y": 0.54,
+            "width": 0.39,
+            "height": 0.18
+          },
+          "birds": 6
+        }
+      ]
     }
   ]
 }

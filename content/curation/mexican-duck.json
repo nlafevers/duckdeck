@@ -892,6 +892,214 @@
           }
         }
       ]
+    },
+    {
+      "id": "mexican-duck-inat-345408478",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/196224471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/345408478/large.jpeg",
+      "bytes": 205868,
+      "author": "Juan Cruzado Cortés",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain yellow bill", "dark brown body", "paler head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.4,
+            "width": 0.35,
+            "height": 0.26
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "mexican-duck-inat-725419318",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/395622000",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725419318/large.jpg",
+      "bytes": 445294,
+      "author": "Alberto Sánchez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "yellow bill",
+          "dark brown body",
+          "blue wing patch with thin white lines"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.33,
+            "width": 0.74,
+            "height": 0.32
+          },
+          "birds": 2
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "mexican-duck-inat-200651969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/118739451",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/200651969/large.jpg",
+      "bytes": 513892,
+      "author": "Daniel Pineda Vera",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Daniel Pineda Vera, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange bill with a dark patch", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.42,
+            "width": 0.29,
+            "height": 0.23
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "mexican-duck-inat-731131631",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/398557281",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/731131631/large.jpg",
+      "bytes": 551519,
+      "author": "Alberto Sánchez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brown body", "pale head with a dark cap"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.33,
+            "width": 0.54,
+            "height": 0.34
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "mexican-duck-inat-1781603",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/1439514",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1781603/large.JPG",
+      "bytes": 113460,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) 116916927065934112165, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "yellow bill",
+          "blue wing patch with white borders",
+          "dark brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.58,
+            "y": 0.42,
+            "width": 0.3,
+            "height": 0.36
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

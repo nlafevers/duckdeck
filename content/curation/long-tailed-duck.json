@@ -976,6 +976,122 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "long-tailed-duck-inat-47865987",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30634547",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47865987/large.jpg",
+      "bytes": 257848,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long thin tail", "pale patch around the eye", "dark breast"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.27,
+            "width": 0.46,
+            "height": 0.36
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-230366361",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135090420",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230366361/large.jpeg",
+      "bytes": 73309,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "long thin tail",
+          "pale patch around the eye",
+          "pink band on the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "long-tailed-duck-inat-75392928",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/47534571",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/75392928/large.jpeg",
+      "bytes": 114416,
+      "author": "Roy Lowry",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Roy Lowry, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["long thin tail", "pale face", "pink band on the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

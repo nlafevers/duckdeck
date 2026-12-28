@@ -1255,6 +1255,127 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "common-merganser-inat-743645505",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/404904661",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/743645505/large.jpg",
+      "bytes": 672495,
+      "author": "Ayden Valkenburg",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ayden Valkenburg, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "rusty head with a shaggy crest",
+          "long red bill",
+          "large white wing patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.48,
+            "width": 0.36,
+            "height": 0.28
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "common-merganser-inat-304069170",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/174987805",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/304069170/large.jpg",
+      "bytes": 217301,
+      "author": "Allison McCabe",
+      "license": "CC0-1.0",
+      "attribution": "Allison McCabe, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty head", "large white wing patch", "dark back"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.37,
+            "width": 0.42,
+            "height": 0.26
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "common-merganser-inat-223048099",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/131099500",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/223048099/large.jpg",
+      "bytes": 148162,
+      "author": "Justin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["rusty head and gray body", "long red bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.22,
+            "width": 0.53,
+            "height": 0.5
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

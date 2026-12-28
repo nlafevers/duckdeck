@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { makePlayableManifest } from '../content/fixtures';
-import { buildDeck } from './deck';
+import { buildDeck, onlyTested } from './deck';
 import type { Filters } from './filters';
 
 const manifest = makePlayableManifest();
@@ -57,6 +57,14 @@ describe('buildDeck', () => {
 
     const one = buildDeck([manifest, other], { ...filters, packs: ['other-pack'] });
     expect(new Set(one.photos.map(({ pack }) => pack))).toEqual(new Set(['other-pack']));
+  });
+
+  it('keeps new photos out of the challenges', () => {
+    const deck = build({});
+    const [first, ...others] = deck.photos;
+    if (!first) throw new Error('There are photos');
+    const isNew = { ...first, photo: { ...first.photo, isNew: true as const } };
+    expect(onlyTested({ ...deck, photos: [isNew, ...others] }).photos).toEqual(others);
   });
 
   it('adds look-alikes from other flyways only when asked', () => {

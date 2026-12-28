@@ -78,6 +78,11 @@ export function buildDeck(manifests: readonly PackManifest[], filters: Filters):
   };
 }
 
+/** Without new photos, for the modes where a photo's difficulty decides about points (D-107). */
+export function onlyTested(deck: Deck): Deck {
+  return { ...deck, photos: deck.photos.filter(({ photo }) => !photo.isNew) };
+}
+
 /** The worked-out difficulties that come with the packs. */
 export function listCorrections(manifests: readonly PackManifest[]): Corrections {
   return toCorrections(manifests.map(({ difficulty }) => difficulty));

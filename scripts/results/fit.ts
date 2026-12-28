@@ -83,34 +83,32 @@ export function findNewDoubts(
   return suspects.filter(({ photo }) => !settled.has(photo));
 }
 
-/** Takes doubted photos out of the packs (D-067). Returns only the taxa that change. */
+/** Takes doubted photos out of the packs (D-067). */
 export function holdBack(
   curations: readonly Curation[],
   doubts: readonly SuspectLabel[],
   today: string,
 ): Curation[] {
   const byPhoto = new Map(doubts.map((doubt) => [doubt.photo, doubt]));
-  return curations
-    .filter(({ photos }) => photos.some(({ id }) => byPhoto.has(id)))
-    .map(({ taxon, photos }) => ({
-      taxon,
-      photos: photos.map((photo) => {
-        const doubt = byPhoto.get(photo.id);
-        if (!doubt) return photo;
-        const { pickedInstead, picked, asked } = doubt;
-        return {
-          ...photo,
-          heldBack: true as const,
-          doubt: {
-            pickedInstead,
-            picked,
-            asked,
-            agreeing: photo.identifications?.agreeing ?? 0,
-            found: today,
-          },
-        };
-      }),
-    }));
+  return curations.map(({ taxon, photos }) => ({
+    taxon,
+    photos: photos.map((photo) => {
+      const doubt = byPhoto.get(photo.id);
+      if (!doubt) return photo;
+      const { pickedInstead, picked, asked } = doubt;
+      return {
+        ...photo,
+        heldBack: true as const,
+        doubt: {
+          pickedInstead,
+          picked,
+          asked,
+          agreeing: photo.identifications?.agreeing ?? 0,
+          found: today,
+        },
+      };
+    }),
+  }));
 }
 
 /** Smaller changes than this, in steps, are not worth a new version of the game. */

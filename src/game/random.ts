@@ -36,3 +36,10 @@ export function seededRandom(seed: number): Random {
     return ((t ^ (t >>> 14)) >>> 0) / 2 ** 32;
   };
 }
+
+/** Always the same for a text, such as the ID of a card, so that the site build is repeatable. */
+export function randomFor(text: string): Random {
+  return seededRandom(
+    Array.from(text).reduce((sum, letter) => Math.imul(sum, 31) + letter.charCodeAt(0), 7),
+  );
+}

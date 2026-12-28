@@ -24,6 +24,7 @@ import { askForPasskey, offerPasskey, readNewPasskey, readPasskey } from './pass
 import { sharePhoto } from './photos';
 import { ServiceProblem } from './problem';
 import { readRecords, saveRecords } from './records';
+import { listReviewed, saveReview } from './reviews';
 
 /*
  * The results service (DESIGN.md §5.3): accounts for players who want one, with their answers. It
@@ -119,6 +120,9 @@ const accountRoutes: Record<string, AccountHandler> = {
     saveScore(env, account, await readBody(request), new Date()),
   'POST /photos': async (env, request, account) =>
     sharePhoto(env, account, await readBody(request)),
+  'GET /reviews': (env, _request, account) => listReviewed(env, account),
+  'POST /reviews': async (env, request, account) =>
+    saveReview(env, account, await readBody(request)),
   'DELETE /session': (env, _request, _account, session) => endSession(env, session),
   'POST /records': async (env, request, account) =>
     saveRecords(env, account, await readBody(request), readCursor(request)),

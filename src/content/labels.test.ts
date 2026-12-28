@@ -31,6 +31,12 @@ describe('judgeLabel', () => {
     expect(judgeLabel(photoWith(9, 1), mallard)).toBe('unverified');
   });
 
+  it('accepts what players confirmed, unless somebody on iNaturalist disagrees', () => {
+    const review = { agreeing: 6, voted: 7, found: '2027-02-01' };
+    expect(judgeLabel(photoWith(1, 0, { review }), mallard)).toBe('agreed');
+    expect(judgeLabel(photoWith(1, 1, { review }), mallard)).toBe('unverified');
+  });
+
   it('accepts what a wildlife agency published, and keeps what an expert verified', () => {
     expect(judgeLabel(photoWith(0, 0, { source: 'usfws' }), mallard)).toBe('agreed');
     expect(judgeLabel(photoWith(0, 1, { labelStatus: 'verified' }), mallard)).toBe('verified');

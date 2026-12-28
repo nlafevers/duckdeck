@@ -1088,3 +1088,26 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** The upload to DuckDeck that Phase 4 was planned with.
 - **Alternatives considered:** Uploading to DuckDeck (somebody has to look at every photo before others see it, copyright complaints need a registered contact, the privacy rules for children would have to change, and players would have to name the birds); reading the player's iNaturalist profile (it would tie the account to a person); no photos from players.
 - **Consequences:** It costs nothing, and uses a source that is already approved. Players need a second account and have to change a setting there. A shared photo is in the game after weeks rather than minutes. DuckDeck cannot tell whether the player who shares a photo took it, but the license comes from the person who uploaded it. Anyone can share the photo of somebody else, which does no harm, because its license allows it.
+
+## D-106: Let players confirm uncertain photos, by how well they know birds (2026-12-28)
+
+- **Status:** accepted
+- **Context:** 149 of 3,044 photos wait outside the game, because too few people on iNaturalist have named the bird. A new count moved none of them in five days. D-067 plans a review mode for them, but leaves open what counts as a clear result and how much each answer counts.
+- **Decision:**
+  - A screen of its own, "Help name photos", shows the uncertain photos and those that players doubted (D-101). Players choose among similar birds, and tell the sex, age, and eclipse plumage where the photo's tags leave them open. They can say that they cannot tell. The app never shows a right answer, and there are no points.
+  - All players get the photos in the same order, so that the first ones soon have enough answers.
+  - An answer counts by the chance that the player knows such a bird. That comes from the skill that Learning Mode has measured, so players need about 30 answers there first. Points do not matter, because they also grow by playing a lot.
+  - A result is clear when it is at least 99% certain and at least five players gave it. The calculation starts with 80% trust in a label that the photographer and somebody else gave, and assumes that up to half of the players who do not know a bird fall for the same wrong one.
+  - Players can only confirm a label. The photo then joins its pack through the monthly pull request (D-099). When players clearly name another bird, or somebody on iNaturalist disagrees, the photo stays out. Clear answers about sex, age, and plumage become tags.
+  - The service keeps one answer for each player and photo, until the account is deleted. The privacy note names this. Its version becomes 5.
+- **Changes:** The label status `agreed` of D-067 can also come from players. Its rule for tags gains a third source.
+- **Alternatives considered:** One uncertain photo at the end of every learning round (more answers, but every round would end without a right answer); one vote for every player, or votes by points (beginners who mix up the same two birds would outvote those who know them); moving a photo to the bird that players name (they can be wrong together); waiting for iNaturalist alone.
+- **Consequences:** In simulations with one wrong label in ten, 20 players confirm 93% of the right labels, and 5 players 32%. Of 160 wrong labels, at most one was confirmed. Nothing is settled before ten players have practiced enough, because the monthly run does nothing before that. Real look-alikes may mislead players together more often than simulated ones.
+
+## D-107: Mark new photos, and keep them out of the challenges until five players have answered (2026-12-28)
+
+- **Status:** accepted
+- **Context:** The difficulty of a new photo is a first guess (D-037). In the challenges and the daily ranking, it decides about points.
+- **Decision:** A photo that joins the game is marked as new. Learning Mode uses it like any other, and says that its difficulty is still being worked out. ID Challenge Mode, Hunt Challenge Mode, Survey Challenge Mode, and the daily challenge leave it out. The monthly run takes the mark away once five players with a known skill have answered the photo in Learning Mode. Photos that are already in the game do not get the mark, and neither do those of a whole new pack.
+- **Alternatives considered:** Using new photos everywhere (points and rankings would rest on a guess); marking all photos that few players have answered (today that is every photo, so the challenges would be empty).
+- **Consequences:** With few players, a new photo can keep the mark for months. It is still there for learning, which is what it needs answers from.

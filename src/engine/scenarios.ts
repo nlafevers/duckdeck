@@ -25,6 +25,7 @@ import {
   type SimulatedPlayer,
   type World,
 } from './simulation';
+import { countVotes, labelTrust } from './votes';
 
 /*
  * The situations that the engine must handle (DESIGN.md §4.8), played by simulated players.
@@ -336,6 +337,59 @@ export function checkLabels(playerCounts: readonly number[]) {
       found,
       falseAlarms: suspects.length - found,
       goodLabels: world.cards.length - world.mislabeled.size,
+    };
+  });
+}
+
+/**
+ * Players name the hardest photos without being told what is right. One in ten has the label of a
+ * look-alike, which is far more than in the packs.
+ */
+export function reviewPhotos(playerCounts: readonly number[]) {
+  const seeds = range(0, 4);
+  const communities = seeds.map((seed) =>
+    makeCommunity({ seed: 40 + seed, players: Math.max(...playerCounts), rounds: 6 }),
+  );
+  const reviews = communities.map(({ world, players, random }) => {
+    const asked = { subject: 'species', way: 'look-alikes' } as const;
+    const hardest = [...world.cards]
+      .sort((a, b) => rateDifficulty(b, asked).value - rateDifficulty(a, asked).value)
+      .slice(0, 40);
+    hardest.forEach((card, index) => {
+      const real = world.taxa.find(({ taxon }) => taxon.id === card.taxon.lookAlikes[0]);
+      if (index % 10 === 0 && real) world.mislabeled.set(card.photo, real.taxon);
+    });
+    const now = 30 * day;
+    const parts = [{ asked, choiceCount: 5, difficulty: 0, chance: 0 }];
+    return hardest.map((card) => {
+      const real = world.mislabeled.get(card.photo);
+      /** Half of the players who do not know the bird fall for the same wrong one. */
+      const tempting = real ? card.taxon.id : (card.taxon.lookAlikes[0] ?? '');
+      const vote = (player: SimulatedPlayer) => {
+        // Everybody votes on their own, so what the engine learns from one vote is thrown away.
+        const copy = { ...player, answers: [], known: structuredClone(player.known) };
+        const { answer } = ask(world, copy, { card, parts }, { random, now, mode: 'challenge' });
+        const given = answer.parts[0]?.given ?? '';
+        const isTempted = given !== (real ?? card.taxon).id && random() < 0.5;
+        return { player: player.known, given: isTempted ? tempting : given, votedAt: now };
+      };
+      return { card, isRight: !real, votes: players.map(vote) };
+    });
+  });
+  const photos = reviews.flat();
+  return playerCounts.map((count) => {
+    const confirmed = photos.filter(({ card, votes }) => {
+      const before = new Map([[card.taxon.id, labelTrust]]);
+      const result = countVotes(votes.slice(0, count), { card, subject: 'species', before });
+      return result?.isClear && result.answer === card.taxon.id;
+    });
+    const right = photos.filter(({ isRight }) => isRight).length;
+    const confirmedRight = confirmed.filter(({ isRight }) => isRight).length;
+    return {
+      rightLabels: right,
+      confirmedRight,
+      wrongLabels: photos.length - right,
+      confirmedWrong: confirmed.length - confirmedRight,
     };
   });
 }

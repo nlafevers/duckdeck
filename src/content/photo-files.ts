@@ -24,14 +24,26 @@ export function findPhotosWithoutCopy({ photos }: PackManifest, files: PhotoFile
   return photos.filter(({ id, imageUrl }) => files[id]?.original !== imageUrl).map(({ id }) => id);
 }
 
+function findCopy({ id, imageUrl }: { id: string; imageUrl: string }, files: PhotoFiles) {
+  const copy = files[id];
+  if (copy?.original !== imageUrl) throw new Error(`Photo ${id} has no copy`);
+  return copy;
+}
+
+/** Points photos at the copies on DuckDeck's own photo site. */
+export function hostImages<T extends { id: string; imageUrl: string }>(
+  photos: readonly T[],
+  files: PhotoFiles,
+  site: string,
+): T[] {
+  return photos.map((photo) => ({
+    ...photo,
+    imageUrl: new URL(findCopy(photo, files).file, site).href,
+  }));
+}
+
 /** Points a manifest at the copies on DuckDeck's own photo site, and gives their sizes. */
 export function hostPhotos(manifest: PackManifest, files: PhotoFiles, site: string): PackManifest {
-  return {
-    ...manifest,
-    photos: manifest.photos.map((photo) => {
-      const copy = files[photo.id];
-      if (copy?.original !== photo.imageUrl) throw new Error(`Photo ${photo.id} has no copy`);
-      return { ...photo, imageUrl: new URL(copy.file, site).href, bytes: copy.bytes };
-    }),
-  };
+  const sized = manifest.photos.map((photo) => ({ ...photo, bytes: findCopy(photo, files).bytes }));
+  return { ...manifest, photos: hostImages(sized, files, site) };
 }

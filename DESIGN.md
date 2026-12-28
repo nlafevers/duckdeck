@@ -188,6 +188,8 @@ Photos come only from approved sources under approved licenses (D-005; see `AGEN
 
 Some photos can be **held back** from the packs, so that they are new to everyone when they come out (D-066, D-069).
 
+A photo that joins the game is marked as **new** until five players have answered it. Until then it appears only in Learning Mode, because the challenges need a tested difficulty (D-107).
+
 ### 3.6 Content packs as files
 
 Content ships as **versioned content packs**: a JSON manifest (taxa, regions, cards, photo metadata, and the difficulties and look-alikes worked out from players' answers) plus image files (D-016). Packs are validated against a schema in CI. Images are referenced by URL and are not committed to the repository.
@@ -248,6 +250,8 @@ Memory by bird decides which birds come back for review, when new ones are added
 ### 4.4 Label quality
 
 A mislabeled photo teaches the wrong answer, and unlike a wrongly rated one it does not fix itself. When the stronger half of a photo's players mostly pick the same other bird, and at least five of them do, the photo is flagged and held back until more people agree on its label (D-101). Labels rest on agreement between several people who identified the photo independently, and hard photos need more of them, so that no release waits for an expert (D-067). Forms need agreement of their own (D-077). The app tells players so.
+
+Photos that too few people have named wait outside the game. On a screen of its own, players name them without being told what is right. Each answer counts by the player's skill, and a clear result confirms the label (D-106).
 
 ### 4.5 How estimates learn
 
@@ -381,11 +385,11 @@ Player's phone ◀──▶ duckdeck-accounts.obnubil8.click    (Cloudflare Work
 - **Daily challenge**: the site build writes `daily/pool.json`, with every question that the challenge can ask and its points. The first request of a day makes the service pick ten of them and store the round, so that everyone gets the same one, also when the site changes during the day (D-103). The app gets the questions without the answers and shows the photos from its own packs.
 - **Leaderboard**: players who joined send their ten answers. The service works out the points itself, takes only the first answers of a day, and keeps the sums for the week and the month (D-104). Rounds, scores, and sums are deleted after 62 days, and a player's at once when they leave.
 - **Photos from players**: players upload photos to iNaturalist under CC0 or CC BY and share the link (D-105). The service checks the license and the species, and keeps the number of the observation without who shared it. The monthly workflow adds new ones to `content/shared-photos.json`, and then they are looked at and tagged like all other photos.
+- **Uncertain photos**: the site build writes `review/photos.json`, with the photos that need a name and the birds to choose from, but not the labels. The service keeps one answer for each player and photo. The monthly workflow weighs the answers, releases confirmed photos, and takes the mark off new ones (D-106, D-107).
 - **Hosting**: Cloudflare's free plan (D-098). The code is in `service/`, and [`service/README.md`](service/README.md) says how to run it.
 
 ### 5.4 Later phases
 
-- **Phase 4, community cards**: identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 
 ---

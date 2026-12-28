@@ -22,6 +22,17 @@ describe('the questions of the daily challenge', () => {
     expect(worths).toEqual([...worths].sort((a, b) => a - b));
   });
 
+  it('do not use new photos, whose points nobody has tested', () => {
+    const manifest = makePlayableManifest();
+    const bird = pool[0]?.taxon;
+    const photos = manifest.photos.map((photo) => {
+      return photo.taxon === bird ? { ...photo, isNew: true as const } : photo;
+    });
+    const tested = buildDailyPool([{ ...manifest, photos }]);
+    expect(tested).toEqual(pool.filter(({ taxon }) => taxon !== bird));
+    expect(tested.length).toBeLessThan(pool.length);
+  });
+
   it('are the same each time the site is built', () => {
     expect(buildDailyPool([makePlayableManifest()])).toEqual(pool);
   });

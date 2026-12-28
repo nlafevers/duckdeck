@@ -33,8 +33,8 @@ export default defineConfig({
       injectRegister: false,
       injectManifest: {
         globPatterns: ['**/*.{html,js,css,json,svg,png,txt}'],
-        // Only the results service reads it.
-        globIgnores: ['daily/**'],
+        // Only the results service reads the first, and the second is no use without a connection.
+        globIgnores: ['daily/**', 'review/**'],
       },
       manifest: {
         id: '/duckdeck/',

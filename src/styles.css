@@ -574,6 +574,10 @@ a:focus-visible {
   font-size: 0.75rem;
 }
 
+.new-photo {
+  font-size: 0.875rem;
+}
+
 .credit a {
   color: inherit;
 }

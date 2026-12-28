@@ -24,6 +24,8 @@ interface ShowOptions {
   limits?: Limits;
   /** The photo to show of the bird that the player named. */
   comparedWith?: DeckPhoto | null;
+  /** Whether the photo joined the game not long ago. */
+  isNew?: boolean;
   /** Whether the player learns the difference after a miss, as in Learning Mode. */
   teaches?: boolean;
 }
@@ -36,6 +38,7 @@ function show({
   streak = 0,
   limits = { answerMs: null, photoMs: null },
   comparedWith = null,
+  isNew = false,
   teaches = true,
 }: ShowOptions = {}) {
   const card = source?.cards[0];
@@ -48,7 +51,11 @@ function show({
   const photo = form ? { ...source.photo, tags: { ...source.photo.tags, form } } : source.photo;
   const choiceCount = way === 'unlike' ? 4 : 0;
   const estimate = { difficulty: 0, chance: 0.8 };
-  const deckCard = { card: toEngineCard(card, photo, taxon), source, taxon };
+  const deckCard = {
+    card: toEngineCard(card, photo, taxon),
+    source: isNew ? { ...source, photo: { ...photo, isNew } } : source,
+    taxon,
+  };
   const planned = {
     parts: [
       { asked: { subject: 'species', way, limits } as const, choiceCount, ...estimate },
@@ -93,6 +100,11 @@ function pick(name: string) {
 }
 
 const status = () => screen.getByRole('status');
+
+it('says when a photo is new, because its difficulty is still a guess', () => {
+  show({ isNew: true });
+  expect(screen.getByText('New photo.')).toBeInTheDocument();
+});
 
 describe('a typed question', () => {
   it('takes a name when the player presses Enter or the button', async () => {

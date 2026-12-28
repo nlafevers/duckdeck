@@ -27,6 +27,7 @@ export function AccountPrivacy() {
           only if you share a photo from iNaturalist: the number of the observation and the species,
           but not that it came from you
         </li>
+        <li>only if you help name photos: what you said about each photo</li>
       </ul>
       <p>
         <strong>What it does not keep:</strong> your name, your email address, your age, your
@@ -34,9 +35,8 @@ export function AccountPrivacy() {
       </p>
       <p>
         <strong>What it is for:</strong> your own progress on all of your devices, and working out
-        how hard each photo is, which birds get mixed up, and which photos may show another bird.
-        Nobody sells your answers or shows them to others. Only totals over many players become part
-        of the game.
+        how hard each photo is, which birds get mixed up, and which bird a photo shows. Nobody sells
+        your answers or shows them to others. Only totals over many players become part of the game.
       </p>
       <p>
         <strong>What others can see:</strong> nothing, unless you join the leaderboard. Then

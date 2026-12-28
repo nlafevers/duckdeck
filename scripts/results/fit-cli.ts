@@ -2,6 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { toCards, toPhotos } from '../../src/content/curation';
 import { playerResultsSchema, type Curation } from '../../src/content/schema';
+import { toCorrections } from '../../src/engine/corrections';
 import { listEngineCards } from '../../src/game/deck';
 import { contentDir, loadContent } from '../content/load';
 import { writeContent } from '../content/write';
@@ -14,6 +15,14 @@ import {
   holdBack,
   isWorthwhile,
 } from './fit';
+import {
+  countReviews,
+  describeReviews,
+  describeSettled,
+  loadReviews,
+  releaseConfirmed,
+  settleNew,
+} from './reviews';
 
 /*
  * Works out the results of all players again, and writes them into the content files. The workflow
@@ -37,11 +46,9 @@ if (problems.length > 0) {
 const { taxa, curations } = library;
 const photos = curations.flatMap(toPhotos);
 const query = await connect(CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN);
-const fit = fitResults(
-  await loadPlayers(query, new Map(taxa.map((taxon) => [taxon.id, taxon]))),
-  listEngineCards([{ taxa, photos, cards: toCards(curations) }]),
-  taxa,
-);
+const players = await loadPlayers(query, new Map(taxa.map((taxon) => [taxon.id, taxon])));
+const cards = listEngineCards([{ taxa, photos, cards: toCards(curations) }]);
+const fit = fitResults(players, cards, taxa);
 
 /** The curation files as they are. A record that went through its schema has its fields reordered. */
 function readCurations(): Promise<Curation[]> {
@@ -60,16 +67,37 @@ const before = playerResultsSchema.parse(
 const doubts = findNewDoubts(fit.suspects, curations);
 if (!fit.results) {
   console.log(describeShortage(fit));
-} else if (doubts.length === 0 && !isWorthwhile(before, fit.results)) {
-  console.log('Nothing changed enough for a new version.');
 } else {
-  await writeContent(resultsFile, fit.results);
   const today = new Date().toISOString().slice(0, 10);
-  for (const curation of holdBack(await readCurations(), doubts, today)) {
-    await writeContent(`curation/${curation.taxon}.json`, curation);
+  const verdicts = countReviews(
+    await loadReviews(query),
+    players,
+    { curations, taxa, cards },
+    toCorrections([fit.results.difficulty]),
+  );
+  const saved = await readCurations();
+  const updated = releaseConfirmed(
+    settleNew(holdBack(saved, doubts, today), fit.counted),
+    verdicts,
+    today,
+  );
+  const changed = updated.filter(
+    (curation, index) => JSON.stringify(curation) !== JSON.stringify(saved[index]),
+  );
+  if (changed.length === 0 && !isWorthwhile(before, fit.results)) {
+    console.log('Nothing changed enough for a new version.');
+  } else {
+    await writeContent(resultsFile, fit.results);
+    for (const curation of changed) {
+      await writeContent(`curation/${curation.taxon}.json`, curation);
+    }
+    const urls = new Map(photos.map(({ id, sourceUrl }) => [id, sourceUrl]));
+    const report = [
+      formatReport(fit, before, fit.results, doubts, urls, taxa),
+      describeReviews(verdicts, curations, taxa),
+      describeSettled(saved, updated),
+    ].join('\n\n');
+    await writeFile(reportFile, `${report}\n`);
+    console.log(report);
   }
-  const urls = new Map(photos.map(({ id, sourceUrl }) => [id, sourceUrl]));
-  const report = formatReport(fit, before, fit.results, doubts, urls, taxa);
-  await writeFile(reportFile, `${report}\n`);
-  console.log(report);
 }

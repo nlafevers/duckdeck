@@ -2052,6 +2052,50 @@
           "birds": 2
         }
       ]
+    },
+    {
+      "id": "pectoral-sandpiper-inat-516638136",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/287356055",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/516638136/large.jpg",
+      "bytes": 155596,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["streaked breast with a sharp lower edge", "yellowish legs"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.191,
+            "y": 0.272,
+            "width": 0.442,
+            "height": 0.504
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

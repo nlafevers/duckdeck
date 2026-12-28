@@ -1769,6 +1769,158 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "western-grebe-inat-47428868",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30359947",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47428868/large.jpeg",
+      "bytes": 213277,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray down", "dark bill"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.62,
+            "y": 0.41,
+            "width": 0.24,
+            "height": 0.23
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "western-grebe-inat-438457055",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245681099",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438457055/large.jpeg",
+      "bytes": 181833,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray down"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.39,
+            "width": 0.335,
+            "height": 0.24
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "western-grebe-fws-western-grebes-1",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/western-grebes-1",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2022-06/Western%20grebes%20with%20young%20on%20its%20back%20at%20Huron%20WMD%20Sandra%20Uecker%20USFWS%20June%2021%202022%201.jpg",
+      "bytes": 1308882,
+      "author": "Sandra Uecker/USFWS",
+      "license": "public-domain",
+      "attribution": "Sandra Uecker/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray down", "rides on its parent"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0.44,
+            "width": 0.21,
+            "height": 0.26
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "western-grebe-inat-47428866",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30359947",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47428866/large.jpeg",
+      "bytes": 231536,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray down", "ride on their parent"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.37,
+            "width": 0.4,
+            "height": 0.31
+          },
+          "birds": 2
+        }
+      ]
     }
   ]
 }

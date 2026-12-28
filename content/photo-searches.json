@@ -65,6 +65,96 @@
       "source": "wikimedia-commons",
       "description": "Every file in the categories “Fulica americana”, “Fulica americana (chicks)”, “Fulica americana (juvenile)”, “Quality images of Fulica americana”",
       "date": "2026-12-28"
+    },
+    {
+      "id": "inat-others-adults",
+      "source": "inaturalist",
+      "description": "Research-grade observations of geese, swans, marsh birds, loons, grebes, cormorants, and auks with a CC0 or CC BY license that are marked as adults, and those from spring",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-others-flight",
+      "source": "inaturalist",
+      "description": "Research-grade observations of geese, swans, marsh birds, loons, grebes, cormorants, and auks with a CC0 or CC BY license whose text has “flying”, “flight”, “in flight”, or “taking off”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-others-young",
+      "source": "inaturalist",
+      "description": "Research-grade observations of geese, swans, marsh birds, loons, grebes, cormorants, and auks with a CC0 or CC BY license that are marked as juvenile, and those whose text has “chick”, “chicks”, “baby”, “young”, “juvenile”, or “gosling”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-others-months",
+      "source": "inaturalist",
+      "description": "Research-grade observations of the species with a CC0 or CC BY license, up to 600 for each part of the year",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-others-every",
+      "source": "inaturalist",
+      "description": "Every photo with a CC0 or CC BY license in the research-grade observations of the species, or in the first 1,600 of them",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "fws-others",
+      "source": "usfws",
+      "description": "About 190 photo pages of www.fws.gov, found with a web search for the names of geese, swans, marsh birds, loons, grebes, cormorants, and auks together with “flying”, “chick”, “young”, and “juvenile”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-american-woodcock",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Scolopax minor”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-yellow-billed-loon",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Gavia adamsii”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-common-gallinule",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Gallinula galeata”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-western-grebe",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Aechmophorus occidentalis”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-emperor-goose",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Anser canagicus”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-clapper-rail",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Rallus crepitans”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-ridgways-rail",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Rallus obsoletus”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-king-rail",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Rallus elegans”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-clarks-grebe",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Aechmophorus clarkii”",
+      "date": "2026-12-28"
     }
   ],
   "gaps": [
@@ -430,6 +520,218 @@
       "kind": "adult-flight",
       "searches": ["inat-flight", "fws-pages", "commons-american-coot"],
       "note": "Coots mostly run over the water. The few photos of flying ones do not show the age."
+    },
+    {
+      "taxon": "emperor-goose",
+      "kind": "adult-water",
+      "searches": [
+        "inat-others-adults",
+        "inat-others-every",
+        "fws-others",
+        "commons-emperor-goose"
+      ],
+      "note": "iNaturalist has only nine photos that can be used, none of them on the water. Two photos from the Fish and Wildlife Service show swimming adults. Most others stand on rocks or beaches."
+    },
+    {
+      "taxon": "yellow-billed-loon",
+      "kind": "adult-flight",
+      "searches": [
+        "inat-others-flight",
+        "inat-others-every",
+        "fws-others",
+        "commons-yellow-billed-loon"
+      ],
+      "note": "One photo of a flying adult waits for a third person to agree."
+    },
+    {
+      "taxon": "pied-billed-grebe",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "fws-others"],
+      "note": "Pied-billed Grebes seldom fly by day. No photo shows one in the air."
+    },
+    {
+      "taxon": "horned-grebe",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "fws-others"],
+      "note": "They migrate by night. No photo shows a flying bird in breeding plumage."
+    },
+    {
+      "taxon": "eared-grebe",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "fws-others"],
+      "note": "They migrate by night. No photo shows a flying bird in breeding plumage."
+    },
+    {
+      "taxon": "red-necked-grebe",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
+      "note": "The other photos of flying birds are from fall, when the plumage does not show the age."
+    },
+    {
+      "taxon": "western-grebe",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "fws-others", "commons-western-grebe"],
+      "note": "They migrate by night. No photo shows one in the air."
+    },
+    {
+      "taxon": "clarks-grebe",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "fws-others", "commons-clarks-grebe"],
+      "note": "They migrate by night. No photo shows one in the air."
+    },
+    {
+      "taxon": "clarks-grebe",
+      "kind": "young",
+      "searches": ["inat-others-young", "fws-others", "commons-clarks-grebe"],
+      "note": "Three photos of chicks wait for a third person to agree. Commons has another one from the Fish and Wildlife Service (111990297) that could not be loaded yet."
+    },
+    {
+      "taxon": "least-grebe",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
+      "note": "Least Grebes hardly ever fly by day. No photo shows one in the air."
+    },
+    {
+      "taxon": "brandts-cormorant",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
+      "note": "Most photos of flying birds show neither the blue throat nor the white plumes of an adult."
+    },
+    {
+      "taxon": "pelagic-cormorant",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
+      "note": "Four photos of flying adults wait for a third person to agree."
+    },
+    {
+      "taxon": "red-faced-cormorant",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
+      "note": "One photo of a flying adult waits for a third person to agree."
+    },
+    {
+      "taxon": "red-faced-cormorant",
+      "kind": "young",
+      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
+      "note": "One photo of a young bird waits for a third person to agree. The others show adults or no age."
+    },
+    {
+      "taxon": "razorbill",
+      "kind": "young",
+      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
+      "note": "Photos of three young birds wait for a third person to agree."
+    },
+    {
+      "taxon": "pigeon-guillemot",
+      "kind": "young",
+      "searches": ["inat-others-young", "inat-others-months", "fws-others"],
+      "note": "Photos of three young birds wait for a third person to agree."
+    },
+    {
+      "taxon": "sora",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
+      "note": "Rails fly at night and seldom by day. No photo shows an adult in the air."
+    },
+    {
+      "taxon": "king-rail",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-every", "fws-others", "commons-king-rail"],
+      "note": "Rails fly at night and seldom by day. No photo shows one in the air."
+    },
+    {
+      "taxon": "king-rail",
+      "kind": "young",
+      "searches": ["inat-others-young", "inat-others-every", "fws-others", "commons-king-rail"],
+      "note": "Most photos show adults only. Two photos of chicks wait for a third person to agree. Commons has more than twenty digiscoped photos of one family by Andy Reago and Chrissy McClarren, which would wait for players’ names as well."
+    },
+    {
+      "taxon": "clapper-rail",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "fws-others", "commons-clapper-rail"],
+      "note": "Rails fly at night and seldom by day. No photo shows an adult in the air."
+    },
+    {
+      "taxon": "clapper-rail",
+      "kind": "young",
+      "searches": ["inat-others-young", "fws-others", "commons-clapper-rail"],
+      "note": "A close photo of a chick on Commons (51865606) has a copyright mark in the picture, although its page says public domain."
+    },
+    {
+      "taxon": "ridgways-rail",
+      "kind": "adult-flight",
+      "searches": [
+        "inat-others-flight",
+        "inat-others-every",
+        "fws-others",
+        "commons-ridgways-rail"
+      ],
+      "note": "Rails fly at night and seldom by day. No photo shows one in the air."
+    },
+    {
+      "taxon": "yellow-rail",
+      "kind": "adult-ground",
+      "searches": ["inat-others-adults", "inat-others-every", "fws-others"],
+      "note": "Most photos are from fall, when the plumage does not show the age, or show a bird in somebody’s hand."
+    },
+    {
+      "taxon": "yellow-rail",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
+      "note": "Rails fly at night and seldom by day. No photo shows one in the air."
+    },
+    {
+      "taxon": "yellow-rail",
+      "kind": "young",
+      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
+      "note": "No photo shows a chick."
+    },
+    {
+      "taxon": "black-rail",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
+      "note": "Rails fly at night and seldom by day. No photo shows one in the air."
+    },
+    {
+      "taxon": "black-rail",
+      "kind": "young",
+      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
+      "note": "Chicks are hardly ever seen. The one new photo comes from a study in Texas."
+    },
+    {
+      "taxon": "common-gallinule",
+      "kind": "adult-flight",
+      "searches": [
+        "inat-others-flight",
+        "inat-others-months",
+        "fws-others",
+        "commons-common-gallinule"
+      ],
+      "note": "Gallinules seldom fly by day. No photo shows an adult with a red shield in the air."
+    },
+    {
+      "taxon": "wilsons-snipe",
+      "kind": "young",
+      "searches": ["inat-others-young", "fws-others"],
+      "note": "No photo shows a chick in down."
+    },
+    {
+      "taxon": "american-woodcock",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "fws-others", "commons-american-woodcock"],
+      "note": "They fly at dusk. One photo from the source shows an adult; the others are too dark to tell the bird."
+    },
+    {
+      "taxon": "long-billed-dowitcher",
+      "kind": "adult-flight",
+      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
+      "note": "Three photos of flying adults wait for a third person to agree."
+    },
+    {
+      "taxon": "long-billed-dowitcher",
+      "kind": "young",
+      "searches": ["inat-others-young", "inat-others-months", "fws-others"],
+      "note": "Photos of one young bird wait for a third person to agree."
     }
   ]
 }

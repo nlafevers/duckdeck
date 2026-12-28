@@ -1127,6 +1127,265 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "anhinga-inat-109298839",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/67621249",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109298839/large.jpg",
+      "bytes": 128557,
+      "author": "Court Harding",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Court Harding, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["silvery plumes on the back", "dagger bill", "long tail"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.258,
+            "y": 0.256,
+            "width": 0.494,
+            "height": 0.521
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "anhinga-inat-623871145",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/342571491",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/623871145/large.jpg",
+      "bytes": 37485,
+      "author": "zr217",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) zr217, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["silvery plumes on the back", "dagger bill", "long tail"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.235,
+            "y": 0.356,
+            "width": 0.382,
+            "height": 0.357
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "anhinga-inat-262704361",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/152194487",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/262704361/large.jpeg",
+      "bytes": 33513,
+      "author": "mfeaver",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) mfeaver, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black neck", "dagger bill", "long tail"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.029,
+            "y": 0.137,
+            "width": 0.444,
+            "height": 0.469
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "anhinga-inat-620769821",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341053089",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/620769821/large.jpg",
+      "bytes": 280621,
+      "author": "David Garza",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Garza, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["whitish down", "long neck", "on the nest"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.45,
+            "width": 0.28,
+            "height": 0.5
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "anhinga-inat-619910471",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340629504",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/619910471/large.jpg",
+      "bytes": 710208,
+      "author": "Michael A. Alcorn",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael A. Alcorn, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["buff down", "long neck", "on the nest"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.25,
+            "width": 0.35,
+            "height": 0.53
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "anhinga-inat-4785793",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4044116",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4785793/large.jpeg",
+      "bytes": 343788,
+      "author": "Thomas Koffel",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thomas Koffel, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["whitish down", "long neck", "dagger bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.18,
+            "width": 0.48,
+            "height": 0.78
+          },
+          "birds": 2
+        }
+      ]
     }
   ]
 }

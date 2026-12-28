@@ -693,6 +693,365 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "common-murre-inat-432353204",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/242524091",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/432353204/large.jpg",
+      "bytes": 205077,
+      "author": "Anna Molnár",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anna Molnár, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown head", "thin pointed bill", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.425,
+            "y": 0.258,
+            "width": 0.358,
+            "height": 0.417
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-303752883",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/174819082",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/303752883/large.jpg",
+      "bytes": 219340,
+      "author": "Jodhan Fine",
+      "license": "CC0-1.0",
+      "attribution": "Jodhan Fine, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown head", "thin pointed bill", "white belly"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.23,
+            "y": 0.182,
+            "width": 0.43,
+            "height": 0.276
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-88612842",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/55640733",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88612842/large.jpg",
+      "bytes": 261493,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark head", "thin pointed bill", "white belly"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.015,
+            "y": 0.298,
+            "width": 0.248,
+            "height": 0.365
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-592614731",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/327150832",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/592614731/large.jpg",
+      "bytes": 465674,
+      "author": "bitsandbugs",
+      "license": "CC0-1.0",
+      "attribution": "bitsandbugs, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray down", "white throat and belly", "small size"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.47,
+            "y": 0.5,
+            "width": 0.26,
+            "height": 0.34
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-315019673",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/180809627",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/315019673/large.jpg",
+      "bytes": 145066,
+      "author": "Neli Kanonerova",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Neli Kanonerova, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["small size next to its parent", "short bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.02,
+            "y": 0.35,
+            "width": 0.3,
+            "height": 0.25
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "common-murre-fws-common-murre-family",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/common-murre-family",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2021-10/COMU-USFWS.jpg",
+      "bytes": 594260,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["half the size of its parents", "white throat", "short bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.42,
+            "width": 0.21,
+            "height": 0.44
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-194983427",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/115530852",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/194983427/large.jpeg",
+      "bytes": 155396,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown head", "thin pointed bill", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-1039297",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/823447",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1039297/large.jpg",
+      "bytes": 156003,
+      "author": "Brian Gratwicke",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Brian Gratwicke, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["half the size of its parent", "short bill"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.55,
+            "width": 0.19,
+            "height": 0.21
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "common-murre-inat-147397368",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/89277334",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/147397368/large.jpg",
+      "bytes": 495630,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["half the size of its parent", "white throat"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.6,
+            "y": 0.45,
+            "width": 0.16,
+            "height": 0.2
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

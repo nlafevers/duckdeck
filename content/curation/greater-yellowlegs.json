@@ -2389,6 +2389,186 @@
           }
         }
       ]
+    },
+    {
+      "id": "greater-yellowlegs-inat-124813478",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/76300939",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/124813478/large.jpg",
+      "bytes": 135372,
+      "author": "Micah Carrick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Micah Carrick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark bars on the flanks",
+          "long, slightly upturned bill",
+          "yellow legs"
+        ]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.02,
+            "width": 0.48,
+            "height": 0.76
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-inat-123735365",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75622387",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123735365/large.jpg",
+      "bytes": 62543,
+      "author": "Kalvin Chan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kalvin Chan, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bars on the flanks", "long, slightly upturned bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.05,
+            "width": 0.77,
+            "height": 0.81
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-inat-365601628",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/206733386",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/365601628/large.jpg",
+      "bytes": 431433,
+      "author": "Michael Warner",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Michael Warner, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white belly", "long bill", "yellow legs"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.63,
+            "y": 0.02,
+            "width": 0.35,
+            "height": 0.51
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "greater-yellowlegs-inat-401587430",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226435471",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/401587430/large.jpg",
+      "bytes": 27178,
+      "author": "Kallum McDonald",
+      "license": "CC0-1.0",
+      "attribution": "Kallum McDonald, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bars on the flanks", "white rump", "yellow legs"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.275,
+            "y": 0.37,
+            "width": 0.413,
+            "height": 0.274
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

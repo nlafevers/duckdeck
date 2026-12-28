@@ -225,54 +225,6 @@
       }
     },
     {
-      "id": "canada-goose-inat-605569299",
-      "source": "inaturalist",
-      "sourceUrl": "https://www.inaturalist.org/observations/333543784",
-      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605569299/large.jpg",
-      "bytes": 1040488,
-      "author": "Aaron Liston",
-      "license": "CC-BY-4.0",
-      "attribution": "(c) Aaron Liston, some rights reserved (CC BY)",
-      "labelStatus": "agreed",
-      "tags": {
-        "sex": "unknown",
-        "age": "unknown",
-        "plumage": "breeding",
-        "pose": "standing",
-        "view": "side",
-        "light": "good",
-        "distance": "medium",
-        "visibleFieldMarks": [
-          "black neck",
-          "white chin strap",
-          "dark brown breast",
-          "red neck collar"
-        ],
-        "form": "canada-goose-dusky"
-      },
-      "crops": [
-        {
-          "id": "bird",
-          "crop": {
-            "x": 0.22,
-            "y": 0.128,
-            "width": 0.518,
-            "height": 0.603
-          }
-        }
-      ],
-      "identifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-25"
-      },
-      "formIdentifications": {
-        "agreeing": 2,
-        "disagreeing": 0,
-        "checked": "2026-12-25"
-      }
-    },
-    {
       "id": "canada-goose-inat-604037969",
       "source": "inaturalist",
       "sourceUrl": "https://www.inaturalist.org/observations/332796398",
@@ -2034,6 +1986,45 @@
           "id": "full",
           "crop": null,
           "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "canada-goose-fws-dusky-george-gentry-usfwsjpg",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/dusky-george-gentry-usfwsjpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-12/Dusky-George-Gentry-USFWS.jpg",
+      "bytes": 1979935,
+      "author": "George Gentry/USFWS",
+      "license": "public-domain",
+      "attribution": "George Gentry/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["black neck", "white chin strap", "dark brown breast"],
+        "form": "canada-goose-dusky"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.26,
+            "y": 0.15,
+            "width": 0.6,
+            "height": 0.51
+          },
+          "birds": 3
         }
       ]
     }

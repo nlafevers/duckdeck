@@ -1196,6 +1196,120 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "brandts-cormorant-inat-203636503",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120406300",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203636503/large.jpg",
+      "bytes": 713287,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["blue eye", "white flecks on the neck", "pale throat", "short tail"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "brandts-cormorant-inat-203635327",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120406288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203635327/large.jpg",
+      "bytes": 525978,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["blue eye", "white flecks on the neck", "carries nest material"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "brandts-cormorant-inat-168467514",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/100907865",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/168467514/large.jpeg",
+      "bytes": 137700,
+      "author": "er-birds",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) er-birds, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale throat", "short tail"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.166,
+            "y": 0.267,
+            "width": 0.5,
+            "height": 0.551
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

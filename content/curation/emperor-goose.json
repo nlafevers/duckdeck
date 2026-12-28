@@ -870,6 +870,70 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "emperor-goose-fws-emperor-geese-shoreline",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/emperor-geese-shoreline",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/1992-05/345.jpg",
+      "bytes": 252370,
+      "author": "Donna A. Dewhurst/USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A. Dewhurst/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["white head and back of the neck", "dark body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.73,
+            "y": 0.4,
+            "width": 0.24,
+            "height": 0.14
+          },
+          "birds": 4
+        }
+      ]
+    },
+    {
+      "id": "emperor-goose-commons-30023391",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chen_canagica_Adak_Island_1.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Chen_canagica_Adak_Island_1.jpg/1280px-Chen_canagica_Adak_Island_1.jpg",
+      "bytes": 344639,
+      "author": "Mike Boylan/USFWS",
+      "license": "public-domain",
+      "attribution": "Mike Boylan/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white head and back of the neck", "dark throat", "scaly gray body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
     }
   ]
 }

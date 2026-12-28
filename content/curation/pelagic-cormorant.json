@@ -1043,6 +1043,309 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "pelagic-cormorant-inat-225122368",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/132217677",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/225122368/large.jpeg",
+      "bytes": 106433,
+      "author": "Bud Lensing",
+      "license": "CC0-1.0",
+      "attribution": "Bud Lensing, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white flank patch", "thin neck", "long tail"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0.429,
+            "width": 0.146,
+            "height": 0.199
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pelagic-cormorant-inat-285386735",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/164910625",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/285386735/large.jpeg",
+      "bytes": 263229,
+      "author": "Hawk T.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Hawk T., some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["white flank patch", "red face", "thin neck"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.583,
+            "y": 0.411,
+            "width": 0.136,
+            "height": 0.169
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pelagic-cormorant-inat-622340626",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/341818446",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/622340626/large.jpg",
+      "bytes": 183373,
+      "author": "Laura Gaudette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white flank patch", "thin neck", "thin bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.189,
+            "y": 0.481,
+            "width": 0.282,
+            "height": 0.19
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pelagic-cormorant-inat-264968487",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153415150",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/264968487/large.jpg",
+      "bytes": 401444,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white flank patches", "glossy body"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.386,
+            "y": 0.397,
+            "width": 0.228,
+            "height": 0.246
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "pelagic-cormorant-inat-724826292",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/395312414",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/724826292/large.jpg",
+      "bytes": 1228948,
+      "author": "Tser",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tser, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["plain dark brown", "on the nest"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.08,
+            "width": 0.8,
+            "height": 0.84
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "pelagic-cormorant-fws-pelagic-cormorant-and-chick-0",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pelagic-cormorant-and-chick-0",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2015-12/29869.jpg",
+      "bytes": 1634865,
+      "author": "Peter Pearsall/USFWS",
+      "license": "public-domain",
+      "attribution": "Peter Pearsall/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark gray down", "next to its parent"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.26,
+            "width": 0.23,
+            "height": 0.24
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pelagic-cormorant-inat-588324489",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/324996731",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588324489/large.jpg",
+      "bytes": 261071,
+      "author": "Jason Alexander",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white flank patch", "thin neck", "thin bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.394,
+            "y": 0.406,
+            "width": 0.204,
+            "height": 0.223
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

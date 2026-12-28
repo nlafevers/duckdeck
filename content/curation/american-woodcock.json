@@ -1318,6 +1318,138 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "american-woodcock-inat-617930892",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/339657396",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/617930892/large.jpg",
+      "bytes": 439708,
+      "author": "James Weaver",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James Weaver, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["long bill", "rounded wings", "plump body"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.3,
+            "width": 0.3,
+            "height": 0.4
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "american-woodcock-inat-476036742",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/265059404",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/476036742/large.jpeg",
+      "bytes": 416016,
+      "author": "Rory O'Shea",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rory O'Shea, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["long bill", "barred crown", "buff belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.2,
+            "width": 0.6,
+            "height": 0.7
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "american-woodcock-inat-292493208",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/168750011",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/292493208/large.jpg",
+      "bytes": 382402,
+      "author": "Dawn Nelson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dawn Nelson, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long bill", "barred crown", "buff belly"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.15,
+            "width": 0.5,
+            "height": 0.6
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

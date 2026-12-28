@@ -1344,6 +1344,84 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "red-throated-loon-inat-101218468",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63103708",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101218468/large.jpeg",
+      "bytes": 190881,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["red throat patch", "gray head", "white belly", "upturned bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.28,
+            "width": 0.25,
+            "height": 0.31
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "red-throated-loon-inat-739467396",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402789929",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/739467396/large.jpg",
+      "bytes": 513190,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark throat patch", "gray head", "thin upturned bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
     }
   ]
 }

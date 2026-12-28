@@ -1318,6 +1318,84 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "eared-grebe-inat-303311131",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/174581960",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/303311131/large.jpeg",
+      "bytes": 420196,
+      "author": "David Rankin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Rankin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["gray down", "dark cap"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.46,
+            "width": 0.115,
+            "height": 0.16
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "eared-grebe-inat-307225652",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/176697708",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/307225652/large.jpeg",
+      "bytes": 157030,
+      "author": "David Rankin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Rankin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["gray down", "dark cap"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.46,
+            "width": 0.07,
+            "height": 0.11
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

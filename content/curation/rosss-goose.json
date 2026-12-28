@@ -1292,6 +1292,300 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "rosss-goose-inat-255447462",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148348848",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255447462/large.jpeg",
+      "bytes": 46197,
+      "author": "Steve Woodward",
+      "license": "CC0-1.0",
+      "attribution": "Steve Woodward, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["all white with black wingtips", "short bill", "short neck"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.146,
+            "y": 0.321,
+            "width": 0.454,
+            "height": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "id": "rosss-goose-inat-459103993",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256108276",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459103993/large.jpeg",
+      "bytes": 120567,
+      "author": "Vince Hale",
+      "license": "CC0-1.0",
+      "attribution": "Vince Hale, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["all white with black wingtips", "short bill", "short neck"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.371,
+            "y": 0.307,
+            "width": 0.28,
+            "height": 0.252
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "rosss-goose-inat-775093918",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/420479572",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775093918/large.jpg",
+      "bytes": 691803,
+      "author": "codyth53",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) codyth53, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray wash on the back", "short pinkish bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.4,
+            "width": 0.25,
+            "height": 0.35
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "rosss-goose-inat-6236149",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5078765",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6236149/large.jpg",
+      "bytes": 554009,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray wash on the head", "short bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.4,
+            "width": 0.26,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "rosss-goose-inat-210145",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/152918",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/210145/large.jpg",
+      "bytes": 189417,
+      "author": "Ken-ichi Ueda",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dusky head", "gray back"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.2,
+            "width": 0.5,
+            "height": 0.4
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "rosss-goose-inat-456177306",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/254653713",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/456177306/large.jpg",
+      "bytes": 150889,
+      "author": "Rev. Lee A. Payne, Jr.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rev. Lee A. Payne, Jr., some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray on the crown and neck", "short bill"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.1,
+            "width": 0.55,
+            "height": 0.9
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "rosss-goose-inat-605459286",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/333489990",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/605459286/large.jpg",
+      "bytes": 165130,
+      "author": "Lisa Wiencek Gerbec",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lisa Wiencek Gerbec, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["gray wash on the head and back", "short bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.03,
+            "y": 0.45,
+            "width": 0.63,
+            "height": 0.5
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

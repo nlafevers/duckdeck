@@ -1011,6 +1011,263 @@
           }
         }
       ]
+    },
+    {
+      "id": "tundra-swan-inat-772300961",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/419109012",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772300961/large.jpg",
+      "bytes": 111840,
+      "author": "Lihai Song",
+      "license": "CC0-1.0",
+      "attribution": "Lihai Song, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "back",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head and body", "pinkish bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.1,
+            "width": 0.75,
+            "height": 0.85
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-inat-256107818",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/148693952",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/256107818/large.jpeg",
+      "bytes": 298539,
+      "author": "Se Lena",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Se Lena, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head and body", "pinkish bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.2,
+            "width": 0.65,
+            "height": 0.65
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-inat-248849878",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/144927463",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/248849878/large.jpg",
+      "bytes": 172413,
+      "author": "Rev. Lee A. Payne, Jr.",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rev. Lee A. Payne, Jr., some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head and body", "pinkish bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.38,
+            "y": 0.22,
+            "width": 0.38,
+            "height": 0.43
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-inat-57099996",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36144897",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57099996/large.jpg",
+      "bytes": 227422,
+      "author": "Rose Zappa",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rose Zappa, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head and body", "pinkish bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.3,
+            "width": 0.53,
+            "height": 0.42
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-inat-170808094",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/102211632",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/170808094/large.jpg",
+      "bytes": 547442,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown heads and bodies", "next to a white parent"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.42,
+            "width": 0.4,
+            "height": 0.38
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "tundra-swan-inat-106245097",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/65956378",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/106245097/large.jpg",
+      "bytes": 100032,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown head and body", "pinkish bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.2,
+            "width": 0.5,
+            "height": 0.6
+          },
+          "birds": 2
+        }
+      ]
     }
   ]
 }

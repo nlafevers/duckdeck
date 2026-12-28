@@ -1327,6 +1327,209 @@
           "birds": 2
         }
       ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-88480279",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/55562674",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88480279/large.jpg",
+      "bytes": 310135,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bars on the wing patch", "gray mottled neck"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.25,
+            "width": 0.4,
+            "height": 0.35
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-88478978",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/55560608",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/88478978/large.jpg",
+      "bytes": 375489,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bars on the wing patch", "gray mottled body"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.2,
+            "width": 0.55,
+            "height": 0.65
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-inat-31115626",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/20168204",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/31115626/large.jpg",
+      "bytes": 696613,
+      "author": "Andy Kleinhesselink",
+      "license": "CC0-1.0",
+      "attribution": "Andy Kleinhesselink, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray mottled neck", "dark cap"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.18,
+            "width": 0.95,
+            "height": 0.77
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-fws-pigeon-guillemot-1",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pigeon-guillemot-1",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2009-08/17726.jpg",
+      "bytes": 8692100,
+      "author": "Lee Karney/USFWS",
+      "license": "public-domain",
+      "attribution": "Lee Karney/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bars on the wing patch", "mottled gray neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.36,
+            "width": 0.58,
+            "height": 0.34
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pigeon-guillemot-fws-measuring-tiny-pigeon-guillemot-chick",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/measuring-tiny-pigeon-guillemot-chick",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2021-11/PIGU%20chick-L.%20Robinson-USFWS.jpg",
+      "bytes": 181943,
+      "author": "Lee Robinson/USFWS",
+      "license": "public-domain",
+      "attribution": "Lee Robinson/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black down", "thin dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.08,
+            "width": 0.53,
+            "height": 0.82
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

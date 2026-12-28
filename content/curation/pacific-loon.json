@@ -1141,6 +1141,290 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "pacific-loon-inat-4834594",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4076614",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/4834594/large.jpg",
+      "bytes": 507355,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale gray nape", "dark throat", "white checks on the back"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.306,
+            "y": 0.312,
+            "width": 0.538,
+            "height": 0.541
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pacific-loon-inat-130594878",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/79718744",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/130594878/large.jpg",
+      "bytes": 342304,
+      "author": "avocat",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) avocat, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["pale gray nape", "dark throat", "white checks on the back"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.305,
+            "y": 0.306,
+            "width": 0.524,
+            "height": 0.419
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pacific-loon-inat-204741116",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121017030",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/204741116/large.jpeg",
+      "bytes": 70878,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale gray nape", "dark throat", "white checks on the back"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.253,
+            "y": 0.355,
+            "width": 0.402,
+            "height": 0.476
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pacific-loon-inat-6109697",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/4998492",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/6109697/large.jpg",
+      "bytes": 479152,
+      "author": "Nigel Voaden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, scaly edges on the back", "white throat"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.32,
+            "width": 0.8,
+            "height": 0.43
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pacific-loon-inat-105986358",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/65810129",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105986358/large.jpg",
+      "bytes": 232160,
+      "author": "Bill Keim",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Bill Keim, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["pale, scaly edges on the back", "white throat"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.28,
+            "width": 0.52,
+            "height": 0.42
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pacific-loon-fws-pacific-loon-chick",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pacific-loon-chick",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/1988-06/6152.jpg",
+      "bytes": 861983,
+      "author": "D. Graves",
+      "license": "public-domain",
+      "attribution": "D. Graves",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["gray down", "small dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "pacific-loon-fws-pacific-loon-parental-care",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/pacific-loon-parental-care",
+      "imageUrl": "https://www.fws.gov/sites/default/files/2022-11/Parental%20Care%202.JPG",
+      "bytes": 332464,
+      "author": "USFWS",
+      "license": "public-domain",
+      "attribution": "USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "front",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["dark gray down", "next to an egg on the nest"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.55,
+            "width": 0.25,
+            "height": 0.27
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

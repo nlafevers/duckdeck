@@ -1,9 +1,10 @@
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import * as prettier from 'prettier';
+import { countIdentifications } from '../../src/content/inaturalist';
 import { canReturn, countPeopleNeeded, isFormAgreed, judgeLabel } from '../../src/content/labels';
 import type { CuratedPhoto } from '../../src/content/schema';
-import { countFormIdentifications, countIdentifications, fetchObservations } from './inaturalist';
+import { countFormIdentifications, fetchObservations } from './inaturalist';
 import { contentDir, loadContent } from './load';
 
 /*

@@ -23,6 +23,8 @@
     { "name": "ACCOUNT_LIMIT", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } },
     // The daily challenge and the leaderboard, for each internet address, also without an account.
     { "name": "DAILY_LIMIT", "namespace_id": "1005", "simple": { "limit": 60, "period": 60 } },
+    // Sharing photos, for each account. Every one is a request to iNaturalist.
+    { "name": "SHARE_LIMIT", "namespace_id": "1007", "simple": { "limit": 10, "period": 60 } },
   ],
   "env": {
     // For the browser tests, on this computer only.
@@ -48,6 +50,11 @@
         {
           "name": "DAILY_LIMIT",
           "namespace_id": "1006",
+          "simple": { "limit": 9999, "period": 60 },
+        },
+        {
+          "name": "SHARE_LIMIT",
+          "namespace_id": "1008",
           "simple": { "limit": 9999, "period": 60 },
         },
       ],

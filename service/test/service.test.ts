@@ -24,9 +24,13 @@ import { makePool } from '../../src/daily/fixtures';
 import { mostRecords, toShared, type SharedRecords } from '../../src/account/records';
 import { makeAttempt, makeAttemptV2 } from '../../src/content/fixtures';
 import { loadPlayers } from '../../scripts/results/accounts';
+import { collection } from '../../src/packs/collection';
+import { makeObservation } from '../../src/sharing/fixtures';
+import { verdictSchema } from '../../src/sharing/protocol';
 import { cleanUp } from '../src/clean-up';
 import type { Env } from '../src/env';
 import service from '../src/index';
+import { sharedTaxa } from '../src/photos';
 import { mostSavedRecords } from '../src/records';
 import { createPasskey, type TestPasskey } from './authenticator';
 
@@ -61,8 +65,11 @@ beforeEach(async () => {
   const generous = { limit: () => Promise.resolve({ success: true }) };
   env = { ...env, DB: env.DB, SIGN_IN_LIMIT: generous, ACCOUNT_LIMIT: generous };
   env.DAILY_LIMIT = generous;
+  env.SHARE_LIMIT = generous;
   await env.DB.batch(
-    ['accounts', 'challenges', 'rounds'].map((table) => env.DB.prepare(`DELETE FROM ${table}`)),
+    ['accounts', 'challenges', 'rounds', 'shared_photos'].map((table) =>
+      env.DB.prepare(`DELETE FROM ${table}`),
+    ),
   );
 });
 
@@ -600,6 +607,100 @@ describe('the daily challenge', () => {
     await expectProblem('failed', `GET /daily?date=${today}`);
     report.mockRestore();
     expect((await readRound()).questions).toHaveLength(10);
+  });
+});
+
+describe('sharing photos', () => {
+  const askInaturalist = vi.fn<typeof fetch>();
+  const answerWith = (...results: object[]) => {
+    askInaturalist.mockImplementation(() => Promise.resolve(Response.json({ results })));
+  };
+
+  beforeEach(() => {
+    askInaturalist.mockReset();
+    vi.stubGlobal('fetch', askInaturalist);
+  });
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  const share = (session: string, observation = 123) =>
+    ask(verdictSchema, 'POST /photos', { session, body: { observation } });
+
+  it('puts a photo with an open license on the list, without saying who shared it', async () => {
+    const { session } = (await signUp()).account;
+    answerWith(makeObservation());
+    expect(await share(session)).toEqual({
+      result: 'shared',
+      taxon: 'mallard',
+      photos: 1,
+      agreeing: 1,
+    });
+    const [request] = askInaturalist.mock.calls[0] ?? [];
+    expect(request).toContain('https://api.inaturalist.org/v2/observations?id=123&');
+
+    // Shared again, also by somebody else, it stays one entry.
+    await share((await signUp()).account.session);
+    const { results } = await env.DB.prepare('SELECT * FROM shared_photos').all();
+    expect(results).toEqual([
+      {
+        seq: expect.any(Number) as number,
+        observation: 123,
+        taxon: 'mallard',
+        month: expect.stringMatching(/^\d{4}-\d{2}$/) as string,
+      },
+    ]);
+  });
+
+  it('rejects photos without a license that fits', async () => {
+    const { session } = (await signUp()).account;
+    for (const license of [null, 'cc-by-nc', 'cc-by-sa', 'cc-by-nd', 'cc-by-nc-nd']) {
+      answerWith(makeObservation({ photos: [{ license_code: license }] }));
+      expect(await share(session)).toEqual({ result: 'license' });
+    }
+    expect(await countRows('shared_photos')).toBe(0);
+  });
+
+  it('says so when iNaturalist does not answer, or has no such observation', async () => {
+    const { session } = (await signUp()).account;
+    askInaturalist.mockRejectedValueOnce(new TypeError('Failed to fetch'));
+    expect(await share(session)).toEqual({ result: 'unreachable' });
+    askInaturalist.mockResolvedValueOnce(new Response(null, { status: 429 }));
+    expect(await share(session)).toEqual({ result: 'unreachable' });
+    answerWith();
+    expect(await share(session)).toEqual({ result: 'missing' });
+    expect(await countRows('shared_photos')).toBe(0);
+  });
+
+  it('is for signed-in players who agreed to the privacy note, and takes only a number', async () => {
+    const { session } = (await signUp()).account;
+    const body = { observation: 123 };
+    await expectProblem('unknown', 'POST /photos', { body });
+    for (const observation of [-1, 0, 1.5, '123', 'https://example.com']) {
+      await expectProblem('invalid', 'POST /photos', { session, body: { observation } });
+    }
+    await expectProblem('invalid', 'POST /photos', { session, body: { ...body, note: 'Hi' } });
+    env.SHARE_LIMIT = { limit: () => Promise.resolve({ success: false }) };
+    await expectProblem('busy', 'POST /photos', { session, body });
+    await env.DB.prepare('UPDATE accounts SET agreed = 3').run();
+    await expectProblem('agreement', 'POST /photos', { session, body });
+    expect(askInaturalist).not.toHaveBeenCalled();
+  });
+
+  it('forgets the list after a year', async () => {
+    answerWith(makeObservation());
+    await share((await signUp()).account.session);
+    const now = new Date();
+    await cleanUp(env, now);
+    expect(await countRows('shared_photos')).toBe(1);
+    await cleanUp(env, new Date(now.getFullYear() + 1, now.getMonth() + 2, 1));
+    expect(await countRows('shared_photos')).toBe(0);
+  });
+
+  it('knows every bird in DuckDeck', () => {
+    expect(new Set(sharedTaxa.map(({ id }) => id))).toEqual(
+      new Set(collection.map(({ id }) => id)),
+    );
   });
 });
 

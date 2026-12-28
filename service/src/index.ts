@@ -21,6 +21,7 @@ import { readDailyRound, saveScore } from './daily';
 import type { Env } from './env';
 import { joinBoard, leaveBoard, offerNames, readBoard } from './leaderboard';
 import { askForPasskey, offerPasskey, readNewPasskey, readPasskey } from './passkeys';
+import { sharePhoto } from './photos';
 import { ServiceProblem } from './problem';
 import { readRecords, saveRecords } from './records';
 
@@ -116,6 +117,8 @@ const accountRoutes: Record<string, AccountHandler> = {
   'DELETE /account/name': (env, _request, account) => leaveBoard(env, account),
   'POST /daily/score': async (env, request, account) =>
     saveScore(env, account, await readBody(request), new Date()),
+  'POST /photos': async (env, request, account) =>
+    sharePhoto(env, account, await readBody(request)),
   'DELETE /session': (env, _request, _account, session) => endSession(env, session),
   'POST /records': async (env, request, account) =>
     saveRecords(env, account, await readBody(request), readCursor(request)),

@@ -7,6 +7,8 @@ export const accountMonths = 36;
 export const sessionMonths = 12;
 /** How many days the rounds and scores of the daily challenge stay. */
 export const dailyDays = 62;
+/** Shared photos are on the list in the repository long before that. */
+export const sharedPhotoMonths = 12;
 
 function monthsBefore(now: Date, months: number): string {
   return toMonth(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - months, 1)));
@@ -26,5 +28,8 @@ export async function cleanUp(env: Env, now: Date): Promise<void> {
     env.DB.prepare('DELETE FROM rounds WHERE date < ?').bind(firstDay),
     env.DB.prepare('DELETE FROM scores WHERE date < ?').bind(firstDay),
     env.DB.prepare('DELETE FROM totals WHERE starts < ?').bind(firstDay),
+    env.DB.prepare('DELETE FROM shared_photos WHERE month < ?').bind(
+      monthsBefore(now, sharedPhotoMonths),
+    ),
   ]);
 }

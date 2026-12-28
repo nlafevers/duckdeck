@@ -31,6 +31,7 @@ import {
   type DailyAnswers,
   type DailyRound,
 } from '../daily/protocol';
+import { verdictSchema, type Verdict } from '../sharing/protocol';
 import type { SharedRecords } from './records';
 
 /* The app's side of the results service. Nothing else in the app contacts it. */
@@ -208,4 +209,9 @@ export async function joinBoard(session: string, name: string): Promise<void> {
 /** Deletes the player's name and scores. */
 export async function leaveBoard(session: string): Promise<void> {
   await send('DELETE /account/name', { session });
+}
+
+/** Tells DuckDeck about a photo on iNaturalist. The service checks it first (D-105). */
+export function sharePhoto(session: string, observation: number): Promise<Verdict> {
+  return ask(verdictSchema, 'POST /photos', { session, body: { observation } });
 }

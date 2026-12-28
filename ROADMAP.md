@@ -1216,7 +1216,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - The record names six photos of Spectacled Eiders on Commons that could not be loaded yet, and Commons has not been read for the other species with gaps.
     - Hunts for coots in Idaho, Oregon, Utah, and Washington open once five players have answered the new photos of coots (D-107).
 
-- [-] **DD-5.6** More photos of geese, swans, marsh birds, loons, grebes, and cormorants
+- [x] **DD-5.6** More photos of geese, swans, marsh birds, loons, grebes, and cormorants (Branch: milestone/dd-5.6-more-photos-other-packs, PR: #46)
   - **Detail:** ready
   - **Goal:** Many more birds of the four other packs can be mastered.
   - **Repos:** duckdeck
@@ -1232,12 +1232,20 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: the report before and after, and a sheet of the new photos with their credits
   - **Done when:** every open gap of the 52 species has either new photos or a record of the searches; more than 12 of them can be mastered, and the pull request says how many.
-  - **Notes:** On 2026-12-28, 12 of 52 species could be mastered. Ten were one or two photos short.
+  - **Notes:**
+    - On 2026-12-28, 12 of 52 species could be mastered. Ten were one or two photos short.
+    - Now 28 can be mastered: 6 of 7 geese, all 7 swans and cranes, 6 of 16 marsh birds, and 9 of 22 loons, grebes, cormorants, and auks. It can be 32 when players have confirmed the photos that wait under "Help name photos". 45 of these are new.
+    - Of the 89 photos that join at once, 69 are from iNaturalist, 14 from the U.S. Fish and Wildlife Service, and 6 from its photos on Commons.
+    - 24 species still lack photos: 20 of them adults in flight, and 10 young birds. Rails and grebes mostly fly at night, so hardly anybody photographs that.
+    - Only one new photo of a Dusky Canada Goose without a collar has a label that can be trusted. It replaces one with a red collar. 5 of the 12 Dusky photos still show a collar.
   - **Plan:**
-    - [ ] **DD-5.6.1** New photos of geese, swans, and pelicans, with Dusky Canada Geese without a collar in place of some with one
-    - [ ] **DD-5.6.2** New photos of marsh birds
-    - [ ] **DD-5.6.3** New photos of loons, grebes, cormorants, and auks
-    - [ ] **DD-5.6.4** A record of the searches for every gap that stays open
+    - [x] **DD-5.6.1** New photos of geese, swans, and pelicans, with Dusky Canada Geese without a collar in place of some with one (Commit: 24f10ed)
+    - [x] **DD-5.6.2** New photos of marsh birds (Commit: 24f10ed)
+    - [x] **DD-5.6.3** New photos of loons, grebes, cormorants, and auks (Commit: 24f10ed)
+    - [x] **DD-5.6.4** A record of the searches for every gap that stays open (Commit: 24f10ed)
+  - **Follow-ups:**
+    - Commons has not been read for 15 of the species with gaps. For rails and Clark's Grebe it had chicks that the other two sources lacked.
+    - Commons has more than twenty photos of a King Rail with chicks from two hobby photographers. They could go to "Help name photos".
 
 Acceptance criteria for Phase 5:
 

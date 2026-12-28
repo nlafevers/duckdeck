@@ -137,7 +137,9 @@ describe('home screen', () => {
     render(<App />);
     expect(screen.getByRole('heading', { level: 1, name: 'DuckDeck' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeDisabled();
-    expect(await screen.findByRole('button', { name: 'Learning Mode' })).toBeEnabled();
+    await waitFor(() => {
+      expect(screen.getByRole('button', { name: 'Learning Mode' })).toBeEnabled();
+    });
     expect(screen.getByText(/no expert has checked them/)).toBeInTheDocument();
   });
 

@@ -25,6 +25,7 @@ test('players with an account name photos whose bird is not certain', async ({
 
   await openReview(page);
   await expect(page.getByText('Yours start to count once you have answered')).toBeVisible();
+  await expect(page.getByText('answers in Learning Mode, not from points')).toBeVisible();
   const total = photos.length;
   await page.getByRole('button', { name: `Start with ${String(total)} photos` }).click();
   await expect(photo(page)).toHaveAttribute('src', first.imageUrl);

@@ -146,6 +146,7 @@ describe('repository content', () => {
     ['us-ok', 'purple-gallinule', 'huntable'],
     ['us-ak', 'harlequin-duck', 'huntable'],
     ['us-ak', 'king-eider', 'restricted'],
+    ['us-ak', 'long-tailed-duck', 'restricted'],
     ['us-ak', 'emperor-goose', 'closed'],
     ['us-ak', 'american-coot', 'closed'],
     ['us-az', 'mexican-duck', 'restricted'],

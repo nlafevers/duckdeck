@@ -94,8 +94,15 @@
             "red-breasted-merganser"
           ],
           "eachSpecies": true,
-          "note": "For nonresidents on Kodiak, in the whole season. Elsewhere, nonresidents may take 4 of a species in the season, and residents 6 Harlequin Ducks and 6 Long-tailed Ducks a day.",
+          "note": "For nonresidents on Kodiak, in the whole season. Elsewhere, nonresidents may take 4 of a species in the season. Residents may take 6 Harlequin Ducks a day, but only 2 in a part of Kachemak Bay.",
           "limit": 2,
+          "sources": ["adfg-booklet"]
+        },
+        {
+          "label": "Long-tailed Ducks",
+          "taxa": ["long-tailed-duck"],
+          "note": "On the Kenai Peninsula (Units 7 and 15). Elsewhere, residents may take 6 a day.",
+          "limit": 1,
           "sources": ["adfg-booklet"]
         },
         {

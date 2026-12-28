@@ -1088,7 +1088,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
   - **Follow-ups:**
     - A browser test uses New York as a state without stored limits. DD-5.2 has to change that, and after DD-5.4 only "Somewhere else" is left for it.
 
-- [ ] **DD-5.2** Bag limits for the rest of the Atlantic Flyway
+- [x] **DD-5.2** Bag limits for the rest of the Atlantic Flyway (Branch: milestone/dd-5.2-atlantic-flyway-limits, PR: #37)
   - **Detail:** ready
   - **Goal:** Hunters in all 17 states of the Atlantic Flyway can fill in the table with their own state's limits.
   - **Repos:** duckdeck
@@ -1104,6 +1104,19 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: a table of the main limits of all 17 states with links to their sources, and screenshots of a state with a swan permit
   - **Done when:** each of the 17 states fills in the table; the federal check covers the flyway; each number was compared with the federal tables and with the state's own publication.
+  - **Plan:**
+    - [x] **DD-5.2.1** Browser tests that no longer fail when the app is still saving at their end (Commit: 5d70c03)
+    - [x] **DD-5.2.2** The federal limits of the flyway, and the limits and closed birds of the 16 states, with their sources (Commit: 80a9a0b)
+    - [x] **DD-5.2.3** Tests with the real content, documentation, and a demo (Commit: 80a9a0b)
+  - **Notes:**
+    - The new decision is D-109.
+    - All limits equal those of the federal seasons memorandum, except where a state is stricter. Georgia allows 2 Mallards with 1 hen, 1 Northern Pintail, 1 American Black Duck or Mottled Duck, and 5 light geese. Massachusetts allows 1 Northern Pintail and 15 light geese. New York allows 8 gallinules. South Carolina allows 5 Black-bellied Whistling-Ducks. New Hampshire counts Buffleheads and Common Goldeneyes toward the 4 sea ducks.
+    - Maryland's pocket guide still names 1 Canada Goose a day for the Atlantic Population zone. Its hunting guide, its announcement of November 2026, and the federal table say 2, so 2 is stored.
+    - Mute Swans have rules of their own in Delaware and Virginia, so they are `restricted` there, as in California (D-084).
+    - The first check run on `main` after DD-5.1 failed by chance, because a browser test ended while the app was still saving.
+    - The websites of New Jersey and New Hampshire refuse automatic visitors. Their guides on eRegulations could be read.
+  - **Follow-ups:**
+    - A browser test now uses Oregon as a state without stored limits, until DD-5.4.
 
 - [ ] **DD-5.3** Bag limits for the rest of the Central Flyway
   - **Detail:** ready

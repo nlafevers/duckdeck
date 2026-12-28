@@ -1015,7 +1015,7 @@ Goal: players can contribute new cards safely.
     - [x] **DD-4.1.4** Shared photos join the monthly pull request, and a command lists them as candidates with their credits (Commit: d69aaa7)
     - [x] **DD-4.1.5** The privacy note, documentation, and a demo (Commits: e7c3260, 3022b80)
   - **Notes:**
-    - The new decision is D-105.
+    - The new decision is D-105 (accepted).
     - The milestone was planned with uploads to DuckDeck. The reasons against them are in D-105.
   - **Follow-ups:**
     - People on iNaturalist now name the species in shared photos, so DD-4.2 may need only sex, age, and plumage, and photos that nobody there names.

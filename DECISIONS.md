@@ -1077,7 +1077,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-105: Take photos from players through iNaturalist (2026-12-28)
 
-- **Status:** proposed. The maintainer chose iNaturalist with a link.
+- **Status:** accepted
 - **Context:** Players should be able to add photos. A photo can show people or places, CC BY needs a name to credit, somebody has to name the bird, and accounts hold nothing personal because children have them too (D-095).
 - **Decision:**
   - Players upload their photos to iNaturalist under CC0 or CC BY, and paste the link in DuckDeck. The app explains the steps, what the license means, and that iNaturalist is for people from 13 years on, or with a parent.

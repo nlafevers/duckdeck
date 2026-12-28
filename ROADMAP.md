@@ -1178,7 +1178,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - Compare Alaska's limits with the text of its booklet.
     - Idaho, Oregon, Utah, and Washington allow 25 coots a day, but there are only 23 photos of coots, so no hunt offers a bag of coots there. Two more photos (DD-5.5) solve this.
 
-- [ ] **DD-5.5** More photos of ducks and coots
+- [-] **DD-5.5** More photos of ducks and coots
   - **Detail:** ready
   - **Goal:** Many more ducks can be mastered, because the kinds of photos they lack have been found.
   - **Repos:** duckdeck
@@ -1191,7 +1191,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - For every gap that stays open, a record of where it was searched, so that nobody searches the same place again
   - **Constraints:** D-005 (licenses), D-067 (labels without an expert), D-068 (eclipse only where publications describe it), D-107 (new photos only in Learning Mode at first). Follow the request limits of iNaturalist and Wikimedia.
   - **Out of scope:** geese and the other packs (DD-5.6); changing the rule for mastering a species; photo sources that `AGENTS.md` does not list
-  - **Decisions needed:** who has to stand behind the species in a Commons photo that no wildlife agency published? Nobody counts votes there as on iNaturalist. (a, recommended) Take agency photos at once, and let players confirm the others under "Help name photos". (b) Take only agency photos. (c) Trust the uploader's label.
+  - **Decisions needed:** none. Settled on 2026-12-28: agency photos on Commons join at once, and players confirm the others under "Help name photos" (D-111).
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: the report before and after, and a sheet of the new photos with their credits
@@ -1200,6 +1200,13 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - More than 5 of the 39 species can be mastered, and the pull request says how many
     - Validation refuses a Commons photo with any other license (automated test)
   - **Notes:** On 2026-12-28, 5 of 39 species could be mastered. 23 lacked drakes in eclipse, 22 hens in flight, 12 drakes in flight, and 7 hens on the water. Four were one or two photos short.
+  - **Plan:**
+    - [ ] **DD-5.5.1** The content report lists the kinds of photos that each species still needs, and how many
+    - [ ] **DD-5.5.2** The candidate search can ask for young birds, months, and several pages, and leaves out photos that are already in the game
+    - [ ] **DD-5.5.3** A source rule for Wikimedia Commons, with the agency that published a photo, and a command that reads the credits of a Commons category
+    - [ ] **DD-5.5.4** New photos from iNaturalist, tagged, cropped, and marked as new
+    - [ ] **DD-5.5.5** New photos from Wikimedia Commons
+    - [ ] **DD-5.5.6** A record of the searches for every gap that stays open, which validation checks
 
 - [ ] **DD-5.6** More photos of geese, swans, marsh birds, loons, grebes, and cormorants
   - **Detail:** ready

@@ -1170,3 +1170,15 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - The privacy note names the count. Its version becomes 6, so players with an account are asked to agree again. Until they do, they are not counted.
 - **Alternatives considered:** Saying "fewer than 5" for small numbers (it would protect nothing, and hide the count while there are few players); counting players without an account too (the app promises not to track them).
 - **Consequences:** The count is lower than the number of players, because nobody needs an account to play. An account that is used in both months counts in both numbers.
+
+## D-113: Count the accounts that still have to agree to the privacy note (2026-12-28)
+
+- **Status:** accepted
+- **Context:** After the privacy note changes, an account does not count until its player agrees again (D-112). Right after the change to version 6, the summary said 0 accounts, and nobody could tell whether there were none or whether they had not agreed yet.
+- **Decision:**
+  - The monthly summary also gives the number of accounts whose player has not agreed to the current note. It covers all of them, also those that nobody has used for a long time.
+  - It is one total. The only thing read about these accounts is the version of the note that each player agreed to, which is kept for exactly this purpose. Their answers and the month in which they were last used stay out of it.
+  - The privacy note does not change. The number tells whether the note has reached the players, and says nothing about what any of them did.
+- **Changes:** D-112 said that these accounts are not counted at all. They still do not count as in use.
+- **Alternatives considered:** Counting them by month like the others (their players have not agreed to that); naming this count in the privacy note (everyone would have to agree once more, only to be told that they had not).
+- **Consequences:** The number falls when players agree or delete their account, and after three years without use. It does not say how many of these players still play.

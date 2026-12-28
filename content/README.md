@@ -126,6 +126,14 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
 
 A photo ID is the taxon ID, the source, and the source's own photo ID, for example `greater-scaup-inat-117021529`. IDs never change once published.
 
+### Photos From Players
+
+Players share photos that they uploaded to iNaturalist (D-105). The monthly workflow puts them on the list in `shared-photos.json`, in the same pull request as the results of all players. To look at them:
+
+1. Run `npm run content:candidates -- --shared`. It reads the photos on the list from iNaturalist and saves those that can be used now to `content/.cache/candidates/shared.json`. It says why it left others out. `not research grade` means that not enough people have named the bird yet, so leave these on the list for later.
+2. Go on with step 2 of **Adding Photos**. Shared photos have to meet the same rules as all others.
+3. Take every observation that you have decided about off the list, whether its photos were added or not. Leave `after` as it is. It says how far the workflow has read, so that nothing comes back.
+
 ### Photos From the U.S. Fish and Wildlife Service
 
 The [National Digital Library](https://www.fws.gov/search/images) fills gaps, such as hens on the nest. Add its photos by hand, because its rules for automatic visitors do not allow searching it with a script:

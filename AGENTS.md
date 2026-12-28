@@ -74,13 +74,14 @@ npm test               # unit tests (Vitest)
 npm run e2e            # browser tests (Playwright) against the production build
 npm run content:validate   # check content files: schemas and references
 npm run content:report     # taxa per pack, group, and flyway
-npm run content:candidates -- <taxon ID>...   # find openly licensed photos on iNaturalist
+npm run content:candidates -- <taxon ID>...   # find openly licensed photos on iNaturalist, or `--shared` for those from players
 npm run content:sizes  # look up the file size of newly accepted photos
 npm run content:labels # count again how many people agree on each photo's species
 npm run content:build -- <pack ID>            # build and validate a pack manifest
 npm run content:photos # make smaller copies of new pack photos
 npm run content:publish    # upload missing copies and check them all (the deploy workflow runs this)
 npm run results:fit -- <report file>          # work out difficulties and look-alikes from all accounts (a monthly workflow runs this)
+npm run results:photos -- <report file>       # list the photos that players shared (the same workflow runs this)
 npm run service:test    # the results service on this computer, with a test database, at http://localhost:8787
 npm run service:deploy     # publish the results service (the deploy workflow runs this)
 npm run engine:report  # how the game engine handles simulated players
@@ -103,6 +104,7 @@ DuckDeck is public, so every piece of content must be legally redistributable an
 ### Photos
 
 - Accept only images that are **public domain**, **CC0**, or **CC BY**. Do not use CC BY-SA, NC (non-commercial), or ND (no-derivatives) images, or anything with unclear terms.
+- Players share their photos through iNaturalist, never by uploading them to DuckDeck (D-105).
 - Approved sources: iNaturalist (filtered to CC0 and CC BY), the U.S. Fish and Wildlife Service National Digital Library (check each image), Wikimedia Commons (public domain, CC0, and CC BY only), and U.S. federal government works.
 - Never use Macaulay Library, eBird, Audubon, or other "all rights reserved" sources.
 - Every photo record must include its source URL, author, license, and attribution text. The app's credits screen is generated from these records.

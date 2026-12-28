@@ -1,0 +1,244 @@
+{
+  "region": "us-al",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "adcnr-waterfowl",
+      "title": "Waterfowl season, 2026–27",
+      "publisher": "Alabama Department of Conservation and Natural Resources",
+      "url": "https://www.outdooralabama.com/seasons-and-bag-limits/waterfowl-season",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "adcnr-guide",
+      "title": "2026–27 Alabama waterfowl hunting guide",
+      "publisher": "Alabama Department of Conservation and Natural Resources",
+      "url": "https://www.outdooralabama.com/sites/default/files/2026-27%20Waterfowl%20Hunting%20Guide.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "adcnr-rails",
+      "title": "King Rail, Clapper Rail, Virginia Rail, Sora, and Gallinule seasons, 2026–27",
+      "publisher": "Alabama Department of Conservation and Natural Resources",
+      "url": "https://outdooralabama.com/seasons-and-bag-limits/king-rail-clapper-rail-virginia-rail-sora-and-gallinule-seasons",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "adcnr-woodcock",
+      "title": "Woodcock season, 2026–27",
+      "publisher": "Alabama Department of Conservation and Natural Resources",
+      "url": "https://outdooralabama.com/seasons-and-bag-limits/woodcock-season",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "adcnr-cranes",
+      "title": "Sandhill Crane hunting in Alabama, 2026–27",
+      "publisher": "Alabama Department of Conservation and Natural Resources",
+      "url": "https://www.outdooralabama.com/what-hunt/sandhill-crane-hunting-alabama",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "adcnr-regulations",
+      "title": "Alabama regulations 2025–26: game, fish, furbearers, and other wildlife",
+      "publisher": "Alabama Department of Conservation and Natural Resources",
+      "url": "https://www.outdooralabama.com/sites/default/files/rules-and-regulations/2025-26%20Reg%20Book%201-6-26%20-%20FINAL%20(rev%201-27-26).pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 4,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "American Black Ducks",
+          "taxa": ["american-black-duck"],
+          "limit": 2,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 1,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        },
+        {
+          "label": "Mottled Ducks",
+          "taxa": ["mottled-duck"],
+          "limit": 1,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        }
+      ],
+      "sources": ["adcnr-waterfowl", "adcnr-guide"]
+    },
+    {
+      "id": "mergansers",
+      "name": "Mergansers",
+      "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"],
+      "limit": 5,
+      "note": "In addition to the ducks.",
+      "rules": [
+        {
+          "label": "Hooded Mergansers",
+          "taxa": ["hooded-merganser"],
+          "limit": 2,
+          "sources": ["adcnr-waterfowl", "adcnr-guide"]
+        }
+      ],
+      "sources": ["adcnr-waterfowl", "adcnr-guide"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["adcnr-waterfowl", "adcnr-guide"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["adcnr-waterfowl", "adcnr-guide"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["adcnr-waterfowl", "adcnr-guide"]
+    },
+    {
+      "id": "rails-gallinules",
+      "name": "Rails and gallinules",
+      "taxa": [
+        "sora",
+        "virginia-rail",
+        "king-rail",
+        "clapper-rail",
+        "common-gallinule",
+        "purple-gallinule"
+      ],
+      "limit": 15,
+      "rules": [],
+      "sources": ["adcnr-rails"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["adcnr-regulations", "fws-conditions"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["adcnr-woodcock"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "permit": true,
+      "note": "Only in North Alabama, and with a state permit, which is good for 3 cranes in the whole season.",
+      "rules": [],
+      "sources": ["adcnr-cranes"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in Alabama.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

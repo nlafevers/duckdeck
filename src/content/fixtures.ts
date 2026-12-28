@@ -207,7 +207,11 @@ export function makeLibrary(): ContentLibrary {
     ],
     difficulty: noDifficulty,
     lookAlikeChanges: { added: [], removed: [] },
-    regulations: { federal: makeFederalRegulations(), states: [makeStateRegulations()] },
+    regulations: {
+      federal: makeFederalRegulations(),
+      states: [makeStateRegulations()],
+      ceilings: [],
+    },
   };
 }
 

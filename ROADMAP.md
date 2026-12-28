@@ -1,6 +1,6 @@
 # DuckDeck Implementation Roadmap
 
-This roadmap takes DuckDeck from an empty repository to a public, installable, offline waterfowl identification game (Phase 1), then through the hunter-focused packs and modes (Phase 2), shared results (Phase 3), and community cards (Phase 4). What DuckDeck is and why is in [`DESIGN.md`](DESIGN.md); settled choices are in [`DECISIONS.md`](DECISIONS.md).
+This roadmap takes DuckDeck from an empty repository to a public, installable, offline waterfowl identification game (Phase 1), then through the hunter-focused packs and modes (Phase 2), shared results (Phase 3), community cards (Phase 4), and the bag limits of every state with more photos (Phase 5). What DuckDeck is and why is in [`DESIGN.md`](DESIGN.md); settled choices are in [`DECISIONS.md`](DECISIONS.md).
 
 ## Workspace and Git Rules
 
@@ -1047,6 +1047,145 @@ Goal: players can contribute new cards safely.
   - **Follow-ups:**
     - The rule for a clear result rests on simulated players. Look at it again when the first real answers have come in.
     - Forms of the Canada Goose and others are not asked about, because few players know them (D-077).
+
+---
+
+## Phase 5: Every State and More Photos
+
+Goal: hunters in every flyway state find their own bag limits, and players can master far more species.
+
+The bag limits come first, one flyway at a time, starting with the Mississippi Flyway, which has the most waterfowl hunters. The photos follow in two milestones. DuckDeck already has limits for Maine, Arkansas, Texas, Louisiana, California, and Minnesota (DD-2.3). Hawaii belongs to no flyway, so it is not one of the states in the game.
+
+- [x] **DD-5.1** Bag limits for the rest of the Mississippi Flyway (Branch: milestone/dd-5.1-mississippi-flyway-limits, PR: #36)
+  - **Detail:** ready
+  - **Goal:** Hunters in all 14 states of the Mississippi Flyway can fill in the table with their own state's limits.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-2.3
+  - **Scope:**
+    - Stored limits for 2026–27 for Alabama, Illinois, Indiana, Iowa, Kentucky, Michigan, Mississippi, Missouri, Ohio, Tennessee, and Wisconsin, for the birds of all packs
+    - A source for every bag, limit, and closed bird, and a note wherever zones or dates differ
+    - An automated check that no stored limit is higher than the federal one for its flyway, for all states of the Mississippi Flyway. Every added state makes the yearly update longer, and this check catches misread numbers.
+  - **Constraints:** D-009 (training material only, official sources), D-082 (yearly check, the maintainer approves), D-083 (the strictest limit of the regular season), D-084 (status follows from the limits). No number may come from memory, a news site, or a hunting app.
+  - **Out of scope:** the other flyways (DD-5.2 to DD-5.4); hunting zones and season dates; early and other special seasons; changes to the table's screen
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: a table of the main limits of all 14 states with links to their sources, and screenshots of one new state in the game
+  - **Done when:**
+    - Each of the 14 states fills in the table
+    - Validation fails for a limit above the federal one (automated test)
+    - Each number was compared with the state's own publication, and with the federal conditions
+  - **Plan:**
+    - [x] **DD-5.1.1** The federal limits of the flyway, and a check that no state allows more (Commit: 079f9a9)
+    - [x] **DD-5.1.2** The limits and closed birds of the 11 states, with their sources (Commit: 32762bf)
+    - [x] **DD-5.1.3** Tests with the real content, documentation, and a demo (Commit: 32762bf)
+  - **Notes:**
+    - The new decision is D-108 (accepted).
+    - The federal seasons memorandum for 2026–27 (MGBHM 2026-02) has the full tables for Illinois and Indiana, and for all 17 states of the Atlantic Flyway.
+    - Mississippi's site refuses automatic visitors. Its final digest, opened by the maintainer, has the same numbers as the proposal of March 2026 that was read first.
+    - Alabama's page for 2026–27 does not name a limit for snipe. The stored one is in its regulations for 2025–26, and equals the federal one.
+    - Brant are not regular in the Mississippi Flyway (D-021), so no hunt offers a bag of Brant there. The table still shows the limit.
+  - **Follow-ups:**
+    - A browser test uses New York as a state without stored limits. DD-5.2 has to change that, and after DD-5.4 only "Somewhere else" is left for it.
+
+- [ ] **DD-5.2** Bag limits for the rest of the Atlantic Flyway
+  - **Detail:** ready
+  - **Goal:** Hunters in all 17 states of the Atlantic Flyway can fill in the table with their own state's limits.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-5.1
+  - **Scope:**
+    - Stored limits for 2026–27 for Connecticut, Delaware, Florida, Georgia, Maryland, Massachusetts, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, Rhode Island, South Carolina, Vermont, Virginia, and West Virginia
+    - The federal check of DD-5.1 for the Atlantic Flyway
+    - Swan permits in Delaware, North Carolina, and Virginia, and the Sea Duck Zones, handled as in the states that are already stored
+  - **Constraints:** as in DD-5.1
+  - **Out of scope:** as in DD-5.1, for the Central and Pacific Flyways
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: a table of the main limits of all 17 states with links to their sources, and screenshots of a state with a swan permit
+  - **Done when:** each of the 17 states fills in the table; the federal check covers the flyway; each number was compared with the federal tables and with the state's own publication.
+
+- [ ] **DD-5.3** Bag limits for the rest of the Central Flyway
+  - **Detail:** ready
+  - **Goal:** Hunters in all ten states of the Central Flyway can fill in the table with their own state's limits.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-5.2
+  - **Scope:**
+    - Stored limits for 2026–27 for Colorado, Kansas, Montana, Nebraska, New Mexico, North Dakota, Oklahoma, South Dakota, and Wyoming
+    - The federal check of DD-5.1 for the Central Flyway
+    - Colorado, Montana, New Mexico, and Wyoming lie in two flyways, with different limits in each. The strictest limit counts there too (D-083), and a note gives the other one.
+  - **Constraints:** as in DD-5.1
+  - **Out of scope:** as in DD-5.1, for the Pacific Flyway; choosing the part of a divided state
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: a table of the main limits of all ten states with links to their sources, and screenshots of a divided state
+  - **Done when:** each of the ten states fills in the table; the federal check covers the flyway; a divided state names both limits where they differ.
+  - **Notes:** North Dakota, South Dakota, and Nebraska may offer a second kind of duck license with fewer birds of any species. Check how each state words it, and store the ordinary one.
+
+- [ ] **DD-5.4** Bag limits for the rest of the Pacific Flyway
+  - **Detail:** ready
+  - **Goal:** Every state in the game has stored limits.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-5.3
+  - **Scope:**
+    - Stored limits for 2026–27 for Alaska, Arizona, Idaho, Nevada, Oregon, Utah, and Washington
+    - The federal check of DD-5.1 for the Pacific Flyway and for Alaska, which has federal conditions of its own
+    - The yearly update procedure says how to check 49 states in September
+  - **Constraints:** as in DD-5.1. Dusky Canada Geese are closed in the permit zones of Oregon and Washington.
+  - **Out of scope:** Hawaii and Canadian provinces; hunting zones and season dates
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: a table of the main limits of all eight states with links to their sources, and screenshots of Alaska
+  - **Done when:** a test shows that every state of the four flyways has stored limits; the federal check covers all of them.
+
+- [ ] **DD-5.5** More photos of ducks and coots
+  - **Detail:** ready
+  - **Goal:** Many more ducks can be mastered, because the kinds of photos they lack have been found.
+  - **Repos:** duckdeck
+  - **Depends on:** none
+  - **Scope:**
+    - The content report lists what each species still needs before it can be mastered: three photos of each kind (D-035)
+    - A new search of iNaturalist for exactly those kinds, by its marks for sex and age and by the months in which drakes are in eclipse, beyond the most popular observations that earlier searches read
+    - Photos from Wikimedia Commons, with a source rule that accepts only public domain, CC0, and CC BY, and that keeps the page, author, and license of each photo
+    - Whatever is found is tagged, cropped, marked as new, and credited like all other photos
+    - For every gap that stays open, a record of where it was searched, so that nobody searches the same place again
+  - **Constraints:** D-005 (licenses), D-067 (labels without an expert), D-068 (eclipse only where publications describe it), D-107 (new photos only in Learning Mode at first). Follow the request limits of iNaturalist and Wikimedia.
+  - **Out of scope:** geese and the other packs (DD-5.6); changing the rule for mastering a species; photo sources that `AGENTS.md` does not list
+  - **Decisions needed:** who has to stand behind the species in a Commons photo that no wildlife agency published? Nobody counts votes there as on iNaturalist. (a, recommended) Take agency photos at once, and let players confirm the others under "Help name photos". (b) Take only agency photos. (c) Trust the uploader's label.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: the report before and after, and a sheet of the new photos with their credits
+  - **Done when:**
+    - Every open gap of the 39 ducks and coots has either new photos or a record of the searches
+    - More than 5 of the 39 species can be mastered, and the pull request says how many
+    - Validation refuses a Commons photo with any other license (automated test)
+  - **Notes:** On 2026-12-28, 5 of 39 species could be mastered. 23 lacked drakes in eclipse, 22 hens in flight, 12 drakes in flight, and 7 hens on the water. Four were one or two photos short.
+
+- [ ] **DD-5.6** More photos of geese, swans, marsh birds, loons, grebes, and cormorants
+  - **Detail:** ready
+  - **Goal:** Many more birds of the four other packs can be mastered.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-5.5
+  - **Scope:**
+    - The same search as in DD-5.5 for the 52 species of these packs. Most of them lack adults in flight or young birds.
+    - Photos of Dusky Canada Geese without a red neck collar replace some of those with one
+    - The same record for every gap that stays open
+  - **Constraints:** as in DD-5.5, and D-080 and D-088 (which field marks show the age)
+  - **Out of scope:** new species and forms; photos of several species
+  - **Decisions needed:** none beyond DD-5.5
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: the report before and after, and a sheet of the new photos with their credits
+  - **Done when:** every open gap of the 52 species has either new photos or a record of the searches; more than 12 of them can be mastered, and the pull request says how many.
+  - **Notes:** On 2026-12-28, 12 of 52 species could be mastered. Ten were one or two photos short.
+
+Acceptance criteria for Phase 5:
+
+- All 49 states of the four flyways fill in the table of bag limits, with an official source for every number
+- No stored limit is higher than the federal one (automated check)
+- More than 17 of the 91 species can be mastered, and every remaining gap has a record of where it was searched
 
 ---
 

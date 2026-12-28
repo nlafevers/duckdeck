@@ -75,9 +75,19 @@ describe('repository content', () => {
     },
   );
 
-  it('has bag limits for the first six states (D-043)', () => {
+  it('has bag limits for every state of the Mississippi Flyway, and three others (DD-5.1)', () => {
     const states = library.regulations.states.map(({ region }) => region);
-    expect(states.sort()).toEqual(['us-ar', 'us-ca', 'us-la', 'us-me', 'us-mn', 'us-tx']);
+    const inFlyway = library.regionSets
+      .flatMap(({ regions }) => regions)
+      .filter(({ kind, id }) => kind === 'state' && parentsOf(id).includes('mississippi-flyway'))
+      .map(({ id }) => id);
+    expect(inFlyway).toHaveLength(14);
+    expect(states.sort()).toEqual([...inFlyway, 'us-ca', 'us-me', 'us-tx'].sort());
+  });
+
+  it('compares the limits of the Mississippi Flyway with the federal ones (D-108)', () => {
+    const { ceilings } = library.regulations;
+    expect(ceilings.map(({ region }) => region)).toEqual(['mississippi-flyway']);
   });
 
   it.each([
@@ -89,6 +99,12 @@ describe('repository content', () => {
     ['us-tx', 'whooping-crane', 'protected'],
     ['us-ca', 'trumpeter-swan', 'protected'],
     ['us-ca', 'mallard', 'restricted'],
+    ['us-al', 'king-rail', 'huntable'],
+    ['us-ky', 'king-rail', 'protected'],
+    ['us-in', 'virginia-rail', 'closed'],
+    ['us-mi', 'purple-gallinule', 'closed'],
+    ['us-tn', 'sandhill-crane', 'restricted'],
+    ['us-oh', 'sandhill-crane', 'closed'],
   ])('knows that in %s, the %s is %s', (region, taxon, status) => {
     const { federal, states } = library.regulations;
     const state = states.find((entry) => entry.region === region);

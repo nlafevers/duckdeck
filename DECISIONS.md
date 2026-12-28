@@ -1111,3 +1111,14 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** A photo that joins the game is marked as new. Learning Mode uses it like any other, and says that its difficulty is still being worked out. ID Challenge Mode, Hunt Challenge Mode, Survey Challenge Mode, and the daily challenge leave it out. The monthly run takes the mark away once five players with a known skill have answered the photo in Learning Mode. Photos that are already in the game do not get the mark, and neither do those of a whole new pack.
 - **Alternatives considered:** Using new photos everywhere (points and rankings would rest on a guess); marking all photos that few players have answered (today that is every photo, so the challenges would be empty).
 - **Consequences:** With few players, a new photo can keep the mark for months. It is still there for learning, which is what it needs answers from.
+
+## D-108: Check every state's limits against the federal ones automatically (2026-12-28)
+
+- **Status:** accepted
+- **Context:** Phase 5 adds the other 43 states of the four flyways. With 49 states, the comparison by hand of D-082 takes long, and a misread number is easy to miss. States may be stricter than the federal limits, but never more generous.
+- **Decision:**
+  - The federal limits of a flyway are stored with their source, in `content/regulations/flyways/`. Validation refuses a state that allows more of any bird, or of birds that share a federal limit, and a state that opens a season for a bird without a federal one.
+  - All states of a flyway have to be for the same season as its federal limits, so an update in September covers the whole flyway at once.
+  - The app does not show the federal limits. A state's table still comes from the state's own publication.
+- **Alternatives considered:** Comparing by hand only (more work with every state); filling in the federal limits for states that nobody has looked up (many states are stricter, so players would learn limits that are too high).
+- **Consequences:** The check finds numbers that are too high, but not those that are too low, and not a stricter state rule that was overlooked. The comparison with the state's publication stays necessary.

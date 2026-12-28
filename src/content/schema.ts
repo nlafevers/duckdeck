@@ -255,6 +255,20 @@ export const stateRegulationsSchema = federalRegulationsSchema.extend({
 });
 export type StateRegulations = z.infer<typeof stateRegulationsSchema>;
 
+/** The most that states may allow of some birds together. */
+export const ceilingSchema = limitRuleSchema.omit({ eachSpecies: true, note: true }).extend({
+  /** The only states it is for. Without them, it is for the whole region. */
+  states: z.array(idSchema).min(1).optional(),
+});
+export type Ceiling = z.infer<typeof ceilingSchema>;
+
+/** The federal limits of one flyway in one season. They only check the states' limits (D-108). */
+export const federalCeilingsSchema = federalRegulationsSchema.omit({ noBag: true }).extend({
+  region: idSchema,
+  ceilings: z.array(ceilingSchema).min(1),
+});
+export type FederalCeilings = z.infer<typeof federalCeilingsSchema>;
+
 /** The only licenses DuckDeck accepts (D-005). Do not extend this list without a new decision. */
 export const photoLicenseSchema = z.enum([
   'public-domain',

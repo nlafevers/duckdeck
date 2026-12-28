@@ -58,28 +58,29 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 
 ## Bag Limits and Regulation Status
 
-`regulations/states/` has one file per state with the daily limits of one hunting season, and `regulations/federal.json` has the birds that no state may open. They are training material only (D-009).
+`regulations/states/` has one file per state with the daily limits of one hunting season, and `regulations/federal.json` has the birds that no state may open. They are training material only (D-009). `regulations/flyways/` has the federal limits of a flyway, which only check the states and never appear in the app.
 
 - A **bag** is a group of birds that share a daily limit. The **rules** in it are smaller limits, such as 2 hens (`hensOnly`) or 4 of each species (`eachSpecies`). Several rules can apply to one bird.
 - **`noBag`** lists the birds without a season, with the status and the reason. `closed` means that no season is open, `protected` that a law protects the bird, and `restricted` that special rules apply.
 - Every bird of every pack is in exactly one bag, or in `noBag` of the state or of the federal file. Its status follows from that: `huntable`, or `restricted` if it has a limit of its own or needs a permit.
 - Every bag, rule, and `noBag` entry cites a source, and only pages of government agencies count. `src/content/regulations.ts` lists the few whose addresses do not end in `.gov`. News sites, hunting apps, and forums are not sources.
 - The limits are those of the regular season. If they differ by zone or date, store the strictest one that applies while the season is open, and say in a `note` what differs (D-083).
+- A state may be stricter than the federal limits of its flyway, but never more generous. Validation refuses a state that allows more, or that opens a season for a bird without a federal one (D-108). So far, `regulations/flyways/` covers the Mississippi Flyway.
 - If a state says nothing about a bird, the federal conditions decide. If neither names a season, the bird is `closed`.
 
 ### Yearly Update
 
 Do this every September, when the states have published the new season:
 
-1. Download the new federal memorandum with the authorization conditions from the U.S. Fish and Wildlife Service, usually published in August. Compare `federal.json` with it.
+1. Download the new federal memorandum with the authorization conditions from the U.S. Fish and Wildlife Service, usually published in August. Compare `federal.json` and the files in `flyways/` with it, and give them the new `season`. Validation then fails until every state of these flyways has the new season too.
 2. For each state, open the new version of every source in its file. Compare every number, note, and closed bird, also those that did not change last year. Look for new sources that replace old ones.
-3. Check that no state limit is higher than the federal one for its flyway. If one is, one of the two was misread.
+3. Run `npm run content:validate`. If a state allows more than the federal limits, one of the two was misread. For a flyway without a file in `flyways/`, compare them by hand.
 4. Update `season`, `checked`, and the dates and addresses of the sources, also when no number changed. Players who filled in the old limits are then offered the new ones.
 5. Run `npm run content:validate`, and open a pull request that lists every changed number with a link to its source. The maintainer approves it (D-082).
 
 If a state changes its limits during the season, do the same for that state. From September 1 after the season, the app tells players that the limits may be out of date.
 
-To add a state, write a new file in the same way. The app offers it by itself.
+To add a state, write a new file in the same way. The app offers it by itself. Read every number twice, because the text of a table can come out of a PDF in the wrong order.
 
 ## Names and Codes
 

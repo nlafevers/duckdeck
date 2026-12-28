@@ -1020,7 +1020,7 @@ Goal: players can contribute new cards safely.
   - **Follow-ups:**
     - People on iNaturalist now name the species in shared photos, so DD-4.2 may need only sex, age, and plumage, and photos that nobody there names.
 
-- [-] **DD-4.2** Players name uncertain photos, and new photos are marked
+- [x] **DD-4.2** Players name uncertain photos, and new photos are marked (Branch: milestone/dd-4.2-photo-review, PR: #35)
   - **Goal:** Photos that too few people have named get their label from players, and photos that nobody has played yet do not decide challenges.
   - **Depends on:** DD-4.1
   - **Scope:**
@@ -1031,22 +1031,22 @@ Goal: players can contribute new cards safely.
     - Privacy note, documentation, and a demo
   - **Constraints:** D-067 (labels without an expert), D-095 (accounts hold nothing personal), D-099 (only totals over at least five players become public).
   - **Notes:** 149 of 3,044 photos wait for more people on iNaturalist. A count on 2026-12-28 moved none of them.
-  - **Blocked:** 2026-12-28, unsettled decisions. The parts that do not depend on them go on.
-    - Where do players name photos? Recommendation: on a screen of its own.
-    - How much does each answer count? Recommendation: by the player's skill, not by points.
-    - Where may new photos appear? Recommendation: only in Learning Mode, marked as new.
+  - **Decisions needed:** none. The maintainer chose a screen of its own, answers that count by skill, and new photos only in Learning Mode (D-106, D-107).
   - **Done when:**
     - Simulated players settle most right labels, and hardly any wrong one
     - A test shows that a confirmed photo joins its pack as new, and loses the mark after five players
     - Demo: screenshots of a photo to name, and of a new photo in a round
   - **Plan:**
-    - [ ] **DD-4.2.1** The rule for a clear result, tested with simulated players
-    - [ ] **DD-4.2.2** The site build lists the uncertain photos with their choices, and the photo site has copies of them
-    - [ ] **DD-4.2.3** The service keeps the answers
-    - [ ] **DD-4.2.4** The screen for naming photos
-    - [ ] **DD-4.2.5** The monthly run confirms labels, releases photos as new, and takes the mark away
-    - [ ] **DD-4.2.6** New photos are marked, and stay out of the challenges
-    - [ ] **DD-4.2.7** The privacy note, documentation, and a demo
+    - [x] **DD-4.2.1** The rule for a clear result, tested with simulated players (Commit: 3c69f75)
+    - [x] **DD-4.2.2** The site build lists the uncertain photos with their choices, and the photo site has copies of them (Commit: 08e1e7a)
+    - [x] **DD-4.2.3** The service keeps the answers (Commit: d44e296)
+    - [x] **DD-4.2.4** The screen for naming photos (Commit: 7fa1f1e)
+    - [x] **DD-4.2.5** The monthly run confirms labels, releases photos as new, and takes the mark away (Commit: d44e296)
+    - [x] **DD-4.2.6** New photos are marked, and stay out of the challenges (Commit: 486196f)
+    - [x] **DD-4.2.7** The privacy note, documentation, and a demo (Commit: 1b14b04)
+  - **Follow-ups:**
+    - The rule for a clear result rests on simulated players. Look at it again when the first real answers have come in.
+    - Forms of the Canada Goose and others are not asked about, because few players know them (D-077).
 
 ---
 

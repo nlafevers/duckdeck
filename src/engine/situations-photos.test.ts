@@ -5,6 +5,7 @@ import {
   makeCommunity,
   mixWaysOfAsking,
   rateAll,
+  reviewPhotos,
   reviewYearly,
   settlePhotos,
   shareAnswers,
@@ -134,4 +135,10 @@ it('flags photos with the wrong label, and hardly any others', () => {
   const [result] = checkLabels([60]);
   expect(result?.found).toBe(result?.wrongLabels);
   expect(result?.falseAlarms).toBeLessThanOrEqual(1);
+});
+
+it('confirms most right labels of uncertain photos with 20 players, and no wrong one', () => {
+  const [result] = reviewPhotos([20]);
+  expect(result?.confirmedRight).toBeGreaterThan(0.85 * (result?.rightLabels ?? 0));
+  expect(result?.confirmedWrong).toBe(0);
 });

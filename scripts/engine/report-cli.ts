@@ -4,6 +4,7 @@ import {
   checkLabels,
   mixWaysOfAsking,
   practiceDaily,
+  reviewPhotos,
   reviewYearly,
   settlePhotos,
   settleSkill,
@@ -143,4 +144,18 @@ print(
     `${String(result.found)} of ${String(result.wrongLabels)}`,
     `${String(result.falseAlarms)} of ${String(result.goodLabels)}`,
   ]),
+);
+
+const reviews = reviewPhotos([5, 10, 20, 40]);
+print(
+  'Uncertain photos that players name',
+  ['Players', 'Right labels confirmed', 'Wrong labels confirmed'],
+  [5, 10, 20, 40].map((count, index) => {
+    const result = reviews[index];
+    return [
+      count,
+      `${String(result?.confirmedRight)} of ${String(result?.rightLabels)}`,
+      `${String(result?.confirmedWrong)} of ${String(result?.wrongLabels)}`,
+    ];
+  }),
 );

@@ -1159,3 +1159,14 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - DuckDeck uses the smaller images that Commons makes, at most 1,280 pixels wide, because it lets programs load only a few original files. The copies on the photo site are 1,024 pixels wide.
 - **Alternatives considered:** Only agency photos (simpler, but rare birds such as Steller's Eider would lose the only photos that exist); accepting all photos with the name that the page gives (a wrong name would teach players the wrong bird).
 - **Consequences:** Commons fills gaps slowly where no agency has photos. Players need enough answers of their own before they can confirm a photo (D-106).
+
+## D-112: Count the accounts in use, and publish the number (2026-12-28)
+
+- **Status:** accepted
+- **Context:** The maintainer wants to know how many people play. An account keeps the month in which it was last used (D-095), but the privacy note does not say that DuckDeck counts accounts.
+- **Decision:**
+  - The monthly workflow (D-099) counts the accounts that were used since the start of this month, and since the start of last month. It runs on the first day of a month, when the count for the new month has only just begun.
+  - The numbers are in the public summary of the run. They are exact, however small they are. The smallest number of five players in D-099 protects answers, and the number of accounts says nothing about anyone's. The database does the counting, so nothing about a single account leaves it.
+  - The privacy note names the count. Its version becomes 6, so players with an account are asked to agree again. Until they do, they are not counted.
+- **Alternatives considered:** Saying "fewer than 5" for small numbers (it would protect nothing, and hide the count while there are few players); counting players without an account too (the app promises not to track them).
+- **Consequences:** The count is lower than the number of players, because nobody needs an account to play. An account that is used in both months counts in both numbers.

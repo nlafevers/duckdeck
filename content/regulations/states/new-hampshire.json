@@ -1,0 +1,268 @@
+{
+  "region": "us-nh",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "nhfg-digest",
+      "title": "New Hampshire hunting and trapping digest, 2026–2027",
+      "publisher": "New Hampshire Fish and Game Department",
+      "url": "https://www.eregulations.com/assets/docs/guides/26NHHD_LR2.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-seasons",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-02: seasons in certain states, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-09/mgbh-memorandum-2026-seasons_0.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 4,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "American Black Ducks",
+          "taxa": ["american-black-duck"],
+          "limit": 2,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 1,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Mottled Ducks",
+          "taxa": ["mottled-duck"],
+          "limit": 1,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Fulvous Whistling-Ducks",
+          "taxa": ["fulvous-whistling-duck"],
+          "limit": 1,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Sea ducks: eiders, scoters, Long-tailed Ducks, Buffleheads, and Common Goldeneyes together",
+          "taxa": [
+            "common-eider",
+            "king-eider",
+            "surf-scoter",
+            "white-winged-scoter",
+            "black-scoter",
+            "long-tailed-duck",
+            "bufflehead",
+            "common-goldeneye"
+          ],
+          "limit": 4,
+          "sources": ["nhfg-digest"],
+          "note": "New Hampshire counts the last two as sea ducks, too."
+        },
+        {
+          "label": "Scoters, all kinds together",
+          "taxa": ["surf-scoter", "white-winged-scoter", "black-scoter"],
+          "limit": 3,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Long-tailed Ducks",
+          "taxa": ["long-tailed-duck"],
+          "limit": 3,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Eiders, all kinds together",
+          "taxa": ["common-eider", "king-eider"],
+          "limit": 3,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        },
+        {
+          "label": "Hen eiders",
+          "taxa": ["common-eider", "king-eider"],
+          "hensOnly": true,
+          "limit": 1,
+          "sources": ["nhfg-digest", "fws-seasons"]
+        }
+      ],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "id": "mergansers",
+      "name": "Mergansers",
+      "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"],
+      "limit": 5,
+      "note": "In addition to the ducks.",
+      "rules": [],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "id": "canada-geese",
+      "name": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 2,
+      "rules": [],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 1,
+      "rules": [],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["nhfg-digest", "fws-seasons"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["harlequin-duck"],
+      "status": "closed",
+      "reason": "New Hampshire has a closed season for it, like the whole Atlantic Flyway.",
+      "sources": ["nhfg-digest", "fws-seasons"]
+    },
+    {
+      "taxa": ["greater-white-fronted-goose"],
+      "status": "closed",
+      "reason": "No season for this goose is open in New Hampshire.",
+      "sources": ["fws-seasons"]
+    },
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "No rail season is open in New Hampshire.",
+      "sources": ["fws-seasons"]
+    },
+    {
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "No gallinule season is open in New Hampshire.",
+      "sources": ["fws-seasons"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in New Hampshire.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["sandhill-crane"],
+      "status": "closed",
+      "reason": "No crane season is open in New Hampshire.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

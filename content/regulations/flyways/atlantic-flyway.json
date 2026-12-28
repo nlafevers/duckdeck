@@ -1,0 +1,307 @@
+{
+  "region": "atlantic-flyway",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "ceilings": [
+    {
+      "label": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Mallards",
+      "taxa": ["mallard"],
+      "limit": 4,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Hen Mallards",
+      "taxa": ["mallard"],
+      "hensOnly": true,
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "American Black Ducks",
+      "taxa": ["american-black-duck"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Northern Pintails",
+      "taxa": ["northern-pintail"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Mottled Ducks",
+      "taxa": ["mottled-duck"],
+      "limit": 1,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Fulvous Whistling-Ducks",
+      "taxa": ["fulvous-whistling-duck"],
+      "limit": 1,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Wood Ducks",
+      "taxa": ["wood-duck"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Redheads",
+      "taxa": ["redhead"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canvasbacks",
+      "taxa": ["canvasback"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Scaup, both kinds together",
+      "taxa": ["greater-scaup", "lesser-scaup"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Sea ducks: eiders, scoters, and Long-tailed Ducks together",
+      "taxa": [
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck"
+      ],
+      "limit": 4,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Scoters, all kinds together",
+      "taxa": ["surf-scoter", "white-winged-scoter", "black-scoter"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Long-tailed Ducks",
+      "taxa": ["long-tailed-duck"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Eiders, all kinds together",
+      "taxa": ["common-eider", "king-eider"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Hen eiders",
+      "taxa": ["common-eider", "king-eider"],
+      "hensOnly": true,
+      "limit": 1,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Mergansers",
+      "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"],
+      "limit": 5,
+      "states": [
+        "us-de",
+        "us-fl",
+        "us-ga",
+        "us-me",
+        "us-nc",
+        "us-nh",
+        "us-nj",
+        "us-pa",
+        "us-ri",
+        "us-sc",
+        "us-va",
+        "us-vt",
+        "us-wv"
+      ],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Ducks and mergansers, where they share a limit",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "states": ["us-ct", "us-ma", "us-md", "us-ny"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Dark geese, in states with 2 in every zone",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+      "limit": 2,
+      "states": ["us-de", "us-nh", "us-ri"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Dark geese, in states with up to 3",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+      "limit": 3,
+      "states": ["us-ma", "us-me", "us-nj", "us-vt"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Dark geese, in states with up to 5",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+      "limit": 5,
+      "states": ["us-ct", "us-fl", "us-ga", "us-md", "us-nc", "us-pa", "us-sc", "us-va", "us-wv"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Dark geese, in New York",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+      "limit": 8,
+      "states": ["us-ny"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Brant",
+      "taxa": ["brant"],
+      "limit": 1,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 25,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Gallinules",
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "limit": 15,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "King and Clapper Rails, in the northern states",
+      "taxa": ["king-rail", "clapper-rail"],
+      "limit": 10,
+      "states": ["us-ct", "us-de", "us-md", "us-nj", "us-ri"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "King and Clapper Rails, in the southern states",
+      "taxa": ["king-rail", "clapper-rail"],
+      "limit": 15,
+      "states": ["us-fl", "us-ga", "us-nc", "us-sc", "us-va"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Tundra Swans, with a permit",
+      "taxa": ["tundra-swan"],
+      "limit": 1,
+      "states": ["us-de", "us-nc", "us-va"],
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

@@ -17,16 +17,19 @@ describe('isOfficial', () => {
     'https://www.maine.gov/rules.pdf',
     'https://www.agfc.com/hunting',
     'https://files.dnr.state.mn.us/regs.pdf',
+    'https://www.eregulations.com/assets/docs/guides/guide.pdf',
   ])('accepts %s', (url) => {
     expect(isOfficial(url)).toBe(true);
   });
 
-  it.each(['https://www.example.com/maine.gov', 'https://notagfc.com/', 'https://maine.gov.com/'])(
-    'refuses %s',
-    (url) => {
-      expect(isOfficial(url)).toBe(false);
-    },
-  );
+  it.each([
+    'https://www.example.com/maine.gov',
+    'https://notagfc.com/',
+    'https://maine.gov.com/',
+    'https://www.eregulations.com/georgia/hunting',
+  ])('refuses %s', (url) => {
+    expect(isOfficial(url)).toBe(false);
+  });
 });
 
 describe('findRegulationProblems', () => {

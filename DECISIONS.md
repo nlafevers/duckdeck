@@ -1122,3 +1122,15 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - The app does not show the federal limits. A state's table still comes from the state's own publication.
 - **Alternatives considered:** Comparing by hand only (more work with every state); filling in the federal limits for states that nobody has looked up (many states are stricter, so players would learn limits that are too high).
 - **Consequences:** The check finds numbers that are too high, but not those that are too low, and not a stricter state rule that was overlooked. The comparison with the state's publication stays necessary.
+
+## D-109: Accept the yearly guides that states publish through eRegulations (2026-12-28)
+
+- **Status:** proposed
+- **Context:** Only pages of government agencies count as sources for limits (D-009, D-084). Many states let a company, eRegulations, publish the full text of their official yearly guide. For some of them, it is the only place where the guide can be opened as text. Georgia's own site has the bag limits of the year before, and New Hampshire's website still shows 2024–25.
+- **Decision:**
+  - The guide of a state agency counts as an official source, also when its file is on `www.eregulations.com/assets/docs/`. The agency has to be named in the guide as its publisher.
+  - Nothing else on that site counts, and neither does any other company's. Web pages there can change at any time, but the guide is the text that the agency published.
+  - If the agency has the same text on its own site, the source is the page of the agency.
+- **Changes:** D-084 says that only pages of government agencies count.
+- **Alternatives considered:** Only government sites (Georgia would show the list of 2025–26, and New Hampshire would lose a rule that is stricter than the federal one); all of eRegulations (its web pages do not say who wrote them).
+- **Consequences:** Five states of the Atlantic Flyway cite such a guide: Delaware, Georgia, Maryland, New Hampshire, and New Jersey. The addresses change every year, which the update in September has to do anyway.

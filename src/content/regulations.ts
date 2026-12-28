@@ -10,13 +10,24 @@ import type {
 } from './schema';
 
 /** Agencies whose sites do not end in ".gov". */
-const otherOfficialSites = ['agfc.com', 'mdwfp.com', 'outdooralabama.com', 'state.mn.us'];
+const otherOfficialSites = [
+  'agfc.com',
+  'mdwfp.com',
+  'myfwc.com',
+  'outdooralabama.com',
+  'state.mn.us',
+  'vtfishandwildlife.com',
+];
 
-/** Whether a page belongs to a government agency. Limits may not rest on anything else (D-009). */
+/** Where many state agencies publish the full text of their official yearly guides (D-109). */
+const officialGuides = 'https://www.eregulations.com/assets/docs/';
+
+/** Whether a government agency published a page. Limits may not rest on anything else (D-009). */
 export function isOfficial(url: string): boolean {
-  const { hostname } = new URL(url);
+  const { hostname, href } = new URL(url);
   return (
     hostname.endsWith('.gov') ||
+    href.startsWith(officialGuides) ||
     otherOfficialSites.some((site) => hostname === site || hostname.endsWith(`.${site}`))
   );
 }

@@ -1030,6 +1030,41 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "clapper-rail-commons-163296134",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clapper_Rail,_juvenile,_Bayou_Sauvage_NWR,_Louisiana_(36518095653).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Clapper_Rail%2C_juvenile%2C_Bayou_Sauvage_NWR%2C_Louisiana_%2836518095653%29.jpg/1280px-Clapper_Rail%2C_juvenile%2C_Bayou_Sauvage_NWR%2C_Louisiana_%2836518095653%29.jpg",
+      "bytes": 353683,
+      "author": "Tom MacKenzie/USFWS",
+      "license": "public-domain",
+      "attribution": "Tom MacKenzie/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain grayish breast", "long, slightly curved bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.2,
+            "width": 0.45,
+            "height": 0.6
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

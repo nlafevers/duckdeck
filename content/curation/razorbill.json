@@ -1286,6 +1286,302 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "razorbill-inat-92947014",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58229968",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/92947014/large.jpeg",
+      "bytes": 171757,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["deep blunt bill", "black head", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.155,
+            "y": 0.2,
+            "width": 0.566,
+            "height": 0.651
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "razorbill-inat-123690178",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75593825",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123690178/large.jpg",
+      "bytes": 497396,
+      "author": "Alec McClay",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alec McClay, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["deep blunt bill", "black head", "white trailing edge on the wing"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.046,
+            "y": 0.266,
+            "width": 0.436,
+            "height": 0.372
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "razorbill-inat-596797949",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329258607",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/596797949/large.jpg",
+      "bytes": 19138,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["deep blunt bill", "black head", "pointed tail"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.249,
+            "y": 0.148,
+            "width": 0.404,
+            "height": 0.439
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "razorbill-inat-596802866",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/329274878",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/596802866/large.jpg",
+      "bytes": 28964,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["small size next to its parent", "stubby bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.68,
+            "y": 0.55,
+            "width": 0.22,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "razorbill-inat-693989102",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/379396171",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/693989102/large.jpg",
+      "bytes": 278199,
+      "author": "Helen Bovill",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Helen Bovill, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["small size next to its parent", "stubby bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.33,
+            "width": 0.37,
+            "height": 0.52
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "razorbill-inat-237522921",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/138926968",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237522921/large.jpg",
+      "bytes": 272781,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["stubby bill without white lines"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.15,
+            "width": 0.6,
+            "height": 0.67
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "razorbill-inat-23285243",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/15568474",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/23285243/large.jpeg",
+      "bytes": 174107,
+      "author": "Millie Basden",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["half the size of its parent", "stubby bill"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.47,
+            "y": 0.43,
+            "width": 0.09,
+            "height": 0.13
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

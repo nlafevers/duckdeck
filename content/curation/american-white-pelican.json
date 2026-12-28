@@ -1216,6 +1216,84 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "american-white-pelican-inat-217421162",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/128026822",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/217421162/large.jpeg",
+      "bytes": 263348,
+      "author": "Lauren McLaurin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lauren McLaurin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray-brown neck and head", "dull bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.1,
+            "width": 0.45,
+            "height": 0.9
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "american-white-pelican-inat-606560219",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334055887",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/606560219/large.jpg",
+      "bytes": 95658,
+      "author": "Chrissy McClarren and Andy Reago",
+      "license": "CC0-1.0",
+      "attribution": "Chrissy McClarren and Andy Reago, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["brownish wash on the wings", "dusky crown", "dull pinkish bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
     }
   ]
 }

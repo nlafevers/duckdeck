@@ -1351,6 +1351,263 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "neotropic-cormorant-inat-342655200",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/194866453",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342655200/large.jpg",
+      "bytes": 44579,
+      "author": "Jorge Herreros de Lartundo",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jorge Herreros de Lartundo, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white edge behind the throat patch", "long tail"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.218,
+            "y": 0.185,
+            "width": 0.41,
+            "height": 0.53
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "neotropic-cormorant-inat-36757013",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/23753484",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/36757013/large.jpg",
+      "bytes": 87544,
+      "author": "Aitor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Aitor, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["small throat patch", "long tail"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.334,
+            "y": 0.331,
+            "width": 0.352,
+            "height": 0.281
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "neotropic-cormorant-inat-174776799",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104324005",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174776799/large.jpeg",
+      "bytes": 108110,
+      "author": "Dario Taraborelli",
+      "license": "CC0-1.0",
+      "attribution": "Dario Taraborelli, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["small throat patch", "long tail"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.115,
+            "y": 0.54,
+            "width": 0.671,
+            "height": 0.36
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "neotropic-cormorant-inat-292379794",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/168689381",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/292379794/large.jpeg",
+      "bytes": 83713,
+      "author": "Julio Cesar Ruiz García",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Julio Cesar Ruiz García, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white edge behind the throat patch", "long tail"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "neotropic-cormorant-inat-620025082",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/340687374",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/620025082/large.jpg",
+      "bytes": 63706,
+      "author": "pedrogarabaya",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) pedrogarabaya, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white edge behind the throat patch", "long tail"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.396,
+            "y": 0.081,
+            "width": 0.37,
+            "height": 0.42
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "neotropic-cormorant-inat-289330308",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/167045924",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/289330308/large.jpeg",
+      "bytes": 65585,
+      "author": "Julio Cesar Ruiz García",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Julio Cesar Ruiz García, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["white edge behind the throat patch", "long tail"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.349,
+            "width": 0.64,
+            "height": 0.302
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

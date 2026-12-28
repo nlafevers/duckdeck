@@ -1087,6 +1087,138 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "wilsons-snipe-inat-71958001",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45381251",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/71958001/large.jpeg",
+      "bytes": 44392,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long straight bill", "orange on the tail", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.388,
+            "y": 0.255,
+            "width": 0.222,
+            "height": 0.502
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "wilsons-snipe-inat-504156613",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/280693199",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/504156613/large.jpg",
+      "bytes": 26825,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long straight bill", "striped head", "orange on the tail"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.256,
+            "y": 0.275,
+            "width": 0.432,
+            "height": 0.407
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "wilsons-snipe-inat-26490428",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17429915",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26490428/large.jpg",
+      "bytes": 473443,
+      "author": "Owen Strickland",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Owen Strickland, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["long straight bill", "striped head", "white belly"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.257,
+            "y": 0.338,
+            "width": 0.548,
+            "height": 0.51
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

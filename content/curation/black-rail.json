@@ -338,6 +338,94 @@
           "crop": null
         }
       ]
+    },
+    {
+      "id": "black-rail-inat-436739487",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/244808375",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/436739487/large.jpeg",
+      "bytes": 275102,
+      "author": "Rob Williams",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Rob Williams, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red eye", "white spots on the back", "chestnut nape"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.33,
+            "width": 0.66,
+            "height": 0.45
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "black-rail-inat-246159637",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/143527617",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/246159637/large.jpg",
+      "bytes": 798054,
+      "author": "NINA WENÓLI",
+      "license": "CC0-1.0",
+      "attribution": "NINA WENÓLI, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red eye", "white spots on the back", "chestnut nape"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.3,
+            "width": 0.5,
+            "height": 0.6
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

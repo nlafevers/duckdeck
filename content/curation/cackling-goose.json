@@ -1894,6 +1894,103 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "cackling-goose-fws-cackling-canada-goose-gosling",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/cackling-canada-goose-gosling",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-07/5659.jpg",
+      "bytes": 3285527,
+      "author": "Donna A. Dewhurst/USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A. Dewhurst/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray down", "small dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.1,
+            "width": 1,
+            "height": 0.9
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "cackling-goose-fws-cackling-canada-goose-goslings",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/cackling-canada-goose-goslings",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2006-07/2507.jpg",
+      "bytes": 836195,
+      "author": "Donna A. Dewhurst/USFWS",
+      "license": "public-domain",
+      "attribution": "Donna A. Dewhurst/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["gray down", "small dark bill", "three goslings"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 3
+        }
+      ]
+    },
+    {
+      "id": "cackling-goose-fws-cackling-canada-goose-brood",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/cackling-canada-goose-brood",
+      "imageUrl": "https://www.fws.gov/sites/default/files/images/2024-03-2/3609.jpg",
+      "bytes": 330701,
+      "author": "Tim Bowman/USFWS",
+      "license": "public-domain",
+      "attribution": "Tim Bowman/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellowish down", "small dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.55,
+            "width": 0.41,
+            "height": 0.31
+          },
+          "birds": 3
+        }
+      ]
     }
   ]
 }

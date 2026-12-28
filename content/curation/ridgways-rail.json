@@ -1345,6 +1345,96 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "ridgways-rail-commons-68988611",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_clapper_rail_chick_on_Floating_Island_at_Arrowhead_Marsh_(10842820165).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/California_clapper_rail_chick_on_Floating_Island_at_Arrowhead_Marsh_%2810842820165%29.jpg/1280px-California_clapper_rail_chick_on_Floating_Island_at_Arrowhead_Marsh_%2810842820165%29.jpg",
+      "bytes": 237035,
+      "author": "USFWS Pacific Southwest Region",
+      "license": "public-domain",
+      "attribution": "USFWS Pacific Southwest Region, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black down"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "ridgways-rail-commons-162623078",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endangered_Ridgway%27s_rail_chicks_(43435532910).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Endangered_Ridgway%27s_rail_chicks_%2843435532910%29.jpg/1280px-Endangered_Ridgway%27s_rail_chicks_%2843435532910%29.jpg",
+      "bytes": 241984,
+      "author": "USFWS Pacific Southwest Region",
+      "license": "public-domain",
+      "attribution": "USFWS Pacific Southwest Region, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black down on the back", "streaked neck"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "ridgways-rail-commons-162623088",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Endangered_Ridgway%27s_rail_chicks_(31374893548).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Endangered_Ridgway%27s_rail_chicks_%2831374893548%29.jpg/1280px-Endangered_Ridgway%27s_rail_chicks_%2831374893548%29.jpg",
+      "bytes": 228000,
+      "author": "USFWS Pacific Southwest Region",
+      "license": "public-domain",
+      "attribution": "USFWS Pacific Southwest Region, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "other",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["black down", "gray body feathers growing in"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        }
+      ]
     }
   ]
 }

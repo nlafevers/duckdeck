@@ -701,6 +701,170 @@
           "birds": 2
         }
       ]
+    },
+    {
+      "id": "red-faced-cormorant-inat-563172334",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/311959654",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/563172334/large.jpg",
+      "bytes": 72392,
+      "author": "Pavel Smirnov",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pavel Smirnov, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red face", "pale bill", "long tail"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.326,
+            "y": 0.281,
+            "width": 0.474,
+            "height": 0.364
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-inat-137346780",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/83614640",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/137346780/large.jpeg",
+      "bytes": 202831,
+      "author": "Валерия Ковалева",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["red face", "pale bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-inat-562318886",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/311501894",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/562318886/large.jpg",
+      "bytes": 83956,
+      "author": "Pavel Smirnov",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pavel Smirnov, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["red face", "white flank patch"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.304,
+            "y": 0.295,
+            "width": 0.394,
+            "height": 0.342
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "red-faced-cormorant-inat-721681037",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/393712160",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/721681037/large.jpg",
+      "bytes": 239468,
+      "author": "steve b",
+      "license": "CC0-1.0",
+      "attribution": "steve b, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown body without red on the face"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.03,
+            "width": 0.36,
+            "height": 0.45
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

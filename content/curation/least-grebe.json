@@ -1578,6 +1578,124 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "least-grebe-inat-182986083",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108656434",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182986083/large.jpeg",
+      "bytes": 313877,
+      "author": "Sandra Keller",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sandra Keller, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped head", "gray down"]
+      },
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.55,
+            "y": 0.31,
+            "width": 0.42,
+            "height": 0.27
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "least-grebe-inat-500739",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/400049",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/500739/large.JPG",
+      "bytes": 350837,
+      "author": "Francisco Farriols Sarabia",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["striped head", "small dark bill"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.17,
+            "y": 0.46,
+            "width": 0.43,
+            "height": 0.28
+          },
+          "birds": 2
+        }
+      ]
+    },
+    {
+      "id": "least-grebe-inat-453375287",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253228710",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453375287/large.jpeg",
+      "bytes": 577522,
+      "author": "Cesar J. Zacarías-Coxic",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cesar J. Zacarías-Coxic, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["striped head", "small dark bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.4,
+            "width": 0.3,
+            "height": 0.25
+          },
+          "birds": 3
+        }
+      ]
     }
   ]
 }

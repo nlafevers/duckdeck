@@ -1397,6 +1397,94 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "mute-swan-inat-181857423",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108057772",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/181857423/large.jpeg",
+      "bytes": 246994,
+      "author": "Maria",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Maria, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill with a black knob", "long neck", "all white"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.275,
+            "y": 0.417,
+            "width": 0.53,
+            "height": 0.313
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "mute-swan-inat-488648768",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/271644463",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/488648768/large.jpg",
+      "bytes": 46306,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill with a black knob", "long neck", "all white"]
+      },
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.3,
+            "width": 0.69,
+            "height": 0.48
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

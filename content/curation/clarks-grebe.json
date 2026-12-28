@@ -1768,6 +1768,161 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "clarks-grebe-inat-394377597",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/222625549",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/394377597/large.jpeg",
+      "bytes": 488507,
+      "author": "datadan",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) datadan, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["white down", "dark bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.3,
+            "width": 0.155,
+            "height": 0.21
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "clarks-grebe-inat-20980309",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14028277",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/20980309/large.jpg",
+      "bytes": 593119,
+      "author": "Robbie Hannawacker",
+      "license": "CC0-1.0",
+      "attribution": "Robbie Hannawacker, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white down on the head"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.36,
+            "width": 0.47,
+            "height": 0.36
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "clarks-grebe-inat-26374133",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/17366785",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/26374133/large.jpeg",
+      "bytes": 224002,
+      "author": "Anne Parsons",
+      "license": "CC0-1.0",
+      "attribution": "Anne Parsons, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white down", "dark bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.48,
+            "width": 0.42,
+            "height": 0.2
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "clarks-grebe-commons-111990228",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinner_is_Served_(29844986194).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Dinner_is_Served_%2829844986194%29.jpg/1280px-Dinner_is_Served_%2829844986194%29.jpg",
+      "bytes": 233855,
+      "author": "USFWS Mountain-Prairie",
+      "license": "CC-BY-2.0",
+      "attribution": "USFWS Mountain-Prairie, CC BY 2.0, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white and pale gray down", "dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.54,
+            "y": 0.4,
+            "width": 0.21,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

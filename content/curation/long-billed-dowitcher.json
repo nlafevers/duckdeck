@@ -753,6 +753,306 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "long-billed-dowitcher-inat-146214784",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/88608782",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/146214784/large.jpg",
+      "bytes": 436991,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["orange belly", "long straight bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ]
+    },
+    {
+      "id": "long-billed-dowitcher-inat-221000730",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/129994779",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/221000730/large.jpg",
+      "bytes": 697893,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["orange belly", "long straight bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.434,
+            "y": 0.138,
+            "width": 0.29,
+            "height": 0.319
+          }
+        }
+      ]
+    },
+    {
+      "id": "long-billed-dowitcher-inat-375986254",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/212767501",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/375986254/large.jpeg",
+      "bytes": 17178,
+      "author": "David Rankin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) David Rankin, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "backlit",
+        "distance": "close",
+        "visibleFieldMarks": ["dark underparts", "long straight bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.306,
+            "y": 0.162,
+            "width": 0.456,
+            "height": 0.563
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "long-billed-dowitcher-inat-94095779",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58903842",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/94095779/large.jpeg",
+      "bytes": 299760,
+      "author": "Henggang Cui",
+      "license": "CC0-1.0",
+      "attribution": "Henggang Cui, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange edges on the back feathers", "long straight bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.15,
+            "width": 0.56,
+            "height": 0.77
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "long-billed-dowitcher-inat-94244055",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/58903842",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/94244055/large.jpeg",
+      "bytes": 333176,
+      "author": "Henggang Cui",
+      "license": "CC0-1.0",
+      "attribution": "Henggang Cui, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange edges on the back feathers", "long straight bill"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.25,
+            "width": 0.61,
+            "height": 0.43
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "long-billed-dowitcher-inat-123734527",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75616784",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123734527/large.jpg",
+      "bytes": 411807,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["dark bars on orange underparts", "long straight bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.05,
+            "width": 0.65,
+            "height": 0.87
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "long-billed-dowitcher-inat-124926413",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/76374396",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/124926413/large.jpg",
+      "bytes": 464347,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange belly", "long straight bill"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.2,
+            "width": 0.63,
+            "height": 0.65
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

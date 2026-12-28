@@ -914,6 +914,95 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "black-guillemot-inat-101309900",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/63154295",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/101309900/large.jpeg",
+      "bytes": 128576,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["all-dark body", "white wing patch", "red feet"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.476,
+            "y": 0.405,
+            "width": 0.21,
+            "height": 0.254
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "black-guillemot-inat-407714528",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/229674724",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/407714528/large.jpg",
+      "bytes": 171660,
+      "author": "Настя Бухвалова",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Настя Бухвалова, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["all-dark body", "white wing patch", "red feet"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.398,
+            "y": 0.326,
+            "width": 0.292,
+            "height": 0.318
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

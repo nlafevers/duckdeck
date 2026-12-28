@@ -1226,6 +1226,183 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "yellow-billed-loon-inat-458961431",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256038739",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458961431/large.jpg",
+      "bytes": 561242,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["heavy pale yellow bill", "black head", "white necklace"]
+      },
+      "heldBack": true,
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.15,
+            "width": 0.65,
+            "height": 0.6
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "yellow-billed-loon-inat-224713342",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/131994690",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/224713342/large.jpg",
+      "bytes": 36982,
+      "author": "Алексей Логинов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Алексей Логинов, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["heavy pale yellow bill", "black head", "white necklace"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.339,
+            "y": 0.419,
+            "width": 0.198,
+            "height": 0.216
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "yellow-billed-loon-inat-318824711",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/182823666",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/318824711/large.jpeg",
+      "bytes": 311210,
+      "author": "Cole Wolf",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["heavy pale bill", "pale edges on the back"]
+      },
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.262,
+            "y": 0.36,
+            "width": 0.396,
+            "height": 0.349
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "yellow-billed-loon-inat-29454969",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/19178820",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29454969/large.jpg",
+      "bytes": 447840,
+      "author": "carnifex",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) carnifex, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["heavy pale bill", "pale edges on the back"]
+      },
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.44,
+            "width": 0.54,
+            "height": 0.26
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

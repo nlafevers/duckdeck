@@ -1,0 +1,268 @@
+{
+  "region": "us-ny",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "nysdec-guide",
+      "title": "2026–2027 migratory game bird hunting regulations",
+      "publisher": "New York State Department of Environmental Conservation",
+      "url": "https://dec.ny.gov/sites/default/files/2024-07/htgonlinemigratorygamebirds.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-seasons",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-02: seasons in certain states, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-09/mgbh-memorandum-2026-seasons_0.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 4,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "American Black Ducks",
+          "taxa": ["american-black-duck"],
+          "limit": 2,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "For 40 days of the season. On 20 others, 2 are allowed.",
+          "limit": 1,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Mottled Ducks",
+          "taxa": ["mottled-duck"],
+          "limit": 1,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Fulvous Whistling-Ducks",
+          "taxa": ["fulvous-whistling-duck"],
+          "limit": 1,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Sea ducks: eiders, scoters, and Long-tailed Ducks together",
+          "taxa": [
+            "common-eider",
+            "king-eider",
+            "surf-scoter",
+            "white-winged-scoter",
+            "black-scoter",
+            "long-tailed-duck"
+          ],
+          "limit": 4,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Scoters, all kinds together",
+          "taxa": ["surf-scoter", "white-winged-scoter", "black-scoter"],
+          "limit": 3,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Long-tailed Ducks",
+          "taxa": ["long-tailed-duck"],
+          "limit": 3,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Eiders, all kinds together",
+          "taxa": ["common-eider", "king-eider"],
+          "limit": 3,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        },
+        {
+          "label": "Hen eiders",
+          "taxa": ["common-eider", "king-eider"],
+          "hensOnly": true,
+          "limit": 1,
+          "sources": ["nysdec-guide", "fws-seasons"]
+        }
+      ],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+      "limit": 2,
+      "note": "The strictest zone, in eastern Long Island. Others allow 3, 5, or 8.",
+      "rules": [],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 1,
+      "rules": [],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 8,
+      "note": "Closed on Long Island.",
+      "rules": [],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "id": "gallinules",
+      "name": "Gallinules",
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "limit": 8,
+      "note": "Closed on Long Island.",
+      "rules": [],
+      "sources": ["nysdec-guide"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "note": "Closed on Long Island.",
+      "rules": [],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["nysdec-guide", "fws-seasons"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["harlequin-duck"],
+      "status": "closed",
+      "reason": "New York has a closed season for it, like the whole Atlantic Flyway.",
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "taxa": ["king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "No season for these rails is open in New York.",
+      "sources": ["nysdec-guide", "fws-seasons"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in New York.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["sandhill-crane"],
+      "status": "closed",
+      "reason": "No crane season is open in New York.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

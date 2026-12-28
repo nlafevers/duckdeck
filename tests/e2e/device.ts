@@ -1,12 +1,39 @@
-import { type BrowserContext, type Page } from '@playwright/test';
+import { test as base, type BrowserContext, type Page } from '@playwright/test';
 import { serviceUrl } from '../../src/account/service';
 import { photoSite } from '../../src/packs/site-packs';
 import { photoStandIn } from './play';
 
 const localService = 'http://localhost:8787';
 
-/** Opens the app on a new device. Returns the requests that it sends to the results service. */
-export async function useDevice(context: BrowserContext): Promise<{ page: Page; sent: string[] }> {
+interface Device {
+  page: Page;
+  /** The requests that it sends to the results service. */
+  sent: string[];
+}
+
+/** Browser tests with devices that reach the results service on this computer. */
+export const test = base.extend<{
+  /** Opens the app on a new device. */
+  openDevice: (context: BrowserContext) => Promise<Device>;
+}>({
+  // eslint-disable-next-line no-empty-pattern -- Playwright reads the needed fixtures from here
+  openDevice: async ({}, provide) => {
+    const pages: Page[] = [];
+    await provide(async (context) => {
+      const device = await openDevice(context);
+      pages.push(device.page);
+      return device;
+    });
+    // The app may still be saving when a test ends. Nobody waits for those requests.
+    await Promise.all(
+      pages
+        .filter((page) => !page.isClosed())
+        .map((page) => page.unrouteAll({ behavior: 'ignoreErrors' })),
+    );
+  },
+});
+
+async function openDevice(context: BrowserContext): Promise<Device> {
   const page = await context.newPage();
   const sent: string[] = [];
   await page.route(`${photoSite}**`, (route) =>

@@ -63,9 +63,9 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 - A **bag** is a group of birds that share a daily limit. The **rules** in it are smaller limits, such as 2 hens (`hensOnly`) or 4 of each species (`eachSpecies`). Several rules can apply to one bird.
 - **`noBag`** lists the birds without a season, with the status and the reason. `closed` means that no season is open, `protected` that a law protects the bird, and `restricted` that special rules apply.
 - Every bird of every pack is in exactly one bag, or in `noBag` of the state or of the federal file. Its status follows from that: `huntable`, or `restricted` if it has a limit of its own or needs a permit.
-- Every bag, rule, and `noBag` entry cites a source, and only pages of government agencies count. `src/content/regulations.ts` lists the few whose addresses do not end in `.gov`. News sites, hunting apps, and forums are not sources.
+- Every bag, rule, and `noBag` entry cites a source, and only pages of government agencies count. `src/content/regulations.ts` lists the few whose addresses do not end in `.gov`. The official yearly guide of a state also counts when its file is on eRegulations, but the web pages there do not (D-109). News sites, hunting apps, and forums are not sources.
 - The limits are those of the regular season. If they differ by zone or date, store the strictest one that applies while the season is open, and say in a `note` what differs (D-083).
-- A state may be stricter than the federal limits of its flyway, but never more generous. Validation refuses a state that allows more, or that opens a season for a bird without a federal one (D-108). So far, `regulations/flyways/` covers the Mississippi Flyway.
+- A state may be stricter than the federal limits of its flyway, but never more generous. Validation refuses a state that allows more, or that opens a season for a bird without a federal one (D-108). So far, `regulations/flyways/` covers the Mississippi and Atlantic Flyways.
 - If a state says nothing about a bird, the federal conditions decide. If neither names a season, the bird is `closed`.
 
 ### Yearly Update

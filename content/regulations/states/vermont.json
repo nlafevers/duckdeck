@@ -1,0 +1,261 @@
+{
+  "region": "us-vt",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "vtfwd-syllabus",
+      "title": "2026–2027 syllabus of state and federal hunting regulations for migratory birds in Vermont",
+      "publisher": "Vermont Fish and Wildlife Department",
+      "url": "https://www.vtfishandwildlife.com/sites/fishandwildlife/files/documents/Hunt/waterfowl/migratory-bird-syllabus-2026-WEB-v2.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-seasons",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-02: seasons in certain states, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-09/mgbh-memorandum-2026-seasons_0.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 4,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "American Black Ducks",
+          "taxa": ["american-black-duck"],
+          "limit": 2,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "The Lake Champlain and Interior Zones allow 2 on 20 days of the season.",
+          "limit": 1,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Mottled Ducks",
+          "taxa": ["mottled-duck"],
+          "limit": 1,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Fulvous Whistling-Ducks",
+          "taxa": ["fulvous-whistling-duck"],
+          "limit": 1,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Sea ducks: eiders, scoters, and Long-tailed Ducks together",
+          "taxa": [
+            "common-eider",
+            "king-eider",
+            "surf-scoter",
+            "white-winged-scoter",
+            "black-scoter",
+            "long-tailed-duck"
+          ],
+          "limit": 4,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Scoters, all kinds together",
+          "taxa": ["surf-scoter", "white-winged-scoter", "black-scoter"],
+          "limit": 3,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Long-tailed Ducks",
+          "taxa": ["long-tailed-duck"],
+          "limit": 3,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Eiders, all kinds together",
+          "taxa": ["common-eider", "king-eider"],
+          "limit": 3,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        },
+        {
+          "label": "Hen eiders",
+          "taxa": ["common-eider", "king-eider"],
+          "hensOnly": true,
+          "limit": 1,
+          "sources": ["vtfwd-syllabus", "fws-seasons"]
+        }
+      ],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "id": "mergansers",
+      "name": "Mergansers",
+      "taxa": ["hooded-merganser", "common-merganser", "red-breasted-merganser"],
+      "limit": 5,
+      "note": "In addition to the ducks.",
+      "rules": [],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose"],
+      "limit": 2,
+      "note": "The strictest zone, on the Connecticut River. The others allow 3, and late seasons allow 5.",
+      "rules": [],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 1,
+      "rules": [],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["harlequin-duck"],
+      "status": "closed",
+      "reason": "Vermont has a closed season for it, like the whole Atlantic Flyway.",
+      "sources": ["vtfwd-syllabus", "fws-seasons"]
+    },
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "No rail season is open in Vermont.",
+      "sources": ["fws-seasons"]
+    },
+    {
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "No gallinule season is open in Vermont.",
+      "sources": ["fws-seasons"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in Vermont.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["sandhill-crane"],
+      "status": "closed",
+      "reason": "No crane season is open in Vermont.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

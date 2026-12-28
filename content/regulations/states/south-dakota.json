@@ -1,0 +1,188 @@
+{
+  "region": "us-sd",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "sdgfp-handbook",
+      "title": "2026 hunting and trapping handbook",
+      "publisher": "South Dakota Game, Fish and Parks",
+      "url": "https://gfp.sd.gov/UserDocs/docs/huntingandtrappinghandbook.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "note": "With the traditional limit. Hunters who choose the three-duck limit may take 3 ducks of any species instead.",
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 5,
+          "sources": ["sdgfp-handbook"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["sdgfp-handbook"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["sdgfp-handbook"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["sdgfp-handbook"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["sdgfp-handbook"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["sdgfp-handbook"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 1,
+          "sources": ["sdgfp-handbook"]
+        }
+      ],
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "id": "canada-geese-brant",
+      "name": "Canada and Cackling Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "brant"],
+      "limit": 4,
+      "note": "The strictest unit. The rest of the state allows 8.",
+      "rules": [],
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 50,
+      "rules": [],
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "permit": true,
+      "note": "Only in the west and center of the state.",
+      "rules": [],
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "id": "swans",
+      "name": "Tundra Swans",
+      "taxa": ["tundra-swan"],
+      "limit": 1,
+      "permit": true,
+      "note": "Only in some eastern and central counties, and with a license from a drawing, good for 1 swan in the whole season.",
+      "rules": [],
+      "sources": ["sdgfp-handbook"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": [
+        "sora",
+        "virginia-rail",
+        "king-rail",
+        "clapper-rail",
+        "common-gallinule",
+        "purple-gallinule",
+        "american-woodcock"
+      ],
+      "status": "closed",
+      "reason": "South Dakota lists no season for rails, gallinules, or woodcock.",
+      "sources": ["sdgfp-handbook"]
+    },
+    {
+      "taxa": ["trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "South Dakota’s swan season is only for Tundra Swans.",
+      "sources": ["sdgfp-handbook"]
+    }
+  ]
+}

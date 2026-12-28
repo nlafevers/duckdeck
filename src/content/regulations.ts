@@ -15,8 +15,10 @@ const otherOfficialSites = [
   'mdwfp.com',
   'myfwc.com',
   'outdooralabama.com',
+  'state.co.us',
   'state.mn.us',
   'vtfishandwildlife.com',
+  'wildlifedepartment.com',
 ];
 
 /** Where many state agencies publish the full text of their official yearly guides (D-109). */

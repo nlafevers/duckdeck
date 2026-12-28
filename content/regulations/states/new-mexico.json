@@ -1,0 +1,192 @@
+{
+  "region": "us-nm",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "nmdow-rules",
+      "title": "2026–2027 migratory game bird rules and information",
+      "publisher": "New Mexico Department of Wildlife",
+      "url": "https://wildlife.dgf.nm.gov/download/2026-2027-new-mexico-migratory-game-bird-hunting-rules-and-info/?wpdmdl=55779",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "note": "West of the Continental Divide, 7 are allowed.",
+      "rules": [
+        {
+          "label": "Mallards and Mexican Ducks together",
+          "taxa": ["mallard", "mexican-duck"],
+          "note": "West of the Continental Divide, only hens have a limit of their own.",
+          "limit": 5,
+          "sources": ["nmdow-rules"]
+        },
+        {
+          "label": "Hen Mallards and Mexican Ducks together",
+          "taxa": ["mallard", "mexican-duck"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["nmdow-rules"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "note": "West of the Continental Divide, they only count toward the limit for all ducks.",
+          "limit": 3,
+          "sources": ["nmdow-rules"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["nmdow-rules"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["nmdow-rules"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["nmdow-rules"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "West of the Continental Divide, 2 are allowed for most of the season.",
+          "limit": 1,
+          "sources": ["nmdow-rules"]
+        },
+        {
+          "label": "Hooded Mergansers",
+          "taxa": ["hooded-merganser"],
+          "note": "West of the Continental Divide, they only count toward the limit for all ducks.",
+          "limit": 2,
+          "sources": ["nmdow-rules"]
+        }
+      ],
+      "sources": ["nmdow-rules"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["nmdow-rules"],
+      "note": "West of the Continental Divide, 25 are allowed, together with gallinules."
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 2,
+      "rules": [],
+      "sources": ["nmdow-rules"],
+      "note": "The strictest zone, in the Middle Rio Grande Valley, for the whole season. The rest of the state allows 5. West of the Continental Divide, White-fronted Geese have a limit of their own."
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["nmdow-rules"],
+      "note": "East of the Continental Divide, 50 are allowed."
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 10,
+      "rules": [],
+      "sources": ["nmdow-rules"],
+      "note": "West of the Continental Divide, 25 are allowed."
+    },
+    {
+      "id": "gallinules",
+      "name": "Gallinules",
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "limit": 1,
+      "rules": [],
+      "sources": ["nmdow-rules"],
+      "note": "West of the Continental Divide, 25 are allowed, together with coots."
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["nmdow-rules"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "permit": true,
+      "note": "Only in some areas, and with a state permit.",
+      "rules": [],
+      "sources": ["nmdow-rules"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["king-rail", "clapper-rail", "american-woodcock"],
+      "status": "closed",
+      "reason": "New Mexico lists no season for King or Clapper Rails, or woodcock.",
+      "sources": ["nmdow-rules"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "New Mexico lists no season for swans.",
+      "sources": ["nmdow-rules"]
+    }
+  ]
+}

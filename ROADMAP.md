@@ -1118,7 +1118,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
   - **Follow-ups:**
     - A browser test now uses Oregon as a state without stored limits, until DD-5.4.
 
-- [ ] **DD-5.3** Bag limits for the rest of the Central Flyway
+- [x] **DD-5.3** Bag limits for the rest of the Central Flyway (Branch: milestone/dd-5.3-central-flyway-limits, PR: #38)
   - **Detail:** ready
   - **Goal:** Hunters in all ten states of the Central Flyway can fill in the table with their own state's limits.
   - **Repos:** duckdeck
@@ -1134,7 +1134,18 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: a table of the main limits of all ten states with links to their sources, and screenshots of a divided state
   - **Done when:** each of the ten states fills in the table; the federal check covers the flyway; a divided state names both limits where they differ.
-  - **Notes:** North Dakota, South Dakota, and Nebraska may offer a second kind of duck license with fewer birds of any species. Check how each state words it, and store the ordinary one.
+  - **Plan:**
+    - [x] **DD-5.3.1** The federal limits of the flyway, and the limits and closed birds of the nine states, with their sources (Commit: 28616bc)
+    - [x] **DD-5.3.2** Tests with the real content, documentation, and a demo (Commit: 28616bc)
+  - **Notes:**
+    - South Dakota and Nebraska let hunters choose 3 ducks of any species instead of the ordinary 6. The ordinary limit is stored, and a note names the other. North Dakota has no such choice in 2026–27.
+    - Montana's swan license is for any swan, so the Trumpeter Swan shares a bag with the Tundra Swan there. The note says that the state asks hunters to leave Trumpeter Swans alone. In Wyoming, the bird is protected.
+    - Some limits hold only in a small part of a state, but they are the strictest ones (D-083): 2 dark geese in New Mexico (Middle Rio Grande Valley) and Wyoming (Goshen and Platte Counties in early October), and 1 crane in Wyoming.
+    - Up to 2 more Blue-winged Teal are allowed in the first days of the season in Montana, North Dakota, South Dakota, and Wyoming. They are not stored, because the limit is lower for the rest of the season.
+    - In Montana, the Pacific Flyway starts at a line of counties, not at the Continental Divide, so the notes name the counties.
+    - The websites of Kansas and Nebraska refuse automatic downloads. Kansas's booklet was downloaded by hand. Nebraska's numbers come from its web pages, and its definition of dark geese from the orders of 2025.
+  - **Follow-ups:**
+    - `content/region-sets/north-american-flyways.json` says that Montana is divided at the Continental Divide. Correct it with the next change to the packs. The app does not show this text.
 
 - [ ] **DD-5.4** Bag limits for the rest of the Pacific Flyway
   - **Detail:** ready

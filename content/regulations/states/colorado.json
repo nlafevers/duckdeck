@@ -1,0 +1,180 @@
+{
+  "region": "us-co",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "ccr-migratory",
+      "title": "Code of Colorado Regulations, 2 CCR 406-5: Chapter W-5, Migratory birds, in effect from May 1, 2026",
+      "publisher": "Colorado Parks and Wildlife",
+      "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12518&fileName=2%20CCR%20406-5",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "note": "West of the Continental Divide, 7 are allowed.",
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "note": "West of the Continental Divide, only hens have a limit of their own.",
+          "limit": 5,
+          "sources": ["ccr-migratory"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["ccr-migratory"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "note": "West of the Continental Divide, they only count toward the limit for all ducks.",
+          "limit": 3,
+          "sources": ["ccr-migratory"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["ccr-migratory"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["ccr-migratory"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["ccr-migratory"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "West of the Continental Divide, 2 are allowed for most of the season.",
+          "limit": 1,
+          "sources": ["ccr-migratory"]
+        }
+      ],
+      "sources": ["ccr-migratory"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["ccr-migratory"],
+      "note": "West of the Continental Divide, 25 are allowed."
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["ccr-migratory"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 10,
+      "rules": [],
+      "sources": ["ccr-migratory"],
+      "note": "East of the Continental Divide, 50 are allowed."
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["ccr-migratory"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["ccr-migratory"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "permit": true,
+      "note": "Only east of the Continental Divide, except in North Park and the San Luis Valley, and with a free state permit.",
+      "rules": [],
+      "sources": ["ccr-migratory"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": [
+        "king-rail",
+        "clapper-rail",
+        "common-gallinule",
+        "purple-gallinule",
+        "american-woodcock"
+      ],
+      "status": "closed",
+      "reason": "Colorado lists no season for King or Clapper Rails, gallinules, or woodcock.",
+      "sources": ["ccr-migratory"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "Colorado lists no season for swans.",
+      "sources": ["ccr-migratory"]
+    }
+  ]
+}

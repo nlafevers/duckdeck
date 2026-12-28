@@ -25,6 +25,10 @@ const player = createPlayer();
 
 /** Bags whose birds are not regular in the flyway (D-021), although the state has a season. */
 const withoutCards: Partial<Record<string, string[]>> = {
+  'us-ks': ['woodcock'],
+  'us-nd': ['woodcock'],
+  'us-ne': ['woodcock'],
+  'us-ok': ['woodcock'],
   'us-tx': ['woodcock'],
   'us-il': ['brant'],
   'us-ms': ['brant'],

@@ -1,10 +1,10 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import * as prettier from 'prettier';
 import { toCards, toPhotos } from '../../src/content/curation';
 import { playerResultsSchema, type Curation } from '../../src/content/schema';
 import { listEngineCards } from '../../src/game/deck';
 import { contentDir, loadContent } from '../content/load';
+import { writeContent } from '../content/write';
 import { connect, loadPlayers } from './accounts';
 import {
   describeShortage,
@@ -51,13 +51,6 @@ function readCurations(): Promise<Curation[]> {
       return JSON.parse(await readFile(file, 'utf8')) as Curation;
     }),
   );
-}
-
-async function writeContent(name: string, content: unknown): Promise<void> {
-  const file = path.join(contentDir, name);
-  const options = await prettier.resolveConfig(file);
-  const json = JSON.stringify(content, null, 2);
-  await writeFile(file, await prettier.format(json, { ...options, filepath: file }));
 }
 
 const resultsFile = 'results.json';

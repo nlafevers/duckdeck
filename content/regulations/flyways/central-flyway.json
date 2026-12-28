@@ -1,0 +1,186 @@
+{
+  "region": "central-flyway",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "ceilings": [
+    {
+      "label": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Mallards",
+      "taxa": ["mallard"],
+      "limit": 5,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Hen Mallards",
+      "taxa": ["mallard"],
+      "hensOnly": true,
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Redheads",
+      "taxa": ["redhead"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Wood Ducks",
+      "taxa": ["wood-duck"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Northern Pintails",
+      "taxa": ["northern-pintail"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Scaup, both kinds together",
+      "taxa": ["greater-scaup", "lesser-scaup"],
+      "limit": 1,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canvasbacks",
+      "taxa": ["canvasback"],
+      "limit": 2,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Mottled Ducks",
+      "taxa": ["mottled-duck"],
+      "limit": 1,
+      "states": ["us-tx"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Canada and Cackling Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "brant"],
+      "limit": 8,
+      "states": ["us-ks", "us-nd", "us-ne", "us-ok", "us-sd", "us-tx"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 3,
+      "states": ["us-ks", "us-nd", "us-ne", "us-ok", "us-sd", "us-tx"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Dark geese",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "states": ["us-co", "us-mt", "us-nm", "us-wy"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 50,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Swans",
+      "taxa": ["tundra-swan", "trumpeter-swan"],
+      "limit": 1,
+      "states": ["us-mt", "us-nd", "us-sd"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "states": ["us-co", "us-ks", "us-mt", "us-nd", "us-nm", "us-ok", "us-sd", "us-tx", "us-wy"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "King and Clapper Rails",
+      "taxa": ["king-rail", "clapper-rail"],
+      "limit": 15,
+      "states": ["us-tx"],
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Gallinules",
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "limit": 15,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "sources": ["fws-conditions"]
+    },
+    {
+      "label": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

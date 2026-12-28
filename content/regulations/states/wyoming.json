@@ -1,0 +1,193 @@
+{
+  "region": "us-wy",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "wgfd-chapter-14",
+      "title": "Chapter 14: Migratory game bird hunting seasons, 2026–27",
+      "publisher": "Wyoming Game and Fish Department",
+      "url": "https://wgfd.wyo.gov/media/33699/download?inline=",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "wgfd-booklet",
+      "title": "Game bird and small game hunting regulations, 2026",
+      "publisher": "Wyoming Game and Fish Department",
+      "url": "https://wgfd.wyo.gov/media/33960/download?inline=",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "note": "West of the Continental Divide, 7 are allowed.",
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "note": "West of the Continental Divide, only hens have a limit of their own.",
+          "limit": 5,
+          "sources": ["wgfd-chapter-14"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["wgfd-chapter-14"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "note": "West of the Continental Divide, they only count toward the limit for all ducks.",
+          "limit": 3,
+          "sources": ["wgfd-chapter-14"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["wgfd-chapter-14"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["wgfd-chapter-14"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["wgfd-chapter-14"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "West of the Continental Divide, 2 are allowed for most of the season.",
+          "limit": 1,
+          "sources": ["wgfd-chapter-14"]
+        }
+      ],
+      "sources": ["wgfd-chapter-14"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["wgfd-chapter-14"]
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 2,
+      "rules": [],
+      "sources": ["wgfd-chapter-14", "wgfd-booklet"],
+      "note": "In Goshen and Platte Counties until mid-October. Otherwise, 5 are allowed."
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 10,
+      "rules": [],
+      "sources": ["wgfd-chapter-14"],
+      "note": "East of the Continental Divide, 20 are allowed."
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["wgfd-chapter-14"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["wgfd-chapter-14"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 1,
+      "permit": true,
+      "note": "In most areas, only with a permit from a drawing, good for 1 crane in the whole season. In the eastern counties, a general permit allows 3 a day.",
+      "rules": [],
+      "sources": ["wgfd-chapter-14"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": [
+        "king-rail",
+        "clapper-rail",
+        "common-gallinule",
+        "purple-gallinule",
+        "american-woodcock"
+      ],
+      "status": "closed",
+      "reason": "Wyoming lists no season for King or Clapper Rails, gallinules, or woodcock.",
+      "sources": ["wgfd-chapter-14"]
+    },
+    {
+      "taxa": ["trumpeter-swan"],
+      "status": "closed",
+      "reason": "Protected in Wyoming.",
+      "sources": ["wgfd-booklet"]
+    },
+    {
+      "taxa": ["tundra-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "Wyoming lists no season for swans.",
+      "sources": ["wgfd-chapter-14"]
+    }
+  ]
+}

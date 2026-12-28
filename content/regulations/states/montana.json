@@ -1,0 +1,197 @@
+{
+  "region": "us-mt",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "fwp-migratory",
+      "title": "2026 migratory bird regulations: waterfowl, Sandhill Crane, Mourning Dove, and snipe",
+      "publisher": "Montana Fish, Wildlife & Parks",
+      "url": "https://fwp.mt.gov/binaries/content/assets/fwp/hunt/regulations/2026/2026-mig-bird--webless-final-for-web.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fwp-swan",
+      "title": "Swan: season dates and identification, 2026",
+      "publisher": "Montana Fish, Wildlife & Parks",
+      "url": "https://fwp.mt.gov/hunt/regulations/swan",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "note": "In the Pacific Flyway, which starts at Hill, Chouteau, Cascade, Meagher, and Park Counties, 7 are allowed.",
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "note": "In the Pacific Flyway, only hens have a limit of their own.",
+          "limit": 5,
+          "sources": ["fwp-migratory"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["fwp-migratory"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "note": "In the Pacific Flyway, they only count toward the limit for all ducks.",
+          "limit": 3,
+          "sources": ["fwp-migratory"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["fwp-migratory"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["fwp-migratory"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["fwp-migratory"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "note": "In the Pacific Flyway, 2 are allowed for most of the season.",
+          "limit": 1,
+          "sources": ["fwp-migratory"]
+        },
+        {
+          "label": "Hooded Mergansers",
+          "taxa": ["hooded-merganser"],
+          "note": "In the Pacific Flyway, they only count toward the limit for all ducks.",
+          "limit": 2,
+          "sources": ["fwp-migratory"]
+        }
+      ],
+      "sources": ["fwp-migratory"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["fwp-migratory"],
+      "note": "In the Pacific Flyway, 25 are allowed."
+    },
+    {
+      "id": "dark-geese",
+      "name": "Canada, Cackling, and White-fronted Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "greater-white-fronted-goose", "brant"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["fwp-migratory"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["fwp-migratory"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["fwp-migratory"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 2,
+      "permit": true,
+      "note": "In the west and some central counties, only with a license from a drawing, good for 2 cranes in the whole season. Elsewhere, a free permit allows 3 a day.",
+      "rules": [],
+      "sources": ["fwp-migratory"]
+    },
+    {
+      "id": "swans",
+      "name": "Tundra and Trumpeter Swans",
+      "taxa": ["tundra-swan", "trumpeter-swan"],
+      "limit": 1,
+      "permit": true,
+      "note": "Only in some areas, and with a license from a drawing, good for 1 swan in the whole season. Montana asks hunters to choose Tundra Swans and to leave Trumpeter Swans alone.",
+      "rules": [],
+      "sources": ["fwp-migratory", "fwp-swan"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": [
+        "sora",
+        "virginia-rail",
+        "king-rail",
+        "clapper-rail",
+        "common-gallinule",
+        "purple-gallinule",
+        "american-woodcock"
+      ],
+      "status": "closed",
+      "reason": "Montana lists no season for rails, gallinules, or woodcock.",
+      "sources": ["fwp-migratory"]
+    },
+    {
+      "taxa": ["mute-swan"],
+      "status": "closed",
+      "reason": "Montana lists no season for Mute Swans.",
+      "sources": ["fwp-migratory"]
+    }
+  ]
+}

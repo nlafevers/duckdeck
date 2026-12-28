@@ -1,0 +1,194 @@
+{
+  "region": "us-nd",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "ndgf-guide",
+      "title": "2026–27 hunting and trapping guide",
+      "publisher": "North Dakota Game and Fish Department",
+      "url": "https://gf.nd.gov/gnf/regulations/docs/combination/Combo-Hunting-Trapping-Guide26.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 5,
+          "sources": ["ndgf-guide"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["ndgf-guide"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["ndgf-guide"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["ndgf-guide"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["ndgf-guide"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["ndgf-guide"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 1,
+          "sources": ["ndgf-guide"]
+        }
+      ],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "canada-geese-brant",
+      "name": "Canada and Cackling Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "brant"],
+      "limit": 5,
+      "note": "The strictest zone, along the Missouri River. The rest of the state allows 8.",
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 50,
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 2,
+      "permit": true,
+      "note": "East of U.S. Highway 281, and with a state permit. West of it, 3 are allowed.",
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "id": "swans",
+      "name": "Tundra Swans",
+      "taxa": ["tundra-swan"],
+      "limit": 1,
+      "permit": true,
+      "note": "Only with a state permit, which is good for 1 swan in the whole season.",
+      "rules": [],
+      "sources": ["ndgf-guide"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": [
+        "sora",
+        "virginia-rail",
+        "king-rail",
+        "clapper-rail",
+        "common-gallinule",
+        "purple-gallinule"
+      ],
+      "status": "closed",
+      "reason": "North Dakota lists no season for rails or gallinules.",
+      "sources": ["ndgf-guide"]
+    },
+    {
+      "taxa": ["trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "North Dakota’s swan season is only for Tundra Swans.",
+      "sources": ["ndgf-guide"]
+    }
+  ]
+}

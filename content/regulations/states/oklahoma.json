@@ -1,0 +1,213 @@
+{
+  "region": "us-ok",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "odwc-ducks",
+      "title": "Ducks, mergansers, and coots, 2026–2027",
+      "publisher": "Oklahoma Department of Wildlife Conservation",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/ducks-mergansers-coots",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "odwc-geese",
+      "title": "September teal, geese, and Sandhill Cranes, 2026–2027",
+      "publisher": "Oklahoma Department of Wildlife Conservation",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/september-teal-geese-sandhill-cranes",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "odwc-webless",
+      "title": "Crow, woodcock, rail, snipe, and gallinule, 2026–2027",
+      "publisher": "Oklahoma Department of Wildlife Conservation",
+      "url": "https://www.wildlifedepartment.com/hunting/regs/crow-woodcock-rail-snipe-gallinule",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 6,
+      "rules": [
+        {
+          "label": "Mallards",
+          "taxa": ["mallard"],
+          "limit": 5,
+          "sources": ["odwc-ducks"]
+        },
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["odwc-ducks"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 3,
+          "sources": ["odwc-ducks"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["odwc-ducks"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["odwc-ducks"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["odwc-ducks"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 1,
+          "sources": ["odwc-ducks"]
+        }
+      ],
+      "sources": ["odwc-ducks"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["odwc-ducks"]
+    },
+    {
+      "id": "canada-geese-brant",
+      "name": "Canada and Cackling Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "brant"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["odwc-geese"]
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 2,
+      "rules": [],
+      "sources": ["odwc-geese"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 50,
+      "rules": [],
+      "sources": ["odwc-geese"]
+    },
+    {
+      "id": "sora-virginia-rails",
+      "name": "Soras and Virginia Rails",
+      "taxa": ["sora", "virginia-rail"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["odwc-webless"]
+    },
+    {
+      "id": "gallinules",
+      "name": "Gallinules",
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "limit": 15,
+      "rules": [],
+      "sources": ["odwc-webless"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["odwc-webless"]
+    },
+    {
+      "id": "woodcock",
+      "name": "Woodcock",
+      "taxa": ["american-woodcock"],
+      "limit": 3,
+      "rules": [],
+      "sources": ["odwc-webless"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 3,
+      "permit": true,
+      "note": "Only west of Interstate 35, and with a permit.",
+      "rules": [],
+      "sources": ["odwc-geese"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "No season for these rails is open in Oklahoma.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan", "mute-swan"],
+      "status": "closed",
+      "reason": "No swan season is open in Oklahoma.",
+      "sources": ["fws-conditions"]
+    }
+  ]
+}

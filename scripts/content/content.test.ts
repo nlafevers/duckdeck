@@ -75,7 +75,7 @@ describe('repository content', () => {
     },
   );
 
-  it('has bag limits for every state of two flyways, and two others (DD-5.2)', () => {
+  it('has bag limits for every state of three flyways, and California (DD-5.3)', () => {
     const states = library.regulations.states.map(({ region }) => region);
     const statesOf = (flyway: string) =>
       library.regionSets
@@ -84,18 +84,38 @@ describe('repository content', () => {
         .map(({ id }) => id);
     expect(statesOf('mississippi-flyway')).toHaveLength(14);
     expect(statesOf('atlantic-flyway')).toHaveLength(17);
+    expect(statesOf('central-flyway')).toHaveLength(10);
     expect(states.sort()).toEqual(
-      [...statesOf('mississippi-flyway'), ...statesOf('atlantic-flyway'), 'us-ca', 'us-tx'].sort(),
+      [
+        ...statesOf('mississippi-flyway'),
+        ...statesOf('atlantic-flyway'),
+        ...statesOf('central-flyway'),
+        'us-ca',
+      ].sort(),
     );
   });
 
-  it('compares the limits of both flyways with the federal ones (D-108)', () => {
+  it('compares the limits of three flyways with the federal ones (D-108)', () => {
     const { ceilings } = library.regulations;
     expect(ceilings.map(({ region }) => region).sort()).toEqual([
       'atlantic-flyway',
+      'central-flyway',
       'mississippi-flyway',
     ]);
   });
+
+  it.each(['us-co', 'us-mt', 'us-nm', 'us-wy'])(
+    'names both limits where the two flyways of %s differ',
+    (region) => {
+      const bags = library.regulations.states.find((state) => state.region === region)?.bags;
+      const ducks = bags?.find(({ id }) => id === 'ducks');
+      expect(ducks?.limit).toBe(6);
+      expect(ducks?.note).toContain(', 7 are allowed');
+      const scaup = ducks?.rules.find(({ taxa }) => taxa.includes('lesser-scaup'));
+      expect(scaup?.limit).toBe(1);
+      expect(scaup?.note).toContain(', 2 are allowed');
+    },
+  );
 
   it.each([
     ['us-me', 'barrows-goldeneye', 'closed'],
@@ -121,6 +141,14 @@ describe('repository content', () => {
     ['us-nj', 'king-rail', 'closed'],
     ['us-nj', 'clapper-rail', 'huntable'],
     ['us-wv', 'common-eider', 'closed'],
+    ['us-nd', 'tundra-swan', 'restricted'],
+    ['us-nd', 'trumpeter-swan', 'closed'],
+    ['us-mt', 'trumpeter-swan', 'restricted'],
+    ['us-wy', 'trumpeter-swan', 'closed'],
+    ['us-ne', 'sandhill-crane', 'closed'],
+    ['us-co', 'sora', 'huntable'],
+    ['us-mt', 'sora', 'closed'],
+    ['us-ok', 'purple-gallinule', 'huntable'],
   ])('knows that in %s, the %s is %s', (region, taxon, status) => {
     const { federal, states } = library.regulations;
     const state = states.find((entry) => entry.region === region);

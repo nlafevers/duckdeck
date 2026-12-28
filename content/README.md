@@ -65,7 +65,7 @@ Harvest covers U.S. hunting only, and some regional sources describe a single st
 - Every bird of every pack is in exactly one bag, or in `noBag` of the state or of the federal file. Its status follows from that: `huntable`, or `restricted` if it has a limit of its own or needs a permit.
 - Every bag, rule, and `noBag` entry cites a source, and only pages of government agencies count. `src/content/regulations.ts` lists the few whose addresses do not end in `.gov`. The official yearly guide of a state also counts when its file is on eRegulations, but the web pages there do not (D-109). News sites, hunting apps, and forums are not sources.
 - The limits are those of the regular season. If they differ by zone or date, store the strictest one that applies while the season is open, and say in a `note` what differs (D-083).
-- A state may be stricter than the federal limits of its flyway, but never more generous. Validation refuses a state that allows more, or that opens a season for a bird without a federal one (D-108). So far, `regulations/flyways/` covers the Mississippi and Atlantic Flyways.
+- A state may be stricter than the federal limits of its flyway, but never more generous. Validation refuses a state that allows more, or that opens a season for a bird without a federal one (D-108). So far, `regulations/flyways/` covers the Mississippi, Atlantic, and Central Flyways.
 - If a state says nothing about a bird, the federal conditions decide. If neither names a season, the bird is `closed`.
 
 ### Yearly Update

@@ -2,12 +2,12 @@ import type { PackManifest, PhotoTags, Region, SpeciesGroup, Taxon } from '../co
 import { readTraits, sexesLookAlike, type TraitTaxon } from '../content/traits';
 import { namedSpecies, type Attempt } from './attempt';
 
-/* The field journal: what the player has mastered (DESIGN.md §2.4, D-035). */
+/* The field journal: what the player has mastered (DESIGN.md §2.4, D-035, D-110). */
 
 /** A species streak starts to show after this many right answers in a row. */
 export const streakStart = 5;
 
-/** A species is mastered with right answers on this many photos in each of its categories. */
+/** A category is finished with right answers on this many photos, without a miss in between. */
 export const photosPerCategory = 3;
 
 export type Category =
@@ -84,7 +84,10 @@ export function categorize(tags: PhotoTags, taxon: TraitTaxon): Category | null 
 export interface SpeciesRecord {
   /** Right answers in a row, up to the latest one. */
   streak: number;
-  /** IDs of the photos the player got right at least once, by category. */
+  /**
+   * IDs of the photos the player got right since the last miss, by category. A finished category
+   * keeps its photos (D-110).
+   */
   known: ReadonlyMap<Category, ReadonlySet<string>>;
 }
 
@@ -110,14 +113,16 @@ export function recordSpecies(
     records.set(attempt.taxon, record);
     const isRight = namedSpecies(attempt);
     record.streak = isRight ? record.streak + 1 : 0;
-    if (!isRight) continue;
 
     const taxon = taxa.get(attempt.taxon);
     const photo = photos.get(cards.get(attempt.card)?.photo ?? '');
     const category = taxon && photo && categorize(photo.tags, taxon);
     if (!category) continue;
     const known = record.known.get(category) ?? new Set<string>();
-    record.known.set(category, known.add(photo.id));
+    if (known.size >= photosPerCategory) continue;
+    if (isRight) known.add(photo.id);
+    else known.clear();
+    record.known.set(category, known);
   }
   return records;
 }

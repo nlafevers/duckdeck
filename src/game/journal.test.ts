@@ -159,6 +159,40 @@ describe('mastering a species', () => {
     expect(awardsFor([miss, ...others]).mastered).toEqual([]);
   });
 
+  describe('after a miss', () => {
+    const photosOf = (category: string) =>
+      knowAll('mallard').filter(({ card }) => card.startsWith(`mallard-${category}-`));
+    const drakes = photosOf('drake-water');
+    const hens = photosOf('hen-water');
+    const missOn = ([attempt]: Attempt[]) => {
+      if (!attempt) throw new Error('The pack has too few photos');
+      return makeAttempt({ card: attempt.card, given: 'american-coot' });
+    };
+    const countAfter = (attempts: Attempt[], category: Category) =>
+      recordSpecies(attempts, [manifest]).get('mallard')?.known.get(category)?.size ?? 0;
+
+    it('starts that kind over, and no other', () => {
+      const attempts = [...drakes.slice(0, 2), ...hens.slice(0, 2), missOn(drakes)];
+      expect(countAfter(attempts, 'drake-water')).toBe(0);
+      expect(countAfter(attempts, 'hen-water')).toBe(2);
+      expect(countAfter([...attempts, ...drakes], 'drake-water')).toBe(3);
+    });
+
+    it('starts over for "I don’t know" too', () => {
+      const [first] = drakes;
+      if (!first) throw new Error('The pack has too few photos');
+      const unsure = makeAttempt({ card: first.card, given: null });
+      expect(countAfter([...drakes.slice(0, 2), unsure], 'drake-water')).toBe(0);
+    });
+
+    it('keeps a kind that was finished before', () => {
+      expect(countAfter([...drakes, missOn(drakes)], 'drake-water')).toBe(3);
+      expect(awardsFor([...drakes, missOn(drakes), ...knowAll('mallard')]).mastered).toEqual([
+        'mallard',
+      ]);
+    });
+  });
+
   it('lasts, even when the answers no longer show it', () => {
     const awards = { ...noAwards, mastered: ['mallard'], badges: ['east/dabbler'] };
     expect(awardsFor([], awards).mastered).toEqual(['mallard']);

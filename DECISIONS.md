@@ -309,6 +309,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - **Badges** are given per species group and flyway, for mastering every species of the group that regularly occurs there.
   - Mastered species and badges are saved on the device once earned, so that new content or rules never take them away. Everything else is worked out from the answer log, like ratings (D-031).
 - **Changed by D-040:** points for learning mode replace the XP rule, and start again at zero (D-048). Streaks, mastery, and badges stay the same.
+- **Changed by D-110:** a miss starts a kind of photo over.
 - **Alternatives considered:** Mastery from the last few answers (too easy, and possible from easy photos alone); badges that follow the player's flyway settings (they could be lost by adding a flyway); ranks earned with XP.
 - **Consequences:** Mastering a duck takes at least 18 suitable photos, so no species can be mastered until packs have them. Rare species may never have enough openly licensed photos of eclipse drakes or young birds. XP may later help weight players' contributions (DD-4.2).
 
@@ -1134,3 +1135,15 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** D-084 says that only pages of government agencies count.
 - **Alternatives considered:** Only government sites (Georgia would show the list of 2025–26, and New Hampshire would lose a rule that is stricter than the federal one); all of eRegulations (its web pages do not say who wrote them).
 - **Consequences:** Five states of the Atlantic Flyway cite such a guide: Delaware, Georgia, Maryland, New Hampshire, and New Jersey. The addresses change every year, which the update in September has to do anyway.
+
+## D-110: Start a kind of photo over after a miss (2026-12-28)
+
+- **Status:** accepted
+- **Context:** Mastery counted right answers only (D-035). A photo that a player missed many times counted once they got it right, so anybody could master every species by guessing long enough. With four names to choose from, pure guessing would have taken about 72 answers for a duck.
+- **Decision:**
+  - A miss on a photo of a species starts the count for that kind of photo over, for example for hens in flight. The other kinds stay as they are. A kind is finished with 3 different photos named right without a miss in between.
+  - "I don't know" is a miss, as everywhere else (D-039). A wrong sex or age is not, because mastery asks only for the species.
+  - A finished kind stays finished, like mastered species and badges. The count of unfinished kinds is worked out again from all answers so far, so it can be lower than before.
+- **Changes:** The mastery rule in D-035.
+- **Alternatives considered:** Taking one photo away for each miss (stops guessing nearly as well, about 432 answers for a duck instead of 504, and is milder after a single slip); starting all kinds over, also finished ones (a good player who misses 1 photo in 10 could lose finished kinds again and again).
+- **Consequences:** With four names to choose from, guessing takes about seven times as long as before. A player who names 9 of 10 photos right needs about 22 answers instead of 20. These numbers assume that every answer has the same chance, although the names get harder to guess as the player learns.

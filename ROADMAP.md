@@ -1176,9 +1176,9 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - Arizona's page links to files on a storage site, so the page is the source.
   - **Follow-ups:**
     - Compare Alaska's limits with the text of its booklet.
-    - Idaho, Oregon, Utah, and Washington allow 25 coots a day, but there are only 23 photos of coots, so no hunt offers a bag of coots there. Two more photos (DD-5.5) solve this.
+    - Idaho, Oregon, Utah, and Washington allow 25 coots a day, but hunts had only 15 photos of coots, so none offered a bag of coots there. DD-5.5 added the missing 10.
 
-- [-] **DD-5.5** More photos of ducks and coots
+- [x] **DD-5.5** More photos of ducks and coots (Branch: milestone/dd-5.5-more-duck-photos, PR: #41)
   - **Detail:** ready
   - **Goal:** Many more ducks can be mastered, because the kinds of photos they lack have been found.
   - **Repos:** duckdeck
@@ -1199,14 +1199,22 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - Every open gap of the 39 ducks and coots has either new photos or a record of the searches
     - More than 5 of the 39 species can be mastered, and the pull request says how many
     - Validation refuses a Commons photo with any other license (automated test)
-  - **Notes:** On 2026-12-28, 5 of 39 species could be mastered. 23 lacked drakes in eclipse, 22 hens in flight, 12 drakes in flight, and 7 hens on the water. Four were one or two photos short.
+  - **Notes:**
+    - On 2026-12-28, 5 of 39 species could be mastered. 23 lacked drakes in eclipse, 22 hens in flight, 12 drakes in flight, and 7 hens on the water. Four were one or two photos short.
+    - Now 12 can be mastered. It can be 24 when players have confirmed the photos that wait under "Help name photos". 44 of these are new. They are hard to name, and only two people on iNaturalist agree on each.
+    - Of the 91 photos that join at once, 81 are from iNaturalist, 3 from the U.S. Fish and Wildlife Service, and 7 from Commons. All 7 show Spectacled Eiders, which lacked photos of drakes and hens in flight.
+    - 27 species still lack photos. The biggest gaps are hens in flight (18 species), drakes in eclipse (12), and young birds (11). `content/photo-searches.json` says where each was searched.
+    - Commons lets programs load only a few images, and stops them for ten minutes after a few original files. That is why DuckDeck uses its smaller images. Its categories were read for five species with gaps.
   - **Plan:**
-    - [ ] **DD-5.5.1** The content report lists the kinds of photos that each species still needs, and how many
-    - [ ] **DD-5.5.2** The candidate search can ask for young birds, months, and several pages, and leaves out photos that are already in the game
-    - [ ] **DD-5.5.3** A source rule for Wikimedia Commons, with the agency that published a photo, and a command that reads the credits of a Commons category
-    - [ ] **DD-5.5.4** New photos from iNaturalist, tagged, cropped, and marked as new
-    - [ ] **DD-5.5.5** New photos from Wikimedia Commons
-    - [ ] **DD-5.5.6** A record of the searches for every gap that stays open, which validation checks
+    - [x] **DD-5.5.1** The content report lists the kinds of photos that each species still needs, and how many (Commit: 6bfce06)
+    - [x] **DD-5.5.2** The candidate search can ask for young birds, months, and several pages, and leaves out photos that are already in the game (Commit: 3b579ce)
+    - [x] **DD-5.5.3** A source rule for Wikimedia Commons, with the agency that published a photo, and a command that reads the credits of a Commons category (Commit: f95fc6d)
+    - [x] **DD-5.5.4** New photos from iNaturalist, tagged, cropped, and marked as new (Commit: 2ca5fce)
+    - [x] **DD-5.5.5** New photos from Wikimedia Commons (Commit: 2ca5fce)
+    - [x] **DD-5.5.6** A record of the searches for every gap that stays open, which validation checks (Commit: 2ca5fce)
+  - **Follow-ups:**
+    - The record names six photos of Spectacled Eiders on Commons that could not be loaded yet, and Commons has not been read for the other species with gaps.
+    - Hunts for coots in Idaho, Oregon, Utah, and Washington open once five players have answered the new photos of coots (D-107).
 
 - [ ] **DD-5.6** More photos of geese, swans, marsh birds, loons, grebes, and cormorants
   - **Detail:** ready

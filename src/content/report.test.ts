@@ -32,4 +32,11 @@ describe('formatContentReport', () => {
     expect(row(report, 'East')).toEqual(['East', '1', '0']);
     expect(row(report, 'West')).toEqual(['West', '1', '0']);
   });
+
+  it('says which photos each species still needs before it can be mastered', () => {
+    expect(report).toContain('0 of 2 species can be mastered');
+    expect(report).toMatch(
+      /\| mallard +\| 2 × Drakes on the water, 3 × Drakes in flight, .*Young birds/,
+    );
+  });
 });

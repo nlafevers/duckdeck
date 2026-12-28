@@ -1,3 +1,5 @@
+import { categoryNames, listPhotoGaps, photosPerCategory } from '../game/journal';
+import { listReleased } from './curation';
 import { getFlyways, type ContentLibrary } from './integrity';
 import { abundanceSchema, speciesGroupSchema, type Pack, type Region } from './schema';
 import { formatTable, type Row } from './table';
@@ -32,6 +34,19 @@ function reportPack(library: ContentLibrary, pack: Pack, flyways: Region[]): str
     ...flyways.map((flyway) => abundanceIn(taxon.id, flyway.id) ?? '-'),
   ]);
 
+  const released = listReleased(library.curations);
+  const gaps = taxa.map((taxon) => {
+    const photos = released.find((curation) => curation.taxon === taxon.id)?.photos ?? [];
+    return { taxon, missing: listPhotoGaps(photos, taxon) };
+  });
+  const incomplete = gaps.filter(({ missing }) => missing.length > 0);
+  const gapRows = incomplete.map(({ taxon, missing }): Row => [
+    taxon.commonName,
+    missing
+      .map(({ category, missing: count }) => `${String(count)} × ${categoryNames[category]}`)
+      .join(', '),
+  ]);
+
   return [
     `## Pack: ${pack.name} (${String(taxa.length)} taxa)`,
     '### Taxa per group and flyway',
@@ -43,6 +58,9 @@ function reportPack(library: ContentLibrary, pack: Pack, flyways: Region[]): str
     formatTable(['Abundance', ...flywayNames], abundanceRows),
     '### Abundance of each taxon',
     formatTable(['Taxon', ...flywayNames], taxonRows),
+    '### Photos needed before each species can be mastered',
+    `${String(taxa.length - incomplete.length)} of ${String(taxa.length)} species can be mastered. That takes ${String(photosPerCategory)} photos of each kind.`,
+    ...(incomplete.length > 0 ? [formatTable(['Taxon', 'Still needed'], gapRows)] : []),
   ].join('\n\n');
 }
 
@@ -60,7 +78,7 @@ function reportRegions(library: ContentLibrary, flyways: Region[]): string {
   );
 }
 
-/** Summarizes content as Markdown: taxa per pack, group, and flyway. */
+/** Summarizes content as Markdown: taxa per pack, group, and flyway, and missing photos. */
 export function formatContentReport(library: ContentLibrary): string {
   const flyways = getFlyways(library);
   return [

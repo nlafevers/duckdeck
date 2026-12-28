@@ -29,6 +29,7 @@ export function findManifestProblems(manifest: PackManifest): string[] {
       difficulty,
       lookAlikeChanges: { added: [], removed: [] },
       regulations: { federal: null, states: [], ceilings: [] },
+      photoSearches: { searches: [], gaps: [] },
     }),
     ...findPhotoProblems(photos, taxa),
     ...photos

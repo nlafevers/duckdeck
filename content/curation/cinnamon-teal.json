@@ -1147,6 +1147,167 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "cinnamon-teal-inat-363608655",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205624824",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363608655/large.jpeg",
+      "bytes": 93579,
+      "author": "Xochitl Zambrano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Xochitl Zambrano, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale blue shoulder", "long dark bill", "streaked brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.15,
+            "width": 0.4,
+            "height": 0.55
+          },
+          "birds": 2
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-696322901",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/380601993",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/696322901/large.jpg",
+      "bytes": 1118882,
+      "author": "Nathan Nguyen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Nathan Nguyen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red eye", "long dark bill", "dull rusty body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.3,
+            "width": 0.44,
+            "height": 0.42
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-454434803",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/253762029",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/454434803/large.jpg",
+      "bytes": 351827,
+      "author": "Valentín Alfano",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Valentín Alfano, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["yellow and black down"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.44,
+            "width": 0.48,
+            "height": 0.28
+          },
+          "birds": 5
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "cinnamon-teal-inat-123537988",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/75505650",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/123537988/large.jpeg",
+      "bytes": 239586,
+      "author": "Samuelle Simard-Provençal",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Samuelle Simard-Provençal, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["long dark bill", "pale blue shoulder", "warm brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.0,
+            "width": 0.25,
+            "height": 0.28
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

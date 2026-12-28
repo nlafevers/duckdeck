@@ -1160,6 +1160,341 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "lesser-scaup-inat-414985496",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/233510907",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/414985496/large.jpg",
+      "bytes": 842245,
+      "author": "Samuel Maddux",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Samuel Maddux, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small bump at the back of the head",
+          "blue-gray bill",
+          "patchy gray and brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.23,
+            "width": 0.48,
+            "height": 0.42
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-408049324",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/229849018",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408049324/large.png",
+      "bytes": 1077481,
+      "author": "Sean Vanderluit",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Vanderluit, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["blue-gray bill", "patchy brown and white body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.13,
+            "y": 0.35,
+            "width": 0.67,
+            "height": 0.35
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-536351709",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/297803758",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/536351709/large.jpg",
+      "bytes": 188834,
+      "author": "Kathlin Simpkins",
+      "license": "CC0-1.0",
+      "attribution": "Kathlin Simpkins, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small bump at the back of the head",
+          "blue-gray bill",
+          "patchy gray and brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.53,
+            "y": 0.3,
+            "width": 0.4,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-466027180",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/259594763",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/466027180/large.jpeg",
+      "bytes": 96006,
+      "author": "Kathy Richardson",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white wing stripe that ends halfway",
+          "dark head with a purple gloss"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.28,
+            "width": 0.34,
+            "height": 0.37
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-459472740",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256287774",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459472740/large.jpg",
+      "bytes": 403155,
+      "author": "Robert Roach",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Robert Roach, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white patch at the bill",
+          "white wing stripe that ends halfway",
+          "dark brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.35,
+            "width": 0.4,
+            "height": 0.35
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-304322960",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/175134746",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/304322960/large.jpeg",
+      "bytes": 173713,
+      "author": "Sue Elwell",
+      "license": "CC0-1.0",
+      "attribution": "Sue Elwell, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body", "pale cheeks and a dark cap"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.38,
+            "width": 0.22,
+            "height": 0.26
+          },
+          "birds": 3
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "lesser-scaup-inat-52531347",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/33453421",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52531347/large.jpg",
+      "bytes": 515941,
+      "author": "Mike Duran",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mike Duran, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "small bump at the back of the head",
+          "blue-gray bill",
+          "patchy brown and gray body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "lesser-scaup-fws-lesser-scaup-4",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/lesser-scaup-4",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2022-02/34390197836_e126597e01_o.jpg",
+      "bytes": 1922927,
+      "author": "Krista Lundgren/USFWS",
+      "license": "public-domain",
+      "attribution": "Krista Lundgren/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white wing stripe that turns gray toward the tip",
+          "gray back with fine dark lines",
+          "peak at the back of the head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.08,
+            "width": 0.57,
+            "height": 0.68
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

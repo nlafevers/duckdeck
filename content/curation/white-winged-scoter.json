@@ -890,6 +890,157 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "white-winged-scoter-inat-207833591",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/122738082",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207833591/large.jpeg",
+      "bytes": 42609,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white wing patch", "white comma behind the eye", "black body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.32,
+            "y": 0.38,
+            "width": 0.32,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-459061317",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/256086993",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459061317/large.jpg",
+      "bytes": 380005,
+      "author": "Dan Vickers",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "white comma behind the eye", "black body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.23,
+            "y": 0.4,
+            "width": 0.49,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-17001653",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/11877933",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17001653/large.jpg",
+      "bytes": 68843,
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0-1.0",
+      "attribution": "Dan Fitzgerald (Fitz), no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["white wing patch", "dark brown head", "feathering far down the bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "white-winged-scoter-inat-191986787",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/113645879",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/191986787/large.jpeg",
+      "bytes": 111044,
+      "author": "alicia penney",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) alicia penney, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown body", "sloping bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.38,
+            "width": 0.37,
+            "height": 0.26
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

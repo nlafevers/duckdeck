@@ -200,6 +200,11 @@ describe('core pack', () => {
         expect(attribution, id).toMatch(/USFWS|U\.S\. Fish and Wildlife Service/);
         continue;
       }
+      if (source === 'wikimedia-commons') {
+        expect(attribution, id).toContain(author);
+        expect(attribution, id).toMatch(/, (CC0 1\.0|CC BY \d\.\d|public domain), via Wikimedia/);
+        continue;
+      }
       // iNaturalist credits some people by their login, so this does not look for the author.
       expect(attribution, id).toMatch(
         /^\(c\) \S.*, some rights reserved|^\S.*, no rights reserved/,

@@ -50,6 +50,27 @@ describe('buildObservationsUrl', () => {
     expect(url.searchParams.get('term_value_id')).toBe('10');
     expect(url.searchParams.get('place_id')).toBe('97394');
   });
+
+  it('can ask for young birds, months, a word, and a later page', () => {
+    const url = new URL(
+      buildObservationsUrl({
+        ...query,
+        limit: 200,
+        page: 3,
+        order: 'votes',
+        stage: 'juvenile',
+        months: [7, 8],
+        text: 'flight',
+      }),
+    );
+    expect(Object.fromEntries(url.searchParams)).toMatchObject({
+      term_id: '1',
+      term_value_id: '8',
+      page: '3',
+      month: '7,8',
+      q: 'flight',
+    });
+  });
 });
 
 describe('selectCandidates', () => {
@@ -109,6 +130,16 @@ describe('selectCandidates', () => {
     );
     expect(result.candidates).toEqual([]);
     expect(result.rejected).toEqual({ 'not research grade': 1, 'different taxon': 1 });
+  });
+
+  it('leaves out photos that are already in the content', () => {
+    const response = {
+      total_results: 1,
+      results: [observation([photo(7, 'cc0'), photo(8, 'cc0')])],
+    };
+    const result = selectCandidates(response, query, new Set([7]));
+    expect(result.candidates.map(({ photoId }) => photoId)).toEqual([8]);
+    expect(result.rejected).toEqual({ 'already in the content': 1 });
   });
 
   it('rejects images outside the open data bucket', () => {

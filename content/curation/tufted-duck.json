@@ -1252,6 +1252,45 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "tufted-duck-inat-513296559",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/285564197",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/513296559/large.jpg",
+      "bytes": 192462,
+      "author": "Alexis Lours",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alexis Lours, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown body", "long white wing stripe", "hint of a tuft"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.58,
+            "width": 0.3,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

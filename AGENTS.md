@@ -74,7 +74,7 @@ npm test               # unit tests (Vitest)
 npm run e2e            # browser tests (Playwright) against the production build
 npm run content:validate   # check content files: schemas and references
 npm run content:report     # taxa per pack, group, and flyway
-npm run content:candidates -- <taxon ID>...   # find openly licensed photos on iNaturalist, or `--shared` for those from players
+npm run content:candidates -- <taxon ID>...   # find openly licensed photos on iNaturalist, `--commons` for Wikimedia Commons, or `--shared` for those from players
 npm run content:sizes  # look up the file size of newly accepted photos
 npm run content:labels # count again how many people agree on each photo's species
 npm run content:build -- <pack ID>            # build and validate a pack manifest

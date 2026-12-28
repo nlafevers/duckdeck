@@ -1025,6 +1025,161 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "mottled-duck-inat-488988233",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/271831200",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/488988233/large.jpeg",
+      "bytes": 490863,
+      "author": "GayleIsTired",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) GayleIsTired, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["fluffy brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.19,
+            "y": 0.55,
+            "width": 0.27,
+            "height": 0.21
+          },
+          "birds": 4
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "mottled-duck-inat-526191494",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/292403430",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/526191494/large.jpg",
+      "bytes": 167406,
+      "author": "EJ Burns",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) EJ Burns, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body", "buffy face with a dark eye line"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.45,
+            "width": 0.19,
+            "height": 0.15
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "mottled-duck-inat-468275885",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260728370",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/468275885/large.jpeg",
+      "bytes": 376135,
+      "author": "Jo Roberts",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jo Roberts, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["orange bill", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.14,
+            "width": 0.61,
+            "height": 0.48
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "mottled-duck-inat-206710894",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/122109120",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/206710894/large.jpg",
+      "bytes": 298397,
+      "author": "CK2AZ",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) CK2AZ, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["fluffy brown body", "buffy face"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.2,
+            "width": 0.145,
+            "height": 0.28
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

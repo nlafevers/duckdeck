@@ -1028,6 +1028,132 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "american-black-duck-inat-67002215",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/42206856",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/67002215/large.jpg",
+      "bytes": 15901,
+      "author": "inbetweenbays",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) inbetweenbays, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "plain yellow bill",
+          "dark body against a paler head",
+          "white under the wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.14,
+            "y": 0.27,
+            "width": 0.68,
+            "height": 0.41
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-black-duck-inat-41763141",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/26878589",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/41763141/large.jpeg",
+      "bytes": 281528,
+      "author": "Ben Armstrong",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Ben Armstrong, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["yellow and black down"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.03,
+            "y": 0.42,
+            "width": 0.57,
+            "height": 0.26
+          },
+          "birds": 8
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-black-duck-inat-45384794",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/29090126",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/45384794/large.jpg",
+      "bytes": 354302,
+      "author": "Caroline Cormier",
+      "license": "CC0-1.0",
+      "attribution": "Caroline Cormier, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body", "dark back"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.05,
+            "y": 0.33,
+            "width": 0.58,
+            "height": 0.22
+          },
+          "birds": 7
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

@@ -1155,6 +1155,308 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "greater-scaup-inat-153373",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/106799",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/153373/large.jpg",
+      "bytes": 148648,
+      "author": "Don Loarie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Don Loarie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["round head", "wide gray bill", "patchy brown and white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-704354504",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/384764415",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/704354504/large.jpg",
+      "bytes": 1540605,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["round head", "wide gray bill", "patchy gray back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-24060159",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/16067706",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/24060159/large.jpg",
+      "bytes": 151307,
+      "author": "Marco Mussita",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marco Mussita, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["round head", "dull brownish sides"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.4,
+            "width": 0.45,
+            "height": 0.35
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-15961220",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/11242851",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/15961220/large.jpeg",
+      "bytes": 369872,
+      "author": "Isaac Krone",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Isaac Krone, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["long white wing stripe", "black head and chest"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.5,
+            "y": 0.3,
+            "width": 0.3,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-7126303",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5743410",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7126303/large.jpg",
+      "bytes": 42379,
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0-1.0",
+      "attribution": "Dan Fitzgerald (Fitz), no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white face patch", "long white wing stripe", "wide bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-7126305",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/5743410",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/7126305/large.jpg",
+      "bytes": 102603,
+      "author": "Dan Fitzgerald (Fitz)",
+      "license": "CC0-1.0",
+      "attribution": "Dan Fitzgerald (Fitz), no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white patch at the bill", "brown head", "long white wing stripe"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.71,
+            "width": 0.23,
+            "height": 0.17
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-214976710",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/126686361",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/214976710/large.jpeg",
+      "bytes": 592745,
+      "author": "Connie Taylor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Connie Taylor, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "backlit",
+        "distance": "far",
+        "visibleFieldMarks": ["downy body", "dark cap"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.59,
+            "y": 0.44,
+            "width": 0.29,
+            "height": 0.26
+          },
+          "birds": 2
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "greater-scaup-inat-402080281",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/226697851",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/402080281/large.jpeg",
+      "bytes": 132930,
+      "author": "William Harmon",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) William Harmon, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["long white wing stripe", "black head and chest", "pale gray back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.28,
+            "width": 0.43,
+            "height": 0.44
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

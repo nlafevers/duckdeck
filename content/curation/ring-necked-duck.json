@@ -1127,6 +1127,165 @@
           }
         }
       ]
+    },
+    {
+      "id": "ring-necked-duck-inat-47637164",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/30489498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/47637164/large.jpeg",
+      "bytes": 126833,
+      "author": "geosesarma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) geosesarma, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "peaked back of the head",
+          "dull brown sides",
+          "pale ring on the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.3,
+            "y": 0.4,
+            "width": 0.63,
+            "height": 0.46
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-116507421",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/71550430",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/116507421/large.jpeg",
+      "bytes": 367624,
+      "author": "Jan Ebr &amp; Ivana Ebrová",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["peaked back of the head", "white ring on the bill", "black back"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-652697444",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/357829922",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/652697444/large.jpg",
+      "bytes": 20625,
+      "author": "Pam Hardy",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pam Hardy, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white rings on the bill",
+          "black chest against a white belly",
+          "gray wing stripe"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.82,
+            "y": 0.3,
+            "width": 0.16,
+            "height": 0.25
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "ring-necked-duck-inat-126832079",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/77548495",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/126832079/large.jpeg",
+      "bytes": 56898,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["pale face", "brown body", "gray wing stripe"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.04,
+            "y": 0.2,
+            "width": 0.13,
+            "height": 0.23
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

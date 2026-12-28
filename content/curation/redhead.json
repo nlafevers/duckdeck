@@ -990,6 +990,195 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "redhead-inat-298266468",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/171861147",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/298266468/large.jpeg",
+      "bytes": 249658,
+      "author": "Josiah Londerée",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Josiah Londerée, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["round red head", "blue-gray bill with a black tip", "brownish body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.35,
+            "y": 0.33,
+            "width": 0.65,
+            "height": 0.49
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 5,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "redhead-inat-415111705",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/233572954",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/415111705/large.jpeg",
+      "bytes": 733282,
+      "author": "Anna Hess",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anna Hess, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red head", "blue-gray bill with a black tip", "brownish body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "redhead-inat-725926978",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/395878555",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725926978/large.jpg",
+      "bytes": 1375557,
+      "author": "Ben",
+      "license": "CC0-1.0",
+      "attribution": "Ben, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["red head", "yellow eye", "brownish body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "redhead-inat-660356823",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/361826344",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/660356823/large.jpg",
+      "bytes": 113614,
+      "author": "Arthur Whiting",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Arthur Whiting, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "plain brown head",
+          "blue-gray bill with a black tip",
+          "gray wing stripe"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.36,
+            "y": 0.31,
+            "width": 0.15,
+            "height": 0.17
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "redhead-inat-550835493",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/305502370",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/550835493/large.jpg",
+      "bytes": 123348,
+      "author": "Wendy McCrady",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Wendy McCrady, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["plain brown body", "gray wing stripe"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.555,
+            "y": 0.15,
+            "width": 0.345,
+            "height": 0.51
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

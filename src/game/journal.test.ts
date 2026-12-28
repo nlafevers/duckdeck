@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { makeAttempt, makeCuratedPhoto, makePlayableManifest } from '../content/fixtures';
+import {
+  makeAttempt,
+  makeCuratedPhoto,
+  makePlayableManifest,
+  makeTaxon,
+} from '../content/fixtures';
 import type { PackManifest, PhotoTags } from '../content/schema';
 import type { Attempt } from './attempt';
 import {
@@ -8,6 +13,7 @@ import {
   categorize,
   listBadges,
   listJournal,
+  listPhotoGaps,
   noAwards,
   recordSpecies,
   updateAwards,
@@ -243,5 +249,28 @@ describe('listJournal', () => {
   it('says when the pack has too few photos to master a species', () => {
     const [group] = listJournal([makePlayableManifest()], new Map(), noAwards);
     expect(group?.species[0]?.hasEnoughPhotos).toBe(false);
+  });
+});
+
+describe('listPhotoGaps', () => {
+  const taxon = makeTaxon('mallard');
+  const drake = makeCuratedPhoto(1);
+  const drakes = [drake, makeCuratedPhoto(2), makeCuratedPhoto(3)];
+
+  it('counts how many photos of each kind are missing', () => {
+    const gaps = listPhotoGaps([drake, { tags: { ...drake.tags, pose: 'flying' } }], taxon);
+    expect(gaps[0]).toEqual({ category: 'drake-water', missing: 2 });
+    expect(gaps[1]).toEqual({ category: 'drake-flight', missing: 2 });
+    expect(gaps).toHaveLength(6);
+  });
+
+  it('leaves out kinds with enough photos, and eclipse where drakes have none', () => {
+    const gaps = listPhotoGaps(drakes, { ...taxon, hasEclipse: false });
+    expect(gaps.map(({ category }) => category)).toEqual([
+      'drake-flight',
+      'hen-water',
+      'hen-flight',
+      'young',
+    ]);
   });
 });

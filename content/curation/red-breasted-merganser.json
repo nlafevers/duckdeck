@@ -989,6 +989,278 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "red-breasted-merganser-inat-91053659",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/57101189",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/91053659/large.jpeg",
+      "bytes": 430239,
+      "author": "Christoph Moning",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "standing",
+        "view": "back",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["shaggy crest", "thin red bill", "large white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-538483995",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/298915937",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/538483995/large.jpg",
+      "bytes": 227127,
+      "author": "Jais Knudsen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jais Knudsen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["shaggy crest", "long thin bill", "black back"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.33,
+            "width": 0.77,
+            "height": 0.37
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-228385952",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/134026369",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/228385952/large.jpeg",
+      "bytes": 98413,
+      "author": "luluchouette",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) luluchouette, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["thin red bill", "large white wing patch", "rusty head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.41,
+            "width": 0.25,
+            "height": 0.19
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-119203226",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/73047047",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/119203226/large.jpeg",
+      "bytes": 168022,
+      "author": "Spencer McIntyre",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Spencer McIntyre, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "rusty head that blends into the neck",
+          "thin red bill",
+          "white wing patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.33,
+            "y": 0.23,
+            "width": 0.17,
+            "height": 0.13
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-13997199",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/10145594",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13997199/large.jpeg",
+      "bytes": 66710,
+      "author": "Quinten Wiegersma",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Quinten Wiegersma, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["rusty head", "thin red bill", "white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.62,
+            "y": 0.23,
+            "width": 0.14,
+            "height": 0.17
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-439984028",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/246455044",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/439984028/large.jpeg",
+      "bytes": 141346,
+      "author": "Mitiakov DA",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Mitiakov DA, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty head", "thin red bill", "white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.41,
+            "width": 0.2,
+            "height": 0.22
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "red-breasted-merganser-inat-66401450",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/41847048",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/66401450/large.jpg",
+      "bytes": 338943,
+      "author": "mefisher",
+      "license": "CC0-1.0",
+      "attribution": "mefisher, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["thin bill", "dark back and white wing patch", "brown head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.655,
+            "y": 0.35,
+            "width": 0.2,
+            "height": 0.18
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

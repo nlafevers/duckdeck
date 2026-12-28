@@ -14,7 +14,13 @@ export function toPhotos({ taxon, photos }: Curation): Photo[] {
       Partial<
         Pick<
           CuratedPhoto,
-          'crops' | 'heldBack' | 'doubt' | 'review' | 'identifications' | 'formIdentifications'
+          | 'crops'
+          | 'heldBack'
+          | 'doubt'
+          | 'review'
+          | 'agency'
+          | 'identifications'
+          | 'formIdentifications'
         >
       > = {
       ...curated,
@@ -24,6 +30,7 @@ export function toPhotos({ taxon, photos }: Curation): Photo[] {
     delete photo.heldBack;
     delete photo.doubt;
     delete photo.review;
+    delete photo.agency;
     delete photo.identifications;
     delete photo.formIdentifications;
     return photo;

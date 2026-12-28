@@ -827,6 +827,361 @@
           }
         }
       ]
+    },
+    {
+      "id": "american-coot-inat-265079606",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/153476080",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/265079606/large.jpg",
+      "bytes": 556135,
+      "author": "vrschmalhofer",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) vrschmalhofer, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "low",
+        "distance": "far",
+        "visibleFieldMarks": ["white bill", "dark body", "big flock running to take off"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-458550551",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/255828319",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458550551/large.jpg",
+      "bytes": 142326,
+      "author": "Irene",
+      "license": "CC0-1.0",
+      "attribution": "Irene, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bill", "red eye", "white patches under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-190784696",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/112926763",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/190784696/large.jpg",
+      "bytes": 775057,
+      "author": "Kyle Nessen",
+      "license": "CC0-1.0",
+      "attribution": "Kyle Nessen, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bill", "small dark red shield above the bill", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-363880223",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205773003",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363880223/large.jpg",
+      "bytes": 658977,
+      "author": "Marcel_Pepin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bill", "red eye", "white under the tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 2
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-258701588",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/150073197",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/258701588/large.jpeg",
+      "bytes": 310059,
+      "author": "Sam Kieschnick",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white bill",
+          "small dark red shield above the bill",
+          "body dark gray all over"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-175261735",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/104578293",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/175261735/large.jpeg",
+      "bytes": 656247,
+      "author": "Kristin M. Tolle",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kristin M. Tolle, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white bill",
+          "small dark red shield above the bill",
+          "white trailing edge on the inner wing"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-242762200",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/141672838",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/242762200/large.jpg",
+      "bytes": 356792,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bill", "greenish legs with lobed toes", "red eye"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-613580241",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337513049",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613580241/large.jpg",
+      "bytes": 301714,
+      "author": "Cricket Raspet",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "front",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white bill",
+          "small dark red shield above the bill",
+          "greenish legs with lobed toes"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-470459015",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/261823337",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470459015/large.jpg",
+      "bytes": 281337,
+      "author": "Justin Flint",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Justin Flint, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["white bill", "small dark red shield above the bill", "lobed toes"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "american-coot-inat-484312825",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/269365586",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/484312825/large.jpeg",
+      "bytes": 500261,
+      "author": "Carter Dorscht",
+      "license": "CC0-1.0",
+      "attribution": "Carter Dorscht, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "pale bill",
+          "yellow-green legs with lobed toes",
+          "white under the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

@@ -1460,6 +1460,122 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "common-goldeneye-inat-58519816",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/36965364",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/58519816/large.jpg",
+      "bytes": 432614,
+      "author": "Константин Селивёрстов",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Константин Селивёрстов, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black head without a face patch",
+          "yellow eye",
+          "white shoulder patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.34,
+            "y": 0.28,
+            "width": 0.48,
+            "height": 0.47
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-405833315",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/228687396",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/405833315/large.jpeg",
+      "bytes": 521503,
+      "author": "James Tetreau",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) James Tetreau, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["faint white spot at the bill", "dark brown head", "all-dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.27,
+            "width": 0.59,
+            "height": 0.38
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "common-goldeneye-inat-428523479",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/240519551",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/428523479/large.jpg",
+      "bytes": 18551,
+      "author": "Carlos Domínguez-Rodríguez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carlos Domínguez-Rodríguez, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["faint white spot at the bill", "dark head", "patchy white sides"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

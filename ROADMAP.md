@@ -1056,7 +1056,7 @@ Goal: hunters in every flyway state find their own bag limits, and players can m
 
 The bag limits come first, one flyway at a time, starting with the Mississippi Flyway, which has the most waterfowl hunters. The photos follow in two milestones. DuckDeck already has limits for Maine, Arkansas, Texas, Louisiana, California, and Minnesota (DD-2.3). Hawaii belongs to no flyway, so it is not one of the states in the game.
 
-- [-] **DD-5.1** Bag limits for the rest of the Mississippi Flyway (Branch: milestone/dd-5.1-mississippi-flyway-limits)
+- [x] **DD-5.1** Bag limits for the rest of the Mississippi Flyway (Branch: milestone/dd-5.1-mississippi-flyway-limits, PR: #36)
   - **Detail:** ready
   - **Goal:** Hunters in all 14 states of the Mississippi Flyway can fill in the table with their own state's limits.
   - **Repos:** duckdeck
@@ -1076,10 +1076,18 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - Validation fails for a limit above the federal one (automated test)
     - Each number was compared with the state's own publication, and with the federal conditions
   - **Plan:**
-    - [ ] **DD-5.1.1** The federal limits of the flyway, and a check that no state allows more
-    - [ ] **DD-5.1.2** The limits and closed birds of the 11 states, with their sources
-    - [ ] **DD-5.1.3** Tests with the real content, documentation, and a demo
-  - **Notes:** The federal seasons memorandum for 2026–27 (MGBHM 2026-02) has the full tables for Illinois and Indiana, and for all 17 states of the Atlantic Flyway.
+    - [x] **DD-5.1.1** The federal limits of the flyway, and a check that no state allows more (Commit: 079f9a9)
+    - [x] **DD-5.1.2** The limits and closed birds of the 11 states, with their sources (Commit: 32762bf)
+    - [x] **DD-5.1.3** Tests with the real content, documentation, and a demo (Commit: 32762bf)
+  - **Notes:**
+    - The new decision is D-108 (proposed).
+    - The federal seasons memorandum for 2026–27 (MGBHM 2026-02) has the full tables for Illinois and Indiana, and for all 17 states of the Atlantic Flyway.
+    - Mississippi's final digest could not be opened from the build environment. Its numbers come from the state's proposal of March 2026 and equal the federal limits, so the final ones can only be the same or stricter.
+    - Alabama's page for 2026–27 does not name a limit for snipe. The stored one is in its regulations for 2025–26, and equals the federal one.
+    - Brant are not regular in the Mississippi Flyway (D-021), so no hunt offers a bag of Brant there. The table still shows the limit.
+  - **Follow-ups:**
+    - Compare Mississippi's numbers with its final digest, and cite that instead of the proposal.
+    - A browser test uses New York as a state without stored limits. DD-5.2 has to change that, and after DD-5.4 only "Somewhere else" is left for it.
 
 - [ ] **DD-5.2** Bag limits for the rest of the Atlantic Flyway
   - **Detail:** ready

@@ -38,22 +38,23 @@ describe('countUsage', () => {
     addAccounts(3, '2026-12');
     addAccounts(4, '2026-11');
     const usage = await countUsage(query, new Date('2027-01-01T10:23:00Z'));
-    expect(usage).toEqual({ thisMonth: 2, sinceLastMonth: 5 });
+    expect(usage).toEqual({ thisMonth: 2, sinceLastMonth: 5, toAgree: 0 });
   });
 
-  it('leaves out players who have not agreed to the current privacy note', async () => {
+  it('counts players who have not agreed to the current privacy note apart from the others', async () => {
     addAccounts(1, '2027-03');
     addAccounts(6, '2027-03', privacyVersion - 1);
+    addAccounts(2, '2026-05', privacyVersion - 2);
     const usage = await countUsage(query, new Date('2027-03-31T23:00:00Z'));
-    expect(usage).toEqual({ thisMonth: 1, sinceLastMonth: 1 });
+    expect(usage).toEqual({ thisMonth: 1, sinceLastMonth: 1, toAgree: 8 });
   });
 });
 
 describe('describeUsage', () => {
   it('says from which day on each number counts', () => {
     const now = new Date('2027-01-01T10:23:00Z');
-    expect(describeUsage({ thisMonth: 1, sinceLastMonth: 5 }, now)).toBe(
-      '- Accounts used since January 1: 1\n- Accounts used since December 1: 5',
+    expect(describeUsage({ thisMonth: 1, sinceLastMonth: 5, toAgree: 3 }, now)).toBe(
+      '- Accounts used since January 1: 1\n- Accounts used since December 1: 5\n- Accounts that still have to agree to the current privacy note, not counted above: 3',
     );
   });
 });

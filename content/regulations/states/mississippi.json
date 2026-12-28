@@ -4,10 +4,10 @@
   "checked": "2026-12-28",
   "sources": [
     {
-      "id": "mdwfp-proposed",
-      "title": "Proposed Mississippi 2026–27 migratory game bird hunting seasons",
+      "id": "mdwfp-digest",
+      "title": "2026–27 digest of migratory game bird regulations",
       "publisher": "Mississippi Department of Wildlife, Fisheries, and Parks",
-      "url": "https://www.mdwfp.com/sites/default/files/2026-03/Proposed%20Mig%20Game%20Bird%20Seasons%202026-27.pdf",
+      "url": "https://www.mdwfp.com/sites/default/files/2026-05/Migratory%20Gamebird%20Digest%2026-27_3.pdf",
       "accessed": "2026-12-28"
     },
     {
@@ -62,60 +62,60 @@
           "label": "Mallards",
           "taxa": ["mallard"],
           "limit": 4,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "Hen Mallards",
           "taxa": ["mallard"],
           "hensOnly": true,
           "limit": 2,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "Wood Ducks",
           "taxa": ["wood-duck"],
           "limit": 3,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "Northern Pintails",
           "taxa": ["northern-pintail"],
           "limit": 3,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "American Black Ducks",
           "taxa": ["american-black-duck"],
           "limit": 2,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "Redheads",
           "taxa": ["redhead"],
           "limit": 2,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "Canvasbacks",
           "taxa": ["canvasback"],
           "limit": 2,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "Scaup, both kinds together",
           "taxa": ["greater-scaup", "lesser-scaup"],
           "note": "For 15 days of the season. On the other days, 2 are allowed.",
           "limit": 1,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         },
         {
           "label": "Mottled Ducks",
           "taxa": ["mottled-duck"],
           "limit": 1,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         }
       ],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "mergansers",
@@ -128,10 +128,10 @@
           "label": "Hooded Mergansers",
           "taxa": ["hooded-merganser"],
           "limit": 2,
-          "sources": ["mdwfp-proposed", "fws-conditions"]
+          "sources": ["mdwfp-digest"]
         }
       ],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "coots",
@@ -139,7 +139,7 @@
       "taxa": ["american-coot"],
       "limit": 15,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "canada-geese",
@@ -147,7 +147,7 @@
       "taxa": ["canada-goose", "cackling-goose"],
       "limit": 5,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "white-fronted-geese",
@@ -155,7 +155,7 @@
       "taxa": ["greater-white-fronted-goose"],
       "limit": 3,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "brant",
@@ -163,7 +163,7 @@
       "taxa": ["brant"],
       "limit": 1,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "light-geese",
@@ -171,7 +171,7 @@
       "taxa": ["snow-goose", "rosss-goose"],
       "limit": 20,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "sora-virginia-rails",
@@ -179,7 +179,7 @@
       "taxa": ["sora", "virginia-rail"],
       "limit": 25,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "king-clapper-rails",
@@ -187,7 +187,7 @@
       "taxa": ["king-rail", "clapper-rail"],
       "limit": 15,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "gallinules",
@@ -195,7 +195,7 @@
       "taxa": ["common-gallinule", "purple-gallinule"],
       "limit": 15,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "snipe",
@@ -203,7 +203,7 @@
       "taxa": ["wilsons-snipe"],
       "limit": 8,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     },
     {
       "id": "woodcock",
@@ -211,7 +211,7 @@
       "taxa": ["american-woodcock"],
       "limit": 3,
       "rules": [],
-      "sources": ["mdwfp-proposed", "fws-conditions"]
+      "sources": ["mdwfp-digest"]
     }
   ],
   "noBag": [

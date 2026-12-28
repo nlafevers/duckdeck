@@ -1082,11 +1082,10 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
   - **Notes:**
     - The new decision is D-108 (accepted).
     - The federal seasons memorandum for 2026–27 (MGBHM 2026-02) has the full tables for Illinois and Indiana, and for all 17 states of the Atlantic Flyway.
-    - Mississippi's final digest could not be opened from the build environment. Its numbers come from the state's proposal of March 2026 and equal the federal limits, so the final ones can only be the same or stricter.
+    - Mississippi's site refuses automatic visitors. Its final digest, opened by the maintainer, has the same numbers as the proposal of March 2026 that was read first.
     - Alabama's page for 2026–27 does not name a limit for snipe. The stored one is in its regulations for 2025–26, and equals the federal one.
     - Brant are not regular in the Mississippi Flyway (D-021), so no hunt offers a bag of Brant there. The table still shows the limit.
   - **Follow-ups:**
-    - Compare Mississippi's numbers with its final digest, and cite that instead of the proposal.
     - A browser test uses New York as a state without stored limits. DD-5.2 has to change that, and after DD-5.4 only "Somewhere else" is left for it.
 
 - [ ] **DD-5.2** Bag limits for the rest of the Atlantic Flyway

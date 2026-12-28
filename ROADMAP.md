@@ -1056,7 +1056,7 @@ Goal: hunters in every flyway state find their own bag limits, and players can m
 
 The bag limits come first, one flyway at a time, starting with the Mississippi Flyway, which has the most waterfowl hunters. The photos follow in two milestones. DuckDeck already has limits for Maine, Arkansas, Texas, Louisiana, California, and Minnesota (DD-2.3). Hawaii belongs to no flyway, so it is not one of the states in the game.
 
-- [ ] **DD-5.1** Bag limits for the rest of the Mississippi Flyway
+- [-] **DD-5.1** Bag limits for the rest of the Mississippi Flyway (Branch: milestone/dd-5.1-mississippi-flyway-limits)
   - **Detail:** ready
   - **Goal:** Hunters in all 14 states of the Mississippi Flyway can fill in the table with their own state's limits.
   - **Repos:** duckdeck
@@ -1075,6 +1075,10 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - Each of the 14 states fills in the table
     - Validation fails for a limit above the federal one (automated test)
     - Each number was compared with the state's own publication, and with the federal conditions
+  - **Plan:**
+    - [ ] **DD-5.1.1** The federal limits of the flyway, and a check that no state allows more
+    - [ ] **DD-5.1.2** The limits and closed birds of the 11 states, with their sources
+    - [ ] **DD-5.1.3** Tests with the real content, documentation, and a demo
   - **Notes:** The federal seasons memorandum for 2026–27 (MGBHM 2026-02) has the full tables for Illinois and Indiana, and for all 17 states of the Atlantic Flyway.
 
 - [ ] **DD-5.2** Bag limits for the rest of the Atlantic Flyway

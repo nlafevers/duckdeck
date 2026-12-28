@@ -994,23 +994,31 @@ Goal: players can sync their results, and card difficulty is calibrated from eve
 
 Goal: players can contribute new cards safely.
 
-- [-] **DD-4.1** Card submissions with license grants (Branch: milestone/dd-4.1-photo-submissions)
-  - **Detail:** sketch
-  - **Goal:** Signed-in players can upload photos under CC0 or CC BY.
+- [x] **DD-4.1** Photos from players (Branch: milestone/dd-4.1-photo-submissions, PR: #34)
+  - **Goal:** Signed-in players can share photos under CC0 or CC BY.
+  - **Scope:**
+    - A screen that explains how to share a photo through iNaturalist, and what the license means
+    - The service checks the license and the species before it takes a link, and does not keep who shared it
+    - The device remembers what was shared from it, and shows when a photo is in the game
+    - Shared photos reach the list of candidates with the monthly pull request
   - **Constraints:** D-005 (licenses), D-067 (labels without an expert), D-095 (accounts hold nothing personal, and children have them too).
-  - **Decisions needed:** where players upload their photos
-  - **Done when:** uploads without a license grant are rejected.
-  - **Plan** (proposed, built on the recommended option below):
-    - [ ] **DD-4.1.1** The service checks a link to an iNaturalist observation: license, species, and photos. It keeps the numbers of suitable photos, without who sent them
-    - [ ] **DD-4.1.2** A screen in the app that explains how to share a photo, takes the link, and says what is missing, such as another license
-    - [ ] **DD-4.1.3** The device remembers what the player shared, and says when a photo joins the game
-    - [ ] **DD-4.1.4** A command that lists the shared photos as candidates for the packs, with their credits
-    - [ ] **DD-4.1.5** The privacy note, documentation, and a demo
-  - **Blocked:** 2026-12-28, unsettled decision. The milestone is a sketch, so the plan needs approval too. Where do players upload their photos?
-    - (a) To iNaturalist, under CC0 or CC BY, and then they share the link in DuckDeck. People there also name the bird, which is how DuckDeck's labels work already. iNaturalist takes care of ages, credits, and copyright complaints. Players need an account there, from age 13 or with a parent.
-    - (b) To DuckDeck itself. Photos can show people or places, and CC BY needs a name to credit, so D-095 has to change. Somebody has to look at every photo before others see it. DuckDeck also needs a copyright contact registered with the U.S. Copyright Office ($6 every three years, in a public directory), private storage, and players who can name the birds (DD-4.2).
-    - (c) Neither for now. Photos go on coming from iNaturalist without the players' help.
-    - Recommendation: (a). It gets the photos with the least risk, and with names that several people agree on.
+  - **Decisions needed:** none. The maintainer chose uploads to iNaturalist and links in DuckDeck (D-105).
+  - **Done when:**
+    - A test shows that photos without an accepted license are rejected and not kept
+    - A test shows that nothing says who shared a photo
+    - The check and the command for candidates work with real observations on iNaturalist
+    - Demo: screenshots of the steps, a refused photo, and a shared one
+  - **Tasks:**
+    - [x] **DD-4.1.1** The service checks a link to an iNaturalist observation, and keeps suitable ones without who sent them (Commit: 2cf1591)
+    - [x] **DD-4.1.2** A screen in the app that explains how to share a photo, takes the link, and says what is missing (Commit: e7c3260)
+    - [x] **DD-4.1.3** The device remembers what the player shared, and says when a photo is in the game (Commit: e7c3260)
+    - [x] **DD-4.1.4** Shared photos join the monthly pull request, and a command lists them as candidates with their credits (Commit: d69aaa7)
+    - [x] **DD-4.1.5** The privacy note, documentation, and a demo (Commits: e7c3260, 3022b80)
+  - **Notes:**
+    - The new decision is D-105.
+    - The milestone was planned with uploads to DuckDeck. The reasons against them are in D-105.
+  - **Follow-ups:**
+    - People on iNaturalist now name the species in shared photos, so DD-4.2 may need only sex, age, and plumage, and photos that nobody there names.
 
 - [ ] **DD-4.2** Identification review and provisional cards
   - **Detail:** sketch

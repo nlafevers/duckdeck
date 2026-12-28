@@ -1091,7 +1091,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-106: Let players confirm uncertain photos, by how well they know birds (2026-12-28)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** 149 of 3,044 photos wait outside the game, because too few people on iNaturalist have named the bird. A new count moved none of them in five days. D-067 plans a review mode for them, but leaves open what counts as a clear result and how much each answer counts.
 - **Decision:**
   - A screen of its own, "Help name photos", shows the uncertain photos and those that players doubted (D-101). Players choose among similar birds, and tell the sex, age, and eclipse plumage where the photo's tags leave them open. They can say that they cannot tell. The app never shows a right answer, and there are no points.
@@ -1106,7 +1106,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-107: Mark new photos, and keep them out of the challenges until five players have answered (2026-12-28)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** The difficulty of a new photo is a first guess (D-037). In the challenges and the daily ranking, it decides about points.
 - **Decision:** A photo that joins the game is marked as new. Learning Mode uses it like any other, and says that its difficulty is still being worked out. ID Challenge Mode, Hunt Challenge Mode, Survey Challenge Mode, and the daily challenge leave it out. The monthly run takes the mark away once five players with a known skill have answered the photo in Learning Mode. Photos that are already in the game do not get the mark, and neither do those of a whole new pack.
 - **Alternatives considered:** Using new photos everywhere (points and rankings would rest on a guess); marking all photos that few players have answered (today that is every photo, so the challenges would be empty).

@@ -1216,7 +1216,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - The record names six photos of Spectacled Eiders on Commons that could not be loaded yet, and Commons has not been read for the other species with gaps.
     - Hunts for coots in Idaho, Oregon, Utah, and Washington open once five players have answered the new photos of coots (D-107).
 
-- [ ] **DD-5.6** More photos of geese, swans, marsh birds, loons, grebes, and cormorants
+- [-] **DD-5.6** More photos of geese, swans, marsh birds, loons, grebes, and cormorants
   - **Detail:** ready
   - **Goal:** Many more birds of the four other packs can be mastered.
   - **Repos:** duckdeck
@@ -1233,6 +1233,11 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - Demo: the report before and after, and a sheet of the new photos with their credits
   - **Done when:** every open gap of the 52 species has either new photos or a record of the searches; more than 12 of them can be mastered, and the pull request says how many.
   - **Notes:** On 2026-12-28, 12 of 52 species could be mastered. Ten were one or two photos short.
+  - **Plan:**
+    - [ ] **DD-5.6.1** New photos of geese, swans, and pelicans, with Dusky Canada Geese without a collar in place of some with one
+    - [ ] **DD-5.6.2** New photos of marsh birds
+    - [ ] **DD-5.6.3** New photos of loons, grebes, cormorants, and auks
+    - [ ] **DD-5.6.4** A record of the searches for every gap that stays open
 
 Acceptance criteria for Phase 5:
 

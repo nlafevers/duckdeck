@@ -4,8 +4,9 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { z } from 'zod';
-import { listReleased, toPhotos } from '../../src/content/curation';
+import { toPhotos } from '../../src/content/curation';
 import { photoSite } from '../../src/packs/site-packs';
+import { listHosted } from '../../src/review/uncertain';
 import { loadContent } from '../content/load';
 import { makeCopies } from './make-copies';
 import { hashOf, loadPhotoFiles } from './photo-files';
@@ -58,7 +59,7 @@ const { library, problems } = await loadContent();
 if (problems.length > 0) throw new Error(`The content has problems:\n${problems.join('\n')}`);
 const files = await loadPhotoFiles();
 const unpublished = new Set(findUnpublished(files, await listStored()));
-const photos = listReleased(library.curations)
+const photos = listHosted(library.curations)
   .flatMap(toPhotos)
   .filter(({ id }) => unpublished.has(id));
 

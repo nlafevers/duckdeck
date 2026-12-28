@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { makeCuratedPhoto } from '../../src/content/fixtures';
 import type { Photo } from '../../src/content/schema';
+import { listHosted } from '../../src/review/uncertain';
 import { loadContent } from '../content/load';
-import { listReleased, toPhotos } from '../../src/content/curation';
+import { toPhotos } from '../../src/content/curation';
 import { describeFile, findWithoutCopy, loadPhotoFiles, tidyFiles } from './photo-files';
 
 function makePhoto(number: number): Photo {
@@ -52,9 +53,9 @@ describe('tidyFiles', () => {
   });
 });
 
-it('has a recorded copy of every photo in the packs, and no others', async () => {
+it('has a recorded copy of every photo in the packs and of the uncertain ones, and no others', async () => {
   const { library } = await loadContent();
-  const photos = listReleased(library.curations).flatMap(toPhotos);
+  const photos = listHosted(library.curations).flatMap(toPhotos);
   const files = await loadPhotoFiles();
   const present = new Set(Object.values(files).map(({ file }) => file));
   expect(findWithoutCopy(photos, files, present).map(({ id }) => id)).toEqual([]);

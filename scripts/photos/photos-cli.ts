@@ -1,6 +1,7 @@
 import { mkdir, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { listReleased, toPhotos } from '../../src/content/curation';
+import { toPhotos } from '../../src/content/curation';
+import { listHosted } from '../../src/review/uncertain';
 import { loadContent } from '../content/load';
 import { makeCopies } from './make-copies';
 import {
@@ -17,7 +18,7 @@ if (problems.length > 0) {
   console.error(`The content has problems:\n${problems.join('\n')}`);
   process.exit(1);
 }
-const photos = listReleased(library.curations).flatMap(toPhotos);
+const photos = listHosted(library.curations).flatMap(toPhotos);
 const files = await loadPhotoFiles();
 await mkdir(photoFolder, { recursive: true });
 const waiting = findWithoutCopy(photos, files, new Set(await readdir(photoFolder)));

@@ -1167,7 +1167,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - [x] **DD-5.4.1** The federal limits of the flyway and of Alaska, and the limits and closed birds of the seven states, with their sources (Commit: 8ccb003)
     - [x] **DD-5.4.2** Tests with the real content, the yearly update for 49 states, and a demo (Commit: 8ccb003)
   - **Notes:**
-    - Alaska's website refuses automatic downloads. Its booklet for 2026–27 was read through a web reader that summarizes, and the numbers agree with the federal conditions for Alaska. They have not been compared with the text of the booklet itself yet.
+    - Alaska's website refuses automatic downloads, so its limits first came from a web reader that summarizes. On 2026-12-28, they were compared with the text of the booklet for 2026–27. All numbers agreed, but the limit of 1 Long-tailed Duck a day on the Kenai Peninsula was missing.
     - Alaska limits sea ducks more strictly for nonresidents than for residents, and most strictly on Kodiak. The strictest limit is stored there too (D-083), and the notes give the others. Its swan permit is good for 3 Tundra Swans in the season, so 3 is stored.
     - Swan permits in Idaho and Nevada are for any swan, so the Trumpeter Swan shares a bag with the Tundra Swan there. In Utah, taking one is illegal.
     - Washington closes the Harlequin Duck, except for 52 hunters with a permit for 1 bird each, so it belongs to no bag and is `restricted`.
@@ -1175,7 +1175,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - Dusky Canada Geese are a subspecies and not a bird of the packs. The notes of Oregon and Washington name their closure, and the limit of the permit zones is stored.
     - Arizona's page links to files on a storage site, so the page is the source.
   - **Follow-ups:**
-    - Compare Alaska's limits with the text of its booklet.
+    - Alaska's booklet has to be downloaded by hand again for the yearly update.
     - Idaho, Oregon, Utah, and Washington allow 25 coots a day, but hunts had only 15 photos of coots, so none offered a bag of coots there. DD-5.5 added the missing 10.
 
 - [x] **DD-5.5** More photos of ducks and coots (Branch: milestone/dd-5.5-more-duck-photos, PR: #41)

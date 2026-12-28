@@ -82,6 +82,7 @@ npm run content:photos # make smaller copies of new pack photos
 npm run content:publish    # upload missing copies and check them all (the deploy workflow runs this)
 npm run results:fit -- <report file>          # work out difficulties and look-alikes from all accounts (a monthly workflow runs this)
 npm run results:photos -- <report file>       # list the photos that players shared (the same workflow runs this)
+npm run results:usage  # count the accounts in use (the same workflow runs this)
 npm run service:test    # the results service on this computer, with a test database, at http://localhost:8787
 npm run service:deploy     # publish the results service (the deploy workflow runs this)
 npm run engine:report  # how the game engine handles simulated players

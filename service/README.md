@@ -27,7 +27,7 @@ It needs two repository secrets: `R2_ACCOUNT_ID`, which the photos use too, and 
 
 ## Results of All Players
 
-The workflow **Results of all players** reads the answers once a month, with the same two secrets (D-099). It also reads what players say about uncertain photos (D-106), and adds the photos that players shared to `content/shared-photos.json`. It opens a pull request, which the repository has to allow once: under [Settings, Actions, General](https://github.com/nlafevers/duckdeck/settings/actions), check **Allow GitHub Actions to create and approve pull requests**. What to do with the pull request is in [`content/README.md`](../content/README.md).
+The workflow **Results of all players** reads the answers once a month, with the same two secrets (D-099). It also reads what players say about uncertain photos (D-106), and adds the photos that players shared to `content/shared-photos.json`. The summary on the page of each run says how many accounts are in use (D-112). It opens a pull request, which the repository has to allow once: under [Settings, Actions, General](https://github.com/nlafevers/duckdeck/settings/actions), check **Allow GitHub Actions to create and approve pull requests**. What to do with the pull request is in [`content/README.md`](../content/README.md).
 
 ## When a Player Writes
 

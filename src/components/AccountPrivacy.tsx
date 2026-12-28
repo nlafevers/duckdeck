@@ -35,7 +35,8 @@ export function AccountPrivacy() {
       </p>
       <p>
         <strong>What it is for:</strong> your own progress on all of your devices, and working out
-        how hard each photo is, which birds get mixed up, and which bird a photo shows. Nobody sells
+        how hard each photo is, which birds get mixed up, and which bird a photo shows. DuckDeck
+        also counts how many accounts are used each month, and may publish that number. Nobody sells
         your answers or shows them to others. Only totals over many players become part of the game.
       </p>
       <p>

@@ -1,6 +1,7 @@
 import type {
   PackManifest,
   Photo,
+  PhotoKind,
   PhotoTags,
   Region,
   SpeciesGroup,
@@ -17,16 +18,7 @@ export const streakStart = 5;
 /** A category is finished with right answers on this many photos, without a miss in between. */
 export const photosPerCategory = 3;
 
-export type Category =
-  | 'drake-water'
-  | 'drake-flight'
-  | 'hen-water'
-  | 'hen-flight'
-  | 'eclipse'
-  | 'young'
-  | 'adult-water'
-  | 'adult-ground'
-  | 'adult-flight';
+export type Category = PhotoKind;
 
 export const categoryNames: Record<Category, string> = {
   'drake-water': 'Drakes on the water',

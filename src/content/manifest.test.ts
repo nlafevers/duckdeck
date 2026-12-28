@@ -182,6 +182,28 @@ describe('findManifestProblems', () => {
     ]);
   });
 
+  it('accepts photos from Wikimedia Commons only with the page that they are on', () => {
+    const photo = {
+      source: 'wikimedia-commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Eider_(1).jpg',
+      imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Eider_%281%29.jpg',
+      license: 'CC-BY-2.0',
+    } as const;
+    expect(findManifestProblems(withPhoto(build(), photo))).toEqual([]);
+    const smaller =
+      'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Eider_%281%29.jpg/1280px-Eider_%281%29.jpg';
+    expect(findManifestProblems(withPhoto(build(), { ...photo, imageUrl: smaller }))).toEqual([]);
+    const sourceUrl = 'https://commons.wikimedia.org/wiki/File:Eider_(2).jpg';
+    expect(findManifestProblems(withPhoto(build(), { ...photo, sourceUrl }))).toEqual([
+      'Photo inat-1: the image is not the one that its page shows',
+    ]);
+    // Wikipedia itself also has images under fair use, which others may not use.
+    const imageUrl = 'https://upload.wikimedia.org/wikipedia/en/a/ab/Eider_%281%29.jpg';
+    expect(findManifestProblems(withPhoto(build(), { ...photo, imageUrl }))).toEqual([
+      'Photo inat-1: image URL is not an openly licensed image on wikimedia-commons',
+    ]);
+  });
+
   it('reports a card whose photo is missing', () => {
     const manifest = build();
     manifest.cards.push({

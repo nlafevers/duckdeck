@@ -1147,3 +1147,15 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** The mastery rule in D-035.
 - **Alternatives considered:** Taking one photo away for each miss (stops guessing nearly as well, about 432 answers for a duck instead of 504, and is milder after a single slip); starting all kinds over, also finished ones (a good player who misses 1 photo in 10 could lose finished kinds again and again).
 - **Consequences:** With four names to choose from, guessing takes about seven times as long as before. A player who names 9 of 10 photos right needs about 22 answers instead of 20. These numbers assume that every answer has the same chance, although the names get harder to guess as the player learns.
+
+## D-111: Let players confirm Commons photos that no agency published (2026-12-28)
+
+- **Status:** accepted
+- **Context:** Wikimedia Commons is an approved source, but nobody there confirms the species of a photo as people do on iNaturalist. Some of its photos come from wildlife agencies, and the others from anybody. D-067 trusts agencies, and D-106 lets players confirm uncertain photos.
+- **Decision:**
+  - A photo that a wildlife agency published joins the game at once, like those from the U.S. Fish and Wildlife Service. Its record names the agency. The author on its page has to be the agency or somebody who works for it. A photo that a visitor took in a refuge does not count.
+  - All other photos from Commons are held back. Players see them under "Help name photos", and the photos join once players confirm them.
+  - Only public domain, CC0, and CC BY are accepted. The image has to be the file that the page is about, and files that only Wikipedia hosts are refused, because these can be under fair use.
+  - DuckDeck uses the smaller images that Commons makes, at most 1,280 pixels wide, because it lets programs load only a few original files. The copies on the photo site are 1,024 pixels wide.
+- **Alternatives considered:** Only agency photos (simpler, but rare birds such as Steller's Eider would lose the only photos that exist); accepting all photos with the name that the page gives (a wrong name would teach players the wrong bird).
+- **Consequences:** Commons fills gaps slowly where no agency has photos. Players need enough answers of their own before they can confirm a photo (D-106).

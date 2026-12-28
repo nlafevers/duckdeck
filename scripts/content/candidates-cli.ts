@@ -3,10 +3,12 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { z } from 'zod';
 import { sharedPhotosSchema } from '../../src/sharing/protocol';
+import { fetchCommonsCategory } from './commons';
 import { fetchCandidates, fetchObservations, selectCandidates } from './inaturalist';
 import { contentDir, loadContent } from './load';
 
 const usage = `Usage: npm run content:candidates -- <taxon ID>... [options]
+       npm run content:candidates -- <taxon ID> --commons [<category>]
        npm run content:candidates -- --shared
 
   --limit <1-200>       observations to read on each page (default 30)
@@ -19,6 +21,9 @@ const usage = `Usage: npm run content:candidates -- <taxon ID>... [options]
   --text <word>         only observations with this word in their notes, tags, or place
   --place <place ID>    only observations from this iNaturalist place
   --shared              the photos that players shared, instead of a search
+
+With --commons, the photos come from a category on Wikimedia Commons, by default the one with the
+bird's scientific name. The other options do not apply.
 
 Photos that are already in the content are left out.
 
@@ -57,12 +62,15 @@ const { values, positionals } = parseArgs({
     text: { type: 'string' },
     sex: { type: 'string' },
     place: { type: 'string' },
+    commons: { type: 'boolean', default: false },
     shared: { type: 'boolean', default: false },
   },
 });
 const options = optionsSchema.safeParse(values);
 const { library } = await loadContent();
-const unknown = positionals.filter((id) => !library.taxa.some((taxon) => taxon.id === id));
+// After --commons, only the first word is a taxon ID. The rest is the name of a category.
+const taxonIds = values.commons ? positionals.slice(0, 1) : positionals;
+const unknown = taxonIds.filter((id) => !library.taxa.some((taxon) => taxon.id === id));
 
 if (!options.success || (positionals.length === 0) !== values.shared || unknown.length > 0) {
   if (!options.success) console.error(z.prettifyError(options.error));
@@ -108,9 +116,28 @@ async function listShared(): Promise<void> {
   );
 }
 
-if (values.shared) await listShared();
+async function listCommons(id: string, category: string | undefined): Promise<void> {
+  const taxon = library.taxa.find((item) => item.id === id);
+  const name = category ?? taxon?.scientificName ?? id;
+  const known = new Set(library.curations.flatMap(({ photos }) => photos).map((photo) => photo.id));
+  const { candidates, rejected } = await fetchCommonsCategory(name, id);
+  const found = candidates.filter((candidate) => !known.has(candidate.id));
+  const file = path.join(outputDir, `${id}-commons.json`);
+  await writeFile(file, `${JSON.stringify(found, null, 2)}\n`);
+  console.log(
+    `${id}: ${String(found.length)} candidates in “${name}”, saved to ${path.relative(process.cwd(), file)}`,
+  );
+  for (const [reason, count] of Object.entries(rejected)) {
+    console.log(`  rejected ${String(count)} (${reason})`);
+  }
+}
 
-for (const id of positionals) {
+if (values.shared) await listShared();
+if (values.commons) {
+  for (const id of taxonIds) await listCommons(id, positionals.slice(1).join(' ') || undefined);
+}
+
+for (const id of values.commons ? [] : positionals) {
   const inaturalistTaxonId = library.taxa.find((taxon) => taxon.id === id)?.inaturalistTaxonId;
   if (!inaturalistTaxonId) {
     console.error(`${id}: has no iNaturalist taxon ID`);

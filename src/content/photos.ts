@@ -1,6 +1,14 @@
+import { isCommonsFileOf } from './commons';
 import { findDuplicates } from './duplicates';
 import { listTraitValues } from './traits';
-import type { Card, Photo, PhotoLicense, PhotoSource, Taxon } from './schema';
+import {
+  photoLicenseSchema,
+  type Card,
+  type Photo,
+  type PhotoLicense,
+  type PhotoSource,
+  type Taxon,
+} from './schema';
 
 interface SourceRule {
   sourceUrl: RegExp;
@@ -11,7 +19,7 @@ interface SourceRule {
 /**
  * What a photo record from each source must look like. iNaturalist keeps openly licensed images in
  * its open-data bucket, so an image URL from anywhere else means the photo is not openly licensed.
- * The other sources get their rules when they are first used; until then they are refused.
+ * The remaining source gets its rule when it is first used; until then it is refused.
  */
 const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
   inaturalist: {
@@ -25,6 +33,14 @@ const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
     imageUrl: /^https:\/\/www\.fws\.gov\/sites\/default\/files\/[^\s?#]+\.(jpg|jpeg|png)$/i,
     // The library also has photos that are "used by permission", which others may not use.
     licenses: ['public-domain'],
+  },
+  'wikimedia-commons': {
+    sourceUrl: /^https:\/\/commons\.wikimedia\.org\/wiki\/File:[^\s?#]+$/,
+    // Files under /wikipedia/en/ and the like can be under fair use, which does not cover DuckDeck.
+    imageUrl:
+      /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/[^\s?#]+\.(jpg|jpeg|png)$/i,
+    // Commons has share-alike photos too. The schema has no name for their licenses.
+    licenses: photoLicenseSchema.options,
   },
 };
 
@@ -56,6 +72,8 @@ export function findPhotoProblems(photos: readonly Photo[], taxa: readonly Taxon
       problems.push(`${label}: source URL is not a page on ${photo.source}`);
     if (!rule.imageUrl.test(photo.imageUrl))
       problems.push(`${label}: image URL is not an openly licensed image on ${photo.source}`);
+    if (photo.source === 'wikimedia-commons' && !isCommonsFileOf(photo.imageUrl, photo.sourceUrl))
+      problems.push(`${label}: the image is not the one that its page shows`);
     if (!rule.licenses.includes(photo.license))
       problems.push(`${label}: ${photo.source} does not offer the license ${photo.license}`);
   }

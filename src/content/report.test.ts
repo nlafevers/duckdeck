@@ -39,4 +39,18 @@ describe('formatContentReport', () => {
       /\| mallard +\| 2 × Drakes on the water, 3 × Drakes in flight, .*Young birds/,
     );
   });
+
+  it('says for which of them nobody has looked yet', () => {
+    const library = makeLibrary();
+    library.photoSearches = {
+      searches: [
+        { id: 'spring', source: 'inaturalist', description: 'April.', date: '2026-12-01' },
+      ],
+      gaps: [{ taxon: 'mallard', kind: 'drake-flight', searches: ['spring'] }],
+    };
+    const [, table = ''] = formatContentReport(library).split('### Photos needed');
+    const notSearched = row(table, 'mallard')?.at(-1);
+    expect(notSearched).toContain('Drakes on the water');
+    expect(notSearched).not.toContain('Drakes in flight');
+  });
 });

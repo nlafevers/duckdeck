@@ -400,7 +400,7 @@ Player's phone ◀──▶ duckdeck-accounts.obnubil8.click    (Cloudflare Work
 | :----------------------------- | :-------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
 | iNaturalist                    | Filter to CC0 and CC BY; keep per-photo attribution | Large variety, including imperfect photos that suit stronger players. Use research-grade observations, and count how many people agree (D-067). |
 | USFWS National Digital Library | Mostly public domain; check each image              | High quality                                                                                                                                    |
-| Wikimedia Commons              | Public domain, CC0, and CC BY only                  | Excellent featured photos                                                                                                                       |
+| Wikimedia Commons              | Public domain, CC0, and CC BY only                  | Photos from agencies join at once, and players confirm the others (D-111)                                                                       |
 | U.S. federal government works  | Public domain                                       | Includes the USFWS "Ducks at a Distance" flight illustrations                                                                                   |
 
 Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, ND, or SA-licensed material (D-005).

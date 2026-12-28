@@ -1,6 +1,7 @@
 import { categoryNames, listPhotoGaps, photosPerCategory } from '../game/journal';
 import { listReleased } from './curation';
 import { getFlyways, type ContentLibrary } from './integrity';
+import { findLastSearch } from './photo-searches';
 import { abundanceSchema, speciesGroupSchema, type Pack, type Region } from './schema';
 import { formatTable, type Row } from './table';
 
@@ -45,6 +46,10 @@ function reportPack(library: ContentLibrary, pack: Pack, flyways: Region[]): str
     missing
       .map(({ category, missing: count }) => `${String(count)} × ${categoryNames[category]}`)
       .join(', '),
+    missing
+      .filter(({ category }) => !findLastSearch(library.photoSearches, taxon.id, category))
+      .map(({ category }) => categoryNames[category])
+      .join(', ') || '-',
   ]);
 
   return [
@@ -60,7 +65,9 @@ function reportPack(library: ContentLibrary, pack: Pack, flyways: Region[]): str
     formatTable(['Taxon', ...flywayNames], taxonRows),
     '### Photos needed before each species can be mastered',
     `${String(taxa.length - incomplete.length)} of ${String(taxa.length)} species can be mastered. That takes ${String(photosPerCategory)} photos of each kind.`,
-    ...(incomplete.length > 0 ? [formatTable(['Taxon', 'Still needed'], gapRows)] : []),
+    ...(incomplete.length > 0
+      ? [formatTable(['Taxon', 'Still needed', 'Not searched yet'], gapRows)]
+      : []),
   ].join('\n\n');
 }
 

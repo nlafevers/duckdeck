@@ -45,9 +45,11 @@ describe('listOpenTraits', () => {
     expect(listOpenTraits({ tags: { ...unknown, sex: 'female' } }, scaup)).toEqual(['age']);
   });
 
-  it('asks nothing about the sex of a pair', () => {
+  it('asks nothing about the sex of a pair or of a young bird', () => {
     const pair = { ...tags, sex: 'mixed', plumage: 'unknown' } as const;
     expect(listOpenTraits({ tags: pair }, scaup)).toEqual([]);
+    const young = { ...tags, sex: 'unknown', age: 'juvenile', plumage: 'juvenile' } as const;
+    expect(listOpenTraits({ tags: young }, scaup)).toEqual([]);
   });
 
   it('does not ask about what nobody can see', () => {

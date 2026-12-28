@@ -34,7 +34,8 @@ export function listOpenTraits({ tags }: Pick<CuratedPhoto, 'tags'>, taxon: Taxo
     if (known[trait] !== undefined) return false;
     if (trait === 'age') return tags.age === 'unknown';
     if (sexesLookAlike(taxon)) return false;
-    if (trait === 'sex') return tags.sex === 'unknown';
+    // Young birds of both sexes look much the same.
+    if (trait === 'sex') return tags.sex === 'unknown' && known.age !== 'young';
     return taxon.hasEclipse && tags.plumage === 'unknown' && tags.sex !== 'mixed';
   });
 }

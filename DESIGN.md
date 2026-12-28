@@ -415,3 +415,4 @@ Never used: Macaulay Library, eBird, Audubon, or any "all rights reserved", NC, 
 |   2   | Geese & Brant, Swans & Cranes, Marsh Birds, and Loons, Grebes & Cormorants packs; Hunt and Survey Challenge Modes; bag limits and state regulation data |
 |   3   | Accounts, shared results, difficulty fitted across all players, daily challenge, leaderboards                                                           |
 |   4   | Community-submitted cards with license grants and review                                                                                                |
+|   5   | Bag limits for every state of the four flyways, and photos that fill the gaps in the packs                                                              |

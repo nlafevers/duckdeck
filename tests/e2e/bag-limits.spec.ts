@@ -41,9 +41,9 @@ test('a player changes a stored limit and confirms the table', async ({ page }) 
   await expect(page.getByRole('status')).toContainText('You confirmed these limits on');
 });
 
-test('a player enters the limits of a state without stored ones', async ({ page }) => {
-  await openBagLimits(page, 'Oregon');
-  await expect(page.getByText('DuckDeck has no limits for Oregon yet')).toBeVisible();
+test('a player enters the limits of a place without stored ones', async ({ page }) => {
+  await openBagLimits(page, 'Somewhere else');
+  await expect(page.getByText('DuckDeck has no limits for this place yet')).toBeVisible();
   const confirm = page.getByRole('button', { name: 'Confirm these limits' });
   await expect(confirm).toBeDisabled();
 

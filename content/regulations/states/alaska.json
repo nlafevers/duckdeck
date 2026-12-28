@@ -1,0 +1,199 @@
+{
+  "region": "us-ak",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "adfg-booklet",
+      "title": "2026–2027 Alaska migratory game bird hunting regulations",
+      "publisher": "Alaska Department of Fish and Game",
+      "url": "https://www.adfg.alaska.gov/static/regulations/wildliferegulations/pdfs/waterfowl.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck"
+      ],
+      "limit": 7,
+      "note": "In the Southeast, on Kodiak, and in the Pribilof and Aleutian Islands. The Gulf Coast allows 8, and the north 10.",
+      "rules": [
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["adfg-booklet"]
+        }
+      ],
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "id": "sea-ducks",
+      "name": "Sea ducks and mergansers",
+      "taxa": [
+        "harlequin-duck",
+        "long-tailed-duck",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 4,
+      "note": "In addition to the other ducks. For nonresidents on Kodiak, who may take 10 in the whole season. Other areas allow them 7 to 10 a day and 20 in the season. Residents may take 10 a day everywhere.",
+      "rules": [
+        {
+          "label": "Any one species",
+          "taxa": [
+            "harlequin-duck",
+            "long-tailed-duck",
+            "common-eider",
+            "king-eider",
+            "surf-scoter",
+            "white-winged-scoter",
+            "black-scoter",
+            "hooded-merganser",
+            "common-merganser",
+            "red-breasted-merganser"
+          ],
+          "eachSpecies": true,
+          "note": "For nonresidents on Kodiak, in the whole season. Elsewhere, nonresidents may take 4 of a species in the season, and residents 6 Harlequin Ducks and 6 Long-tailed Ducks a day.",
+          "limit": 2,
+          "sources": ["adfg-booklet"]
+        },
+        {
+          "label": "Eiders, both kinds together",
+          "taxa": ["common-eider", "king-eider"],
+          "note": "In a part of Kachemak Bay. Elsewhere, they only count toward the other limits.",
+          "limit": 1,
+          "sources": ["adfg-booklet"]
+        }
+      ],
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "id": "canada-geese",
+      "name": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 1,
+      "note": "On Kodiak. Most of the state allows 4, and some western areas 3 or 6.",
+      "rules": [],
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 4,
+      "rules": [],
+      "sources": ["adfg-booklet"],
+      "note": "Some western areas allow 6."
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 6,
+      "rules": [],
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 2,
+      "rules": [],
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 2,
+      "note": "Most of the north allows 3.",
+      "rules": [],
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "id": "swans",
+      "name": "Tundra Swans",
+      "taxa": ["tundra-swan"],
+      "limit": 3,
+      "permit": true,
+      "note": "Only in four western areas, and with a state permit, which is good for 3 swans in the whole season.",
+      "rules": [],
+      "sources": ["adfg-booklet"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["american-coot", "common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "No season for coots or gallinules is open in Alaska.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail", "american-woodcock"],
+      "status": "closed",
+      "reason": "No season for rails or woodcock is open in Alaska.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["trumpeter-swan"],
+      "status": "closed",
+      "reason": "Alaska has a closed season for it.",
+      "sources": ["adfg-booklet"]
+    },
+    {
+      "taxa": ["mute-swan"],
+      "status": "closed",
+      "reason": "Alaska’s swan season is only for Tundra Swans.",
+      "sources": ["adfg-booklet"]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "region": "us-wa",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "wdfw-guide",
+      "title": "Washington game bird and small game hunting regulations, in effect from July 1, 2026",
+      "publisher": "Washington Department of Fish and Wildlife",
+      "url": "https://www.eregulations.com/assets/docs/guides/26WAGB-LR2.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "wdfw-harlequin",
+      "title": "Harlequin Duck hunting permit, 2026–2027",
+      "publisher": "Washington Department of Fish and Wildlife",
+      "url": "https://wdfw.wa.gov/licenses/hunting/small-game/harlequin-duck-permit",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 7,
+      "rules": [
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["wdfw-guide"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["wdfw-guide"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["wdfw-guide"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["wdfw-guide"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 2,
+          "sources": ["wdfw-guide"]
+        },
+        {
+          "label": "Scoters, all kinds together",
+          "taxa": ["surf-scoter", "white-winged-scoter", "black-scoter"],
+          "note": "In Western Washington. In the east, they only count toward the limit for all ducks.",
+          "limit": 3,
+          "sources": ["wdfw-guide"]
+        },
+        {
+          "label": "Long-tailed Ducks",
+          "taxa": ["long-tailed-duck"],
+          "note": "In Western Washington. In the east, they only count toward the limit for all ducks.",
+          "limit": 2,
+          "sources": ["wdfw-guide"]
+        },
+        {
+          "label": "Goldeneyes, both kinds together",
+          "taxa": ["common-goldeneye", "barrows-goldeneye"],
+          "note": "In Western Washington. In the east, they only count toward the limit for all ducks.",
+          "limit": 3,
+          "sources": ["wdfw-guide"]
+        }
+      ],
+      "sources": ["wdfw-guide"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["wdfw-guide"]
+    },
+    {
+      "id": "canada-geese",
+      "name": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 2,
+      "note": "In the southwest (Goose Management Area 2), where Dusky Canada Geese are closed and every hunter needs an authorization. Other areas allow 3.",
+      "rules": [],
+      "sources": ["wdfw-guide"]
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 6,
+      "rules": [],
+      "sources": ["wdfw-guide"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 6,
+      "rules": [],
+      "sources": ["wdfw-guide"],
+      "note": "In Goose Management Area 1, until January 31. Other areas allow 10, and some 20 late in the season."
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "taxa": ["brant"],
+      "limit": 2,
+      "permit": true,
+      "note": "Only on a few days in some coastal counties, and with a state authorization.",
+      "rules": [],
+      "sources": ["wdfw-guide"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["wdfw-guide"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["harlequin-duck"],
+      "status": "restricted",
+      "reason": "Closed, except for 52 hunters with a permit from a drawing, each good for 1 bird in the whole season.",
+      "sources": ["wdfw-guide", "wdfw-harlequin"]
+    },
+    {
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "Washington lists no season for gallinules.",
+      "sources": ["wdfw-guide"]
+    },
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail", "american-woodcock"],
+      "status": "closed",
+      "reason": "No season for rails or woodcock is open in Washington.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["sandhill-crane"],
+      "status": "closed",
+      "reason": "No crane season is open in Washington.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["tundra-swan", "trumpeter-swan"],
+      "status": "protected",
+      "reason": "Protected by state and federal law, and closed in Washington.",
+      "sources": ["wdfw-guide"]
+    },
+    {
+      "taxa": ["mute-swan"],
+      "status": "closed",
+      "reason": "Washington lists no season for Mute Swans.",
+      "sources": ["wdfw-guide"]
+    }
+  ]
+}

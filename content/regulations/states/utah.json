@@ -1,0 +1,197 @@
+{
+  "region": "us-ut",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "dwr-guidebook",
+      "title": "Utah waterfowl, upland game, and turkey guidebook, 2026–27",
+      "publisher": "Utah Division of Wildlife Resources",
+      "url": "https://wildlife.utah.gov/guidebooks/waterfowl-upland-game-turkey-guidebook.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 7,
+      "rules": [
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["dwr-guidebook"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["dwr-guidebook"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["dwr-guidebook"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["dwr-guidebook"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 2,
+          "sources": ["dwr-guidebook"]
+        },
+        {
+          "label": "Wood Ducks",
+          "taxa": ["wood-duck"],
+          "limit": 2,
+          "sources": ["dwr-guidebook"]
+        }
+      ],
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "id": "canada-geese-brant",
+      "name": "Canada and Cackling Geese, and Brant",
+      "taxa": ["canada-goose", "cackling-goose", "brant"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 6,
+      "rules": [],
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 1,
+      "permit": true,
+      "note": "Only in some northern areas, and with a permit from a drawing, good for 1 crane in the whole season.",
+      "rules": [],
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "id": "swans",
+      "name": "Tundra Swans",
+      "taxa": ["tundra-swan"],
+      "limit": 1,
+      "permit": true,
+      "note": "Only in some areas, and with a permit from a drawing, good for 1 swan in the whole season.",
+      "rules": [],
+      "sources": ["dwr-guidebook"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "Utah lists no season for gallinules.",
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail"],
+      "status": "closed",
+      "reason": "Utah has no open season for rails.",
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "taxa": ["american-woodcock"],
+      "status": "closed",
+      "reason": "No woodcock season is open in Utah.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["trumpeter-swan"],
+      "status": "closed",
+      "reason": "Taking a Trumpeter Swan is illegal in Utah.",
+      "sources": ["dwr-guidebook"]
+    },
+    {
+      "taxa": ["mute-swan"],
+      "status": "closed",
+      "reason": "Utah’s swan season is only for Tundra Swans.",
+      "sources": ["dwr-guidebook"]
+    }
+  ]
+}

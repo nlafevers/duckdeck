@@ -74,6 +74,21 @@ describe('findCeilingProblems', () => {
     expect(problemsWith([ducks], [{ ...mallards, states: ['us-xx'] }])).toEqual([]);
   });
 
+  it('compares a state with federal limits of its own only with those', () => {
+    const limitsOf = (region: string, limit: number) => {
+      const ceilings = [{ ...mallards, limit }];
+      return { region, season: '2026-27', checked: '2026-09-15', sources: [], ceilings };
+    };
+    const library = makeLibrary();
+    library.regulations.states = [makeStateRegulations({ bags: [ducks] })];
+    library.regulations.ceilings = [limitsOf('east', 1), limitsOf('us-xx', 4)];
+    expect(findCeilingProblems(library)).toEqual([]);
+    library.regulations.ceilings = [limitsOf('east', 4), limitsOf('us-xx', 3)];
+    expect(findCeilingProblems(library)).toEqual([
+      'Regulations of us-xx: allow 4 of "Mallards", but the federal limit is 3',
+    ]);
+  });
+
   it('refuses to compare two seasons, and reports a region that does not exist', () => {
     expect(problemsWith([ducks], [mallards], '2027-28')).toEqual([
       'Regulations of us-xx: are for 2026-27, but the federal limits of east are for 2027-28',

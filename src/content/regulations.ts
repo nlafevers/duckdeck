@@ -12,8 +12,10 @@ import type {
 /** Agencies whose sites do not end in ".gov". */
 const otherOfficialSites = [
   'agfc.com',
+  'azgfd.com',
   'mdwfp.com',
   'myfwc.com',
+  'ndow.org',
   'outdooralabama.com',
   'state.co.us',
   'state.mn.us',

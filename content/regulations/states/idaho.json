@@ -1,0 +1,185 @@
+{
+  "region": "us-id",
+  "season": "2026-27",
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "idfg-booklet",
+      "title": "Idaho migratory game bird seasons and rules, 2026–2027",
+      "publisher": "Idaho Department of Fish and Game",
+      "url": "https://idfg.idaho.gov/sites/default/files/migratorygame2026-2027_web.pdf",
+      "accessed": "2026-12-28"
+    },
+    {
+      "id": "fws-conditions",
+      "title": "Migratory Game Bird Hunting Memorandum 2026-01: authorization conditions, 2026–27",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/2026-08/mgbh-memorandum-2026-authorization-conditions.pdf",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "bags": [
+    {
+      "id": "ducks",
+      "name": "Ducks and mergansers",
+      "taxa": [
+        "black-bellied-whistling-duck",
+        "fulvous-whistling-duck",
+        "wood-duck",
+        "mallard",
+        "american-black-duck",
+        "mottled-duck",
+        "mexican-duck",
+        "gadwall",
+        "american-wigeon",
+        "eurasian-wigeon",
+        "northern-pintail",
+        "northern-shoveler",
+        "blue-winged-teal",
+        "cinnamon-teal",
+        "green-winged-teal",
+        "canvasback",
+        "redhead",
+        "ring-necked-duck",
+        "tufted-duck",
+        "greater-scaup",
+        "lesser-scaup",
+        "common-eider",
+        "king-eider",
+        "harlequin-duck",
+        "surf-scoter",
+        "white-winged-scoter",
+        "black-scoter",
+        "long-tailed-duck",
+        "bufflehead",
+        "common-goldeneye",
+        "barrows-goldeneye",
+        "ruddy-duck",
+        "hooded-merganser",
+        "common-merganser",
+        "red-breasted-merganser"
+      ],
+      "limit": 7,
+      "rules": [
+        {
+          "label": "Hen Mallards",
+          "taxa": ["mallard"],
+          "hensOnly": true,
+          "limit": 2,
+          "sources": ["idfg-booklet"]
+        },
+        {
+          "label": "Northern Pintails",
+          "taxa": ["northern-pintail"],
+          "limit": 3,
+          "sources": ["idfg-booklet"]
+        },
+        {
+          "label": "Redheads",
+          "taxa": ["redhead"],
+          "limit": 2,
+          "sources": ["idfg-booklet"]
+        },
+        {
+          "label": "Canvasbacks",
+          "taxa": ["canvasback"],
+          "limit": 2,
+          "sources": ["idfg-booklet"]
+        },
+        {
+          "label": "Scaup, both kinds together",
+          "taxa": ["greater-scaup", "lesser-scaup"],
+          "limit": 2,
+          "sources": ["idfg-booklet"]
+        }
+      ],
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "id": "coots",
+      "name": "Coots",
+      "taxa": ["american-coot"],
+      "limit": 25,
+      "rules": [],
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "id": "canada-geese",
+      "name": "Canada and Cackling Geese",
+      "taxa": ["canada-goose", "cackling-goose"],
+      "limit": 5,
+      "rules": [],
+      "sources": ["idfg-booklet", "fws-conditions"]
+    },
+    {
+      "id": "white-fronted-geese",
+      "name": "White-fronted Geese",
+      "taxa": ["greater-white-fronted-goose"],
+      "limit": 6,
+      "rules": [],
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "id": "light-geese",
+      "name": "Snow and Ross’s Geese",
+      "taxa": ["snow-goose", "rosss-goose"],
+      "limit": 20,
+      "rules": [],
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "id": "snipe",
+      "name": "Snipe",
+      "taxa": ["wilsons-snipe"],
+      "limit": 8,
+      "rules": [],
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "id": "cranes",
+      "name": "Sandhill Cranes",
+      "taxa": ["sandhill-crane"],
+      "limit": 2,
+      "permit": true,
+      "note": "Only in some eastern areas, and with a tag for each bird. No more than 2 are allowed in the whole season.",
+      "rules": [],
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "id": "swans",
+      "name": "Tundra and Trumpeter Swans",
+      "taxa": ["tundra-swan", "trumpeter-swan"],
+      "limit": 1,
+      "permit": true,
+      "note": "Only in four northern counties, and with a tag from a drawing, good for 1 swan in the whole season.",
+      "rules": [],
+      "sources": ["idfg-booklet"]
+    }
+  ],
+  "noBag": [
+    {
+      "taxa": ["brant"],
+      "status": "closed",
+      "reason": "Idaho lists no season for Brant.",
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "taxa": ["common-gallinule", "purple-gallinule"],
+      "status": "closed",
+      "reason": "Idaho lists no season for gallinules.",
+      "sources": ["idfg-booklet"]
+    },
+    {
+      "taxa": ["sora", "virginia-rail", "king-rail", "clapper-rail", "american-woodcock"],
+      "status": "closed",
+      "reason": "No season for rails or woodcock is open in Idaho.",
+      "sources": ["fws-conditions"]
+    },
+    {
+      "taxa": ["mute-swan"],
+      "status": "closed",
+      "reason": "Idaho lists no season for Mute Swans.",
+      "sources": ["idfg-booklet"]
+    }
+  ]
+}

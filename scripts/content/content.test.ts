@@ -75,33 +75,28 @@ describe('repository content', () => {
     },
   );
 
-  it('has bag limits for every state of three flyways, and California (DD-5.3)', () => {
-    const states = library.regulations.states.map(({ region }) => region);
-    const statesOf = (flyway: string) =>
-      library.regionSets
-        .flatMap(({ regions }) => regions)
-        .filter(({ kind, id }) => kind === 'state' && parentsOf(id).includes(flyway))
-        .map(({ id }) => id);
-    expect(statesOf('mississippi-flyway')).toHaveLength(14);
-    expect(statesOf('atlantic-flyway')).toHaveLength(17);
-    expect(statesOf('central-flyway')).toHaveLength(10);
-    expect(states.sort()).toEqual(
-      [
-        ...statesOf('mississippi-flyway'),
-        ...statesOf('atlantic-flyway'),
-        ...statesOf('central-flyway'),
-        'us-ca',
-      ].sort(),
-    );
+  it('has bag limits for every state of the four flyways (DD-5.4)', () => {
+    const states = library.regionSets
+      .flatMap(({ regions }) => regions)
+      .filter(({ kind }) => kind === 'state')
+      .map(({ id }) => id);
+    expect(states).toHaveLength(49);
+    expect(library.regulations.states.map(({ region }) => region).sort()).toEqual(states.sort());
   });
 
-  it('compares the limits of three flyways with the federal ones (D-108)', () => {
-    const { ceilings } = library.regulations;
-    expect(ceilings.map(({ region }) => region).sort()).toEqual([
+  it('compares every state with federal limits (D-108)', () => {
+    const areas = library.regulations.ceilings.map(({ region }) => region);
+    expect([...areas].sort()).toEqual([
       'atlantic-flyway',
       'central-flyway',
       'mississippi-flyway',
+      'pacific-flyway',
+      'us-ak',
     ]);
+    for (const { region } of library.regulations.states) {
+      const compared = [region, ...parentsOf(region)].filter((id) => areas.includes(id));
+      expect(compared, region).not.toEqual([]);
+    }
   });
 
   it.each(['us-co', 'us-mt', 'us-nm', 'us-wy'])(
@@ -149,6 +144,18 @@ describe('repository content', () => {
     ['us-co', 'sora', 'huntable'],
     ['us-mt', 'sora', 'closed'],
     ['us-ok', 'purple-gallinule', 'huntable'],
+    ['us-ak', 'harlequin-duck', 'huntable'],
+    ['us-ak', 'king-eider', 'restricted'],
+    ['us-ak', 'emperor-goose', 'closed'],
+    ['us-ak', 'american-coot', 'closed'],
+    ['us-az', 'mexican-duck', 'restricted'],
+    ['us-id', 'trumpeter-swan', 'restricted'],
+    ['us-id', 'brant', 'closed'],
+    ['us-nv', 'common-gallinule', 'huntable'],
+    ['us-or', 'brant', 'restricted'],
+    ['us-ut', 'trumpeter-swan', 'closed'],
+    ['us-wa', 'harlequin-duck', 'restricted'],
+    ['us-wa', 'tundra-swan', 'protected'],
   ])('knows that in %s, the %s is %s', (region, taxon, status) => {
     const { federal, states } = library.regulations;
     const state = states.find((entry) => entry.region === region);

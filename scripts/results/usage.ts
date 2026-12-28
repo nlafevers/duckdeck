@@ -1,6 +1,5 @@
 import { z } from 'zod';
 import { privacyVersion } from '../../src/account/protocol';
-import { fewestPlayersForPart } from '../../src/engine/many-players';
 import type { Query } from './accounts';
 
 /*
@@ -41,12 +40,9 @@ const dayFormat = new Intl.DateTimeFormat('en-US', {
   timeZone: 'UTC',
 });
 
-/** As Markdown. It becomes public, so it says nothing exact about fewer than five players. */
+/** As Markdown. */
 export function describeUsage({ thisMonth, sinceLastMonth }: Usage, now: Date): string {
-  const line = (monthsAgo: number, accounts: number) => {
-    const few = accounts < fewestPlayersForPart;
-    const number = few ? `fewer than ${String(fewestPlayersForPart)}` : String(accounts);
-    return `- Accounts used since ${dayFormat.format(startOfMonth(now, monthsAgo))}: ${number}`;
-  };
+  const line = (monthsAgo: number, accounts: number) =>
+    `- Accounts used since ${dayFormat.format(startOfMonth(now, monthsAgo))}: ${String(accounts)}`;
   return [line(0, thisMonth), line(1, sinceLastMonth)].join('\n');
 }

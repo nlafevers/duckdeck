@@ -55,7 +55,7 @@ Use roadmap-implementer on @ROADMAP.md — implement the next milestone.
 - **No AI attribution.** Commit messages, pull request titles, pull request descriptions, and branch names never mention or link to AI agents, models, coding tools, or agent sessions. No agent `Co-authored-by` trailers, no "Generated with" footers, no session URLs.
 - Never commit secrets, API keys, or credentials.
 - Never commit photos to this repository (see **Content Rules**).
-- Never commit or print a player's answers, not even without a name. The repository, pull requests, and workflow logs are public, so only totals over at least five players may appear there (D-099).
+- Never commit or print a player's answers, not even without a name. The repository, pull requests, and workflow logs are public, so only totals over at least five players may appear there (D-099). The number of players or accounts says nothing about answers, so it may appear however small it is (D-112).
 
 ## Commands
 

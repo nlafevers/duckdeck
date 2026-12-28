@@ -50,10 +50,10 @@ describe('countUsage', () => {
 });
 
 describe('describeUsage', () => {
-  it('gives a number only from five accounts on', () => {
+  it('says from which day on each number counts', () => {
     const now = new Date('2027-01-01T10:23:00Z');
-    expect(describeUsage({ thisMonth: 4, sinceLastMonth: 5 }, now)).toBe(
-      '- Accounts used since January 1: fewer than 5\n- Accounts used since December 1: 5',
+    expect(describeUsage({ thisMonth: 1, sinceLastMonth: 5 }, now)).toBe(
+      '- Accounts used since January 1: 1\n- Accounts used since December 1: 5',
     );
   });
 });

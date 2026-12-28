@@ -1114,7 +1114,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-108: Check every state's limits against the federal ones automatically (2026-12-28)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Phase 5 adds the other 43 states of the four flyways. With 49 states, the comparison by hand of D-082 takes long, and a misread number is easy to miss. States may be stricter than the federal limits, but never more generous.
 - **Decision:**
   - The federal limits of a flyway are stored with their source, in `content/regulations/flyways/`. Validation refuses a state that allows more of any bird, or of birds that share a federal limit, and a state that opens a season for a bird without a federal one.

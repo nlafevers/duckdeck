@@ -1080,7 +1080,7 @@ The bag limits come first, one flyway at a time, starting with the Mississippi F
     - [x] **DD-5.1.2** The limits and closed birds of the 11 states, with their sources (Commit: 32762bf)
     - [x] **DD-5.1.3** Tests with the real content, documentation, and a demo (Commit: 32762bf)
   - **Notes:**
-    - The new decision is D-108 (proposed).
+    - The new decision is D-108 (accepted).
     - The federal seasons memorandum for 2026–27 (MGBHM 2026-02) has the full tables for Illinois and Indiana, and for all 17 states of the Atlantic Flyway.
     - Mississippi's final digest could not be opened from the build environment. Its numbers come from the state's proposal of March 2026 and equal the federal limits, so the final ones can only be the same or stricter.
     - Alabama's page for 2026–27 does not name a limit for snipe. The stored one is in its regulations for 2025–26, and equals the federal one.

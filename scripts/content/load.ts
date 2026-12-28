@@ -4,6 +4,7 @@ import { z } from 'zod';
 import type { ContentLibrary } from '../../src/content/integrity';
 import {
   curationSchema,
+  federalCeilingsSchema,
   federalRegulationsSchema,
   playerResultsSchema,
   lookAlikeGroupSchema,
@@ -75,6 +76,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     results,
     federal,
     states,
+    ceilings,
   ] = await Promise.all([
     readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
     readFolder('taxa', z.array(taxonSchema)),
@@ -86,6 +88,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     readRecords(path.join(dir, 'results.json'), playerResultsSchema),
     readRecords(path.join(dir, 'regulations/federal.json'), federalRegulationsSchema),
     readFolder('regulations/states', stateRegulationsSchema),
+    readFolder('regulations/flyways', federalCeilingsSchema),
   ]);
 
   return {
@@ -99,7 +102,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
       curations,
       difficulty: results[0]?.difficulty ?? { bird: {}, view: {}, photo: {}, question: {} },
       lookAlikeChanges: results[0]?.lookAlikes ?? { added: [], removed: [] },
-      regulations: { federal: federal[0] ?? null, states },
+      regulations: { federal: federal[0] ?? null, states, ceilings },
     },
     problems,
   };

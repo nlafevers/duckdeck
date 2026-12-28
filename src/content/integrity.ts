@@ -3,6 +3,7 @@ import { toCards, toPhotos } from './curation';
 import type {
   Curation,
   DifficultyRecords,
+  FederalCeilings,
   FederalRegulations,
   LookAlikeChanges,
   LookAlikeGroup,
@@ -37,6 +38,8 @@ export interface Regulations {
   /** Null in a pack, and when the file cannot be read, which is a problem of its own. */
   federal: FederalRegulations | null;
   states: StateRegulations[];
+  /** By flyway. A flyway without any is not checked. */
+  ceilings: FederalCeilings[];
 }
 
 const allowedParentKinds: Record<RegionKind, readonly RegionKind[]> = {

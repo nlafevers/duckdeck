@@ -1,3 +1,4 @@
+import { findCeilingProblems } from './ceilings';
 import { findDuplicates } from './duplicates';
 import type { ContentLibrary } from './integrity';
 import type {
@@ -9,7 +10,7 @@ import type {
 } from './schema';
 
 /** Agencies whose sites do not end in ".gov". */
-const otherOfficialSites = ['agfc.com', 'state.mn.us'];
+const otherOfficialSites = ['agfc.com', 'mdwfp.com', 'outdooralabama.com', 'state.mn.us'];
 
 /** Whether a page belongs to a government agency. Limits may not rest on anything else (D-009). */
 export function isOfficial(url: string): boolean {
@@ -56,7 +57,7 @@ export function findStatus(
 
 /** Checks the limits and closed birds of every state against the rest of the content. */
 export function findRegulationProblems(library: ContentLibrary): string[] {
-  const { federal, states } = library.regulations;
+  const { federal, states, ceilings } = library.regulations;
   if (!federal) return [];
   const taxonIds = new Set(library.taxa.map(({ id }) => id));
   const stateIds = new Set(
@@ -85,6 +86,14 @@ export function findRegulationProblems(library: ContentLibrary): string[] {
         ...findBagProblems(label, state),
       ];
     }),
+    ...ceilings.flatMap((flyway) => {
+      const label = `Federal limits of ${flyway.region}`;
+      return [
+        ...findSourceProblems(label, flyway, flyway.ceilings),
+        ...findTaxonProblems(label, flyway.ceilings, taxonIds),
+      ];
+    }),
+    ...findCeilingProblems(library),
   ];
 }
 

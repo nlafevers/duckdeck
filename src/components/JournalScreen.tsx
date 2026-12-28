@@ -120,7 +120,8 @@ export function JournalScreen({
       </p>
       <p className="journal__rule">
         To master a species, get {photosPerCategory} different photos of each kind right: drakes and
-        hens, on the water and in flight, drakes in eclipse plumage, and young birds.{' '}
+        hens, on the water and in flight, drakes in eclipse plumage, and young birds. A miss starts
+        that kind over, until you have finished it.{' '}
         {showRewards && 'Master every species of a group in a flyway to earn its badge.'} You keep
         what you earn.
       </p>

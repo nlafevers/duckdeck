@@ -304,6 +304,20 @@ export const photoTagsSchema = z.strictObject({
 });
 export type PhotoTags = z.infer<typeof photoTagsSchema>;
 
+/** The kinds of photos that players have to know to master a species (D-035). */
+export const photoKindSchema = z.enum([
+  'drake-water',
+  'drake-flight',
+  'hen-water',
+  'hen-flight',
+  'eclipse',
+  'young',
+  'adult-water',
+  'adult-ground',
+  'adult-flight',
+]);
+export type PhotoKind = z.infer<typeof photoKindSchema>;
+
 /** Who stands behind the name of the bird (D-067). */
 export const labelStatusSchema = z.enum([
   /** A person who knows waterfowl checked it. */
@@ -399,6 +413,8 @@ export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
       found: dateSchema,
     })
     .optional(),
+  /** The wildlife agency that published a photo on Commons with this label (D-111). */
+  agency: textSchema.optional(),
   /** About the species. */
   identifications: identificationsSchema.optional(),
   /** About the form, when it is tagged. */
@@ -464,3 +480,27 @@ export const packManifestSchema = z.strictObject({
   difficulty: difficultyRecordsSchema,
 });
 export type PackManifest = z.infer<typeof packManifestSchema>;
+
+/** Where photos were looked for, and which kinds nobody has found enough of. */
+export const photoSearchesSchema = z.strictObject({
+  searches: z.array(
+    z.strictObject({
+      id: idSchema,
+      source: photoSourceSchema,
+      /** What was searched, so that nobody searches the same again. */
+      description: textSchema,
+      date: dateSchema,
+    }),
+  ),
+  gaps: z.array(
+    z.strictObject({
+      taxon: idSchema,
+      kind: photoKindSchema,
+      /** IDs of the searches. */
+      searches: z.array(idSchema).min(1),
+      /** Why the photos that were found did not fit. */
+      note: textSchema.optional(),
+    }),
+  ),
+});
+export type PhotoSearches = z.infer<typeof photoSearchesSchema>;

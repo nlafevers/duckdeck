@@ -1453,6 +1453,44 @@
           }
         }
       ]
+    },
+    {
+      "id": "wood-duck-inat-409497797",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/230615194",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/409497797/large.jpg",
+      "bytes": 231019,
+      "author": "Vicki Miller",
+      "license": "CC0-1.0",
+      "attribution": "Vicki Miller, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "red and white bill",
+          "red eye",
+          "white marks on the throat and cheek"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

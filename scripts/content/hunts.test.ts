@@ -20,18 +20,21 @@ import { loadContent } from './load';
 const { library } = await loadContent();
 const { federal, states } = library.regulations;
 const regions = library.regionSets.flatMap((set) => set.regions);
-const manifests = library.packs.map(({ id }) => buildPackManifest(library, id, '1.0.0'));
+/**
+ * The packs, as they are once five players have answered the new photos (D-107). Hunts leave new
+ * photos out until then, so this keeps the test the same when the monthly run takes the marks away.
+ */
+const manifests = library.packs.map(({ id }) => {
+  const manifest = buildPackManifest(library, id, '1.0.0');
+  return { ...manifest, photos: manifest.photos.map((photo) => ({ ...photo, isNew: undefined })) };
+});
 const player = createPlayer();
 
 /**
- * Bags that no hunt offers, although the state has a season: their birds are not regular in the
- * flyway (D-021), or there are fewer photos of coots than the 25 a hunter may take there.
+ * Bags that no hunt offers, although the state has a season, because their birds are not regular in
+ * the flyway (D-021).
  */
 const withoutCards: Partial<Record<string, string[]>> = {
-  'us-id': ['coots'],
-  'us-or': ['coots'],
-  'us-ut': ['coots'],
-  'us-wa': ['coots'],
   'us-ks': ['woodcock'],
   'us-nd': ['woodcock'],
   'us-ne': ['woodcock'],

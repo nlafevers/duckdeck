@@ -8,6 +8,7 @@ import type {
   LookAlikeChanges,
   LookAlikeGroup,
   Pack,
+  PhotoSearches,
   Region,
   RegionKind,
   RegionSet,
@@ -18,6 +19,7 @@ import type {
 } from './schema';
 import { findDuplicates } from './duplicates';
 import { findLabelProblems } from './labels';
+import { findPhotoSearchProblems } from './photo-searches';
 import { findRegulationProblems } from './regulations';
 
 /** All authored content, from which packs are built. */
@@ -32,6 +34,7 @@ export interface ContentLibrary {
   difficulty: DifficultyRecords;
   lookAlikeChanges: LookAlikeChanges;
   regulations: Regulations;
+  photoSearches: PhotoSearches;
 }
 
 export interface Regulations {
@@ -66,6 +69,7 @@ export function findIntegrityProblems(library: ContentLibrary): string[] {
     ...findSourceProblems(library),
     ...findCurationProblems(library),
     ...findRegulationProblems(library),
+    ...findPhotoSearchProblems(library.photoSearches, library.taxa),
   ];
 }
 

@@ -1,16 +1,15 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { contentDir } from './load';
+import { politeFetch } from './polite-fetch';
 
 /** The image URL of an accepted photo that has no file size after it yet. */
 const missingSize = /^( *)"imageUrl": "(https:[^"]+)",\n(?! *"bytes")/gm;
 
 async function readSize(imageUrl: string): Promise<number> {
-  const response = await fetch(imageUrl, { method: 'HEAD' });
+  const response = await politeFetch(imageUrl, 'HEAD');
   const bytes = Number(response.headers.get('content-length'));
-  if (!response.ok || !(bytes > 0)) {
-    throw new Error(`${imageUrl} has no size (HTTP ${String(response.status)})`);
-  }
+  if (!(bytes > 0)) throw new Error(`${imageUrl} has no size`);
   return bytes;
 }
 

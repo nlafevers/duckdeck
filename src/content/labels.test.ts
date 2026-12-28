@@ -43,6 +43,30 @@ describe('judgeLabel', () => {
   });
 });
 
+describe('photos from Wikimedia Commons', () => {
+  const commons = { source: 'wikimedia-commons' } as const;
+  const problemsOf = (photo: CuratedPhoto) =>
+    findLabelProblems([{ taxon: 'mallard', photos: [photo] }], [mallard]);
+
+  it('are trusted when a wildlife agency published them', () => {
+    const photo = photoWith(0, 0, { ...commons, agency: 'U.S. Fish and Wildlife Service' });
+    expect(judgeLabel(photo, mallard)).toBe('agreed');
+    expect(problemsOf({ ...photo, labelStatus: 'agreed' })).toEqual([]);
+  });
+
+  it('are held back for players to name when anybody else published them', () => {
+    const photo = photoWith(0, 0, { ...commons, labelStatus: 'unverified' });
+    expect(judgeLabel(photo, mallard)).toBe('unverified');
+    expect(problemsOf(photo)).toEqual([expect.stringContaining('has to be held back')]);
+    expect(problemsOf({ ...photo, heldBack: true })).toEqual([]);
+  });
+
+  it('are the only ones whose record names an agency', () => {
+    const photo = photoWith(2, 0, { agency: 'U.S. Fish and Wildlife Service' });
+    expect(problemsOf(photo)).toEqual([expect.stringContaining('name an agency')]);
+  });
+});
+
 describe('canReturn', () => {
   const doubt = { pickedInstead: 'gadwall', picked: 6, asked: 7, agreeing: 3, found: '2027-02-01' };
 

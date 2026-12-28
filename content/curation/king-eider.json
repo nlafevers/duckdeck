@@ -896,6 +896,190 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "king-eider-inat-726850475",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/396341362",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/726850475/large.jpg",
+      "bytes": 640651,
+      "author": "Лариса Артемьева",
+      "license": "CC0-1.0",
+      "attribution": "Лариса Артемьева, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "orange knob above a reddish bill",
+          "white shoulder patch",
+          "dark brown body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "king-eider-inat-321367551",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/184133583",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/321367551/large.jpg",
+      "bytes": 262237,
+      "author": "djkelly",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) djkelly, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["reddish bill with a small knob", "pale brown breast", "dark sides"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.25,
+            "width": 0.88,
+            "height": 0.55
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "king-eider-inat-220634605",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/129799378",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/220634605/large.jpg",
+      "bytes": 166384,
+      "author": "Pål A. Olsvik",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["dark brown body with patchy white", "small pale bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "king-eider-inat-208680240",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/123196498",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/208680240/large.jpg",
+      "bytes": 535541,
+      "author": "Griha Hasanov",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Griha Hasanov, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["barred brown body", "short dark bill"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.8,
+            "y": 0.46,
+            "width": 0.19,
+            "height": 0.26
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "king-eider-inat-315984750",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/181317739",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/315984750/large.jpg",
+      "bytes": 209848,
+      "author": "Stuart",
+      "license": "CC0-1.0",
+      "attribution": "Stuart, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["orange knob above a pale bill", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

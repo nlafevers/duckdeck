@@ -1,5 +1,6 @@
 import { chromium } from '@playwright/test';
 import type { Photo } from '../../src/content/schema';
+import { politeFetch } from '../content/polite-fetch';
 import { longestSide } from './photo-files';
 import { shrinkPhoto } from './shrink';
 
@@ -19,8 +20,7 @@ export async function makeCopies(
     const page = await browser.newPage();
     for (let photo = waiting.shift(); photo; photo = waiting.shift()) {
       try {
-        const response = await fetch(photo.imageUrl);
-        if (!response.ok) throw new Error(`HTTP ${String(response.status)}`);
+        const response = await politeFetch(photo.imageUrl);
         const original = new Uint8Array(await response.arrayBuffer());
         await onCopy(photo, await shrinkPhoto(page, original, longestSide));
       } catch (error) {

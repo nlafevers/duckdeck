@@ -11,6 +11,7 @@ Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describ
 | `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them     |
 | `taxon-regions/`         | How common each taxon is in each flyway, with sources                                   |
 | `curation/`              | Accepted photos, with their credits, tags, and crops                                    |
+| `photo-searches.json`    | Where photos were looked for, for the kinds that species still lack                     |
 | `results.json`           | Difficulties and look-alikes from players' answers. Written by a command, never by hand |
 | `regulations/`           | Bag limits by state, and the birds without a season, with their official sources        |
 | `photo-files.json`       | Names, sizes, and hashes of the smaller photo copies. Written by a command              |
@@ -111,7 +112,7 @@ The licensing rules are in `AGENTS.md`. The license is checked twice: when candi
    npm run content:candidates -- greater-scaup lesser-scaup --sex female
    ```
 
-   The results go to `content/.cache/candidates/<taxon ID>.json`. Run the command without arguments to see its options.
+   The results go to `content/.cache/candidates/<taxon ID>.json`. `npm run content:report` lists the kinds of photos that each species still needs before players can master it. `--stage juvenile`, `--months 7,8,9`, `--text flight`, and `--pages 5` help to find these. Run the command without arguments to see all options.
 
 2. Look at each photo at full size. Skip photos with watermarks or date stamps, birds in cages, a prominent second species, or a bird too small or blurred to identify.
 3. Add the accepted photos to `content/curation/<taxon ID>.json`. Copy the credit fields from the candidate file without changing them, and add tags and crops.
@@ -145,6 +146,24 @@ The [National Digital Library](https://www.fws.gov/search/images) fills gaps, su
 - `source` is `usfws`, `sourceUrl` is the photo's page, `imageUrl` is the original file, and `license` is `public-domain`. Credit the photographer and the agency, for example `Tim Bowman/USFWS`, or only `USFWS` if the page names nobody. The photo ID uses the last part of the page's address, for example `canvasback-fws-canvasback-hen`.
 - The agency named the bird, so the label is `agreed`. Check that the title, the caption, and the field marks fit together, because a few pages have the wrong caption.
 - If a photo shows a pair or a brood, choose the bird that the pack needs, crop the others out, and tag only that bird.
+
+### Photos From Wikimedia Commons
+
+Commons holds photos from agencies and from anybody else, under many licenses (D-111). This reads the credits of all photos in a category, by default the one with the scientific name, and keeps only public domain, CC0, and CC BY:
+
+```bash
+npm run content:candidates -- spectacled-eider --commons
+npm run content:candidates -- cinnamon-teal --commons Spatula cyanoptera in flight
+```
+
+- `source` is `wikimedia-commons`. Copy the credit fields from the candidate file. The photo ID uses the number of the page.
+- If a wildlife agency published the photo, so that its page names an employee or an account of the agency as the author, add `agency` with the name of the agency. Its label is `agreed`. A photo that somebody else took in a refuge or park does not count.
+- All others are `unverified` and `heldBack`, without `isNew`. Players see them under “Help name photos”, and confirm them or not.
+- Commons lets programs load only a few files a minute, and then makes them wait for up to ten minutes. The commands wait as long as it says. They load images that are at most 1,280 pixels wide, because the wait after a few original files is ten minutes.
+
+### Record of Searches
+
+`photo-searches.json` keeps anybody from searching the same places twice. `searches` lists what was searched and when. `gaps` lists the kinds of photos that a species still lacks, with the searches that did not find enough of them, and why the photos that came up did not fit. Add an entry only for a search whose photos somebody looked at. `npm run content:report` shows the gaps that nobody has searched for.
 
 ### Label Status
 

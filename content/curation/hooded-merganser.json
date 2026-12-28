@@ -1120,6 +1120,195 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "hooded-merganser-inat-237491415",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/138911646",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237491415/large.jpeg",
+      "bytes": 33261,
+      "author": "eebee",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) eebee, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "low",
+        "distance": "close",
+        "visibleFieldMarks": ["white streak in the crest", "yellow eye", "thin dark bill"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "hooded-merganser-inat-738652370",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/402369861",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/738652370/large.jpg",
+      "bytes": 162674,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white patch in the crest", "yellow eye", "dark back"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.48,
+            "width": 0.35,
+            "height": 0.37
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "hooded-merganser-inat-230798823",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/135328423",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/230798823/large.jpeg",
+      "bytes": 312835,
+      "author": "Alex",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Alex, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["yellow eye", "black bill", "gray-brown head with a rusty crest"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "hooded-merganser-inat-365006482",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/206380431",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/365006482/large.jpg",
+      "bytes": 137669,
+      "author": "Dustin Snider",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Dustin Snider, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "brown head with a thin bill",
+          "white belly",
+          "small white wing patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.0,
+            "y": 0.36,
+            "width": 0.38,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
+    },
+    {
+      "id": "hooded-merganser-inat-363919410",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/205795791",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/363919410/large.jpeg",
+      "bytes": 50275,
+      "author": "Sean Frey",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "below",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["white belly", "thin bill", "gray-brown head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.68,
+            "y": 0.08,
+            "width": 0.27,
+            "height": 0.34
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-28"
+      }
     }
   ]
 }

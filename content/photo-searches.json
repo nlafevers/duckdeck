@@ -1,0 +1,435 @@
+{
+  "searches": [
+    {
+      "id": "inat-adults",
+      "source": "inaturalist",
+      "description": "Research-grade observations with a CC0 or CC BY license from April to June, when the date shows that a bird is an adult, and those that are marked as adult drakes or hens",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-flight",
+      "source": "inaturalist",
+      "description": "Research-grade observations with a CC0 or CC BY license whose text has “flying”, “flight”, “in flight”, “fly”, “wing”, “taking off”, or “female in flight”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-eclipse",
+      "source": "inaturalist",
+      "description": "Research-grade observations with a CC0 or CC BY license from July to October, and those whose text has “eclipse” or “molt”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-young",
+      "source": "inaturalist",
+      "description": "Research-grade observations with a CC0 or CC BY license that are marked as juvenile, and those whose text has “duckling”, “chicks”, “babies”, “brood”, “juvenile”, or “young”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "inat-every-photo",
+      "source": "inaturalist",
+      "description": "Every photo with a CC0 or CC BY license in the first 1,600 research-grade observations of the species",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "fws-pages",
+      "source": "usfws",
+      "description": "About 50 photo pages of www.fws.gov, found with a web search for the names of ducks and coots together with “flying”, “hen”, “ducklings”, “brood”, and “eclipse”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-spectacled-eider",
+      "source": "wikimedia-commons",
+      "description": "Every file in the categories “Somateria fischeri”, “Somateria fischeri with other species”, “Quality images of Somateria fischeri”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-stellers-eider",
+      "source": "wikimedia-commons",
+      "description": "Every file in the categories “Polysticta stelleri”, “Polysticta stelleri with other species”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-mottled-duck",
+      "source": "wikimedia-commons",
+      "description": "Every file in the category “Anas fulvigula”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-fulvous-whistling-duck",
+      "source": "wikimedia-commons",
+      "description": "Every file in the categories “Dendrocygna bicolor”, “Quality images of Dendrocygna bicolor”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-american-coot",
+      "source": "wikimedia-commons",
+      "description": "Every file in the categories “Fulica americana”, “Fulica americana (chicks)”, “Fulica americana (juvenile)”, “Quality images of Fulica americana”",
+      "date": "2026-12-28"
+    }
+  ],
+  "gaps": [
+    {
+      "taxon": "fulvous-whistling-duck",
+      "kind": "adult-flight",
+      "searches": [
+        "inat-flight",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-fulvous-whistling-duck"
+      ],
+      "note": "Fulvous Whistling-Ducks can nest in winter, so the date does not show the age."
+    },
+    {
+      "taxon": "fulvous-whistling-duck",
+      "kind": "young",
+      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-fulvous-whistling-duck"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "muscovy-duck",
+      "kind": "drake-water",
+      "searches": ["inat-adults", "fws-pages"],
+      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
+    },
+    {
+      "taxon": "muscovy-duck",
+      "kind": "drake-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
+    },
+    {
+      "taxon": "muscovy-duck",
+      "kind": "hen-water",
+      "searches": ["inat-adults", "fws-pages"],
+      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
+    },
+    {
+      "taxon": "muscovy-duck",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
+    },
+    {
+      "taxon": "muscovy-duck",
+      "kind": "young",
+      "searches": ["inat-young", "fws-pages"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "american-black-duck",
+      "kind": "hen-water",
+      "searches": ["inat-adults", "fws-pages"]
+    },
+    {
+      "taxon": "american-black-duck",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "mottled-duck",
+      "kind": "drake-water",
+      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-mottled-duck"],
+      "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
+    },
+    {
+      "taxon": "mottled-duck",
+      "kind": "drake-flight",
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-mottled-duck"
+      ],
+      "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
+    },
+    {
+      "taxon": "mottled-duck",
+      "kind": "hen-water",
+      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-mottled-duck"],
+      "note": "Only hens with ducklings are surely adults."
+    },
+    {
+      "taxon": "mottled-duck",
+      "kind": "hen-flight",
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-mottled-duck"
+      ],
+      "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
+    },
+    {
+      "taxon": "mottled-duck",
+      "kind": "young",
+      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-mottled-duck"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "mexican-duck",
+      "kind": "drake-flight",
+      "searches": ["inat-adults", "inat-flight", "inat-every-photo"],
+      "note": "Most photos show flocks that are too far away."
+    },
+    {
+      "taxon": "mexican-duck",
+      "kind": "hen-water",
+      "searches": ["inat-adults", "inat-every-photo"]
+    },
+    {
+      "taxon": "mexican-duck",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "inat-every-photo"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "mexican-duck",
+      "kind": "young",
+      "searches": ["inat-young", "inat-every-photo"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "blue-winged-teal",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "blue-winged-teal",
+      "kind": "young",
+      "searches": ["inat-young", "fws-pages"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "cinnamon-teal",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "cinnamon-teal",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "cinnamon-teal",
+      "kind": "young",
+      "searches": ["inat-young", "fws-pages"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "green-winged-teal",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "green-winged-teal",
+      "kind": "young",
+      "searches": ["inat-young", "fws-pages"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "canvasback",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "redhead",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "ring-necked-duck",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "tufted-duck",
+      "kind": "drake-flight",
+      "searches": ["inat-adults", "inat-flight"],
+      "note": "Most photos show flocks that are too far away."
+    },
+    {
+      "taxon": "tufted-duck",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "greater-scaup",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "greater-scaup",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "lesser-scaup",
+      "kind": "drake-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Most photos show flocks that are too far away."
+    },
+    {
+      "taxon": "lesser-scaup",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "lesser-scaup",
+      "kind": "young",
+      "searches": ["inat-young", "fws-pages"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "spectacled-eider",
+      "kind": "hen-water",
+      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-spectacled-eider"],
+      "note": "Commons has more photos by the U.S. Fish and Wildlife Service, which Commons did not let a program load on this day: files 162596115 and 162587431."
+    },
+    {
+      "taxon": "spectacled-eider",
+      "kind": "hen-flight",
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-spectacled-eider"
+      ],
+      "note": "Commons has more photos by the U.S. Fish and Wildlife Service, which Commons did not let a program load on this day: files 162595772 and 162596099 (hens taking off)."
+    },
+    {
+      "taxon": "spectacled-eider",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "inat-every-photo", "fws-pages", "commons-spectacled-eider"],
+      "note": "Drakes spend the summer molt far out at sea, where nobody photographs them."
+    },
+    {
+      "taxon": "spectacled-eider",
+      "kind": "young",
+      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-spectacled-eider"],
+      "note": "Commons has more photos by the U.S. Fish and Wildlife Service, which Commons did not let a program load on this day: files 162587431, 162593052, and 162575400 (hens with broods)."
+    },
+    {
+      "taxon": "stellers-eider",
+      "kind": "hen-water",
+      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-stellers-eider"],
+      "note": "The clearest photos show birds of a zoo or an aquarium, or hens whose age is not visible."
+    },
+    {
+      "taxon": "stellers-eider",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "inat-every-photo", "fws-pages", "commons-stellers-eider"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "stellers-eider",
+      "kind": "young",
+      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-stellers-eider"],
+      "note": "No photo of ducklings with an accepted license."
+    },
+    {
+      "taxon": "surf-scoter",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "surf-scoter",
+      "kind": "young",
+      "searches": ["inat-young", "fws-pages"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+    },
+    {
+      "taxon": "white-winged-scoter",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "black-scoter",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "bufflehead",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "common-goldeneye",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "barrows-goldeneye",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "barrows-goldeneye",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "hooded-merganser",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+    },
+    {
+      "taxon": "hooded-merganser",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "common-merganser",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "red-breasted-merganser",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+    },
+    {
+      "taxon": "ruddy-duck",
+      "kind": "drake-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Ruddy Ducks rarely fly by day, and photos of the takeoff are blurred."
+    },
+    {
+      "taxon": "ruddy-duck",
+      "kind": "hen-flight",
+      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "note": "Ruddy Ducks rarely fly by day, and photos of the takeoff are blurred."
+    },
+    {
+      "taxon": "american-coot",
+      "kind": "adult-flight",
+      "searches": ["inat-flight", "fws-pages", "commons-american-coot"],
+      "note": "Coots mostly run over the water. The few photos of flying ones do not show the age."
+    }
+  ]
+}

@@ -1,4 +1,12 @@
-import type { PackManifest, PhotoTags, Region, SpeciesGroup, Taxon } from '../content/schema';
+import type {
+  PackManifest,
+  Photo,
+  PhotoKind,
+  PhotoTags,
+  Region,
+  SpeciesGroup,
+  Taxon,
+} from '../content/schema';
 import { readTraits, sexesLookAlike, type TraitTaxon } from '../content/traits';
 import { namedSpecies, type Attempt } from './attempt';
 
@@ -10,16 +18,7 @@ export const streakStart = 5;
 /** A category is finished with right answers on this many photos, without a miss in between. */
 export const photosPerCategory = 3;
 
-export type Category =
-  | 'drake-water'
-  | 'drake-flight'
-  | 'hen-water'
-  | 'hen-flight'
-  | 'eclipse'
-  | 'young'
-  | 'adult-water'
-  | 'adult-ground'
-  | 'adult-flight';
+export type Category = PhotoKind;
 
 export const categoryNames: Record<Category, string> = {
   'drake-water': 'Drakes on the water',
@@ -79,6 +78,25 @@ export function categorize(tags: PhotoTags, taxon: TraitTaxon): Category | null 
   // A drake in neither plumage, such as one still molting, counts toward no category.
   if (sex === 'drake' && taxon.hasEclipse && eclipse === undefined) return null;
   return sex === undefined ? null : place && `${sex}-${place}`;
+}
+
+export interface PhotoGap {
+  category: Category;
+  /** How many more photos it takes to finish the category. */
+  missing: number;
+}
+
+/** The kinds of photos that a species has too few of to be mastered. */
+export function listPhotoGaps(
+  photos: readonly Pick<Photo, 'tags'>[],
+  taxon: TraitTaxon,
+): PhotoGap[] {
+  return categoriesOf(taxon)
+    .map((category) => {
+      const suitable = photos.filter(({ tags }) => categorize(tags, taxon) === category);
+      return { category, missing: photosPerCategory - suitable.length };
+    })
+    .filter(({ missing }) => missing > 0);
 }
 
 export interface SpeciesRecord {
@@ -233,10 +251,7 @@ export function listJournal(
         category,
         known: Math.min(photosPerCategory, record?.known.get(category)?.size ?? 0),
       })),
-      hasEnoughPhotos: categories.every((category) => {
-        const suitable = own.filter(({ tags }) => categorize(tags, taxon) === category);
-        return new Set(suitable.map(({ id }) => id)).size >= photosPerCategory;
-      }),
+      hasEnoughPhotos: listPhotoGaps(own, taxon).length === 0,
     });
   }
 

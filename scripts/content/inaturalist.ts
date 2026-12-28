@@ -17,9 +17,10 @@ const openDataPhotoUrl =
 const sexAnnotation = 9;
 const sexValues = { female: 10, male: 11 } as const;
 const lifeStageAnnotation = 1;
-const lifeStageNames = new Map([
-  [2, 'adult'],
-  [8, 'juvenile'],
+const lifeStageValues = { adult: 2, juvenile: 8 } as const;
+const lifeStageNames = new Map<number, string>([
+  [lifeStageValues.adult, 'adult'],
+  [lifeStageValues.juvenile, 'juvenile'],
 ]);
 const sexNames = new Map<number, string>([
   [sexValues.female, 'female'],
@@ -97,7 +98,7 @@ export interface Candidate {
 }
 
 export interface CandidateResult {
-  /** Observations on iNaturalist that match the search, of which one page was read. */
+  /** Observations on iNaturalist that match the search, of which only some were read. */
   totalObservations: number;
   candidates: Candidate[];
   /** How many photos were rejected, by reason. */
@@ -108,10 +109,18 @@ export interface CandidateQuery {
   /** DuckDeck's taxon ID. */
   taxon: string;
   inaturalistTaxonId: number;
-  /** Observations to read, up to 200. An observation can have several photos. */
+  /** Observations to read on each page, up to 200. An observation can have several photos. */
   limit: number;
+  /** Which page to read, starting from 1. */
+  page?: number | undefined;
   order: 'votes' | 'random' | 'created_at';
   sex?: 'female' | 'male' | undefined;
+  /** iNaturalist's search takes one mark at a time, so it cannot be combined with the sex. */
+  stage?: 'adult' | 'juvenile' | undefined;
+  /** Months in which the bird was seen, from 1 to 12. */
+  months?: readonly number[] | undefined;
+  /** A word in the photographer's notes, tags, or place, such as "flight". */
+  text?: string | undefined;
   /** iNaturalist place ID. */
   place?: number | undefined;
 }
@@ -127,7 +136,13 @@ export function buildObservationsUrl(query: CandidateQuery): string {
   if (query.sex) {
     params.set('term_id', String(sexAnnotation));
     params.set('term_value_id', String(sexValues[query.sex]));
+  } else if (query.stage) {
+    params.set('term_id', String(lifeStageAnnotation));
+    params.set('term_value_id', String(lifeStageValues[query.stage]));
   }
+  if (query.page !== undefined && query.page > 1) params.set('page', String(query.page));
+  if (query.months) params.set('month', query.months.join(','));
+  if (query.text !== undefined) params.set('q', query.text);
   if (query.place !== undefined) params.set('place_id', String(query.place));
   return `${apiUrl}?${params.toString()}`;
 }
@@ -135,11 +150,12 @@ export function buildObservationsUrl(query: CandidateQuery): string {
 /**
  * Picks usable photos out of an API response. The search already asks for accepted licenses, but it
  * matches whole observations, whose photos can each have a different license, so every photo is
- * checked again here.
+ * checked again here. Photos that are already in the content are left out.
  */
 export function selectCandidates(
   response: unknown,
   query: Pick<CandidateQuery, 'taxon' | 'inaturalistTaxonId'>,
+  known: ReadonlySet<number> = new Set(),
 ): CandidateResult {
   const { total_results, results } = responseSchema.parse(response);
   const candidates: Candidate[] = [];
@@ -168,6 +184,7 @@ export function selectCandidates(
       )
         reject('different taxon');
       else if (!license) reject(`license: ${photo.license_code ?? 'all rights reserved'}`);
+      else if (known.has(photo.id)) reject('already in the content');
       else if (!photo.attribution) reject('no attribution');
       else if (!start || !extension) reject('not in the open data images');
       else {
@@ -219,6 +236,27 @@ async function fetchJson(url: string): Promise<unknown> {
   return response.json();
 }
 
-export async function fetchCandidates(query: CandidateQuery): Promise<CandidateResult> {
-  return selectCandidates(await fetchJson(buildObservationsUrl(query)), query);
+/**
+ * Searches iNaturalist, page after page. Photos that are already in the content, by the number in
+ * their image URL, are left out.
+ */
+export async function fetchCandidates(
+  query: CandidateQuery,
+  pages = 1,
+  known: ReadonlySet<number> = new Set(),
+): Promise<CandidateResult> {
+  const result: CandidateResult = { totalObservations: 0, candidates: [], rejected: {} };
+  for (let page = query.page ?? 1; page < (query.page ?? 1) + pages; page += 1) {
+    const url = buildObservationsUrl({ ...query, page });
+    const found = selectCandidates(await fetchJson(url), query, known);
+    result.totalObservations = found.totalObservations;
+    result.candidates.push(...found.candidates);
+    for (const [reason, count] of Object.entries(found.rejected)) {
+      result.rejected[reason] = (result.rejected[reason] ?? 0) + count;
+    }
+    // iNaturalist asks for no more than about one request per second.
+    await wait(1000);
+    if (page * query.limit >= found.totalObservations) break;
+  }
+  return result;
 }

@@ -212,6 +212,7 @@ export function makeLibrary(): ContentLibrary {
       states: [makeStateRegulations()],
       ceilings: [],
     },
+    photoSearches: { searches: [], gaps: [] },
   };
 }
 

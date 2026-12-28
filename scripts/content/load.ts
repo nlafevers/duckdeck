@@ -9,6 +9,7 @@ import {
   playerResultsSchema,
   lookAlikeGroupSchema,
   packSchema,
+  photoSearchesSchema,
   regionSetSchema,
   sourceSchema,
   stateRegulationsSchema,
@@ -77,6 +78,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     federal,
     states,
     ceilings,
+    photoSearches,
   ] = await Promise.all([
     readRecords(path.join(dir, 'sources.json'), z.array(sourceSchema)),
     readFolder('taxa', z.array(taxonSchema)),
@@ -89,6 +91,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
     readRecords(path.join(dir, 'regulations/federal.json'), federalRegulationsSchema),
     readFolder('regulations/states', stateRegulationsSchema),
     readFolder('regulations/flyways', federalCeilingsSchema),
+    readRecords(path.join(dir, 'photo-searches.json'), photoSearchesSchema),
   ]);
 
   return {
@@ -103,6 +106,7 @@ export async function loadContent(dir: string = contentDir): Promise<LoadedConte
       difficulty: results[0]?.difficulty ?? { bird: {}, view: {}, photo: {}, question: {} },
       lookAlikeChanges: results[0]?.lookAlikes ?? { added: [], removed: [] },
       regulations: { federal: federal[0] ?? null, states, ceilings },
+      photoSearches: photoSearches[0] ?? { searches: [], gaps: [] },
     },
     problems,
   };

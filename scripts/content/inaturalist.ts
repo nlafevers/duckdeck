@@ -1,16 +1,17 @@
 import { setTimeout as wait } from 'node:timers/promises';
 import { z } from 'zod';
+import {
+  acceptedLicenses,
+  countIdentifications,
+  identificationSchema,
+  sourceUrlOf,
+  type Identified,
+} from '../../src/content/inaturalist';
 import { otherForm, type PhotoLicense, type Taxon } from '../../src/content/schema';
 
 const apiUrl = 'https://api.inaturalist.org/v1/observations';
 const openDataPhotoUrl =
   /^(https:\/\/inaturalist-open-data\.s3\.amazonaws\.com\/photos\/\d+\/)\w+(\.(?:jpg|JPG|jpeg|png))$/;
-
-/** The iNaturalist licenses DuckDeck accepts (D-005). Everything else is rejected. */
-const acceptedLicenses = new Map<string, PhotoLicense>([
-  ['cc0', 'CC0-1.0'],
-  ['cc-by', 'CC-BY-4.0'],
-]);
 
 // iNaturalist's IDs for the observation annotations "Sex" and "Life Stage".
 const sexAnnotation = 9;
@@ -35,20 +36,7 @@ const responseSchema = z.object({
       observed_on: z.string().nullish(),
       taxon: z.object({ id: z.int(), ancestor_ids: z.array(z.int()).default([]) }).nullish(),
       user: z.object({ login: z.string(), name: z.string().nullish() }),
-      identifications: z
-        .array(
-          z.object({
-            current: z.boolean(),
-            user: z.object({ login: z.string() }),
-            taxon: z.object({
-              id: z.int(),
-              ancestor_ids: z.array(z.int()).default([]),
-              rank: z.string().optional(),
-            }),
-            disagreement: z.boolean().nullish(),
-          }),
-        )
-        .default([]),
+      identifications: z.array(identificationSchema).default([]),
       annotations: z
         .array(z.object({ controlled_attribute_id: z.int(), controlled_value_id: z.int() }))
         .default([]),
@@ -67,29 +55,12 @@ const responseSchema = z.object({
 type Observation = z.infer<typeof responseSchema>['results'][number];
 
 /**
- * How many people besides the observer name the species, and how many name something else. Someone
- * who only names the genus or family does neither, unless they say that the species is wrong.
- */
-export function countIdentifications(
-  { user, identifications }: Pick<Observation, 'user' | 'identifications'>,
-  inaturalistTaxonId: number,
-): { agreeing: number; disagreeing: number } {
-  const others = identifications.filter((id) => id.current && id.user.login !== user.login);
-  const names = ({ taxon }: (typeof others)[number]) =>
-    taxon.id === inaturalistTaxonId || taxon.ancestor_ids.includes(inaturalistTaxonId);
-  return {
-    agreeing: others.filter(names).length,
-    disagreeing: others.filter((id) => !names(id) && !isBroader(id, others.find(names))).length,
-  };
-}
-
-/**
  * How many people besides the observer name the form that a photo is tagged with, and how many name
  * another form or a cross between two (D-077). Someone who only names the species does neither,
  * unless they say that the form is wrong.
  */
 export function countFormIdentifications(
-  { user, identifications }: Pick<Observation, 'user' | 'identifications'>,
+  { user, identifications }: Identified,
   { forms, inaturalistTaxonId }: Pick<Taxon, 'forms' | 'inaturalistTaxonId'>,
   form: string,
 ): { agreeing: number; disagreeing: number } {
@@ -106,14 +77,6 @@ export function countFormIdentifications(
   });
   const agreeing = named.filter((name) => name === form).length;
   return { agreeing, disagreeing: named.length - agreeing };
-}
-
-/** Whether someone only named a larger group that the species belongs to. */
-function isBroader(
-  { taxon, disagreement }: Observation['identifications'][number],
-  species: Observation['identifications'][number] | undefined,
-): boolean {
-  return !disagreement && (species?.taxon.ancestor_ids.includes(taxon.id) ?? false);
 }
 
 /** A photo that may be curated: its license is accepted, but no one has looked at it yet. */
@@ -212,7 +175,7 @@ export function selectCandidates(
         candidates.push({
           taxon: query.taxon,
           photoId: photo.id,
-          sourceUrl: `https://www.inaturalist.org/observations/${String(observation.id)}`,
+          sourceUrl: sourceUrlOf(observation.id),
           imageUrl: `${start}large${extension}`,
           author,
           license,

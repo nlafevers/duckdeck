@@ -2,7 +2,7 @@
 
 The service keeps players' accounts, so that they can take their progress to other devices. It is a Cloudflare Worker with a D1 database, on the free plan (D-098). What an account holds and why is in D-095 to D-097 and in `DESIGN.md` §5.3.
 
-It also picks the round of the daily challenge, scores it, and keeps the leaderboard (D-103, D-104). For the questions it reads `daily/pool.json` from the live site.
+It also picks the round of the daily challenge, scores it, and keeps the leaderboard (D-103, D-104). For the questions it reads `daily/pool.json` from the live site. When a player shares a photo, it asks iNaturalist about the license and the species, and keeps a list for the monthly workflow (D-105).
 
 | Path             | Purpose                                                     |
 | :--------------- | :---------------------------------------------------------- |
@@ -27,7 +27,7 @@ It needs two repository secrets: `R2_ACCOUNT_ID`, which the photos use too, and 
 
 ## Results of All Players
 
-The workflow **Results of all players** reads the answers once a month, with the same two secrets (D-099). It opens a pull request, which the repository has to allow once: under [Settings, Actions, General](https://github.com/nlafevers/duckdeck/settings/actions), check **Allow GitHub Actions to create and approve pull requests**. What to do with the pull request is in [`content/README.md`](../content/README.md).
+The workflow **Results of all players** reads the answers once a month, with the same two secrets (D-099). It also adds the photos that players shared to `content/shared-photos.json`. It opens a pull request, which the repository has to allow once: under [Settings, Actions, General](https://github.com/nlafevers/duckdeck/settings/actions), check **Allow GitHub Actions to create and approve pull requests**. What to do with the pull request is in [`content/README.md`](../content/README.md).
 
 ## When a Player Writes
 

@@ -380,11 +380,12 @@ Player's phone ◀──▶ duckdeck-accounts.obnubil8.click    (Cloudflare Work
 - **Shared results**: once a month, a workflow on GitHub reads the answers of all accounts without their player numbers, works out difficulties, look-alikes, and doubtful photos, and opens a pull request with `content/results.json` and a report. The maintainer merges it (D-099). Nothing about a single player leaves the workflow's computer.
 - **Daily challenge**: the site build writes `daily/pool.json`, with every question that the challenge can ask and its points. The first request of a day makes the service pick ten of them and store the round, so that everyone gets the same one, also when the site changes during the day (D-103). The app gets the questions without the answers and shows the photos from its own packs.
 - **Leaderboard**: players who joined send their ten answers. The service works out the points itself, takes only the first answers of a day, and keeps the sums for the week and the month (D-104). Rounds, scores, and sums are deleted after 62 days, and a player's at once when they leave.
+- **Photos from players**: players upload photos to iNaturalist under CC0 or CC BY and share the link (D-105). The service checks the license and the species, and keeps the number of the observation without who shared it. The monthly workflow adds new ones to `content/shared-photos.json`, and then they are looked at and tagged like all other photos.
 - **Hosting**: Cloudflare's free plan (D-098). The code is in `service/`, and [`service/README.md`](service/README.md) says how to run it.
 
 ### 5.4 Later phases
 
-- **Phase 4, community cards**: uploads with a required CC0 or CC BY license grant, identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
+- **Phase 4, community cards**: identification review by the community (players answer the full question about a new photo, and their answers are counted like a poll) and moderators, and new cards starting as "provisional" until enough players have answered them.
 - **App stores**: the same code can be wrapped (e.g. with Capacitor) for the Apple and Google stores if players ask for it (D-003).
 
 ---

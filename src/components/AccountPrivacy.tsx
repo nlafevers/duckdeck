@@ -23,6 +23,10 @@ export function AccountPrivacy() {
           only if you join the leaderboard of the daily challenge: a made-up name that you pick from
           a list, and your points for each day
         </li>
+        <li>
+          only if you share a photo from iNaturalist: the number of the observation and the species,
+          but not that it came from you
+        </li>
       </ul>
       <p>
         <strong>What it does not keep:</strong> your name, your email address, your age, your
@@ -37,7 +41,8 @@ export function AccountPrivacy() {
       <p>
         <strong>What others can see:</strong> nothing, unless you join the leaderboard. Then
         everyone who opens DuckDeck can see your made-up name, your place, and your points for the
-        week and the month. When you leave it, your name and your points are deleted at once.
+        week and the month. When you leave it, your name and your points are deleted at once. The
+        list of shared photos is public too, but it does not say who shared them.
       </p>
       <p>
         <strong>Where it is:</strong> at Cloudflare, the company that also stores the photos. Like

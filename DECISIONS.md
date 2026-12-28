@@ -1074,3 +1074,17 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - The privacy note says what others can see. Its version becomes 3, so players with an account are asked to agree again.
 - **Alternatives considered:** Everyone with an account (children would be shown without having asked for it); names that players type (they can say who somebody is, or hurt others); a list for all time (new players could never catch up).
 - **Consequences:** The list is short at first. Players can make several accounts, or play again on another device without signing in, so the leaderboard is for fun and not proof of skill. Until a player agrees to the new note, their progress is not sent.
+
+## D-105: Take photos from players through iNaturalist (2026-12-28)
+
+- **Status:** accepted
+- **Context:** Players should be able to add photos. A photo can show people or places, CC BY needs a name to credit, somebody has to name the bird, and accounts hold nothing personal because children have them too (D-095).
+- **Decision:**
+  - Players upload their photos to iNaturalist under CC0 or CC BY, and paste the link in DuckDeck. The app explains the steps, what the license means, and that iNaturalist is for people from 13 years on, or with a parent.
+  - The app sends only the number of the observation. The service asks iNaturalist about it, and accepts it only if the bird is wild, is a species that DuckDeck has, and has at least one photo with an accepted license. Otherwise it says what is missing and keeps nothing.
+  - The service keeps the number, the species, and the month, but not who shared it, because an observation leads to a person's profile. Only the player's device remembers what was shared from it, and shows when a photo is in the game. The service deletes its list after a year.
+  - The monthly run (D-099) puts new ones on the list in `content/shared-photos.json`, in its pull request. From there they go the same way as every other photo: somebody looks at them, tags them, and they need the same agreement on the species (D-067).
+  - The privacy note names the list. Its version becomes 4.
+- **Changes:** The upload to DuckDeck that Phase 4 was planned with.
+- **Alternatives considered:** Uploading to DuckDeck (somebody has to look at every photo before others see it, copyright complaints need a registered contact, the privacy rules for children would have to change, and players would have to name the birds); reading the player's iNaturalist profile (it would tie the account to a person); no photos from players.
+- **Consequences:** It costs nothing, and uses a source that is already approved. Players need a second account and have to change a setting there. A shared photo is in the game after weeks rather than minutes. DuckDeck cannot tell whether the player who shares a photo took it, but the license comes from the person who uploaded it. Anyone can share the photo of somebody else, which does no harm, because its license allows it.

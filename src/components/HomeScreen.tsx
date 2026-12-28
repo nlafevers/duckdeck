@@ -42,6 +42,7 @@ interface HomeScreenProps {
   onSettings: () => void;
   onDownloads: () => void;
   onAccount: () => void;
+  onSharePhoto: () => void;
   onPrivacy: () => void;
   onAbout: () => void;
   onCredits: () => void;
@@ -115,6 +116,7 @@ export function HomeScreen({
   onSettings,
   onDownloads,
   onAccount,
+  onSharePhoto,
   onPrivacy,
   onAbout,
   onCredits,
@@ -214,6 +216,9 @@ export function HomeScreen({
             </button>
             <button type="button" className="button button--quiet" onClick={onAccount}>
               Account
+            </button>
+            <button type="button" className="button button--quiet" onClick={onSharePhoto}>
+              Share your photos
             </button>
           </div>
         </>

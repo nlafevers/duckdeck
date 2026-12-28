@@ -1,11 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
-import {
-  buildObservationsUrl,
-  countFormIdentifications,
-  countIdentifications,
-  selectCandidates,
-} from './inaturalist';
+import { countIdentifications } from '../../src/content/inaturalist';
+import { buildObservationsUrl, countFormIdentifications, selectCandidates } from './inaturalist';
 
 const query = { taxon: 'mallard', inaturalistTaxonId: 6930 };
 

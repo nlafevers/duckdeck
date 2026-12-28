@@ -8,6 +8,7 @@ import { serviceUrl } from './account/service';
 import { toLocalDate } from './daily/dates';
 import { buildDailyPool } from './daily/pool';
 import { nameSchema, type DailyRound } from './daily/protocol';
+import type { Verdict } from './sharing/protocol';
 import { confirmTable, elsewhere, emptyTable, setBagLimit } from './game/bag-limits';
 import { collection } from './packs/collection';
 import { FakeCache } from './offline/fake-cache';
@@ -17,6 +18,7 @@ import { listAttempts, recordAttempt } from './storage/attempt-log';
 import { listHunts, recordHunt } from './storage/hunt-log';
 import { saveAccount } from './storage/saved-account';
 import { saveDaily } from './storage/saved-daily';
+import { loadSharedPhotos, saveSharedPhotos } from './storage/saved-shared-photos';
 import { saveBagLimits } from './storage/saved-bag-limits';
 import { listSurveys, recordSurvey } from './storage/survey-log';
 
@@ -803,6 +805,87 @@ describe('the daily challenge', () => {
     await openDaily();
     expect(screen.getByRole('alert')).toHaveTextContent('open it again to update');
     expect(screen.queryByRole('button', { name: /Start/ })).not.toBeInTheDocument();
+  });
+});
+
+describe('sharing photos', () => {
+  const [inPack] = manifest.photos;
+  let verdict: Verdict;
+  let asked: unknown[];
+
+  beforeEach(() => {
+    asked = [];
+    vi.mocked(fetch).mockImplementation((input, init) => {
+      if (input === `${serviceUrl}/photos`) {
+        asked.push(typeof init?.body === 'string' ? JSON.parse(init.body) : null);
+        return Promise.resolve(Response.json(verdict));
+      }
+      if (typeof input === 'string' && input.startsWith(serviceUrl)) {
+        return Promise.reject(new TypeError('Failed to fetch'));
+      }
+      return Promise.resolve(Response.json(manifest));
+    });
+  });
+
+  async function openSharing() {
+    render(<App />);
+    await userEvent.click(await screen.findByRole('button', { name: 'Share your photos' }));
+    expect(screen.getByRole('heading', { name: 'Share your photos' })).toHaveFocus();
+  }
+
+  async function shareLink(link: string) {
+    const box = screen.getByRole('textbox', { name: 'Link to your observation' });
+    await userEvent.clear(box);
+    await userEvent.type(box, link);
+    await userEvent.click(screen.getByRole('button', { name: 'Share' }));
+  }
+
+  it('explains the license to everyone, and needs an account for the link', async () => {
+    await openSharing();
+    const steps = screen.getByRole('region', { name: 'How it works' });
+    expect(steps).toHaveTextContent('choose CC BY or CC0');
+    expect(steps).toHaveTextContent('You cannot take either one back');
+    expect(steps).toHaveTextContent('13 or older');
+    expect(screen.queryByRole('textbox')).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Account' }));
+    expect(screen.getByRole('heading', { name: 'Account' })).toBeInTheDocument();
+  });
+
+  it('sends only the number, and lists the photo on this device', async () => {
+    saveAccount({ session: 'secret', number: '1234ABCD', cursor: 0 });
+    verdict = { result: 'shared', taxon: 'mallard', photos: 2, agreeing: 0 };
+    await openSharing();
+    await shareLink('https://www.inaturalist.org/observations/987654?tab=photos');
+    expect(await screen.findByRole('status')).toHaveTextContent(
+      /your 2 photos of this bird: Mallard.*two other people/,
+    );
+    expect(asked).toEqual([{ observation: 987654 }]);
+    const list = screen.getByRole('region', { name: 'Shared from this device' });
+    expect(within(list).getByRole('listitem')).toHaveTextContent('Mallard: not in the game yet');
+    expect(loadSharedPhotos()).toEqual([{ observation: 987654, taxon: 'mallard' }]);
+  });
+
+  it('says why a photo cannot be used, and remembers nothing', async () => {
+    saveAccount({ session: 'secret', number: '1234ABCD', cursor: 0 });
+    await openSharing();
+    await shareLink('https://example.com/duck.jpg');
+    expect(await screen.findByRole('alert')).toHaveTextContent('not a link to an observation');
+    expect(asked).toEqual([]);
+    verdict = { result: 'license' };
+    await shareLink('987654');
+    await waitFor(() => {
+      expect(screen.getByRole('alert')).toHaveTextContent('Change it to CC BY or CC0');
+    });
+    expect(loadSharedPhotos()).toEqual([]);
+  });
+
+  it('says when a shared photo is in the game', async () => {
+    const observation = Number(inPack?.sourceUrl.split('/').at(-1));
+    saveSharedPhotos([{ observation, taxon: 'mallard' }]);
+    await openSharing();
+    expect(screen.getByRole('region', { name: 'Shared from this device' })).toHaveTextContent(
+      'Mallard: in the game',
+    );
   });
 });
 

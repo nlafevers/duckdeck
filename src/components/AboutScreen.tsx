@@ -1,14 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { appVersion } from '../app-version';
 import { reportAddress, repository } from './addresses';
-
-function OutsideLink({ href, children }: { href: string; children: string }) {
-  return (
-    <a href={href} target="_blank" rel="noreferrer">
-      {children}
-    </a>
-  );
-}
+import { OutsideLink } from './OutsideLink';
 
 interface AboutScreenProps {
   /** Whether any photo's label still waits for an expert. */

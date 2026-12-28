@@ -8,4 +8,5 @@ export interface Env {
   SIGN_IN_LIMIT: Pick<RateLimit, 'limit'>;
   ACCOUNT_LIMIT: Pick<RateLimit, 'limit'>;
   DAILY_LIMIT: Pick<RateLimit, 'limit'>;
+  SHARE_LIMIT: Pick<RateLimit, 'limit'>;
 }

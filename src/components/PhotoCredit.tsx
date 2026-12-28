@@ -2,7 +2,7 @@ import { licenseLinks } from '../content/licenses';
 import type { Photo } from '../content/schema';
 
 interface PhotoCreditProps {
-  photo: Photo;
+  photo: Pick<Photo, 'attribution' | 'license' | 'sourceUrl'>;
   cropped: boolean;
   /** The photo's own page names the species, so its link waits until the player has answered. */
   showSource: boolean;

@@ -17,6 +17,7 @@ import { OutgrownScreen } from './components/OutgrownScreen';
 import { HomeNotices } from './components/HomeNotices';
 import { OfflineScreen } from './components/OfflineScreen';
 import { PrivacyScreen } from './components/PrivacyScreen';
+import { ReviewScreen } from './components/ReviewScreen';
 import { RoundScreen } from './components/RoundScreen';
 import { SettingsScreen } from './components/SettingsScreen';
 import { SharePhotoScreen } from './components/SharePhotoScreen';
@@ -30,7 +31,7 @@ import type { PackManifest, Taxon } from './content/schema';
 import { toLocalDate } from './daily/dates';
 import { isDaily, measureDaily, toQuestions } from './daily/play';
 import { dailyBirdSet } from './daily/protocol';
-import { createPlayer, type StartingLevel } from './engine/player';
+import { createPlayer, isSkillKnown, type StartingLevel } from './engine/player';
 import {
   createAttempt,
   createHuntAttempt,
@@ -50,7 +51,7 @@ import {
 import { createChallenge, listBirdSets } from './game/challenge';
 import { listSpecialStreaks, type SpecialStreak } from './game/challenge-awards';
 import { findComparison } from './game/comparison';
-import { buildDeck } from './game/deck';
+import { buildDeck, onlyTested } from './game/deck';
 import {
   listFilterOptions,
   resolveFilters,
@@ -111,7 +112,7 @@ import { useAttempts } from './storage/use-attempts';
 import { useRecords } from './storage/use-records';
 
 type Screen =
-  | { name: 'home' | 'about' | 'account' | 'share-photo' }
+  | { name: 'home' | 'about' | 'account' | 'share-photo' | 'review' }
   | { name: 'daily'; date: string }
   | { name: 'settings' }
   | { name: 'bag-limits'; from: 'settings' | 'hunt-setup' }
@@ -341,7 +342,9 @@ export function App() {
   const dailyProgress = daily && measureDaily(daily.round, attempts ?? noAttempts);
   const dailyQuestions = daily && toQuestions(daily.round, fullDeck, fullDeck.corrections);
   const playable = isPlayable(deck, roundLength);
-  const birdSets = useMemo(() => listBirdSets(deck, lookAlikeGroups), [deck]);
+  /** For the challenges. */
+  const testedDeck = useMemo(() => onlyTested(deck), [deck]);
+  const birdSets = useMemo(() => listBirdSets(testedDeck, lookAlikeGroups), [testedDeck]);
   /** The first set when the player's flyways and packs no longer have the saved one. */
   const birdSet = birdSets.find(({ id }) => id === savedChallenge.birds) ?? birdSets[0];
   /** The table of the place that the player chose last, once they have confirmed it. */
@@ -361,15 +364,15 @@ export function App() {
       huntRegion === null || huntRegion === elsewhere
         ? filters.flyways
         : findFlyways(regions, huntRegion);
-    const full = buildHuntDeck(manifests, flyways, collection);
+    const full = onlyTested(buildHuntDeck(manifests, flyways, collection));
     return usablePhotos ? onlyStored(full, usablePhotos) : full;
   }, [manifests, filters.flyways, huntRegion, usablePhotos]);
   const huntChoices = useMemo(() => listHuntChoices(huntDeck, huntRules), [huntDeck, huntRules]);
   /** With bags that this place has. */
   const huntSettings = { ...savedHunt, bags: resolveBags(huntChoices, savedHunt.bags) };
   const surveyPhotos = useMemo(
-    () => listSurveyPhotos(deck, { sexes: surveySettings.sexes }),
-    [deck, surveySettings.sexes],
+    () => listSurveyPhotos(testedDeck, { sexes: surveySettings.sexes }),
+    [testedDeck, surveySettings.sexes],
   );
   const surveyValue = highestValue({ settings: surveySettings, suggestNames }, surveyPhotos);
   const streak = practiceStreak(attempts ?? noAttempts, now);
@@ -459,7 +462,7 @@ export function App() {
   }
 
   function startSurvey() {
-    const survey = planSurvey(deck, surveySettings, { player: stats.player, suggestNames });
+    const survey = planSurvey(testedDeck, surveySettings, { player: stats.player, suggestNames });
     if (survey.photos.length === 0) return;
     setAnswersUnsaved(false);
     setScreen({ name: 'survey', survey, startedAt: new Date() });
@@ -515,7 +518,7 @@ export function App() {
 
   function playChallenge() {
     if (!birdSet) return;
-    const questions = createChallenge(deck, birdSet, savedChallenge, {
+    const questions = createChallenge(testedDeck, birdSet, savedChallenge, {
       length: roundLength,
       player: stats.player,
       suggestNames,
@@ -607,6 +610,9 @@ export function App() {
           onDownloads={openDownloads}
           onAccount={() => {
             setScreen({ name: 'account' });
+          }}
+          onReview={() => {
+            setScreen({ name: 'review' });
           }}
           onSharePhoto={() => {
             setScreen({ name: 'share-photo' });
@@ -778,6 +784,19 @@ export function App() {
         />
       );
 
+    case 'review':
+      return (
+        <ReviewScreen
+          birds={collection}
+          session={account?.session ?? null}
+          isSkillKnown={isSkillKnown(stats.player)}
+          onAccount={() => {
+            setScreen({ name: 'account' });
+          }}
+          onDone={goHome}
+        />
+      );
+
     case 'credits':
       return <CreditsScreen manifests={manifests} onDone={goHome} />;
 
@@ -916,7 +935,7 @@ export function App() {
               return;
             }
             const photos = seen.map(({ photo }) => photo);
-            const list = survey.settings.naming === 'list' ? drawList(photos, deck) : [];
+            const list = survey.settings.naming === 'list' ? drawList(photos, testedDeck) : [];
             setScreen({ name: 'survey-report', survey, startedAt, seen, list });
           }}
         />

@@ -200,8 +200,8 @@ export function QuestionView({
           )}
           {photo.isNew && (
             <p className="new-photo">
-              <strong>New photo.</strong> Few players have seen it, so DuckDeck is still finding out
-              how hard it is.
+              <strong>New photo.</strong> We know the species, but not yet how hard it is to
+              identify.
             </p>
           )}
           <PhotoCredit photo={photo} cropped={card.crop !== null} showSource={answered !== null} />

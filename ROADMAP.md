@@ -1275,7 +1275,7 @@ Found in the repository on 2026-12-29:
 - The latest release is 1.0.0, from before four of the five packs, the challenges for hunts and surveys, and accounts (DD-6.6).
 - 21 of 290 commits have no scope, and 5 subjects are longer than 72 characters. Their authors and committers are right (DD-6.6).
 
-- [ ] **DD-6.1** Regular updates for the software packages
+- [-] **DD-6.1** Regular updates for the software packages
   - **Detail:** ready
   - **Goal:** Once a month, the maintainer gets one tested pull request that brings DuckDeck's software packages up to date.
   - **Repos:** duckdeck
@@ -1304,6 +1304,11 @@ Found in the repository on 2026-12-29:
     - The ruleset of `main` and the security notices are settings on GitHub that the maintainer may have to change.
     - No fixed version of `workbox-build` 7.4 was available on 2026-12-29. The notices concern a tool that runs only during the build, on the project's own files.
     - Settles the follow-ups of DD-1.1 and DD-1.10.
+  - **Plan:**
+    - [ ] **DD-6.1.1** A command that updates the lockfile to versions that are old enough, and reports what changed and what was left out
+    - [ ] **DD-6.1.2** The monthly workflow that opens the pull request and starts its checks
+    - [ ] **DD-6.1.3** The settings on GitHub: required checks for `main`, and security notices
+    - [ ] **DD-6.1.4** The first run, which works off the backlog. GitHub starts a workflow by hand only once it is on `main`, so this follows the merge.
 
 - [ ] **DD-6.2** Badges and streaks for hunts and surveys
   - **Detail:** ready

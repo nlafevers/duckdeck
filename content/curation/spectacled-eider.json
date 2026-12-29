@@ -889,6 +889,184 @@
           "birds": 6
         }
       ]
+    },
+    {
+      "id": "spectacled-eider-commons-162595772",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_Females_(6556137043).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Spectacled_Eider_Females_%286556137043%29.jpg/1280px-Spectacled_Eider_Females_%286556137043%29.jpg",
+      "bytes": 249290,
+      "author": "Melissa Gabrielson/USFWS",
+      "license": "public-domain",
+      "attribution": "Melissa Gabrielson/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["barred brown body", "dark wings raised for takeoff"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.17,
+            "y": 0.28,
+            "width": 0.65,
+            "height": 0.34
+          },
+          "birds": 3
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162596099",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_Female_(6329181873).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Spectacled_Eider_Female_%286329181873%29.jpg/500px-Spectacled_Eider_Female_%286329181873%29.jpg",
+      "bytes": 39598,
+      "author": "Melissa Gabrielson/USFWS",
+      "license": "public-domain",
+      "attribution": "Melissa Gabrielson/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "large pale spectacle around the eye",
+          "heavy brown body",
+          "running on the water to take off"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.55,
+            "y": 0.33,
+            "width": 0.4,
+            "height": 0.55
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162596115",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_Female_(6329932778).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Spectacled_Eider_Female_%286329932778%29.jpg/500px-Spectacled_Eider_Female_%286329932778%29.jpg",
+      "bytes": 26561,
+      "author": "Melissa Gabrielson/USFWS",
+      "license": "public-domain",
+      "attribution": "Melissa Gabrielson/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["large pale spectacle around the eye", "barred buff-brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.31,
+            "y": 0.38,
+            "width": 0.34,
+            "height": 0.34
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162587431",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_Brood_(8684615354).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Spectacled_Eider_Brood_%288684615354%29.jpg/1280px-Spectacled_Eider_Brood_%288684615354%29.jpg",
+      "bytes": 217990,
+      "author": "Casey Setash/USFWS",
+      "license": "public-domain",
+      "attribution": "Casey Setash/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["brown down with a pale spectacle around the eye", "with a hen"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.16,
+            "y": 0.4,
+            "width": 0.33,
+            "height": 0.18
+          },
+          "birds": 4
+        }
+      ]
+    },
+    {
+      "id": "spectacled-eider-commons-162593052",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_and_her_brood_feeding_on_inverebrates_(6928366326).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Spectacled_Eider_and_her_brood_feeding_on_inverebrates_%286928366326%29.jpg/1280px-Spectacled_Eider_and_her_brood_feeding_on_inverebrates_%286928366326%29.jpg",
+      "bytes": 321874,
+      "author": "Nathan Graff/USFWS",
+      "license": "public-domain",
+      "attribution": "Nathan Graff/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["thick brown down", "with a hen"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.24,
+            "y": 0.43,
+            "width": 0.58,
+            "height": 0.29
+          }
+        }
+      ]
     }
   ]
 }

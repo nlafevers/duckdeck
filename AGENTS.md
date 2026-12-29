@@ -83,6 +83,7 @@ npm run content:publish    # upload missing copies and check them all (the deplo
 npm run results:fit -- <report file>          # work out difficulties and look-alikes from all accounts (a monthly workflow runs this)
 npm run results:photos -- <report file>       # list the photos that players shared (the same workflow runs this)
 npm run results:usage  # count the accounts in use (the same workflow runs this)
+npm run packages:update -- <report file>      # update packages within their ranges, and report what was left out (a monthly workflow runs this)
 npm run service:test    # the results service on this computer, with a test database, at http://localhost:8787
 npm run service:deploy     # publish the results service (the deploy workflow runs this)
 npm run engine:report  # how the game engine handles simulated players
@@ -91,6 +92,13 @@ npm run engine:report  # how the game engine handles simulated players
 Run `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e` before every commit that changes code or content. CI runs the same checks on every pull request.
 
 Browser tests need a Chromium build matching `@playwright/test` (pinned to an exact version). Install it with `npx playwright install chromium` if it is missing.
+
+## Package Updates
+
+- A workflow opens a pull request with package updates on the first day of each month (D-114, D-115). It changes only `package-lock.json`.
+- The pull request lists what it leaves out. Update new major versions and GitHub Actions by hand, on a branch of their own.
+- When a package has to wait, add it with the reason to `scripts/packages/held-back.ts`. Take it out once it can be updated.
+- Update `@playwright/test` together with the browser (see **Commands**).
 
 ## Player Data
 

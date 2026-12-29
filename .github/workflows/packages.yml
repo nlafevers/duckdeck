@@ -1,0 +1,75 @@
+name: Package updates
+
+# Updates the npm packages within the ranges of package.json, and opens a pull request with what
+# changed and what was left out (D-114, D-115). It runs none of the new versions: the checks do that
+# later, and they may not change anything in the repository.
+on:
+  schedule:
+    - cron: '43 10 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: packages
+
+jobs:
+  packages:
+    name: Update the packages
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      # With the whole history, to see when the lockfile was last changed.
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      # Two of them would change the same file.
+      - name: Stop when the last pull request is still open
+        id: earlier
+        run: |
+          open=$(gh pr list --state open --json url,headRefName \
+            --jq '[.[] | select(.headRefName | startswith("packages/"))][0].url // ""')
+          echo "url=$open" >> "$GITHUB_OUTPUT"
+          if [ -n "$open" ]; then echo "Merge or close $open first." | tee "$GITHUB_STEP_SUMMARY"; fi
+
+      - uses: actions/setup-node@v7
+        if: steps.earlier.outputs.url == ''
+        with:
+          node-version: lts/*
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+        if: steps.earlier.outputs.url == ''
+
+      - name: Update the packages
+        id: update
+        if: steps.earlier.outputs.url == ''
+        # With this shell, a failure on the left of a pipe fails the step.
+        shell: bash
+        run: |
+          npm run --silent packages:update -- "$RUNNER_TEMP/report.md" | tee "$GITHUB_STEP_SUMMARY"
+          if [ -f "$RUNNER_TEMP/report.md" ]; then echo 'changed=true' >> "$GITHUB_OUTPUT"; fi
+
+      # GitHub starts no checks for pull requests that a workflow opens, so this starts them.
+      - name: Open a pull request
+        if: steps.update.outputs.changed == 'true'
+        env:
+          title: 'chore(deps): update packages'
+        run: |
+          branch="packages/$(date -u +%Y-%m-%d)"
+          git config user.name 'nlafevers'
+          git config user.email '92284173+nlafevers@users.noreply.github.com'
+          git switch --create "$branch"
+          git add package-lock.json
+          git commit --message "$title"
+          # A run that stopped halfway on the same day may have left the branch behind.
+          git push --force origin "$branch"
+          gh pr create --base main --head "$branch" --title "$title" \
+            --body-file "$RUNNER_TEMP/report.md" --assignee nlafevers
+          gh workflow run ci.yml --ref "$branch"

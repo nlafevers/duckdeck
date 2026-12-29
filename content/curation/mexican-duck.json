@@ -1100,6 +1100,125 @@
         "disagreeing": 0,
         "checked": "2026-12-28"
       }
+    },
+    {
+      "id": "mexican-duck-inat-17722685",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/12315131",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/17722685/large.jpeg",
+      "bytes": 543588,
+      "author": "José Belem Hernández Díaz",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) José Belem Hernández Díaz, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["orange bill", "plain pale head", "dark brown body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.44,
+            "width": 0.12,
+            "height": 0.12
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "mexican-duck-inat-333673341",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/190354547",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333673341/large.jpeg",
+      "bytes": 308211,
+      "author": "Pedro Guevara",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pedro Guevara, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow bill", "dark brown body with white underwings"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.02,
+            "width": 0.32,
+            "height": 0.36
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "mexican-duck-inat-11620767",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/8673840",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/11620767/large.jpeg",
+      "bytes": 220256,
+      "author": "Carlos Domínguez-Rodríguez",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Carlos Domínguez-Rodríguez, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "front",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["yellow bill", "dark brown body with white underwings"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.2,
+            "width": 0.3,
+            "height": 0.4
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
     }
   ]
 }

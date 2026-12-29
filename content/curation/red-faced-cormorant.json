@@ -865,6 +865,43 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "red-faced-cormorant-commons-162507171",
+      "source": "wikimedia-commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-Faced_Cormorant,_1_Adult_%26_1_Juvenile_(31822890702).jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Red-Faced_Cormorant%2C_1_Adult_%26_1_Juvenile_%2831822890702%29.jpg/1280px-Red-Faced_Cormorant%2C_1_Adult_%26_1_Juvenile_%2831822890702%29.jpg",
+      "bytes": 412004,
+      "author": "R. Corcoran/USFWS",
+      "license": "public-domain",
+      "attribution": "R. Corcoran/USFWS, public domain, via Wikimedia Commons",
+      "labelStatus": "agreed",
+      "agency": "U.S. Fish and Wildlife Service",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark brown body without red on the face",
+          "on the nest beside an adult"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.39,
+            "y": 0.42,
+            "width": 0.13,
+            "height": 0.22
+          }
+        }
+      ]
     }
   ]
 }

@@ -221,6 +221,8 @@ Do not use the date for the other geese either, because birds from last year can
 | Brant                       | White necklace, and no pale bars on the wings     | Pale bars on the wings                |
 | Emperor Goose               | White head and back of the neck                   | Dark head                             |
 
+The face of a wild Muscovy Duck shows both its age and its sex. An adult drake has a crest, a knob at the base of the bill, and warty bumps on bare, dark or red skin. An adult hen is smaller and has less bare skin and no knob. A young bird has a plain, feathered face and little or no white on the wing. A bird with white patches on its body is domestic stock.
+
 In the Swans & Cranes and Marsh Birds packs, field marks show the age where they can (D-080):
 
 | Birds                                                                              | Adult                                                  | Young                                                              |

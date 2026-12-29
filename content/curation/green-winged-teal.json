@@ -1097,6 +1097,203 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "green-winged-teal-inat-21991789",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/14740817",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/21991789/large.jpeg",
+      "bytes": 701686,
+      "author": "Matt Muir",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown and buff down", "dark line through the eye", "tiny size"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.04,
+            "y": 0.5,
+            "width": 0.78,
+            "height": 0.47
+          },
+          "birds": 3
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "green-winged-teal-inat-79239886",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/49907652",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/79239886/large.jpeg",
+      "bytes": 373570,
+      "author": "Connie Taylor",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Connie Taylor, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": ["dark brown down with a pale spot on the wing", "tiny size"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.58,
+            "y": 0.55,
+            "width": 0.32,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "green-winged-teal-inat-207415403",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/122504325",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207415403/large.jpeg",
+      "bytes": 206209,
+      "author": "Светлана Царахова",
+      "license": "CC0-1.0",
+      "attribution": "Светлана Царахова, no rights reserved (CC0)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown and buff down", "dark line through the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.08,
+            "width": 0.48,
+            "height": 0.275
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "green-winged-teal-inat-222740471",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/130933467",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/222740471/large.jpg",
+      "bytes": 228556,
+      "author": "Настя Бухвалова",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Настя Бухвалова, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["dark brown down", "dark line through the eye", "tiny size"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.5,
+            "width": 0.4,
+            "height": 0.3
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "green-winged-teal-inat-426735139",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/239589629",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/426735139/large.jpg",
+      "bytes": 280536,
+      "author": "Andrew Bazdyrev",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown and buff down", "tiny size"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.15,
+            "y": 0.5,
+            "width": 0.47,
+            "height": 0.35
+          },
+          "birds": 3
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
     }
   ]
 }

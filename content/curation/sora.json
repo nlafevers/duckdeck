@@ -1044,6 +1044,49 @@
         "disagreeing": 0,
         "checked": "2026-12-25"
       }
+    },
+    {
+      "id": "sora-inat-206194931",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/121828744",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/206194931/large.jpg",
+      "bytes": 227984,
+      "author": "Blake Ross",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Blake Ross, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "above",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "black face",
+          "short yellow bill",
+          "gray cheeks and streaked brown back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.02,
+            "width": 0.43,
+            "height": 0.5
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
     }
   ]
 }

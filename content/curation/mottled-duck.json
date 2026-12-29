@@ -1180,6 +1180,87 @@
         "disagreeing": 0,
         "checked": "2026-12-28"
       }
+    },
+    {
+      "id": "mottled-duck-inat-467875161",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/260522893",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467875161/large.jpeg",
+      "bytes": 443449,
+      "author": "Jo Roberts",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jo Roberts, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "plain greenish-yellow bill",
+          "plain buff throat and face",
+          "dark mottled body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "mottled-duck-inat-608310841",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/334915001",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/608310841/large.jpg",
+      "bytes": 97861,
+      "author": "margohj",
+      "license": "CC0-1.0",
+      "attribution": "margohj, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "plain yellow bill",
+          "plain buff throat and face",
+          "dark mottled body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.3,
+            "width": 0.4,
+            "height": 0.55
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
     }
   ]
 }

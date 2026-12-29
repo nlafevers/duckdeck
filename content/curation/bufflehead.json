@@ -1737,6 +1737,44 @@
           }
         }
       ]
+    },
+    {
+      "id": "bufflehead-inat-702932240",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/384033608",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/702932240/large.jpg",
+      "bytes": 868453,
+      "author": "nerpanura",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) nerpanura, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "eclipse",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white patch on the back of the head",
+          "dark brown back",
+          "grayish-brown sides"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
     }
   ]
 }

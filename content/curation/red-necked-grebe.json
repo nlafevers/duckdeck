@@ -1580,6 +1580,50 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "red-necked-grebe-inat-408242067",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/229955016",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/408242067/large.jpeg",
+      "bytes": 405813,
+      "author": "Tom Heijnen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["rusty neck", "pale cheek", "two white patches on the wing"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.12,
+            "y": 0.32,
+            "width": 0.31,
+            "height": 0.3
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
     }
   ]
 }

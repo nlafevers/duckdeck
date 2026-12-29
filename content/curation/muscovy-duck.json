@@ -585,6 +585,554 @@
         "disagreeing": 0,
         "checked": "2026-12-28"
       }
+    },
+    {
+      "id": "muscovy-duck-inat-711689262",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/388576289",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/711689262/large.jpg",
+      "bytes": 341252,
+      "author": "Frank Thomas Sautter",
+      "license": "CC0-1.0",
+      "attribution": "Frank Thomas Sautter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "crest on the head",
+          "small red bumps on dark bare skin",
+          "glossy black body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-713961871",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/389757130",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/713961871/large.jpg",
+      "bytes": 154060,
+      "author": "Ricardo Mitidieri",
+      "license": "CC0-1.0",
+      "attribution": "Ricardo Mitidieri, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white wing patch",
+          "small red bumps on dark bare skin",
+          "knob at the base of the bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-344262796",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/195654450",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/344262796/large.jpeg",
+      "bytes": 179913,
+      "author": "Pedro Henrique Maloso Ramos",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pedro Henrique Maloso Ramos, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "crest on the head",
+          "small red bumps on dark bare skin",
+          "white wing patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-601356644",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/331483183",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/601356644/large.jpg",
+      "bytes": 207985,
+      "author": "Lindolfo Souto",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Lindolfo Souto, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "crest on the head",
+          "small red bumps on dark bare skin",
+          "green gloss on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-250703486",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/145895665",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/250703486/large.jpg",
+      "bytes": 54492,
+      "author": "Thomaz de Carvalho Callado",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "large white wing patch",
+          "small red bumps and a knob at the base of the bill",
+          "glossy black body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.44,
+            "y": 0.23,
+            "width": 0.38,
+            "height": 0.42
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-614528258",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/337980243",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/614528258/large.jpg",
+      "bytes": 388085,
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small red bumps on dark bare skin",
+          "white wing patch",
+          "glossy black body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-532731172",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/295898668",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/532731172/large.jpg",
+      "bytes": 753408,
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["small red bumps on dark bare skin", "large white wing patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-714781957",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/390174288",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/714781957/large.jpg",
+      "bytes": 670402,
+      "author": "Anthony Batista",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small red bumps on dark bare skin",
+          "large white wing patch",
+          "green gloss on the back"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-435734177",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/244281111",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435734177/large.jpeg",
+      "bytes": 647534,
+      "author": "Clarice Dorocinski",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Clarice Dorocinski, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "small band of red skin on the face, and no knob",
+          "green gloss on the back",
+          "with ducklings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.42,
+            "y": 0,
+            "width": 0.43,
+            "height": 0.27
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-177667897",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/105835251",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/177667897/large.jpg",
+      "bytes": 259498,
+      "author": "Fernando Sessegolo",
+      "license": "CC0-1.0",
+      "attribution": "Fernando Sessegolo, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "short crest",
+          "small red bumps on the face",
+          "small white wing patch"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.48,
+            "y": 0.14,
+            "width": 0.24,
+            "height": 0.38
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-420115454",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/236164936",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/420115454/large.jpeg",
+      "bytes": 486887,
+      "author": "Guillaume Delaitre",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Guillaume Delaitre, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": ["large white wing patch", "feathered face without a knob"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-435734251",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/244281111",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/435734251/large.jpeg",
+      "bytes": 689796,
+      "author": "Clarice Dorocinski",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Clarice Dorocinski, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "standing",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["brown and buff down", "dark line through the eye"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.28,
+            "y": 0.33,
+            "width": 0.56,
+            "height": 0.37
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "muscovy-duck-inat-437782417",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/245341085",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/437782417/large.jpeg",
+      "bytes": 696863,
+      "author": "Clarice Dorocinski",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Clarice Dorocinski, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "small band of bare skin on the face, and no knob",
+          "glossy black body",
+          "with ducklings"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.72,
+            "y": 0.36,
+            "width": 0.28,
+            "height": 0.26
+          }
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "muscovy-duck-inat-624362122",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/342825067",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/624362122/large.jpg",
+      "bytes": 272089,
+      "author": "Frank Thomas Sautter",
+      "license": "CC0-1.0",
+      "attribution": "Frank Thomas Sautter, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "brown face without bumps",
+          "dull dark brown body without white on the wing",
+          "smaller than the adult beside it"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.7,
+            "y": 0.42,
+            "width": 0.3,
+            "height": 0.24
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
     }
   ]
 }

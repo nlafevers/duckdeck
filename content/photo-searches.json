@@ -155,6 +155,156 @@
       "source": "wikimedia-commons",
       "description": "The titles and captions of every file in the category “Aechmophorus clarkii”",
       "date": "2026-12-28"
+    },
+    {
+      "id": "inat-second-flight",
+      "source": "inaturalist",
+      "description": "Every photo with a CC0 or CC BY license in research-grade observations from the months that show the age, or from the whole year where the date does not count. A program put those that look like a flying bird first, and the first 70 to 280 of each species were looked at",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "inat-second-young",
+      "source": "inaturalist",
+      "description": "Every photo with a CC0 or CC BY license in research-grade observations from the months with young birds, and two of each observation were looked at",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "inat-second-eclipse",
+      "source": "inaturalist",
+      "description": "Every photo with a CC0 or CC BY license in research-grade observations from July to September on which at least three people agree",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "inat-second-all",
+      "source": "inaturalist",
+      "description": "Every photo of a wild bird with a CC0 or CC BY license in the research-grade observations of the species",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-american-black-duck",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Anas rubripes”, “Anas rubripes in flight”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-barrows-goldeneye",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Bucephala islandica”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-black-scoter",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Melanitta americana”, “Melanitta americana in flight”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-blue-winged-teal",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Spatula discors”, “Spatula discors in flight”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-canvasback",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Aythya valisineria”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-cinnamon-teal",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Spatula cyanoptera”, “Spatula cyanoptera in flight”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-common-goldeneye",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Bucephala clangula”, “Bucephala clangula (ducklings)”, “Bucephala clangula in flight”, “Bucephala clangula (female)”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-greater-scaup",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Aythya marila”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-green-winged-teal",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Anas crecca”, “Anas crecca (female)”, “Anas crecca in flight”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-hooded-merganser",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Lophodytes cucullatus”, “Lophodytes cucullatus (juvenile)”, “Lophodytes cucullatus in flight”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-lesser-scaup",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Aythya affinis”, “Aythya affinis in flight”, “Quality images of Aythya affinis”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-long-billed-dowitcher",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Limnodromus scolopaceus”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-pigeon-guillemot",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Cepphus columba”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-razorbill",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Alca torda”, “Alca torda in flight”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-red-breasted-merganser",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Mergus serrator”, “Mergus serrator in flight”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-red-faced-cormorant",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Urile urile”",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "commons-redhead",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the category “Aythya americana”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-ring-necked-duck",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Aythya collaris”, “Aythya collaris in flight”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-ruddy-duck",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Oxyura jamaicensis”, “Quality images of Oxyura jamaicensis”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-surf-scoter",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Melanitta perspicillata”, “Melanitta perspicillata in flight”",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "commons-white-winged-scoter",
+      "source": "wikimedia-commons",
+      "description": "The titles and captions of every file in the categories “Melanitta deglandi”, “Melanitta deglandi in flight”",
+      "date": "2026-12-29"
     }
   ],
   "gaps": [
@@ -165,9 +315,10 @@
         "inat-flight",
         "inat-every-photo",
         "fws-pages",
-        "commons-fulvous-whistling-duck"
+        "commons-fulvous-whistling-duck",
+        "inat-second-flight"
       ],
-      "note": "Fulvous Whistling-Ducks can nest in winter, so the date does not show the age."
+      "note": "Fulvous Whistling-Ducks can nest in winter, so the date does not show the age. One photo waits for players to confirm the species."
     },
     {
       "taxon": "fulvous-whistling-duck",
@@ -177,50 +328,38 @@
     },
     {
       "taxon": "muscovy-duck",
-      "kind": "drake-water",
-      "searches": ["inat-adults", "fws-pages"],
-      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
-    },
-    {
-      "taxon": "muscovy-duck",
-      "kind": "drake-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
-    },
-    {
-      "taxon": "muscovy-duck",
-      "kind": "hen-water",
-      "searches": ["inat-adults", "fws-pages"],
-      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
-    },
-    {
-      "taxon": "muscovy-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Most photos show domestic birds. For wild ones, nobody notes the age or sex."
-    },
-    {
-      "taxon": "muscovy-duck",
-      "kind": "young",
-      "searches": ["inat-young", "fws-pages"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+      "searches": ["inat-adults", "inat-flight", "fws-pages", "inat-second-all"],
+      "note": "Most photos of flying birds do not show the face well enough to tell a hen from a drake."
     },
     {
       "taxon": "american-black-duck",
       "kind": "hen-water",
-      "searches": ["inat-adults", "fws-pages"]
+      "searches": ["inat-adults", "fws-pages", "commons-american-black-duck"]
     },
     {
       "taxon": "american-black-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-american-black-duck"
+      ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
     },
     {
       "taxon": "mottled-duck",
       "kind": "drake-water",
-      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-mottled-duck"],
-      "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
+      "searches": [
+        "inat-adults",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-mottled-duck",
+        "inat-second-all"
+      ],
+      "note": "Mottled Ducks can nest in winter, so the date does not show the age, and people seldom note it."
     },
     {
       "taxon": "mottled-duck",
@@ -230,15 +369,22 @@
         "inat-flight",
         "inat-every-photo",
         "fws-pages",
-        "commons-mottled-duck"
+        "commons-mottled-duck",
+        "inat-second-flight"
       ],
       "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
     },
     {
       "taxon": "mottled-duck",
       "kind": "hen-water",
-      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-mottled-duck"],
-      "note": "Only hens with ducklings are surely adults."
+      "searches": [
+        "inat-adults",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-mottled-duck",
+        "inat-second-all"
+      ],
+      "note": "Only hens with ducklings are surely adults. One photo waits for players to confirm the species."
     },
     {
       "taxon": "mottled-duck",
@@ -248,170 +394,172 @@
         "inat-flight",
         "inat-every-photo",
         "fws-pages",
-        "commons-mottled-duck"
+        "commons-mottled-duck",
+        "inat-second-flight"
       ],
       "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
     },
     {
       "taxon": "mottled-duck",
       "kind": "young",
-      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-mottled-duck"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+      "searches": [
+        "inat-young",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-mottled-duck",
+        "inat-second-all"
+      ],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Seven photos wait for players to confirm the species."
     },
     {
       "taxon": "mexican-duck",
       "kind": "drake-flight",
-      "searches": ["inat-adults", "inat-flight", "inat-every-photo"],
-      "note": "Most photos show flocks that are too far away."
-    },
-    {
-      "taxon": "mexican-duck",
-      "kind": "hen-water",
-      "searches": ["inat-adults", "inat-every-photo"]
+      "searches": ["inat-adults", "inat-flight", "inat-every-photo", "inat-second-flight"],
+      "note": "Most photos show flocks that are too far away. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "mexican-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "inat-every-photo"],
+      "searches": ["inat-adults", "inat-flight", "inat-every-photo", "inat-second-flight"],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
     },
     {
       "taxon": "mexican-duck",
       "kind": "young",
-      "searches": ["inat-young", "inat-every-photo"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+      "searches": ["inat-young", "inat-every-photo", "inat-second-all"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "blue-winged-teal",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
+      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-blue-winged-teal"],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
       "taxon": "blue-winged-teal",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-blue-winged-teal"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Five photos wait for players to confirm the species."
     },
     {
       "taxon": "cinnamon-teal",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-cinnamon-teal"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "cinnamon-teal",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
+      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-cinnamon-teal"],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
       "taxon": "cinnamon-teal",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-cinnamon-teal"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Five photos wait for players to confirm the species."
     },
     {
       "taxon": "green-winged-teal",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
+      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-green-winged-teal"],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
       "taxon": "green-winged-teal",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-green-winged-teal"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Four photos wait for players to confirm the species."
     },
     {
       "taxon": "canvasback",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-canvasback"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "redhead",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-redhead"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Four photos wait for players to confirm the species."
     },
     {
       "taxon": "ring-necked-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-ring-necked-duck"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "tufted-duck",
-      "kind": "drake-flight",
-      "searches": ["inat-adults", "inat-flight"],
-      "note": "Most photos show flocks that are too far away."
-    },
-    {
-      "taxon": "tufted-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "searches": ["inat-adults", "inat-flight", "inat-second-flight"],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Four photos wait for players to confirm the species."
     },
     {
       "taxon": "greater-scaup",
-      "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
-    },
-    {
-      "taxon": "greater-scaup",
-      "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
-    },
-    {
-      "taxon": "lesser-scaup",
-      "kind": "drake-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Most photos show flocks that are too far away."
-    },
-    {
-      "taxon": "lesser-scaup",
-      "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
-    },
-    {
-      "taxon": "lesser-scaup",
-      "kind": "young",
-      "searches": ["inat-young", "fws-pages"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
-    },
-    {
-      "taxon": "spectacled-eider",
-      "kind": "hen-water",
-      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-spectacled-eider"],
-      "note": "Commons has more photos by the U.S. Fish and Wildlife Service, which Commons did not let a program load on this day: files 162596115 and 162587431."
-    },
-    {
-      "taxon": "spectacled-eider",
       "kind": "hen-flight",
       "searches": [
         "inat-adults",
         "inat-flight",
-        "inat-every-photo",
         "fws-pages",
-        "commons-spectacled-eider"
+        "inat-second-flight",
+        "commons-greater-scaup"
       ],
-      "note": "Commons has more photos by the U.S. Fish and Wildlife Service, which Commons did not let a program load on this day: files 162595772 and 162596099 (hens taking off)."
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
+    },
+    {
+      "taxon": "greater-scaup",
+      "kind": "eclipse",
+      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-greater-scaup"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. One photo waits for players to confirm the species."
+    },
+    {
+      "taxon": "lesser-scaup",
+      "kind": "hen-flight",
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-lesser-scaup"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
+    },
+    {
+      "taxon": "lesser-scaup",
+      "kind": "young",
+      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-lesser-scaup"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Four photos wait for players to confirm the species."
     },
     {
       "taxon": "spectacled-eider",
       "kind": "eclipse",
       "searches": ["inat-eclipse", "inat-every-photo", "fws-pages", "commons-spectacled-eider"],
       "note": "Drakes spend the summer molt far out at sea, where nobody photographs them."
-    },
-    {
-      "taxon": "spectacled-eider",
-      "kind": "young",
-      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-spectacled-eider"],
-      "note": "Commons has more photos by the U.S. Fish and Wildlife Service, which Commons did not let a program load on this day: files 162587431, 162593052, and 162575400 (hens with broods)."
     },
     {
       "taxon": "stellers-eider",
@@ -434,85 +582,120 @@
     {
       "taxon": "surf-scoter",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-surf-scoter"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. One photo waits for players to confirm the species."
     },
     {
       "taxon": "surf-scoter",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
+      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-surf-scoter"],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "white-winged-scoter",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-white-winged-scoter"
+      ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
     },
     {
       "taxon": "black-scoter",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
-    },
-    {
-      "taxon": "bufflehead",
-      "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-black-scoter"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "common-goldeneye",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-common-goldeneye"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "barrows-goldeneye",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-barrows-goldeneye"
+      ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
     },
     {
       "taxon": "barrows-goldeneye",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
+      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-barrows-goldeneye"],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
       "taxon": "hooded-merganser",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-hooded-merganser"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Four photos wait for players to confirm the species."
     },
     {
       "taxon": "hooded-merganser",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
-    },
-    {
-      "taxon": "common-merganser",
-      "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-hooded-merganser"],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "red-breasted-merganser",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-red-breasted-merganser"
+      ],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "ruddy-duck",
       "kind": "drake-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
-      "note": "Ruddy Ducks rarely fly by day, and photos of the takeoff are blurred."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-ruddy-duck"
+      ],
+      "note": "Ruddy Ducks rarely fly by day. Two photos show the same drake taking off."
     },
     {
       "taxon": "ruddy-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages"],
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-flight",
+        "commons-ruddy-duck"
+      ],
       "note": "Ruddy Ducks rarely fly by day, and photos of the takeoff are blurred."
     },
     {
@@ -541,97 +724,117 @@
         "fws-others",
         "commons-yellow-billed-loon"
       ],
-      "note": "One photo of a flying adult waits for a third person to agree."
+      "note": "One photo waits for players to confirm the species."
     },
     {
       "taxon": "pied-billed-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others"],
+      "searches": ["inat-others-flight", "fws-others", "inat-second-flight"],
       "note": "Pied-billed Grebes seldom fly by day. No photo shows one in the air."
     },
     {
       "taxon": "horned-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others"],
-      "note": "They migrate by night. No photo shows a flying bird in breeding plumage."
+      "searches": ["inat-others-flight", "fws-others", "inat-second-flight"],
+      "note": "They migrate by night. The few flying birds in photos are too far away to show breeding plumage."
     },
     {
       "taxon": "eared-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others"],
+      "searches": ["inat-others-flight", "fws-others", "inat-second-flight"],
       "note": "They migrate by night. No photo shows a flying bird in breeding plumage."
     },
     {
       "taxon": "red-necked-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
+      "searches": ["inat-others-flight", "inat-others-months", "fws-others", "inat-second-flight"],
       "note": "The other photos of flying birds are from fall, when the plumage does not show the age."
     },
     {
       "taxon": "western-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others", "commons-western-grebe"],
+      "searches": [
+        "inat-others-flight",
+        "fws-others",
+        "commons-western-grebe",
+        "inat-second-flight"
+      ],
       "note": "They migrate by night. No photo shows one in the air."
     },
     {
       "taxon": "clarks-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others", "commons-clarks-grebe"],
+      "searches": [
+        "inat-others-flight",
+        "fws-others",
+        "commons-clarks-grebe",
+        "inat-second-flight"
+      ],
       "note": "They migrate by night. No photo shows one in the air."
     },
     {
       "taxon": "clarks-grebe",
       "kind": "young",
       "searches": ["inat-others-young", "fws-others", "commons-clarks-grebe"],
-      "note": "Three photos of chicks wait for a third person to agree. Commons has another one from the Fish and Wildlife Service (111990297) that could not be loaded yet."
+      "note": "Most photos show adults only. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "least-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
+      "searches": ["inat-others-flight", "inat-others-every", "fws-others", "inat-second-flight"],
       "note": "Least Grebes hardly ever fly by day. No photo shows one in the air."
-    },
-    {
-      "taxon": "brandts-cormorant",
-      "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
-      "note": "Most photos of flying birds show neither the blue throat nor the white plumes of an adult."
-    },
-    {
-      "taxon": "pelagic-cormorant",
-      "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
-      "note": "Four photos of flying adults wait for a third person to agree."
     },
     {
       "taxon": "red-faced-cormorant",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
-      "note": "One photo of a flying adult waits for a third person to agree."
+      "searches": [
+        "inat-others-flight",
+        "inat-others-every",
+        "fws-others",
+        "commons-red-faced-cormorant"
+      ],
+      "note": "Two photos wait for players to confirm the species."
     },
     {
       "taxon": "red-faced-cormorant",
       "kind": "young",
-      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
-      "note": "One photo of a young bird waits for a third person to agree. The others show adults or no age."
+      "searches": [
+        "inat-others-young",
+        "inat-others-every",
+        "fws-others",
+        "commons-red-faced-cormorant"
+      ],
+      "note": "Most photos show adults or no age. One photo waits for players to confirm the species."
     },
     {
       "taxon": "razorbill",
       "kind": "young",
-      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
-      "note": "Photos of three young birds wait for a third person to agree."
+      "searches": [
+        "inat-others-young",
+        "inat-others-every",
+        "fws-others",
+        "inat-second-young",
+        "commons-razorbill"
+      ],
+      "note": "Three photos wait for players to confirm the species."
     },
     {
       "taxon": "pigeon-guillemot",
       "kind": "young",
-      "searches": ["inat-others-young", "inat-others-months", "fws-others"],
-      "note": "Photos of three young birds wait for a third person to agree."
+      "searches": [
+        "inat-others-young",
+        "inat-others-months",
+        "fws-others",
+        "inat-second-young",
+        "commons-pigeon-guillemot"
+      ],
+      "note": "Most photos show adults, or birds in winter plumage without a known age. Six photos wait for players to confirm the species."
     },
     {
       "taxon": "sora",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
-      "note": "Rails fly at night and seldom by day. No photo shows an adult in the air."
+      "searches": ["inat-others-flight", "inat-others-months", "fws-others", "inat-second-flight"],
+      "note": "Rails fly at night and seldom by day. One photo shows an adult in the air."
     },
     {
       "taxon": "king-rail",
@@ -643,7 +846,7 @@
       "taxon": "king-rail",
       "kind": "young",
       "searches": ["inat-others-young", "inat-others-every", "fws-others", "commons-king-rail"],
-      "note": "Most photos show adults only. Two photos of chicks wait for a third person to agree. Commons has more than twenty digiscoped photos of one family by Andy Reago and Chrissy McClarren, which would wait for players’ names as well."
+      "note": "Most photos show adults only. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "clapper-rail",
@@ -696,7 +899,7 @@
       "taxon": "black-rail",
       "kind": "young",
       "searches": ["inat-others-young", "inat-others-every", "fws-others"],
-      "note": "Chicks are hardly ever seen. The one new photo comes from a study in Texas."
+      "note": "Chicks are hardly ever seen. The one photo comes from a study in Texas."
     },
     {
       "taxon": "common-gallinule",
@@ -705,14 +908,15 @@
         "inat-others-flight",
         "inat-others-months",
         "fws-others",
-        "commons-common-gallinule"
+        "commons-common-gallinule",
+        "inat-second-flight"
       ],
-      "note": "Gallinules seldom fly by day. No photo shows an adult with a red shield in the air."
+      "note": "Gallinules seldom fly by day. The two photos show the same pair taking off. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "wilsons-snipe",
       "kind": "young",
-      "searches": ["inat-others-young", "fws-others"],
+      "searches": ["inat-others-young", "fws-others", "inat-second-young"],
       "note": "No photo shows a chick in down."
     },
     {
@@ -723,15 +927,15 @@
     },
     {
       "taxon": "long-billed-dowitcher",
-      "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-months", "fws-others"],
-      "note": "Three photos of flying adults wait for a third person to agree."
-    },
-    {
-      "taxon": "long-billed-dowitcher",
       "kind": "young",
-      "searches": ["inat-others-young", "inat-others-months", "fws-others"],
-      "note": "Photos of one young bird wait for a third person to agree."
+      "searches": [
+        "inat-others-young",
+        "inat-others-months",
+        "fws-others",
+        "inat-second-young",
+        "commons-long-billed-dowitcher"
+      ],
+      "note": "Few people note that a bird is young. Two photos wait for players to confirm the species."
     }
   ]
 }

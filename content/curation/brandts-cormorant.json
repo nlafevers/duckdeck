@@ -1310,6 +1310,112 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "brandts-cormorant-inat-182521590",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/108410775",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/182521590/large.jpg",
+      "bytes": 179946,
+      "author": "Pete Lypkie",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Pete Lypkie, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "white plumes on the side of the head",
+          "pale throat patch",
+          "short tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-203636353",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120406300",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203636353/large.jpg",
+      "bytes": 703137,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["blue throat with a buff edge", "short tail", "glossy black body"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "brandts-cormorant-inat-203636400",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/120406300",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/203636400/large.jpg",
+      "bytes": 588554,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["blue throat with a buff edge", "short tail"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
     }
   ]
 }

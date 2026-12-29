@@ -1495,6 +1495,92 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "lesser-scaup-inat-358045518",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/202712633",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/358045518/large.jpeg",
+      "bytes": 131199,
+      "author": "Andy Wilson",
+      "license": "CC0-1.0",
+      "attribution": "Andy Wilson, no rights reserved (CC0)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "white stripe only on the inner half of the wing",
+          "black head and breast",
+          "peaked back of the head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.6,
+            "y": 0.48,
+            "width": 0.165,
+            "height": 0.16
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 3,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "lesser-scaup-fws-lesserscaup-kulmwmd",
+      "source": "usfws",
+      "sourceUrl": "https://www.fws.gov/media/lesserscaup-kulmwmd-kristalundgren-043017jpg",
+      "imageUrl": "https://www.fws.gov/sites/default/files/banner_images/2021-10/lesserscaup-kulmwmd-kristalundgren-043017.jpg",
+      "bytes": 5728553,
+      "author": "Krista Lundgren/USFWS",
+      "license": "public-domain",
+      "attribution": "Krista Lundgren/USFWS",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white stripe only on the inner half of the wing",
+          "purple gloss on the head",
+          "running on the water to take off"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.24,
+            "width": 0.4,
+            "height": 0.44
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

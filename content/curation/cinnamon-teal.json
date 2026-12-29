@@ -1296,7 +1296,7 @@
           "id": "bird",
           "crop": {
             "x": 0.5,
-            "y": 0.0,
+            "y": 0,
             "width": 0.25,
             "height": 0.28
           },
@@ -1308,6 +1308,130 @@
         "disagreeing": 0,
         "checked": "2026-12-28"
       }
+    },
+    {
+      "id": "cinnamon-teal-inat-373682257",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/211351164",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/373682257/large.jpg",
+      "bytes": 646171,
+      "author": "Marcel_Pepin",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Marcel_Pepin, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "pale blue patch on the front of the wing",
+          "plain warm brown face",
+          "long bill"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.1,
+            "width": 0.35,
+            "height": 0.4
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "cinnamon-teal-inat-525811065",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/292202496",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/525811065/large.jpg",
+      "bytes": 711351,
+      "author": "Kat B",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Kat B, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["brown and buff down", "long bill for a duckling"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.45,
+            "y": 0.6,
+            "width": 0.47,
+            "height": 0.25
+          },
+          "birds": 2
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
+    },
+    {
+      "id": "cinnamon-teal-inat-393920089",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/222381063",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/393920089/large.jpg",
+      "bytes": 778804,
+      "author": "Jonathan Eisen",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Jonathan Eisen, some rights reserved (CC BY)",
+      "labelStatus": "unverified",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["brown and buff down", "with a rusty red drake and a hen"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.33,
+            "width": 0.43,
+            "height": 0.17
+          },
+          "birds": 7
+        }
+      ],
+      "identifications": {
+        "agreeing": 2,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      },
+      "heldBack": true
     }
   ]
 }

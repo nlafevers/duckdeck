@@ -1257,6 +1257,88 @@
         "disagreeing": 0,
         "checked": "2026-12-28"
       }
+    },
+    {
+      "id": "ruddy-duck-inat-72022036",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45421993",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72022036/large.jpeg",
+      "bytes": 150737,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "back",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["white cheek", "reddish-brown body", "small, stout body"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.25,
+            "y": 0.35,
+            "width": 0.35,
+            "height": 0.37
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
+    },
+    {
+      "id": "ruddy-duck-inat-72022026",
+      "source": "inaturalist",
+      "sourceUrl": "https://www.inaturalist.org/observations/45421993",
+      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/72022026/large.jpeg",
+      "bytes": 187580,
+      "author": "Syd Cannings",
+      "license": "CC-BY-4.0",
+      "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "white cheek and blue bill",
+          "reddish-brown body",
+          "running on the water to take off"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.48,
+            "width": 0.22,
+            "height": 0.2
+          },
+          "birds": 1
+        }
+      ],
+      "identifications": {
+        "agreeing": 4,
+        "disagreeing": 0,
+        "checked": "2026-12-29"
+      }
     }
   ]
 }

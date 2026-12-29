@@ -1,6 +1,6 @@
 # DuckDeck Implementation Roadmap
 
-This roadmap takes DuckDeck from an empty repository to a public, installable, offline waterfowl identification game (Phase 1), then through the hunter-focused packs and modes (Phase 2), shared results (Phase 3), community cards (Phase 4), and the bag limits of every state with more photos (Phase 5). What DuckDeck is and why is in [`DESIGN.md`](DESIGN.md); settled choices are in [`DECISIONS.md`](DECISIONS.md).
+This roadmap takes DuckDeck from an empty repository to a public, installable, offline waterfowl identification game (Phase 1), then through the hunter-focused packs and modes (Phase 2), shared results (Phase 3), community cards (Phase 4), the bag limits of every state with more photos (Phase 5), and the upkeep, rewards, and cleaning up that prepare it for the public (Phase 6). What DuckDeck is and why is in [`DESIGN.md`](DESIGN.md); settled choices are in [`DECISIONS.md`](DECISIONS.md).
 
 ## Workspace and Git Rules
 
@@ -1252,6 +1252,203 @@ Acceptance criteria for Phase 5:
 - All 49 states of the four flyways fill in the table of bag limits, with an official source for every number
 - No stored limit is higher than the federal one (automated check)
 - More than 17 of the 91 species can be mastered, and every remaining gap has a record of where it was searched
+
+---
+
+## Phase 6: Upkeep, Rewards, and Going Public
+
+Goal: DuckDeck stays up to date with little work, hunts and surveys reward regular play, more species can be mastered, and the repository is ready for anyone to read.
+
+### Audit Findings To Address
+
+Found in the repository on 2026-12-29:
+
+- Nothing updates the npm packages or GitHub Actions. `npm audit` names 4 moderate notices, all behind `workbox-build` (DD-6.1).
+- Pull requests can be merged into `main` while the checks fail, because the ruleset does not require them (DD-6.1).
+- D-041 promises badges and streaks for every mode, but hunts and surveys have none (DD-6.2).
+- 47 of 91 species cannot be mastered, and iNaturalist, the U.S. Fish and Wildlife Service, and Wikimedia Commons have little more to offer for them (DD-6.3, DD-6.4).
+- `src/components/` and `src/game/` hold about 100 files side by side, from all modes, while other features have a directory of their own (DD-6.5).
+- `README.md` still speaks of about 970 photos of 39 species, describes the whole app in one paragraph, and has no picture (DD-6.6).
+- `AGENTS.md` sends contributors to `nlafevers/agents`, which is private, so the link fails for everyone else (DD-6.6).
+- There is no guide for contributors, code of conduct, security policy, or form for issues and pull requests (DD-6.6).
+- `ROADMAP.md` and `DECISIONS.md` have more than 1,100 lines each. Most of the roadmap is finished work, and some decisions are superseded (DD-6.6).
+- The latest release is 1.0.0, from before four of the five packs, the challenges for hunts and surveys, and accounts (DD-6.6).
+- 21 of 290 commits have no scope, and 5 subjects are longer than 72 characters. Their authors and committers are right (DD-6.6).
+
+- [ ] **DD-6.1** Regular updates for the software packages
+  - **Detail:** ready
+  - **Goal:** Once a month, the maintainer gets one tested pull request that brings DuckDeck's software packages up to date.
+  - **Repos:** duckdeck
+  - **Depends on:** none
+  - **Scope:**
+    - A monthly run that updates the npm packages within the version ranges in `package.json`, and opens one pull request with a list of what changed
+    - The same pull request names what it leaves out: new major versions, pinned packages, and new versions of GitHub Actions, each with a link to its release notes
+    - All checks run on the pull request, and it says when one fails
+    - Versions that are only a few days old wait for the next run, because harmful versions are usually found and removed within days
+    - Security notices from GitHub reach the maintainer between the runs
+    - The current backlog is worked off: everything within its range, and each major version either updated or recorded with the reason to wait
+    - `main` accepts a pull request only when its checks have passed
+  - **Constraints:** D-019 (TypeScript 6.0 until typescript-eslint supports 7), D-012 and the commit identity in `AGENTS.md`, D-020 (merge commits only). Playwright stays pinned to an exact version. No update is merged automatically. A run changes nothing while its last pull request is still open.
+  - **Out of scope:** replacing a package by another one; updates that change how the app behaves for players
+  - **Decisions needed:** What should open the pull requests?
+    - A workflow of our own, like the monthly results (recommended). Commits keep the maintainer's name. New versions of GitHub Actions are only reported, because GitHub does not let a workflow change workflow files with its own key.
+    - GitHub's Dependabot. It needs less code and updates GitHub Actions too, but its commits carry its own name, so the rule on commit identity would need an exception.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: the first pull request that the run opened, with its checks
+  - **Done when:**
+    - A run started by hand opens a pull request, and its checks start without help
+    - A second run, while that pull request is open, changes nothing and says why
+    - `npm outdated` lists only packages whose reason to wait is recorded
+    - A pull request with a failing check cannot be merged into `main`
+  - **Notes:**
+    - `.github/workflows/results.yml` already opens a pull request each month under the maintainer's name and starts the checks.
+    - The ruleset of `main` and the security notices are settings on GitHub that the maintainer may have to change.
+    - No fixed version of `workbox-build` 7.4 was available on 2026-12-29. The notices concern a tool that runs only during the build, on the project's own files.
+    - Settles the follow-ups of DD-1.1 and DD-1.10.
+
+- [ ] **DD-6.2** Badges and streaks for hunts and surveys
+  - **Detail:** ready
+  - **Goal:** Players earn badges and streaks in Hunt Challenge Mode and Survey Challenge Mode, and see how close they are to the next one.
+  - **Repos:** duckdeck
+  - **Depends on:** none
+  - **Scope:**
+    - Badges and a streak for hunts, and badges and a streak for surveys, each counted for its own mode
+    - The result of a hunt or survey names what was just earned, and shows the streak
+    - The field journal shows all of them, with the progress toward those still open
+    - Hunts and surveys that players finished before this milestone count
+    - Badges travel with the account to other devices
+  - **Constraints:**
+    - D-041 (each mode has its own rewards), D-035 (a badge is kept once earned), D-059 (one setting hides badges and streaks everywhere), D-097 (awards of two devices are united)
+    - Rewards never change points, skill, or difficulty
+    - Players can change every number in the table of bag limits, so a badge must not become easy by entering a limit of one bird
+    - No badge may reward shooting when in doubt
+    - An abandoned survey is not saved (D-094), and neither breaks nor extends a streak
+  - **Out of scope:** rewards for the daily challenge; new options for hunts or surveys; rankings
+  - **Decisions needed:** Which rewards? The proposal:
+    - **Hunt badges:** a perfect hunt, with a full bag, no bad shot, and no legal bird missed; a clean full bag in a state of each flyway; and a clean full bag of each kind, such as ducks, geese, cranes, or snipe. Only the state's stored limits count.
+    - **Hunt streak:** hunts in a row without a bad shot
+    - **Survey badges:** a report without a mistake for 5, 10, and 20 photos; one with typed names; and one with drakes and hens counted apart
+    - **Survey streak:** surveys in a row in which every species was found and none was made up, whatever the numbers
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: screenshots of a hunt and a survey that earn a badge, of the field journal, and of the same screens with badges and streaks hidden
+  - **Done when:**
+    - Automated tests cover earning each badge, and starting, extending, and ending each streak
+    - A hunt with changed limits earns no badge that depends on the state's limits (automated test)
+    - With "Show badges and streaks" off, none of them appears anywhere (automated test)
+    - A badge earned on one device appears on another with the same account (automated test)
+  - **Notes:**
+    - Finished hunts and surveys are records of their own, with their options and scores (D-091, D-094), so old ones can be counted. The rules for ID Challenge Mode are in D-057.
+    - The service checks awards against a fixed list of fields and refuses others. An older service or app must not lose the new badges.
+    - A badge says something about how somebody plays. If the service keeps more than before, the privacy note has to say so (`AGENTS.md`, Player Data).
+    - Settles the follow-ups of DD-2.4 and DD-2.5.
+
+- [ ] **DD-6.3** Search for more photo sources
+  - **Detail:** ready
+  - **Goal:** The maintainer can decide which new photo sources DuckDeck uses, from a tested list of what each one offers.
+  - **Repos:** duckdeck
+  - **Depends on:** none
+  - **Scope:**
+    - A search for places with photos of the birds in the five packs, under licenses that DuckDeck accepts, whose species was confirmed by an agency, by a museum or researcher, or by several people. At least these are checked:
+      - U.S. federal agencies beyond the Fish and Wildlife Service, such as the Geological Survey, National Park Service, Bureau of Land Management, Forest Service, and NOAA, and their image datasets for research
+      - State and Canadian wildlife agencies that publish under an accepted license
+      - The Global Biodiversity Information Facility (GBIF), which collects observations with photos from many countries, and the platforms behind it
+      - Accounts of agencies and bird observatories on photo sites such as Flickr
+      - Museums, universities, and research datasets with an accepted license
+      - Photographers and organizations that could be asked for permission, as a list only
+    - For each source: its terms, the license as stated on the photos themselves, who names the species, whether programs may load from it and how fast, and how many photos it has for the kinds that species still lack
+    - For each source that passes, a sample of real photos, checked at full size, for at least three gaps
+    - A proposed decision record for each source worth adding, with the rule for its labels
+    - The result is kept in the repository, also for sources that failed, so that nobody checks them twice
+  - **Constraints:** D-005 (public domain, CC0, and CC BY only), D-067 (labels without an expert). Works of U.S. states and of Canada are not in the public domain just because an agency made them. Sources that `AGENTS.md` rules out stay ruled out. Follow each site's terms, and do not work around sites that refuse programs.
+  - **Out of scope:** adding photos (DD-6.4); contacting anybody; paying for photos; changing the accepted licenses
+  - **Decisions needed:** none to start. It ends with one: which of the proposed sources to approve.
+  - **Verify:**
+    - `npm run format:check && npm run content:validate`
+    - Demo: a table of all sources with a verdict and the gaps each could fill, and a sheet with the samples and their credits
+  - **Done when:**
+    - Every kind of source in the scope has a verdict with links to its terms
+    - The pull request says how many of the open gaps and species each passing source could fill
+    - The maintainer has accepted or refused each proposed record
+  - **Notes:**
+    - On 2026-12-29, 44 of 91 species could be mastered, and 74 gaps were open. `content/photo-searches.json` lists them. Most lack adults in flight, drakes in eclipse, or young birds.
+    - Commons is still unread for 12 species with gaps. It is approved already, so reading them belongs to DD-6.4.
+    - A first lead is a dataset of bird images by the U.S. Geological Survey, "Images and annotations to automate the classification of avian species" (CC0). Its page does not say which species it has, or whether the photos are taken from the air.
+    - GBIF also passes on photos from iNaturalist, which has been searched already.
+
+- [ ] **DD-6.4** Photos from the new sources
+  - **Detail:** sketch
+  - **Goal:** More species can be mastered, with photos from the sources that the maintainer approved.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-6.3
+  - **Scope:** to be refined after DD-6.3. For each approved source: a source rule that validation enforces, photos for the open gaps, and credits like those of all other photos. Also the species whose pages on Commons are unread.
+  - **Constraints:** as in DD-5.5
+  - **Out of scope:** sources that were not approved; new species and forms; changing the rule for mastering a species
+  - **Decisions needed:** the sources approved in DD-6.3. Without any, only the rest of Commons is left.
+  - **Verify:** to be refined. Demo: the report before and after, and a sheet of the new photos with their credits.
+  - **Done when:** every open gap has new photos or a record of the search in each approved source; validation refuses a photo from a new source with any other license (automated test); more than 44 of the 91 species can be mastered, or the pull request says why not.
+
+- [ ] **DD-6.5** Clear directory structure
+  - **Detail:** ready
+  - **Goal:** Somebody who opens the repository for the first time finds the code of a feature in one obvious place.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-6.2, DD-6.4
+  - **Scope:**
+    - One rule for where code goes, applied to `src/`, `scripts/`, `service/`, and `tests/`, and written down in `AGENTS.md`
+    - `src/components/` and `src/game/` divided by feature or mode, with shared parts apart from them
+    - Files, exports, and scripts that nothing uses are removed, also what is left of retired features
+    - Comments that no longer fit the code are corrected
+  - **Constraints:** The app, the content, and the service behave exactly as before. Taxon IDs, photo IDs, the format of saved answers, the addresses of packs and photos, and the names of what is saved in the browser do not change, because players' data depends on them. Files are moved with their history (`git mv`), in commits that change nothing else.
+  - **Out of scope:** documents and GitHub settings (DD-6.6); new features; rewriting code that works
+  - **Decisions needed:** none
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: the directory tree before and after, and a screenshot of the app
+  - **Done when:**
+    - No test was removed, and none changed except for the places of files
+    - The built packs are identical before and after
+    - Progress saved with the version before still loads (checked in a browser)
+    - A search for unused files and exports finds none without a recorded reason
+  - **Notes:** Links to files in `ROADMAP.md` and `DECISIONS.md` describe the past. DD-6.6 deals with those that would mislead.
+
+- [ ] **DD-6.6** Ready for the public
+  - **Detail:** ready
+  - **Goal:** Hunters, birders, and developers who find the repository quickly understand what DuckDeck is, can trust its content, and know how to take part.
+  - **Repos:** duckdeck
+  - **Depends on:** DD-6.5
+  - **Scope:**
+    - **README:** what DuckDeck is and for whom, with screenshots and a link to play first; the packs and modes as they are now; where photos, labels, and bag limits come from, and their limits; then how to run it
+    - **Taking part:** a guide for contributors, a code of conduct, a security policy with a private way to report problems, and forms for mistakes in photos, mistakes in bag limits, bugs, and pull requests
+    - **Documents:** `AGENTS.md`, `DESIGN.md`, `DECISIONS.md`, `ROADMAP.md`, and the two other README files agree with the app and with each other. Finished phases of the roadmap move out of the way. The hashes and decision numbers in them still lead somewhere.
+    - **Contributors without access to `nlafevers/agents`** can follow every rule without it
+    - **GitHub page:** description, topics, website, and preview image fit the app. Unused features are turned off.
+    - **Pull requests:** titles and descriptions of all pull requests follow the project's rules
+    - **A last look as a stranger:** all links work; no secrets, private addresses, or personal details in files or history; the license of every part is clear; every number about photos and species is right, or comes from a command
+  - **Constraints:** D-012, D-020, and the content rules. Nothing personal about the maintainer beyond what the project already shows. Screenshots show photos, and photos are never committed (D-016), so the README needs pictures hosted elsewhere, with credits. No claim that an expert has checked the photos.
+  - **Out of scope:** advertising DuckDeck; a new name, domain, or license; app stores
+  - **Decisions needed:**
+    - Should old commit messages be rewritten? (yes / no) No is recommended. 26 of 290 break the format, none of them badly. Rewriting would change every hash from there on, so the hashes in the roadmap, the 1.0.0 release, and the links in merged pull requests would all lead nowhere, and `main` would need a forced push.
+    - Should the working rules in `AGENTS.md`, `CLAUDE.md`, D-011, and D-012 stay in the public repository? (keep them, and say in the README how DuckDeck is made; keep them as they are; or move them out) The first is recommended.
+    - Should `nlafevers/agents` become public, or should DuckDeck stop linking to it? (Stop linking is recommended, unless it is meant to be public anyway.)
+    - Should a release 1.1 be published at the end? (yes / no) Yes is recommended. The maintainer publishes it.
+  - **Verify:**
+    - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
+    - Demo: the README as GitHub shows it on a computer and on a phone, GitHub's list of community standards, and the results of the last look
+  - **Done when:**
+    - GitHub's community standards list has no open item
+    - A check finds no broken link in the documents
+    - Following the README on a fresh copy of the repository leads to a running app
+    - A scan of the whole history finds no secret
+    - Every finding of the audit above is settled, or has a recorded reason
+  - **Notes:** Descriptions of pull requests, topics, and settings may need the maintainer's hand, where access for tools is limited. Every change to them is listed for the maintainer first, because GitHub keeps no simple way back.
+
+Acceptance criteria for Phase 6:
+
+- Package updates arrive once a month as one tested pull request
+- Hunts and surveys have badges and streaks
+- Every photo source worth checking has a verdict, and the approved ones have been searched
+- A stranger can find, understand, run, and contribute to DuckDeck from the README alone
 
 ---
 

@@ -103,7 +103,9 @@ const status = () => screen.getByRole('status');
 
 it('says when a photo is new, because its difficulty is still a guess', () => {
   show({ isNew: true });
-  expect(screen.getByText('New photo.')).toBeInTheDocument();
+  expect(screen.getByText('New photo.').parentElement).toHaveTextContent(
+    'New photo. We know the species, but not yet how hard it is to identify.',
+  );
 });
 
 describe('a typed question', () => {

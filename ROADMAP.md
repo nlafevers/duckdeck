@@ -1288,11 +1288,9 @@ Found in the repository on 2026-12-29:
     - Security notices from GitHub reach the maintainer between the runs
     - The current backlog is worked off: everything within its range, and each major version either updated or recorded with the reason to wait
     - `main` accepts a pull request only when its checks have passed
-  - **Constraints:** D-019 (TypeScript 6.0 until typescript-eslint supports 7), D-012 and the commit identity in `AGENTS.md`, D-020 (merge commits only). Playwright stays pinned to an exact version. No update is merged automatically. A run changes nothing while its last pull request is still open.
+  - **Constraints:** D-114 (a workflow of our own), D-019 (TypeScript 6.0 until typescript-eslint supports 7), D-012 and the commit identity in `AGENTS.md`, D-020 (merge commits only). Playwright stays pinned to an exact version. No update is merged automatically. A run changes nothing while its last pull request is still open.
   - **Out of scope:** replacing a package by another one; updates that change how the app behaves for players
-  - **Decisions needed:** What should open the pull requests?
-    - A workflow of our own, like the monthly results (recommended). Commits keep the maintainer's name. New versions of GitHub Actions are only reported, because GitHub does not let a workflow change workflow files with its own key.
-    - GitHub's Dependabot. It needs less code and updates GitHub Actions too, but its commits carry its own name, so the rule on commit identity would need an exception.
+  - **Decisions needed:** none. Settled on 2026-12-29: a workflow of our own opens the pull requests (D-114).
   - **Verify:**
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: the first pull request that the run opened, with its checks

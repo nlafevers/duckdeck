@@ -1304,9 +1304,13 @@ Found in the repository on 2026-12-29:
     - The ruleset of `main` and the security notices are settings on GitHub that the maintainer may have to change.
     - No fixed version of `workbox-build` 7.4 was available on 2026-12-29. The notices concern a tool that runs only during the build, on the project's own files.
     - Settles the follow-ups of DD-1.1 and DD-1.10.
+    - The new decision is D-115 (proposed).
+    - On 2026-12-29, the command updated Vite, the React plugin for Vite, and 34 packages that others need. The backlog stays as it is until the first run, so that the run has something to show.
+    - TypeScript 7 and Playwright 1.66 wait, with the reasons in `scripts/packages/held-back.ts`. No other major version is out for the packages in `package.json`.
+    - DD-6.1.3 and DD-6.1.4 are finished after the merge, so the milestone stays open until then.
   - **Plan:**
-    - [ ] **DD-6.1.1** A command that updates the lockfile to versions that are old enough, and reports what changed and what was left out
-    - [ ] **DD-6.1.2** The monthly workflow that opens the pull request and starts its checks
+    - [x] **DD-6.1.1** A command that updates the lockfile to versions that are old enough, and reports what changed and what was left out (Commit: 5ee5bd0)
+    - [x] **DD-6.1.2** The monthly workflow that opens the pull request and starts its checks (Commit: cbb05ba)
     - [ ] **DD-6.1.3** The settings on GitHub: required checks for `main`, and security notices
     - [ ] **DD-6.1.4** The first run, which works off the backlog. GitHub starts a workflow by hand only once it is on `main`, so this follows the merge.
 

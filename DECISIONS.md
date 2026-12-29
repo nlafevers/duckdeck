@@ -1182,3 +1182,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Changes:** D-112 said that these accounts are not counted at all. They still do not count as in use.
 - **Alternatives considered:** Counting them by month like the others (their players have not agreed to that); naming this count in the privacy note (everyone would have to agree once more, only to be told that they had not).
 - **Consequences:** The number falls when players agree or delete their account, and after three years without use. It does not say how many of these players still play.
+
+## D-114: Update packages once a month with our own workflow (2026-12-29)
+
+- **Status:** accepted
+- **Context:** Nothing updates the npm packages or GitHub Actions (DD-6.1). Every commit has to carry the maintainer's name (`AGENTS.md`).
+- **Decision:** A workflow in this repository opens one pull request a month with the updates, under the maintainer's name, as the monthly results do (D-099). The maintainer merges it. New versions of GitHub Actions are reported in the pull request and updated by hand, because GitHub does not let a workflow change workflow files with its own key.
+- **Alternatives considered:** GitHub's Dependabot (less code, and it updates GitHub Actions too, but its commits carry its own name).
+- **Consequences:** The workflow is one more thing to maintain, and updates of GitHub Actions need a separate change.

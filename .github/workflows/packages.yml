@@ -11,7 +11,6 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  actions: write
 
 concurrency:
   group: packages
@@ -70,6 +69,8 @@ jobs:
           git commit --message "$title"
           # A run that stopped halfway on the same day may have left the branch behind.
           git push --force origin "$branch"
+          # GitHub starts no checks by itself for a pull request that a workflow opened.
+          printf '\n%s\n' 'Press **Approve workflows to run** below to start the checks.' \
+            >> "$RUNNER_TEMP/report.md"
           gh pr create --base main --head "$branch" --title "$title" \
             --body-file "$RUNNER_TEMP/report.md" --assignee nlafevers
-          gh workflow run ci.yml --ref "$branch"

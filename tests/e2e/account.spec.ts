@@ -1,6 +1,6 @@
 import { expect, type Page } from '@playwright/test';
 import { createAccount, test } from './device';
-import { loadAnswers, playPerfectRound, startAs } from './play';
+import { fileReport, loadAnswers, playPerfectRound, startAs, watchSurvey } from './play';
 
 /** Plays a round without a mistake. Returns the points that the home screen shows afterward. */
 async function play(page: Page): Promise<string> {
@@ -87,4 +87,37 @@ test('a player deletes their account and keeps playing', async ({ context, openD
   sent.length = 0;
   await play(page);
   expect(sent).toEqual([]);
+});
+
+test('a badge for a survey shows on another device with the same account', async ({
+  browser,
+  context,
+  openDevice,
+}) => {
+  const { page } = await openDevice(context);
+  await page.getByRole('button', { name: 'Survey Challenge Mode' }).click();
+  await page.getByRole('radio', { name: '5', exact: true }).check();
+  await page.getByRole('checkbox', { name: /Count drakes and hens apart/ }).check();
+  await page.getByRole('button', { name: 'Start the survey' }).click();
+  await fileReport(page, await watchSurvey(page, 5));
+  await expect(page.getByText('Badge earned: Perfect report, 5 photos')).toBeVisible();
+  await page.getByRole('button', { name: 'Home' }).click();
+  const code = await createAccount(page);
+  await expect(page.getByText(allSaved)).toBeVisible();
+
+  const otherContext = await browser.newContext();
+  const { page: other } = await openDevice(otherContext);
+  await other.getByRole('button', { name: 'Field journal' }).click();
+  const surveys = other.getByRole('region', { name: 'Survey Challenge Mode' });
+  await expect(surveys).toContainText('Perfect report, 5 photos: not yet');
+  await other.getByRole('button', { name: 'Done' }).click();
+  await other.getByRole('button', { name: 'Account', exact: true }).click();
+  await other.getByRole('button', { name: 'Use a recovery code' }).click();
+  await other.getByRole('textbox', { name: 'Recovery code' }).fill(code);
+  await other.getByRole('button', { name: 'Sign in' }).click();
+  await expect(other.getByText(allSaved)).toBeVisible();
+  await other.getByRole('button', { name: 'Done' }).click();
+  await other.getByRole('button', { name: 'Field journal' }).click();
+  await expect(surveys).toContainText('Perfect report, 5 photos: badge earned');
+  await otherContext.close();
 });

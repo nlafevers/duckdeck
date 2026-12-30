@@ -1283,7 +1283,7 @@ Found in the repository on 2026-12-29:
   - **Scope:**
     - A monthly run that updates the npm packages within the version ranges in `package.json`, and opens one pull request with a list of what changed
     - The same pull request names what it leaves out: new major versions, pinned packages, and new versions of GitHub Actions, each with a link to its release notes
-    - All checks run on the pull request, and it says when one fails
+    - All checks run on the pull request once the maintainer starts them, and it says when one fails
     - Versions that are only a few days old wait for the next run, because harmful versions are usually found and removed within days
     - Security notices from GitHub reach the maintainer between the runs
     - The current backlog is worked off: everything within its range, and each major version either updated or recorded with the reason to wait
@@ -1295,7 +1295,7 @@ Found in the repository on 2026-12-29:
     - `npm run lint && npm run format:check && npm run typecheck && npm run content:validate && npm test && npm run e2e`
     - Demo: the first pull request that the run opened, with its checks
   - **Done when:**
-    - A run started by hand opens a pull request, and its checks start without help
+    - A run started by hand opens a pull request, which says how to start its checks (changed on 2026-12-30, see **Notes**)
     - A second run, while that pull request is open, changes nothing and says why
     - `npm outdated` lists only packages whose reason to wait is recorded
     - A pull request with a failing check cannot be merged into `main`
@@ -1308,13 +1308,15 @@ Found in the repository on 2026-12-29:
     - On 2026-12-29, the command updated Vite, the React plugin for Vite, and 34 packages that others need. The backlog stays as it is until the first run, so that the run has something to show.
     - TypeScript 7 and Playwright 1.66 wait, with the reasons in `scripts/packages/held-back.ts`. No other major version is out for the packages in `package.json`.
     - The code was merged with #50. The first run on 2026-12-30 opened #51 and started its checks. A second run stopped with "Merge or close … first." and changed nothing. The ruleset of `main` requires the checks since 2026-12-30.
+    - GitHub does not count checks that a workflow started itself toward the required ones. The maintainer therefore presses "Approve workflows to run" on each monthly pull request, which now says so (commit 0122430, D-114).
+    - The milestone stays open until the maintainer confirms that Dependabot alerts are on.
   - **Plan:**
     - [x] **DD-6.1.1** A command that updates the lockfile to versions that are old enough, and reports what changed and what was left out (Commit: 5ee5bd0)
     - [x] **DD-6.1.2** The monthly workflow that opens the pull request and starts its checks (Commit: cbb05ba)
     - [-] **DD-6.1.3** The settings on GitHub: required checks for `main`, and security notices
     - [x] **DD-6.1.4** The first run, which works off the backlog (PR: #51). GitHub starts a workflow by hand only once it is on `main`, so this followed the merge.
 
-- [-] **DD-6.2** Badges and streaks for hunts and surveys
+- [x] **DD-6.2** Badges and streaks for hunts and surveys (Branch: milestone/dd-6.2-hunt-survey-rewards)
   - **Detail:** ready
   - **Goal:** Players earn badges and streaks in Hunt Challenge Mode and Survey Challenge Mode, and see how close they are to the next one.
   - **Repos:** duckdeck
@@ -1350,10 +1352,12 @@ Found in the repository on 2026-12-29:
     - The service checks awards against a fixed list of fields and refuses others. An older service or app must not lose the new badges.
     - A badge says something about how somebody plays. If the service keeps more than before, the privacy note has to say so (`AGENTS.md`, Player Data).
     - Settles the follow-ups of DD-2.4 and DD-2.5.
+    - The new decision is D-116 (proposed). It adds two rules to the proposal: hunt badges need a full bag of at least 3 birds, and surveys need at least 5 photos.
+    - The badges join the list that accounts already keep, so the service, its database, and the privacy note stay as they are.
   - **Plan:**
-    - [ ] **DD-6.2.1** The rules: badges and streaks worked out from the saved hunts and surveys, with a test for each
-    - [ ] **DD-6.2.2** New badges and the streak on the result of a hunt or survey, all of them with their progress in the field journal, and none when rewards are off
-    - [ ] **DD-6.2.3** Browser tests, also of a badge that reaches another device, and the documents
+    - [x] **DD-6.2.1** The rules: badges and streaks worked out from the saved hunts and surveys, with a test for each (Commit: b8c297e)
+    - [x] **DD-6.2.2** New badges and the streak on the result of a hunt or survey, all of them with their progress in the field journal, and none when rewards are off (Commit: a60e6dc)
+    - [x] **DD-6.2.3** Browser tests, also of a badge that reaches another device, and the documents (Commit: aa34cc1)
 
 - [ ] **DD-6.3** Search for more photo sources
   - **Detail:** ready

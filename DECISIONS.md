@@ -1190,3 +1190,15 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Decision:** A workflow in this repository opens one pull request a month with the updates, under the maintainer's name, as the monthly results do (D-099). The maintainer merges it. New versions of GitHub Actions are reported in the pull request and updated by hand, because GitHub does not let a workflow change workflow files with its own key.
 - **Alternatives considered:** GitHub's Dependabot (less code, and it updates GitHub Actions too, but its commits carry its own name).
 - **Consequences:** The workflow is one more thing to maintain, and updates of GitHub Actions need a separate change.
+
+## D-115: Let new package versions wait a week, and run none of them while updating (2026-12-29)
+
+- **Status:** proposed
+- **Context:** Harmful versions of npm packages are usually found and removed within days. The monthly workflow (D-114) may change the repository, so a harmful package that ran there could do so too.
+- **Decision:**
+  - The workflow takes only versions that have been out for seven days. When `package-lock.json` was changed less than seven days ago, it takes versions up to that change, because npm refuses to go on when a version already in use would be too new.
+  - It changes only `package-lock.json`, within the ranges of `package.json`, and neither installs nor runs the new versions. The checks of the pull request run them first, and those can only read the repository.
+  - New major versions and pinned packages are listed in the pull request and updated by hand. Packages that wait on purpose are in `scripts/packages/held-back.ts`, with the reason.
+  - It runs on the first day of the month, 20 minutes after the results of all players.
+- **Alternatives considered:** Taking the newest versions at once (fixes arrive sooner, but so do harmful versions); weekly runs (four times as many pull requests to look at).
+- **Consequences:** Urgent security fixes do not wait for the workflow. GitHub's security notices name them, and they are updated by hand.

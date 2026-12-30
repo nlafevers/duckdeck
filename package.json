@@ -32,6 +32,7 @@
     "results:fit": "tsx scripts/results/fit-cli.ts",
     "results:usage": "tsx scripts/results/usage-cli.ts",
     "results:photos": "tsx scripts/results/shared-photos-cli.ts",
+    "packages:update": "tsx scripts/packages/update-cli.ts",
     "engine:report": "tsx scripts/engine/report-cli.ts"
   },
   "dependencies": {

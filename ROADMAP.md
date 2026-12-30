@@ -1304,17 +1304,17 @@ Found in the repository on 2026-12-29:
     - The ruleset of `main` and the security notices are settings on GitHub that the maintainer may have to change.
     - No fixed version of `workbox-build` 7.4 was available on 2026-12-29. The notices concern a tool that runs only during the build, on the project's own files.
     - Settles the follow-ups of DD-1.1 and DD-1.10.
-    - The new decision is D-115 (proposed).
+    - The new decision is D-115 (accepted 2026-12-30).
     - On 2026-12-29, the command updated Vite, the React plugin for Vite, and 34 packages that others need. The backlog stays as it is until the first run, so that the run has something to show.
     - TypeScript 7 and Playwright 1.66 wait, with the reasons in `scripts/packages/held-back.ts`. No other major version is out for the packages in `package.json`.
-    - DD-6.1.3 and DD-6.1.4 are finished after the merge, so the milestone stays open until then.
+    - The code was merged with #50. The first run on 2026-12-30 opened #51 and started its checks. A second run stopped with "Merge or close … first." and changed nothing. The ruleset of `main` requires the checks since 2026-12-30.
   - **Plan:**
     - [x] **DD-6.1.1** A command that updates the lockfile to versions that are old enough, and reports what changed and what was left out (Commit: 5ee5bd0)
     - [x] **DD-6.1.2** The monthly workflow that opens the pull request and starts its checks (Commit: cbb05ba)
-    - [ ] **DD-6.1.3** The settings on GitHub: required checks for `main`, and security notices
-    - [ ] **DD-6.1.4** The first run, which works off the backlog. GitHub starts a workflow by hand only once it is on `main`, so this follows the merge.
+    - [-] **DD-6.1.3** The settings on GitHub: required checks for `main`, and security notices
+    - [x] **DD-6.1.4** The first run, which works off the backlog (PR: #51). GitHub starts a workflow by hand only once it is on `main`, so this followed the merge.
 
-- [ ] **DD-6.2** Badges and streaks for hunts and surveys
+- [-] **DD-6.2** Badges and streaks for hunts and surveys
   - **Detail:** ready
   - **Goal:** Players earn badges and streaks in Hunt Challenge Mode and Survey Challenge Mode, and see how close they are to the next one.
   - **Repos:** duckdeck
@@ -1332,7 +1332,7 @@ Found in the repository on 2026-12-29:
     - No badge may reward shooting when in doubt
     - An abandoned survey is not saved (D-094), and neither breaks nor extends a streak
   - **Out of scope:** rewards for the daily challenge; new options for hunts or surveys; rankings
-  - **Decisions needed:** Which rewards? The proposal:
+  - **Decisions needed:** none. The maintainer chose the full set on 2026-12-30 (D-116):
     - **Hunt badges:** a perfect hunt, with a full bag, no bad shot, and no legal bird missed; a clean full bag in a state of each flyway; and a clean full bag of each kind, such as ducks, geese, cranes, or snipe. Only the state's stored limits count.
     - **Hunt streak:** hunts in a row without a bad shot
     - **Survey badges:** a report without a mistake for 5, 10, and 20 photos; one with typed names; and one with drakes and hens counted apart
@@ -1350,6 +1350,10 @@ Found in the repository on 2026-12-29:
     - The service checks awards against a fixed list of fields and refuses others. An older service or app must not lose the new badges.
     - A badge says something about how somebody plays. If the service keeps more than before, the privacy note has to say so (`AGENTS.md`, Player Data).
     - Settles the follow-ups of DD-2.4 and DD-2.5.
+  - **Plan:**
+    - [ ] **DD-6.2.1** The rules: badges and streaks worked out from the saved hunts and surveys, with a test for each
+    - [ ] **DD-6.2.2** New badges and the streak on the result of a hunt or survey, all of them with their progress in the field journal, and none when rewards are off
+    - [ ] **DD-6.2.3** Browser tests, also of a badge that reaches another device, and the documents
 
 - [ ] **DD-6.3** Search for more photo sources
   - **Detail:** ready

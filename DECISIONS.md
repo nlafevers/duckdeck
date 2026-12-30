@@ -1193,7 +1193,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-115: Let new package versions wait a week, and run none of them while updating (2026-12-29)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Harmful versions of npm packages are usually found and removed within days. The monthly workflow (D-114) may change the repository, so a harmful package that ran there could do so too.
 - **Decision:**
   - The workflow takes only versions that have been out for seven days. When `package-lock.json` was changed less than seven days ago, it takes versions up to that change, because npm refuses to go on when a version already in use would be too new.

@@ -3,6 +3,7 @@ import type { Taxon } from '../content/schema';
 import type { KnownBird } from '../engine/learning-round';
 import { cardsThatCount, rightCardsNeeded, type GroupProgress } from '../game/challenge-awards';
 import { groupNames } from '../game/group-names';
+import { fewestBirds } from '../game/hunt-awards';
 import {
   categoryNames,
   photosPerCategory,
@@ -10,7 +11,12 @@ import {
   type JournalGroup,
   type JournalSpecies,
 } from '../game/journal';
+import type { ModeAwards } from '../game/mode-awards';
 import { modeNames } from '../game/mode-names';
+import { fewestPhotos } from '../game/survey-awards';
+import { huntStreakName } from './hunt-texts';
+import { ModeAwardsSection } from './ModeAwardsSection';
+import { surveyStreakName } from './survey-texts';
 
 interface SpeciesEntryProps {
   species: JournalSpecies;
@@ -61,6 +67,8 @@ interface JournalScreenProps {
   showRewards: boolean;
   /** The badges to earn in ID Challenge Mode. */
   lookAlikeGroups: readonly GroupProgress[];
+  hunts: ModeAwards;
+  surveys: ModeAwards;
   /** Every bird in the collection, for their names. */
   birds: readonly Pick<Taxon, 'id' | 'commonName'>[];
   onDone: () => void;
@@ -98,6 +106,8 @@ export function JournalScreen({
   knownBirds,
   showRewards,
   lookAlikeGroups,
+  hunts,
+  surveys,
   birds,
   onDone,
 }: JournalScreenProps) {
@@ -160,6 +170,29 @@ export function JournalScreen({
             <GroupEntry key={progress.group.id} progress={progress} names={names} />
           ))}
         </section>
+      )}
+      {showRewards && (
+        <>
+          <ModeAwardsSection
+            id="hunt-awards"
+            title={modeNames['hunt-challenge']}
+            awards={hunts}
+            streakName={huntStreakName}
+          >
+            A clean bag is a full bag without a bad shot. For a perfect hunt, also take every legal
+            bird, and name each one right if you chose to name them. Badges count only with the
+            state’s own limits. Hunts with fewer than {fewestBirds} birds do not count.
+          </ModeAwardsSection>
+          <ModeAwardsSection
+            id="survey-awards"
+            title={modeNames['survey-challenge']}
+            awards={surveys}
+            streakName={surveyStreakName}
+          >
+            A perfect report has every species and every number right, and nothing that was not
+            there. Reports on fewer than {fewestPhotos} photos do not count.
+          </ModeAwardsSection>
+        </>
       )}
       <button type="button" className="button" onClick={onDone}>
         Done

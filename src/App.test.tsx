@@ -9,10 +9,20 @@ import { toLocalDate } from './daily/dates';
 import { buildDailyPool } from './daily/pool';
 import { nameSchema, type DailyRound } from './daily/protocol';
 import type { Verdict } from './sharing/protocol';
-import { confirmTable, elsewhere, emptyTable, setBagLimit } from './game/bag-limits';
+import {
+  confirmTable,
+  elsewhere,
+  emptyTable,
+  fillTable,
+  setBagLimit,
+  type BagLimits,
+} from './game/bag-limits';
 import { collection } from './packs/collection';
+import { stateRegulations } from './packs/regulations';
 import { FakeCache } from './offline/fake-cache';
+import { findViolation, type HuntedBird } from './game/hunt-judge';
 import { savedHuntSchema } from './game/hunt-log';
+import type { Awards } from './game/journal';
 import { savedSurveySchema } from './game/survey-log';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 import { listHunts, recordHunt } from './storage/hunt-log';
@@ -130,6 +140,18 @@ async function playRound(isRight: (card: number) => boolean, length = 10): Promi
     );
   }
   return missed;
+}
+
+/** Anything about badges and streaks. */
+const rewards = /badge|streak|in a row/i;
+
+/** Opens the app, and turns badges and streaks off. */
+async function hideRewards() {
+  render(<App />);
+  await screen.findByRole('button', { name: 'Learning Mode' });
+  await userEvent.click(screen.getByRole('button', { name: 'Settings' }));
+  await userEvent.click(screen.getByRole('checkbox', { name: 'Show badges and streaks' }));
+  await userEvent.click(screen.getByRole('button', { name: 'Done' }));
 }
 
 describe('home screen', () => {
@@ -460,8 +482,6 @@ describe('points and rewards', () => {
     };
     const openJournal = () =>
       userEvent.click(screen.getByRole('button', { name: 'Field journal' }));
-    const rewards = /badge|streak|in a row/i;
-
     render(<App />);
     expect(await screen.findByText('1-day streak')).toBeInTheDocument();
     await toggle();
@@ -914,7 +934,38 @@ describe('Hunt Challenge Mode', () => {
     return name;
   }
 
+  /** Confirms the stored limits of Maine, or what the player made of them. */
+  function confirmMaine(change = (table: BagLimits) => table): BagLimits {
+    const maine = stateRegulations.find(({ region }) => region === 'us-me');
+    if (!maine) throw new Error('Maine has no stored limits');
+    const table = confirmTable(change(fillTable(maine)), new Date());
+    saveBagLimits({ region: table.region, tables: [table] });
+    // The birds of the test pack live in a flyway without states.
+    const taxonRegions = manifest.taxonRegions.map((entry) => ({
+      ...entry,
+      region: entry.region === 'east' ? 'atlantic-flyway' : entry.region,
+    }));
+    vi.mocked(fetch).mockImplementation(() =>
+      Promise.resolve(Response.json({ ...manifest, taxonRegions })),
+    );
+    return table;
+  }
+
   const rightly = (isLegal: boolean) => (isLegal ? 'Fire' : 'Hold');
+
+  /** Hunts for ducks without a mistake until the bag is full. Every photo shows a drake. */
+  async function fillBag({ bags }: BagLimits) {
+    const taken: HuntedBird[] = [];
+    while (!screen.queryByRole('heading', { name: 'Full bag!' })) {
+      const name = rightAnswer();
+      const taxon = manifest.taxa.find(({ commonName }) => commonName === name)?.id ?? '';
+      const bird = { taxon, isHen: false };
+      const isLegal = findViolation({ bags, closed: [] }, taken, bird) === null;
+      if (isLegal) taken.push(bird);
+      await decide(() => rightly(isLegal));
+      await userEvent.click(screen.getByRole('button', { name: /Next bird|See results/ }));
+    }
+  }
 
   it('asks for confirmed bag limits first', async () => {
     await openHunt();
@@ -956,6 +1007,8 @@ describe('Hunt Challenge Mode', () => {
     expect(screen.getByRole('heading', { name: 'Full bag!' })).toHaveFocus();
     expect(screen.getByText(`${value} points`)).toBeInTheDocument();
     expect(screen.getByText('You took 4 of 4 legal birds')).toBeInTheDocument();
+    // The limits are the player's own, so the hunt counts toward the streak only.
+    expect(screen.queryByText(/Badge earned/)).not.toBeInTheDocument();
     expect(vi.mocked(recordHunt).mock.lastCall).toMatchObject([
       { end: 'full-bag', taken: 4, legal: 4, badShots: 0, score: Number(value), region: elsewhere },
     ]);
@@ -965,6 +1018,59 @@ describe('Hunt Challenge Mode', () => {
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
     expect(screen.getByRole('button', { name: 'Hunt Challenge Mode' })).toHaveTextContent(value);
+  });
+
+  it('gives badges for a perfect hunt with the limits of a state, and keeps them', async () => {
+    const table = confirmMaine();
+    await openHunt();
+    await userEvent.click(screen.getByRole('button', { name: 'Start hunting' }));
+    await fillBag(table);
+    expect(screen.getAllByText(/Badge earned/).map(({ textContent }) => textContent)).toEqual([
+      'Badge earned: Perfect hunt',
+      'Badge earned: Clean bag, Atlantic Flyway',
+      'Badge earned: Clean bag of ducks',
+    ]);
+    // One hunt is not a row yet.
+    expect(screen.queryByText(/Hunts in a row/)).not.toBeInTheDocument();
+
+    // A second hunt goes on with the streak, but earns nothing twice.
+    await userEvent.click(screen.getByRole('button', { name: 'Hunt again' }));
+    await fillBag(table);
+    expect(screen.queryByText(/Badge earned/)).not.toBeInTheDocument();
+    expect(screen.getByText(/Hunts in a row without a bad shot/)).toHaveTextContent(/: 2$/);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Field journal' }));
+    const hunts = screen.getByRole('region', { name: 'Hunt Challenge Mode' });
+    expect(hunts).toHaveTextContent('Perfect hunt: badge earned');
+    expect(hunts).toHaveTextContent('Clean bag, Pacific Flyway: not yet');
+    expect(hunts).toHaveTextContent('Hunts in a row without a bad shot: 2');
+    const { badges } = JSON.parse(localStorage.getItem('duckdeck.awards') ?? '{}') as Awards;
+    expect(badges).toContain('hunt/perfect');
+  });
+
+  it('gives no badge for limits that the player changed', async () => {
+    const table = confirmMaine((stored) => setBagLimit(stored, 'ducks', limit));
+    await openHunt();
+    await userEvent.click(screen.getByRole('button', { name: 'Start hunting' }));
+    await fillBag(table);
+    expect(screen.queryByText(/Badge earned/)).not.toBeInTheDocument();
+    expect(vi.mocked(recordHunt).mock.lastCall).toMatchObject([{ region: 'us-me', season: null }]);
+  });
+
+  it('shows no badges and streaks when the player turned them off', async () => {
+    const table = confirmMaine();
+    await hideRewards();
+    await userEvent.click(screen.getByRole('button', { name: 'Hunt Challenge Mode' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Start hunting' }));
+    await fillBag(table);
+    await userEvent.click(screen.getByRole('button', { name: 'Hunt again' }));
+    await fillBag(table);
+    expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Field journal' }));
+    expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: 'Hunt Challenge Mode' })).not.toBeInTheDocument();
   });
 
   it('ends a strict hunt after a bad shot, which takes points off the lifetime score', async () => {
@@ -1279,6 +1385,13 @@ describe('Survey Challenge Mode', () => {
     return totals;
   }
 
+  async function fileReport(totals: Map<string, number>) {
+    for (const [name, count] of totals) {
+      await userEvent.type(screen.getByRole('textbox', { name: `${name}: Birds` }), String(count));
+    }
+    await userEvent.click(screen.getByRole('button', { name: 'File the report' }));
+  }
+
   it('says so when no photo has been counted', async () => {
     vi.mocked(fetch).mockImplementation(() => Promise.resolve(Response.json(manifest)));
     render(<App />);
@@ -1294,10 +1407,7 @@ describe('Survey Challenge Mode', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Start the survey' }));
     const totals = await watch();
     expect(screen.getAllByRole('listitem')).toHaveLength(6);
-    for (const [name, count] of totals) {
-      await userEvent.type(screen.getByRole('textbox', { name: `${name}: Birds` }), String(count));
-    }
-    await userEvent.click(screen.getByRole('button', { name: 'File the report' }));
+    await fileReport(totals);
 
     expect(screen.getByRole('heading', { name: 'A perfect report!' })).toHaveFocus();
     expect(screen.getByText(`${value} points`)).toBeInTheDocument();
@@ -1315,6 +1425,42 @@ describe('Survey Challenge Mode', () => {
 
     await userEvent.click(screen.getByRole('button', { name: 'Home' }));
     expect(screen.getByRole('button', { name: 'Survey Challenge Mode' })).toHaveTextContent(value);
+  });
+
+  it('gives a badge for a perfect report, and counts surveys with every species right', async () => {
+    await openSurvey();
+    await userEvent.click(screen.getByRole('button', { name: 'Start the survey' }));
+    await fileReport(await watch());
+    expect(screen.getByText(/Badge earned/)).toHaveTextContent('Perfect report, 5 photos');
+    expect(screen.queryByText(/Surveys in a row/)).not.toBeInTheDocument();
+
+    // One bird too many of each species: no badge, but the streak goes on.
+    await userEvent.click(screen.getByRole('button', { name: 'Survey again' }));
+    const totals = await watch();
+    await fileReport(new Map([...totals].map(([name, count]) => [name, count + 1])));
+    expect(screen.queryByText(/Badge earned/)).not.toBeInTheDocument();
+    expect(screen.getByText(/Surveys in a row with every species right/)).toHaveTextContent(/: 2$/);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Field journal' }));
+    const surveys = screen.getByRole('region', { name: 'Survey Challenge Mode' });
+    expect(surveys).toHaveTextContent('Perfect report, 5 photos: badge earned');
+    expect(surveys).toHaveTextContent('Perfect report, 10 photos: not yet');
+  });
+
+  it('shows no badges and streaks when the player turned them off', async () => {
+    await hideRewards();
+    await userEvent.click(screen.getByRole('button', { name: 'Survey Challenge Mode' }));
+    await userEvent.click(screen.getByRole('radio', { name: '5' }));
+    for (const start of ['Start the survey', 'Survey again']) {
+      await userEvent.click(screen.getByRole('button', { name: start }));
+      await fileReport(await watch());
+      expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+    }
+    await userEvent.click(screen.getByRole('button', { name: 'Home' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Field journal' }));
+    expect(screen.queryByText(rewards)).not.toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: 'Survey Challenge Mode' })).not.toBeInTheDocument();
   });
 
   it('takes typed names, drakes, and hens, and lists the species that were missed', async () => {

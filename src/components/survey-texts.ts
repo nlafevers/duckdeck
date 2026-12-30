@@ -12,3 +12,6 @@ export function describeCounts(counts: Counts): string {
     })
     .join(', ');
 }
+
+/** What the streak of this mode counts. */
+export const surveyStreakName = 'Surveys in a row with every species right';

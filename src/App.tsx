@@ -13,6 +13,7 @@ import { HuntResultScreen } from './components/HuntResultScreen';
 import { HuntScreen } from './components/HuntScreen';
 import { HuntSetupScreen } from './components/HuntSetupScreen';
 import { JournalScreen } from './components/JournalScreen';
+import type { ResultAwards } from './components/NewAwards';
 import { OutgrownScreen } from './components/OutgrownScreen';
 import { HomeNotices } from './components/HomeNotices';
 import { OfflineScreen } from './components/OfflineScreen';
@@ -45,6 +46,7 @@ import {
   emptyTable,
   fillTable,
   hasNewerLimits,
+  isUnchanged,
   isPastSeason,
   type BagLimits,
 } from './game/bag-limits';
@@ -71,9 +73,11 @@ import {
   type HuntedCard,
   type HuntEnd,
 } from './game/hunt';
+import { measureHunts } from './game/hunt-awards';
 import type { HuntRules } from './game/hunt-judge';
 import { createSavedHunt, totalScore, type SavedHunt } from './game/hunt-log';
-import { listBadges, listJournal, noAwards, streakStart } from './game/journal';
+import { listBadges, listJournal, noAwards, streakStart, type Awards } from './game/journal';
+import type { ModeAwards } from './game/mode-awards';
 import type { AnsweredQuestion, Question } from './game/question';
 import { practiceStreak } from './game/rewards';
 import { createRound, isPlayable } from './game/round';
@@ -89,6 +93,7 @@ import {
   type Survey,
   type SurveyReport,
 } from './game/survey';
+import { measureSurveys } from './game/survey-awards';
 import { createSavedSurvey, type SavedSurvey } from './game/survey-log';
 import { collection, lookAlikeGroups } from './packs/collection';
 import { canStorePhotos } from './offline/photo-store';
@@ -124,8 +129,14 @@ type Screen =
   | { name: 'outgrown' }
   | { name: 'challenge' }
   | { name: 'hunt-setup' }
-  | { name: 'hunt'; hunt: Hunt; startedAt: Date }
-  | { name: 'hunt-result'; hunt: Hunt; past: readonly HuntedCard[]; end: HuntEnd }
+  | { name: 'hunt'; hunt: Hunt; startedAt: Date; badgesBefore: readonly string[] }
+  | {
+      name: 'hunt-result';
+      hunt: Hunt;
+      past: readonly HuntedCard[];
+      end: HuntEnd;
+      badgesBefore: readonly string[];
+    }
   | { name: 'survey-setup' }
   | { name: 'survey'; survey: Survey; startedAt: Date }
   | {
@@ -135,7 +146,7 @@ type Screen =
       seen: readonly SeenPhoto[];
       list: readonly Taxon[];
     }
-  | { name: 'survey-result'; filed: FiledSurvey }
+  | { name: 'survey-result'; filed: FiledSurvey; badgesBefore: readonly string[] }
   | ({
       name: 'round';
       id: string;
@@ -162,6 +173,20 @@ const neverLegal: ReadonlySet<string> = new Set(
   federalRegulations.noBag.flatMap(({ taxa }) => taxa),
 );
 const noPhotos: ReadonlySet<string> = new Set();
+const huntPlaces = {
+  states: stateRegulations,
+  closed: federalRegulations.noBag,
+  regions,
+  birds: collection,
+};
+
+/** The badges that a hunt or a survey has just earned, and the streak that it is part of. */
+function describeResult({ badges, streak }: ModeAwards, before: readonly string[]): ResultAwards {
+  return {
+    badges: badges.filter(({ id, earned }) => earned && !before.includes(id)),
+    streak: streak.current,
+  };
+}
 
 function describeSelection(options: FilterOptions, filters: Filters): string {
   const listNames = (all: readonly { id: string; name: string }[], chosen: readonly string[]) =>
@@ -272,9 +297,21 @@ export function App() {
       }),
     [attempts, hunts, surveys, manifests, savedAwards, startingLevel],
   );
-  const { awards } = stats;
+  const huntAwards = useMemo(
+    () => measureHunts(hunts ?? noHunts, huntPlaces, savedAwards.badges),
+    [hunts, savedAwards],
+  );
+  const surveyAwards = useMemo(
+    () => measureSurveys(surveys ?? noSurveys, savedAwards.badges),
+    [surveys, savedAwards],
+  );
+  const awards = useMemo((): Awards => {
+    const earned = [...huntAwards.badges, ...surveyAwards.badges].filter((badge) => badge.earned);
+    const badges = new Set([...stats.awards.badges, ...earned.map(({ id }) => id)]);
+    return { ...stats.awards, badges: [...badges] };
+  }, [stats, huntAwards, surveyAwards]);
   useEffect(() => {
-    if (awards.mastered.length > 0 || awards.lookAlikeGroups.length > 0) saveAwards(awards);
+    if (Object.values(awards).some((ids: string[]) => ids.length > 0)) saveAwards(awards);
   }, [awards]);
 
   /** Takes over what the player's other devices know. */
@@ -442,7 +479,7 @@ export function App() {
       suggestNames,
     });
     setAnswersUnsaved(false);
-    setScreen({ name: 'hunt', hunt, startedAt: new Date() });
+    setScreen({ name: 'hunt', hunt, startedAt: new Date(), badgesBefore: awards.badges });
   }
 
   /** Saves a hunt as far as it went, so that it counts even when the app closes. */
@@ -452,7 +489,8 @@ export function App() {
     past: readonly HuntedCard[],
     end: HuntEnd | null,
   ): Promise<void> {
-    const season = huntTable?.stored?.season ?? null;
+    const isStored = huntTable && huntState && isUnchanged(huntTable, huntState);
+    const season = isStored ? huntState.season : null;
     const context = { player: playerId, season, startedAt, updatedAt: new Date() };
     return saveHunt(createSavedHunt(hunt, past, end, context));
   }
@@ -485,7 +523,7 @@ export function App() {
     });
     const saved = createSavedSurvey(filed, { player: playerId, startedAt, reportedAt });
     Promise.all([...answers.map(addAttempt), saveSurvey(saved)]).catch(noteUnsaved);
-    setScreen({ name: 'survey-result', filed });
+    setScreen({ name: 'survey-result', filed, badgesBefore: awards.badges });
   }
 
   function noteUnsaved(error: unknown) {
@@ -681,6 +719,8 @@ export function App() {
           knownBirds={knownBirds}
           showRewards={showRewards}
           lookAlikeGroups={stats.groups}
+          hunts={huntAwards}
+          surveys={surveyAwards}
           birds={collection}
           onDone={goHome}
         />
@@ -857,7 +897,7 @@ export function App() {
       );
 
     case 'hunt': {
-      const { hunt, startedAt } = screen;
+      const { hunt, startedAt, badgesBefore } = screen;
       return (
         <HuntScreen
           key={hunt.id}
@@ -883,7 +923,7 @@ export function App() {
               return;
             }
             updateHunt(hunt, startedAt, past, end).catch(noteUnsaved);
-            setScreen({ name: 'hunt-result', hunt, past, end });
+            setScreen({ name: 'hunt-result', hunt, past, end, badgesBefore });
           }}
         />
       );
@@ -899,6 +939,7 @@ export function App() {
           end={end}
           sessionScore={totalScore(all.filter(({ startedAt }) => startedAt >= openedAt))}
           lifetimeScore={totalScore(all)}
+          awards={showRewards ? describeResult(huntAwards, screen.badgesBefore) : null}
           saveFailed={answersUnsaved}
           onHuntAgain={startHunt}
           onChange={openHuntSetup}
@@ -963,6 +1004,7 @@ export function App() {
         <SurveyResultScreen
           filed={screen.filed}
           lifetimeScore={stats.modes['survey-challenge'].points}
+          awards={showRewards ? describeResult(surveyAwards, screen.badgesBefore) : null}
           saveFailed={answersUnsaved}
           onAgain={startSurvey}
           onChange={openSurveySetup}

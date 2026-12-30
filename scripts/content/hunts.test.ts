@@ -14,6 +14,8 @@ import {
   scoreOf,
   type HuntedCard,
 } from '../../src/game/hunt';
+import { fewestBirds, measureHunts } from '../../src/game/hunt-awards';
+import { createSavedHunt } from '../../src/game/hunt-log';
 import { seededRandom } from '../../src/game/random';
 import { loadContent } from './load';
 
@@ -69,6 +71,24 @@ describe.each(states)('hunts in $region', (state) => {
         cards.map(({ taxon }) => taxon.id).filter((id) => wanted.every((bird) => bird.id !== id)),
       );
       expect(others.size, bag.name).toBeGreaterThanOrEqual(5);
+    }
+  });
+
+  it('earn a badge for every full bag that is large enough', () => {
+    const all = choices.map(({ bag }) => [bag.id]);
+    for (const bags of [...all, all.flat()]) {
+      const hunt = plan(bags);
+      if (hunt.limit < fewestBirds) continue;
+      const now = new Date();
+      const context = { player: hunt.id, season: state.season, startedAt: now, updatedAt: now };
+      const saved = createSavedHunt(hunt, [], 'full-bag', context);
+      const full = { ...saved, taken: hunt.limit, legal: hunt.limit };
+      const places = { states, closed: federal?.noBag ?? [], regions, birds: library.taxa };
+      const { badges } = measureHunts([full], places, []);
+      expect(badges[0], bags.join()).toMatchObject({ id: 'hunt/perfect', earned: true });
+      expect(badges.filter(({ id, earned }) => earned && id.startsWith('hunt/birds/'))).not.toEqual(
+        [],
+      );
     }
   });
 

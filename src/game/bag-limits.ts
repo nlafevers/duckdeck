@@ -97,6 +97,21 @@ export function fillTable({ region, season, checked, bags }: StateRegulations): 
   };
 }
 
+/** Whether the table is just as the stored limits of the state filled it in. */
+export function isUnchanged({ bags }: BagLimits, state: StateRegulations): boolean {
+  // Text, because fields that are undefined get lost when a table is saved.
+  const describe = (all: readonly TableBag[]) =>
+    JSON.stringify(
+      all.map(({ id, taxa, limit, rules }) => [
+        id,
+        taxa,
+        limit,
+        rules.map((rule) => [rule.label, rule.taxa, rule.hensOnly, rule.eachSpecies, rule.limit]),
+      ]),
+    );
+  return describe(bags) === describe(fillTable(state).bags);
+}
+
 /** A table without any limits. `closed` are the birds that no state lets anyone hunt. */
 export function emptyTable(
   region: string,

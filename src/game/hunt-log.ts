@@ -27,8 +27,12 @@ export const savedHuntSchema = z.strictObject({
   id: z.uuid(),
   /** The same random ID as in the answers. */
   player: z.uuid(),
-  /** The place whose limits counted, and the season of the stored ones, if there were any. */
+  /** The place whose limits counted. */
   region: idSchema,
+  /**
+   * The season of the stored limits that counted. Null when the place has none, and when the player
+   * changed them. Before D-116, it was also there for limits that the player had changed.
+   */
   season: z.string().nullable(),
   /** The IDs of the bags that the player wanted to fill. */
   bags: z.array(idSchema).readonly(),

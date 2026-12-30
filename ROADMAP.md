@@ -1275,7 +1275,7 @@ Found in the repository on 2026-12-29:
 - The latest release is 1.0.0, from before four of the five packs, the challenges for hunts and surveys, and accounts (DD-6.6).
 - 21 of 290 commits have no scope, and 5 subjects are longer than 72 characters. Their authors and committers are right (DD-6.6).
 
-- [-] **DD-6.1** Regular updates for the software packages
+- [x] **DD-6.1** Regular updates for the software packages (Branch: milestone/dd-6.1-package-updates, PR: #50)
   - **Detail:** ready
   - **Goal:** Once a month, the maintainer gets one tested pull request that brings DuckDeck's software packages up to date.
   - **Repos:** duckdeck
@@ -1309,14 +1309,14 @@ Found in the repository on 2026-12-29:
     - TypeScript 7 and Playwright 1.66 wait, with the reasons in `scripts/packages/held-back.ts`. No other major version is out for the packages in `package.json`.
     - The code was merged with #50. The first run on 2026-12-30 opened #51 and started its checks. A second run stopped with "Merge or close … first." and changed nothing. The ruleset of `main` requires the checks since 2026-12-30.
     - GitHub does not count checks that a workflow started itself toward the required ones. The maintainer therefore presses "Approve workflows to run" on each monthly pull request, which now says so (commit 0122430, D-114).
-    - The milestone stays open until the maintainer confirms that Dependabot alerts are on.
+    - GitHub's security notices are on: since 2026-12-30, it reports the 3 moderate ones of `main` with each push.
   - **Plan:**
     - [x] **DD-6.1.1** A command that updates the lockfile to versions that are old enough, and reports what changed and what was left out (Commit: 5ee5bd0)
     - [x] **DD-6.1.2** The monthly workflow that opens the pull request and starts its checks (Commit: cbb05ba)
-    - [-] **DD-6.1.3** The settings on GitHub: required checks for `main`, and security notices
+    - [x] **DD-6.1.3** The settings on GitHub: required checks for `main`, and security notices
     - [x] **DD-6.1.4** The first run, which works off the backlog (PR: #51). GitHub starts a workflow by hand only once it is on `main`, so this followed the merge.
 
-- [x] **DD-6.2** Badges and streaks for hunts and surveys (Branch: milestone/dd-6.2-hunt-survey-rewards)
+- [x] **DD-6.2** Badges and streaks for hunts and surveys (Branch: milestone/dd-6.2-hunt-survey-rewards, PR: #52)
   - **Detail:** ready
   - **Goal:** Players earn badges and streaks in Hunt Challenge Mode and Survey Challenge Mode, and see how close they are to the next one.
   - **Repos:** duckdeck

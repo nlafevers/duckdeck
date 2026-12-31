@@ -55,3 +55,6 @@ export function describeBag(bag: readonly HuntedCard[]): string {
     .map(([name, count]) => (count > 1 ? `${name} × ${String(count)}` : name))
     .join(', ');
 }
+
+/** What the streak of this mode counts. */
+export const huntStreakName = 'Hunts in a row without a bad shot';

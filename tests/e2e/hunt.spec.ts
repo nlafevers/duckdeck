@@ -86,6 +86,7 @@ test('a player fills a bag of ducks in Maine', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Full bag!' })).toBeVisible();
   await expect(page.getByText('Your bag: 6 of 6')).toBeVisible();
   await expect(page.getByText('No bad shots')).toBeVisible();
+  await expect(page.getByText('Badge earned: Clean bag, Atlantic Flyway')).toBeVisible();
 
   // The hunt is still there after a restart.
   await page.reload();

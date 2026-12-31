@@ -1189,11 +1189,11 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 - **Context:** Nothing updates the npm packages or GitHub Actions (DD-6.1). Every commit has to carry the maintainer's name (`AGENTS.md`).
 - **Decision:** A workflow in this repository opens one pull request a month with the updates, under the maintainer's name, as the monthly results do (D-099). The maintainer merges it. New versions of GitHub Actions are reported in the pull request and updated by hand, because GitHub does not let a workflow change workflow files with its own key.
 - **Alternatives considered:** GitHub's Dependabot (less code, and it updates GitHub Actions too, but its commits carry its own name).
-- **Consequences:** The workflow is one more thing to maintain, and updates of GitHub Actions need a separate change.
+- **Consequences:** The workflow is one more thing to maintain, and updates of GitHub Actions need a separate change. GitHub does not count checks that a workflow started itself, so the maintainer presses "Approve workflows to run" on each of these pull requests, and on those of D-099. A personal access key would save that click, but could do more harm if it leaked.
 
 ## D-115: Let new package versions wait a week, and run none of them while updating (2026-12-29)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** Harmful versions of npm packages are usually found and removed within days. The monthly workflow (D-114) may change the repository, so a harmful package that ran there could do so too.
 - **Decision:**
   - The workflow takes only versions that have been out for seven days. When `package-lock.json` was changed less than seven days ago, it takes versions up to that change, because npm refuses to go on when a version already in use would be too new.
@@ -1202,3 +1202,17 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - It runs on the first day of the month, 20 minutes after the results of all players.
 - **Alternatives considered:** Taking the newest versions at once (fixes arrive sooner, but so do harmful versions); weekly runs (four times as many pull requests to look at).
 - **Consequences:** Urgent security fixes do not wait for the workflow. GitHub's security notices name them, and they are updated by hand.
+
+## D-116: Give hunts and surveys badges and streaks that follow from their records (2026-12-30)
+
+- **Status:** proposed
+- **Context:** D-041 promises badges and streaks for every mode, but hunts and surveys have none (DD-6.2). The maintainer chose which ones on 2026-12-30: the full set below. Players can change every bag limit, and some states allow only one bird of a kind.
+- **Decision:**
+  - **Hunt badges:** a perfect hunt; a clean bag, which is a full bag without a bad shot, in a state of each flyway; and a clean bag with each kind of bird: ducks (with mergansers), geese, swans, cranes, coots, rails and gallinules, snipe, and woodcock. A mixed bag counts for every kind in it, and a state in two flyways counts for both.
+  - Hunt badges need the state's own limits for its current season, and a full bag of at least 3 birds. A hunt whose limits the player changed is saved without a season. Older hunts always name one, so a hunt also counts only when its full bag is as large as the state's.
+  - **Hunt streak:** a hunt with a bad shot ends it. A hunt without one extends it when at least 3 birds were taken, and changes nothing otherwise. It counts with any limits.
+  - **Survey badges:** a report without a mistake about at least 5, 10, and 20 photos; one with typed names; and one with drakes and hens counted apart.
+  - **Survey streak:** a survey in which a species was missed or made up ends it. Any other extends it when at least 5 photos went by.
+  - All of them are worked out from the saved hunts and surveys, so earlier ones count. The IDs of earned badges join those of the species groups, so they are kept, and travel with the account, as before (D-035, D-097).
+- **Alternatives considered:** Badges only for perfect hunts and reports (fewer to look at, but out of reach for beginners); streaks without badges; a new list for these badges in the account (older apps and the service would have to change, and the privacy note with them).
+- **Consequences:** The service keeps nothing new. When a state's limits change, badges that were earned stay, and hunts from past seasons earn no new ones.

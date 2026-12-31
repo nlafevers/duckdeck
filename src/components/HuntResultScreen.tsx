@@ -11,7 +11,14 @@ import {
 } from '../game/hunt';
 import { modeNames } from '../game/mode-names';
 import { describePoints, formatPoints } from './describe-points';
-import { describeBag, describeHunted, describeViolation, describeWrongName } from './hunt-texts';
+import {
+  describeBag,
+  describeHunted,
+  describeViolation,
+  describeWrongName,
+  huntStreakName,
+} from './hunt-texts';
+import { NewAwards, type ResultAwards } from './NewAwards';
 
 interface HuntResultScreenProps {
   hunt: Hunt;
@@ -20,6 +27,8 @@ interface HuntResultScreenProps {
   /** The scores of all hunts since the app opened, and ever, including this one. */
   sessionScore: number;
   lifetimeScore: number;
+  /** What the hunt earned, or null to leave it out. */
+  awards: ResultAwards | null;
   /** Whether this hunt could not be saved on the device. */
   saveFailed: boolean;
   onHuntAgain: () => void;
@@ -43,6 +52,7 @@ export function HuntResultScreen({
   end,
   sessionScore,
   lifetimeScore,
+  awards,
   saveFailed,
   onHuntAgain,
   onChange,
@@ -68,6 +78,7 @@ export function HuntResultScreen({
       </h1>
       <p>{endTexts[end]}</p>
       <p className="summary__score">{describePoints(scoreOf(hunt, past))}</p>
+      <NewAwards awards={awards} streakName={huntStreakName} />
       <ul className="hunt__sum">
         <li>
           Your bag: {taken} of {limit}

@@ -76,12 +76,15 @@ The session and lifetime scores are plain sums, so bad hunts lower them, also be
 
 **Bag limits** come from a table that the player confirms before the hunt (D-043). Picking a state fills it in, and every number can be changed, so states without stored limits are playable too. A limit is for a group of birds, for one species, or for its hens. Where zones or dates differ, the stored limit is the strictest one (D-083). DuckDeck keeps the table for each place on the device, and says when the stored limits come from a past season or have been checked again.
 
+**Badges and a streak** (D-116). A **perfect hunt** ends with a full bag, without a bad shot, a wrong name, or a legal bird that got away. A **clean bag** is a full bag without a bad shot, with one badge for each flyway and one for each kind of bird, such as geese or snipe. These badges need the state's own limits and a full bag of at least 3 birds. The streak counts hunts in a row without a bad shot. Holding when in doubt never costs a clean bag or the streak.
+
 ### 2.5 Motivation
 
 - **Points and streaks** for regular play, without punishing missed days harshly: a streak survives one missed day at a time (D-035). Points for Learning Mode are described in §4.7.
 - **Sharp and rusty birds**: the home screen shows which birds the player knows now, and which are due for review. There is no number for skill (D-048).
 - **Species streaks** for five or more right answers in a row for one species.
 - **Field journal**: a collection of species the player has mastered, by knowing drakes, hens, eclipse drakes, and young birds, on the water and in flight. Where the sexes look alike, adults and young birds are enough, and birds that mostly stand or wade, such as cranes and rails, count on land or water (D-079). Mastering a species group (dabblers, divers, sea ducks, and so on) in a flyway earns a badge. A miss starts a kind over, so that guessing does not lead to mastery (D-110). The player keeps what they earn: a finished kind, a mastered species, and a badge (D-035).
+- **Badges and streaks for hunts and surveys** follow from the player's hunts and surveys (§2.4, §2.7). The result says what was just earned, and the field journal shows all of them, with the best try so far (D-116).
 - **Teaching feedback** on every miss in Learning Mode, so mistakes turn into learning.
 - **Optional rewards**: a setting hides all badges and streaks for players who do not like them. They still count (D-059).
 - **A path onward**: players who outgrow Learning Mode are pointed to the challenges (§4.6).
@@ -126,6 +129,8 @@ Photos go by one after another, without questions, as when a surveyor scans a ma
 - A species that was missed counts as zero, and so does one that was not there. The score is never below zero.
 
 The result shows the report beside what was there, and all photos again. A species that the player did not report at all comes up for review in Learning Mode (D-094).
+
+**Badges and a streak** (D-116). A **perfect report** has every species and every number right, and nothing that was not there. There is a badge for one about at least 5, 10, and 20 photos, one with typed names, and one with drakes and hens counted apart. The streak counts surveys in a row in which every species was found and none was made up, whatever the numbers.
 
 ### 2.8 Daily challenge and leaderboard
 

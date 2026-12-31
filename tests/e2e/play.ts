@@ -1,7 +1,7 @@
 import { expect, type Page } from '@playwright/test';
 import { describeTrait } from '../../src/components/trait-texts';
 import { packManifestSchema, type Taxon } from '../../src/content/schema';
-import { readTraits, traits, type Traits } from '../../src/content/traits';
+import { readTraits, sexesLookAlike, traits, type Traits } from '../../src/content/traits';
 
 /** Stands in for every photo, so the tests do not depend on the photo site. */
 export const photoStandIn = `<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="768">
@@ -90,4 +90,67 @@ export async function playPerfectRound(page: Page, answers: Map<string, Answer>)
     await next.click();
   }
   return typed;
+}
+
+/** What a surveyor would write down about a photo, such as { Drakes: 2, Hens: 1 }. */
+interface Sighting {
+  name: string;
+  counts: Record<string, number>;
+}
+
+/** The birds in each photo of the core pack, by image URL. */
+async function loadSightings(page: Page): Promise<Map<string, Sighting>> {
+  const response = await page.request.get('packs/ducks-and-coots.json');
+  const { photos, cards, taxa } = packManifestSchema.parse(await response.json());
+  const byId = new Map(taxa.map((taxon) => [taxon.id, taxon]));
+  return new Map(
+    cards.flatMap(({ photo: id, birds, drakes }) => {
+      const photo = photos.find((other) => other.id === id);
+      const taxon = byId.get(photo?.taxon ?? '');
+      if (!photo || !taxon || birds === undefined) return [];
+      const males = drakes ?? (photo.tags.sex === 'male' ? birds : 0);
+      const counts: Record<string, number> = sexesLookAlike(taxon)
+        ? { Birds: birds }
+        : { Drakes: males, Hens: birds - males };
+      return [[photo.imageUrl, { name: taxon.commonName, counts }]];
+    }),
+  );
+}
+
+/** Watches the photos, and adds up the birds in them. */
+export async function watchSurvey(
+  page: Page,
+  length: number,
+): Promise<Map<string, Record<string, number>>> {
+  const sightings = await loadSightings(page);
+  const totals = new Map<string, Record<string, number>>();
+  for (let number = 1; number <= length; number++) {
+    await expect(page.getByText(`Photo ${String(number)} of ${String(length)}`)).toBeVisible();
+    const photo = page.getByRole('img', { name: 'The birds to count' });
+    await expect(photo).toBeVisible();
+    const sighting = sightings.get((await photo.getAttribute('src')) ?? '');
+    if (!sighting) throw new Error('The photo has not been counted');
+    const total = totals.get(sighting.name) ?? {};
+    for (const [kind, count] of Object.entries(sighting.counts)) {
+      total[kind] = (total[kind] ?? 0) + count;
+    }
+    totals.set(sighting.name, total);
+    const next = page.getByRole('button', { name: /Next photo|Write the report/ });
+    await expect(next).toBeInViewport({ ratio: 1 });
+    await next.click();
+  }
+  return totals;
+}
+
+/** Reports these numbers of birds, by species and kind. */
+export async function fileReport(
+  page: Page,
+  totals: ReadonlyMap<string, Record<string, number>>,
+): Promise<void> {
+  for (const [name, counts] of totals) {
+    for (const [kind, count] of Object.entries(counts)) {
+      await page.getByRole('textbox', { name: `${name}: ${kind}` }).fill(String(count));
+    }
+  }
+  await page.getByRole('button', { name: 'File the report' }).click();
 }

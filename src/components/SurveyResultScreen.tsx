@@ -4,13 +4,16 @@ import { isMissed, type FiledSurvey } from '../game/survey';
 import { closeness } from '../game/survey-score';
 import { CardPhoto } from './CardPhoto';
 import { describePoints, formatPoints } from './describe-points';
+import { NewAwards, type ResultAwards } from './NewAwards';
 import { PhotoCredit } from './PhotoCredit';
-import { describeCounts } from './survey-texts';
+import { describeCounts, surveyStreakName } from './survey-texts';
 
 interface SurveyResultScreenProps {
   filed: FiledSurvey;
   /** The points from all surveys, including this one. */
   lifetimeScore: number;
+  /** What the survey earned, or null to leave it out. */
+  awards: ResultAwards | null;
   /** Whether this survey could not be saved on the device. */
   saveFailed: boolean;
   onAgain: () => void;
@@ -23,6 +26,7 @@ interface SurveyResultScreenProps {
 export function SurveyResultScreen({
   filed: { seen, lines, value, score },
   lifetimeScore,
+  awards,
   saveFailed,
   onAgain,
   onChange,
@@ -43,6 +47,7 @@ export function SurveyResultScreen({
         {isPerfect ? 'A perfect report!' : 'Your survey'}
       </h1>
       <p className="summary__score">{describePoints(score)}</p>
+      <NewAwards awards={awards} streakName={surveyStreakName} />
       <p>
         A report without a mistake earns {describePoints(value)}. Every species counts the same, and
         the closer your number, the more it earns.

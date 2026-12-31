@@ -1359,7 +1359,7 @@ Found in the repository on 2026-12-29:
     - [x] **DD-6.2.2** New badges and the streak on the result of a hunt or survey, all of them with their progress in the field journal, and none when rewards are off (Commit: a60e6dc)
     - [x] **DD-6.2.3** Browser tests, also of a badge that reaches another device, and the documents (Commit: aa34cc1)
 
-- [ ] **DD-6.3** Search for more photo sources
+- [-] **DD-6.3** Search for more photo sources
   - **Detail:** ready
   - **Goal:** The maintainer can decide which new photo sources DuckDeck uses, from a tested list of what each one offers.
   - **Repos:** duckdeck
@@ -1391,6 +1391,10 @@ Found in the repository on 2026-12-29:
     - Commons is still unread for 12 species with gaps. It is approved already, so reading them belongs to DD-6.4.
     - A first lead is a dataset of bird images by the U.S. Geological Survey, "Images and annotations to automate the classification of avian species" (CC0). Its page does not say which species it has, or whether the photos are taken from the air.
     - GBIF also passes on photos from iNaturalist, which has been searched already.
+  - **Plan:**
+    - [ ] **DD-6.3.1** The terms, licenses, and labels of every kind of source in the scope, with links
+    - [ ] **DD-6.3.2** How many photos the promising ones have for the open gaps, and samples checked at full size
+    - [ ] **DD-6.3.3** The result in the repository, and a proposed decision record for each source worth adding
 
 - [ ] **DD-6.4** Photos from the new sources
   - **Detail:** sketch

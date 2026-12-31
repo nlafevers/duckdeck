@@ -1216,3 +1216,28 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
   - All of them are worked out from the saved hunts and surveys, so earlier ones count. The IDs of earned badges join those of the species groups, so they are kept, and travel with the account, as before (D-035, D-097).
 - **Alternatives considered:** Badges only for perfect hunts and reports (fewer to look at, but out of reach for beginners); streaks without badges; a new list for these badges in the account (older apps and the service would have to change, and the privacy note with them).
 - **Consequences:** The service keeps nothing new. When a state's limits change, badges that were earned stay, and hunts from past seasons earn no new ones.
+
+## D-117: Accept photos from Norway's species portal, and trust its named validators (2026-12-30)
+
+- **Status:** proposed
+- **Context:** 74 gaps are open, and iNaturalist, the Fish and Wildlife Service, and most of Commons have been searched for them. DD-6.3 tested about 30 more sources (`content/photo-sources.md`). Artsobservasjoner, Norway's public portal for observations of nature, is the only one with many photos under CC BY that also says who confirmed the species. Its photos would close 4 gaps and part of a fifth. Yellow-billed Loon and Razorbill could then be mastered. One person confirms each photo there, while D-067 asks for three people on iNaturalist for photos that are hard to name, and these all are.
+- **Decision:**
+  - Photos from Artsobservasjoner are accepted through the Global Biodiversity Information Facility (GBIF), if the license of the photo itself is CC BY 4.0. The license of the dataset does not count.
+  - The label is `agreed` when the record says that a validator approved the species from the photo (`Approved Media`), names the validator, and this is not the photographer or another observer. A named validator counts like a wildlife agency, also for photos that are hard to name. All other photos are held back, and players see them under "Help name photos" (D-106).
+  - The check covers the species only. Sex, age, and plumage follow D-067.
+  - Left out are photos whose note or image names another photographer than the record, Green-winged Teal (the Eurasian form), and Muscovy Ducks (domestic there).
+  - Commands load through one connection at a time, as GBIF asks.
+- **Alternatives considered:** Holding back validated photos too, until players confirm them (the strict reading of D-067, but it needs ten players with enough answers, so no gap would close for now); the same rule for Denmark's Arter (its terms contradict the license, and its data names nobody who checked); Estonia's portal (nobody is named who checks).
+- **Consequences:** A single person's mistake can bring a wrong label into the game. Doubts of players still take a photo out (D-101). The credits name the photographer and the portal.
+
+## D-118: Accept photos by the staff of all U.S. federal agencies, if the page itself says so (2026-12-30)
+
+- **Status:** proposed
+- **Context:** `AGENTS.md` approves works of the U.S. federal government, but only the Fish and Wildlife Service has a rule for its labels. DD-6.3 found photos by the Geological Survey that close one or two gaps and part of another. It also found federal pages that are wrong: a photo with the copyright mark of a private photographer, photos called public domain that are credited to the Macaulay Library, and captions with the name of another bird.
+- **Decision:**
+  - A photo is accepted when its own page says that it is in the public domain, and credits the agency or one of its employees. A photo without a credit, or by a volunteer, visitor, partner, or private photographer, is not. Nor is one whose image names somebody else.
+  - Photos by agencies that study or manage wildlife count as published by a wildlife agency (D-067), so their label is `agreed`: the Geological Survey, the National Park Service, and the Bureau of Land Management. The title, caption, file name, and field marks have to agree on the bird. Otherwise the photo is held back for players.
+  - Photos by other federal agencies, such as NASA, NOAA, the Forest Service, and the Army Corps of Engineers, are held back for players.
+  - Sites that refuse programs are not loaded with one. Somebody finds the photos with a browser or a search engine, as for the Fish and Wildlife Service.
+- **Alternatives considered:** Trusting the statement "Public domain" alone (it is wrong for some photos); the Geological Survey only (the next useful photo from another agency would need a new decision); leaving the approval as it is, without a rule for labels.
+- **Consequences:** Every photo needs a look at its page by hand. Few photos come from this, but some are of birds that nobody else photographs.

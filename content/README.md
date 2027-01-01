@@ -185,10 +185,11 @@ When a player's report casts doubt on a photo, hold it back at once, and put ano
 
 ### Held-Back Photos
 
-`"heldBack": true` keeps a photo out of the packs. There are two reasons for it:
+`"heldBack": true` keeps a photo out of the packs. There are three reasons for it:
 
 - Nobody stands behind its species yet, or there is a doubt. Players then see the photo under “Help name photos”, and it needs a copy on the photo site like the photos in the packs.
 - It is new to every player. Up to three photos of each species with at least 14 are kept for later, to see whether the difficulties also hold for photos that nobody has practiced (D-069).
+- It shows another species so close to the bird in question that no crop can leave it out. Such a photo never joins a pack. Look for other species before you let any held-back photo out.
 
 ### New Photos
 
@@ -278,7 +279,7 @@ The sexes of geese and of all birds in these three packs look alike, or nearly s
 
 ### Crops
 
-Each crop becomes one card, so one photo can give an easy card and a hard one. `"crop": null` uses the whole photo. Otherwise `x`, `y`, `width`, and `height` are fractions of the photo's size, measured from its top left corner. Crop out other species where possible.
+Each crop becomes one card, so one photo can give an easy card and a hard one. `"crop": null` uses the whole photo. Otherwise `x`, `y`, `width`, and `height` are fractions of the photo's size, measured from its top left corner. Crop out other species where possible. If another species stands out enough to be taken for the answer and cannot be cropped out, hold the photo back. Birds that are plainly in the background may stay. Read the photographer's note when a photo shows several birds, because it may name a look-alike, such as a Lesser Scaup among Greater Scaup.
 
 `birds` is how many birds the card shows, for Survey Challenge Mode (D-092). Count every bird, also ones in the distance or partly behind another. If the photo's `sex` is `mixed`, add `drakes`, the number of drakes. The others are hens. For any other photo, all birds are of the tagged sex, so leave the number out if one of them is not. A card without a number still comes up in the other modes. Leave the number out when:
 

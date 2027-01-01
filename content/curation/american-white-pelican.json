@@ -313,8 +313,14 @@
       },
       "crops": [
         {
-          "id": "full",
-          "crop": null
+          "id": "bird",
+          "crop": {
+            "x": 0.27,
+            "y": 0.56,
+            "width": 0.33,
+            "height": 0.24
+          },
+          "birds": 1
         }
       ],
       "identifications": {

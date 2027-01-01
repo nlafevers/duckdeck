@@ -30,7 +30,7 @@
         {
           "id": "full",
           "crop": null,
-          "birds": 1
+          "birds": 2
         },
         {
           "id": "bird",
@@ -40,7 +40,7 @@
             "width": 0.24,
             "height": 0.24
           },
-          "birds": 1
+          "birds": 2
         }
       ]
     },

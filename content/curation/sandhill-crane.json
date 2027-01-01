@@ -1094,8 +1094,7 @@
       "crops": [
         {
           "id": "full",
-          "crop": null,
-          "birds": 1
+          "crop": null
         }
       ],
       "identifications": {

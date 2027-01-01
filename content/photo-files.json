@@ -7397,12 +7397,6 @@
     "sha256": "3b1663a9ac90d366c299231e665cc3be5337affa76f7b3ee74b3f79c31ad8823",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30680298/large.jpeg"
   },
-  "greater-scaup-inat-30925102": {
-    "file": "greater-scaup-inat-30925102-4803be67.webp",
-    "bytes": 26490,
-    "sha256": "4803be672cc7f2d27caf472bdaee0b5f4f68f8f3d5d8a566fdd84a95fcf38103",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/30925102/large.jpeg"
-  },
   "greater-scaup-inat-354028177": {
     "file": "greater-scaup-inat-354028177-cb69e6ff.webp",
     "bytes": 116540,
@@ -10289,12 +10283,6 @@
     "sha256": "c8ce42a30c67df5cc0e4032da7c34b0149b20132b69d0bff0da4989334cd9f51",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/484969643/large.jpg"
   },
-  "lesser-yellowlegs-inat-510326924": {
-    "file": "lesser-yellowlegs-inat-510326924-ca95cef6.webp",
-    "bytes": 144364,
-    "sha256": "ca95cef6d54fcb176a6eeb2235c6eb50fd7ba64446dd30fd194250c285d0df70",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/510326924/large.jpg"
-  },
   "lesser-yellowlegs-inat-60555198": {
     "file": "lesser-yellowlegs-inat-60555198-70d8e266.webp",
     "bytes": 30598,
@@ -10378,12 +10366,6 @@
     "bytes": 171798,
     "sha256": "4b2150391f4c46107dbe8c25826c43da893b59811325e7cc193512a4be39f7cd",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/91038650/large.jpg"
-  },
-  "lesser-yellowlegs-inat-9951288": {
-    "file": "lesser-yellowlegs-inat-9951288-cea36671.webp",
-    "bytes": 106116,
-    "sha256": "cea3667196d5ea5f33da4b20cf886e6ed14f0f5868ccd7cc004638cc0ab8affb",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/9951288/large.jpg"
   },
   "long-billed-dowitcher-inat-1163838": {
     "file": "long-billed-dowitcher-inat-1163838-69512c47.webp",
@@ -17597,12 +17579,6 @@
     "sha256": "13141122962fd0686d7d4837eb58e64b99715d78f829dce7b0e9eba7e2a8e01b",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/766857905/large.jpg"
   },
-  "trumpeter-swan-inat-776545271": {
-    "file": "trumpeter-swan-inat-776545271-7742c9c3.webp",
-    "bytes": 94742,
-    "sha256": "7742c9c3d571ab940d7ba5ee4edbbf42f507c91cc5e7c1a7b67d036e38621139",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776545271/large.jpg"
-  },
   "tufted-duck-inat-113803721": {
     "file": "tufted-duck-inat-113803721-c25ff8a4.webp",
     "bytes": 60898,
@@ -18695,29 +18671,11 @@
     "sha256": "ec594249e3f0a6c06e408b2b306abaec3547cf8f97bb5d668124ea329cce2a84",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/18533741/large.jpeg"
   },
-  "whooping-crane-inat-226626682": {
-    "file": "whooping-crane-inat-226626682-a48b1995.webp",
-    "bytes": 21372,
-    "sha256": "a48b199582fd0e126ca6d5c917d6a7749bd53f26bf1fddf6b0efa733a0536e69",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/226626682/large.jpg"
-  },
   "whooping-crane-inat-248288507": {
     "file": "whooping-crane-inat-248288507-ca431a3a.webp",
     "bytes": 28280,
     "sha256": "ca431a3a5a97d29817ea77ecef8581fc111e388f9a14a630463098e413836eb8",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/248288507/large.jpeg"
-  },
-  "whooping-crane-inat-27301860": {
-    "file": "whooping-crane-inat-27301860-04eda6a5.webp",
-    "bytes": 97616,
-    "sha256": "04eda6a5b8bd742756f9f45db674f539646ff9a5ea1161044c22ea15a21b5bae",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/27301860/large.jpeg"
-  },
-  "whooping-crane-inat-340264588": {
-    "file": "whooping-crane-inat-340264588-ea99e206.webp",
-    "bytes": 92648,
-    "sha256": "ea99e20677c381d461a719708cc7a665b3c44022d7588e4484a26c8742f1a6d6",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/340264588/large.jpg"
   },
   "whooping-crane-inat-345931708": {
     "file": "whooping-crane-inat-345931708-2150cba0.webp",

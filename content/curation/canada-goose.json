@@ -166,8 +166,7 @@
       "crops": [
         {
           "id": "full",
-          "crop": null,
-          "birds": 2
+          "crop": null
         }
       ],
       "identifications": {
@@ -2023,8 +2022,7 @@
             "y": 0.15,
             "width": 0.6,
             "height": 0.51
-          },
-          "birds": 3
+          }
         }
       ]
     }

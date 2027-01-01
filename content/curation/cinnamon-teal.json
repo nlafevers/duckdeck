@@ -510,8 +510,15 @@
       },
       "crops": [
         {
-          "id": "full",
-          "crop": null
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.28,
+            "width": 0.75,
+            "height": 0.375
+          },
+          "birds": 2,
+          "drakes": 1
         }
       ]
     },

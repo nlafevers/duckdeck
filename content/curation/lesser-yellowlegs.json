@@ -831,11 +831,11 @@
           "finely streaked neck and breast"
         ]
       },
+      "heldBack": true,
       "crops": [
         {
           "id": "full",
-          "crop": null,
-          "birds": 2
+          "crop": null
         }
       ],
       "identifications": {
@@ -1451,11 +1451,11 @@
         "distance": "far",
         "visibleFieldMarks": []
       },
+      "heldBack": true,
       "crops": [
         {
           "id": "full",
-          "crop": null,
-          "birds": 2
+          "crop": null
         },
         {
           "id": "bird",
@@ -1706,9 +1706,14 @@
       },
       "crops": [
         {
-          "id": "full",
-          "crop": null,
-          "birds": 2
+          "id": "bird",
+          "crop": {
+            "x": 0.13,
+            "y": 0.24,
+            "width": 0.33,
+            "height": 0.52
+          },
+          "birds": 1
         }
       ],
       "identifications": {

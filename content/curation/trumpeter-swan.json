@@ -771,6 +771,7 @@
           "V-shaped forehead edge"
         ]
       },
+      "heldBack": true,
       "crops": [
         {
           "id": "full",

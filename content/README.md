@@ -2,19 +2,20 @@
 
 Species, region, abundance, and photo data for DuckDeck. `DESIGN.md` §3 describes the content model, and `src/content/schema.ts` defines the exact fields. Image files are never stored here (D-016).
 
-| Path                     | Contents                                                                                |
-| :----------------------- | :-------------------------------------------------------------------------------------- |
-| `sources.json`           | Publications and pages that other files cite by ID                                      |
-| `taxa/`                  | Taxa: names, group, codes, forms, look-alikes, confusion baselines, and field marks     |
-| `look-alike-groups.json` | Groups of similar birds to choose from in ID Challenge Mode                             |
-| `packs/`                 | One file per pack, listing its taxa                                                     |
-| `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them     |
-| `taxon-regions/`         | How common each taxon is in each flyway, with sources                                   |
-| `curation/`              | Accepted photos, with their credits, tags, and crops                                    |
-| `photo-searches.json`    | Where photos were looked for, for the kinds that species still lack                     |
-| `results.json`           | Difficulties and look-alikes from players' answers. Written by a command, never by hand |
-| `regulations/`           | Bag limits by state, and the birds without a season, with their official sources        |
-| `photo-files.json`       | Names, sizes, and hashes of the smaller photo copies. Written by a command              |
+| Path                     | Contents                                                                                   |
+| :----------------------- | :----------------------------------------------------------------------------------------- |
+| `sources.json`           | Publications and pages that other files cite by ID                                         |
+| `taxa/`                  | Taxa: names, group, codes, forms, look-alikes, confusion baselines, and field marks        |
+| `look-alike-groups.json` | Groups of similar birds to choose from in ID Challenge Mode                                |
+| `packs/`                 | One file per pack, listing its taxa                                                        |
+| `region-sets/`           | One file per region set: flyways and the states, provinces, and territories in them        |
+| `taxon-regions/`         | How common each taxon is in each flyway, with sources                                      |
+| `curation/`              | Accepted photos, with their credits, tags, and crops                                       |
+| `photo-searches.json`    | Where photos were looked for, for the kinds that species still lack                        |
+| `photo-sources.md`       | Which websites and archives photos may come from, and which were refused, with the reasons |
+| `results.json`           | Difficulties and look-alikes from players' answers. Written by a command, never by hand    |
+| `regulations/`           | Bag limits by state, and the birds without a season, with their official sources           |
+| `photo-files.json`       | Names, sizes, and hashes of the smaller photo copies. Written by a command                 |
 
 After any change, run:
 
@@ -163,7 +164,7 @@ npm run content:candidates -- cinnamon-teal --commons Spatula cyanoptera in flig
 
 ### Record of Searches
 
-`photo-searches.json` keeps anybody from searching the same places twice. `searches` lists what was searched and when. `gaps` lists the kinds of photos that a species still lacks, with the searches that did not find enough of them, and why the photos that came up did not fit. Add an entry only for a search whose photos somebody looked at. `npm run content:report` shows the gaps that nobody has searched for.
+`photo-sources.md` lists the sources that were tested, with a verdict for each. Look there before you try a new one, and add what you find out. `photo-searches.json` keeps anybody from searching the same places twice. `searches` lists what was searched and when. `gaps` lists the kinds of photos that a species still lacks, with the searches that did not find enough of them, and why the photos that came up did not fit. Add an entry only for a search whose photos somebody looked at. `npm run content:report` shows the gaps that nobody has searched for.
 
 ### Label Status
 

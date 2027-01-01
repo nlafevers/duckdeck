@@ -1359,7 +1359,7 @@ Found in the repository on 2026-12-29:
     - [x] **DD-6.2.2** New badges and the streak on the result of a hunt or survey, all of them with their progress in the field journal, and none when rewards are off (Commit: a60e6dc)
     - [x] **DD-6.2.3** Browser tests, also of a badge that reaches another device, and the documents (Commit: aa34cc1)
 
-- [ ] **DD-6.3** Search for more photo sources
+- [x] **DD-6.3** Search for more photo sources (Branch: milestone/dd-6.3-photo-source-search, PR: #53)
   - **Detail:** ready
   - **Goal:** The maintainer can decide which new photo sources DuckDeck uses, from a tested list of what each one offers.
   - **Repos:** duckdeck
@@ -1391,16 +1391,24 @@ Found in the repository on 2026-12-29:
     - Commons is still unread for 12 species with gaps. It is approved already, so reading them belongs to DD-6.4.
     - A first lead is a dataset of bird images by the U.S. Geological Survey, "Images and annotations to automate the classification of avian species" (CC0). Its page does not say which species it has, or whether the photos are taken from the air.
     - GBIF also passes on photos from iNaturalist, which has been searched already.
+    - The result is `content/photo-sources.md`. Two sources are worth adding: Norway's Artsobservasjoner (D-117) would close 4 gaps in 4 species, and the U.S. Geological Survey (D-118) 1 or 2 gaps. Each also fills part of one more. Both are accepted. Yellow-billed Loon and Razorbill could then be mastered.
+    - The Geological Survey has samples for only two gaps and part of a third. The dataset of the first lead is taken from the air.
+    - Flickr could not be tested, because its image server refused the computer that made the search.
+    - Arter.dk in Denmark and the state of Texas could close more gaps, but only if somebody asks them.
+  - **Plan:**
+    - [x] **DD-6.3.1** The terms, licenses, and labels of every kind of source in the scope, with links (Commit: 2e0521f)
+    - [x] **DD-6.3.2** How many photos the promising ones have for the open gaps, and samples checked at full size (Commit: 2e0521f)
+    - [x] **DD-6.3.3** The result in the repository, and a proposed decision record for each source worth adding (Commit: 39bd0a0)
 
 - [ ] **DD-6.4** Photos from the new sources
   - **Detail:** sketch
   - **Goal:** More species can be mastered, with photos from the sources that the maintainer approved.
   - **Repos:** duckdeck
   - **Depends on:** DD-6.3
-  - **Scope:** to be refined after DD-6.3. For each approved source: a source rule that validation enforces, photos for the open gaps, and credits like those of all other photos. Also the species whose pages on Commons are unread.
+  - **Scope:** to be refined. The maintainer accepted Artsobservasjoner (D-117) and the staff photos of federal agencies (D-118) on 2026-12-31. The photos in `content/photo-sources.md` come first. For each approved source: a source rule that validation enforces, photos for the open gaps, and credits like those of all other photos. Also the species whose pages on Commons are unread.
   - **Constraints:** as in DD-5.5
   - **Out of scope:** sources that were not approved; new species and forms; changing the rule for mastering a species
-  - **Decisions needed:** the sources approved in DD-6.3. Without any, only the rest of Commons is left.
+  - **Decisions needed:** none. The sources are approved (D-117, D-118).
   - **Verify:** to be refined. Demo: the report before and after, and a sheet of the new photos with their credits.
   - **Done when:** every open gap has new photos or a record of the search in each approved source; validation refuses a photo from a new source with any other license (automated test); more than 44 of the 91 species can be mastered, or the pull request says why not.
 

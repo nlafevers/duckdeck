@@ -19,6 +19,7 @@ export function toPhotos({ taxon, photos }: Curation): Photo[] {
           | 'doubt'
           | 'review'
           | 'agency'
+          | 'validator'
           | 'identifications'
           | 'formIdentifications'
         >
@@ -31,6 +32,7 @@ export function toPhotos({ taxon, photos }: Curation): Photo[] {
     delete photo.doubt;
     delete photo.review;
     delete photo.agency;
+    delete photo.validator;
     delete photo.identifications;
     delete photo.formIdentifications;
     return photo;

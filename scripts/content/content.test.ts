@@ -205,6 +205,15 @@ describe('core pack', () => {
         expect(attribution, id).toMatch(/, (CC0 1\.0|CC BY \d\.\d|public domain), via Wikimedia/);
         continue;
       }
+      if (source === 'artsobservasjoner') {
+        expect(attribution, id).toBe(`${author}, CC BY 4.0, via Artsobservasjoner`);
+        continue;
+      }
+      if (source === 'us-government') {
+        expect(attribution, id).toContain(author);
+        expect(attribution, id).toMatch(/USGS|U\.S\. Geological Survey/);
+        continue;
+      }
       // iNaturalist credits some people by their login, so this does not look for the author.
       expect(attribution, id).toMatch(
         /^\(c\) \S.*, some rights reserved|^\S.*, no rights reserved/,

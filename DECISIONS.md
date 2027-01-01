@@ -1219,7 +1219,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-117: Accept photos from Norway's species portal, and trust its named validators (2026-12-30)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** 74 gaps are open, and iNaturalist, the Fish and Wildlife Service, and most of Commons have been searched for them. DD-6.3 tested about 30 more sources (`content/photo-sources.md`). Artsobservasjoner, Norway's public portal for observations of nature, is the only one with many photos under CC BY that also says who confirmed the species. Its photos would close 4 gaps and part of a fifth. Yellow-billed Loon and Razorbill could then be mastered. One person confirms each photo there, while D-067 asks for three people on iNaturalist for photos that are hard to name, and these all are.
 - **Decision:**
   - Photos from Artsobservasjoner are accepted through the Global Biodiversity Information Facility (GBIF), if the license of the photo itself is CC BY 4.0. The license of the dataset does not count.
@@ -1232,7 +1232,7 @@ Numbered records of settled choices. Milestones and `DESIGN.md` cite them by ID.
 
 ## D-118: Accept photos by the staff of all U.S. federal agencies, if the page itself says so (2026-12-30)
 
-- **Status:** proposed
+- **Status:** accepted
 - **Context:** `AGENTS.md` approves works of the U.S. federal government, but only the Fish and Wildlife Service has a rule for its labels. DD-6.3 found photos by the Geological Survey that close one or two gaps and part of another. It also found federal pages that are wrong: a photo with the copyright mark of a private photographer, photos called public domain that are credited to the Macaulay Library, and captions with the name of another bird.
 - **Decision:**
   - A photo is accepted when its own page says that it is in the public domain, and credits the agency or one of its employees. A photo without a credit, or by a volunteer, visitor, partner, or private photographer, is not. Nor is one whose image names somebody else.

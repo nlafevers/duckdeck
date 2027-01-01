@@ -5,7 +5,7 @@ Where DuckDeck may take photos from, and where not. This is the result of a sear
 `photo-searches.json` lists 74 gaps in 47 species: kinds of photos of which a species has fewer than three. A source closes a gap when enough of its photos fit, and passed a look at a larger size. The verdicts are:
 
 - **In use:** approved before this search.
-- **Proposed:** meets the rules and closes gaps. It waits for the maintainer's word on the decision record that is named.
+- **Accepted:** meets the rules and closes gaps, with the decision record that is named. Its photos are not in the packs yet (DD-6.4).
 - **No use now:** the license is fine, but nothing there closes a gap, or it could not be tested.
 - **Refused:** the license, the terms, or the photos do not fit.
 
@@ -16,8 +16,8 @@ Where DuckDeck may take photos from, and where not. This is the result of a sear
 | iNaturalist                                                  | In use                   | Per photo                                      | Several people                                  | Searched for all 74   |
 | U.S. Fish and Wildlife Service, National Digital Library     | In use                   | Per photo, mostly public domain                | The agency                                      | Searched for ducks    |
 | Wikimedia Commons                                            | In use                   | Per photo                                      | The agency, or players                          | 12 species unread     |
-| Artsobservasjoner (Norway), through GBIF                     | **Proposed (D-117)**     | Per photo, about a third CC BY 4.0             | Validators, named on each record                | 4, and 1 in part      |
-| U.S. Geological Survey                                       | **Proposed (D-118)**     | Per photo, mostly public domain                | The agency's biologists                         | 1 or 2, and 1 in part |
+| Artsobservasjoner (Norway), through GBIF                     | **Accepted (D-117)**     | Per photo, about a third CC BY 4.0             | Validators, named on each record                | 4, and 1 in part      |
+| U.S. Geological Survey                                       | **Accepted (D-118)**     | Per photo, mostly public domain                | The agency's biologists                         | 1 or 2, and 1 in part |
 | National Park Service, NPGallery                             | No use now (D-118)       | Per photo, but the statement is not reliable   | Park staff and volunteers                       | None                  |
 | Bureau of Land Management                                    | No use now (D-118)       | Public domain, or CC BY 2.0 on Flickr          | The agency                                      | None found            |
 | Accounts of federal agencies on Flickr                       | No use now (D-118)       | Per photo, public domain or CC BY 2.0          | The agency                                      | Could not be tested   |
@@ -43,7 +43,7 @@ Where DuckDeck may take photos from, and where not. This is the result of a sear
 
 Macaulay Library, eBird, and Audubon stay ruled out by `AGENTS.md`.
 
-## Proposed Sources
+## Accepted Sources
 
 ### Artsobservasjoner, the Norwegian Species Observation Service (D-117)
 

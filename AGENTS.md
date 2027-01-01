@@ -114,7 +114,7 @@ DuckDeck is public, so every piece of content must be legally redistributable an
 
 - Accept only images that are **public domain**, **CC0**, or **CC BY**. Do not use CC BY-SA, NC (non-commercial), or ND (no-derivatives) images, or anything with unclear terms.
 - Players share their photos through iNaturalist, never by uploading them to DuckDeck (D-105).
-- Approved sources: iNaturalist (filtered to CC0 and CC BY), the U.S. Fish and Wildlife Service National Digital Library (check each image), Wikimedia Commons (public domain, CC0, and CC BY only), and U.S. federal government works.
+- Approved sources: iNaturalist (filtered to CC0 and CC BY), the U.S. Fish and Wildlife Service National Digital Library (check each image), Wikimedia Commons (public domain, CC0, and CC BY only), Norway's Artsobservasjoner through GBIF (CC BY 4.0 on the photo itself, D-117), and photos by the staff of U.S. federal agencies whose page says so (D-118). `content/photo-sources.md` lists the sources that were refused.
 - Never use Macaulay Library, eBird, Audubon, or other "all rights reserved" sources.
 - Every photo record must include its source URL, author, license, and attribution text. The app's credits screen is generated from these records.
 - Accepted photos are listed in `content/curation/`. The steps for finding, tagging, and accepting photos are in `content/README.md`.

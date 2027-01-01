@@ -1415,6 +1415,12 @@
     "sha256": "5ea3e90c24947b60c871e33bd73074863025cb0b7539c6ae2ccf16d1c0e000b9",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/8765/large.jpg"
   },
+  "barrows-goldeneye-usgs-numerous-barrows-goldeneye-taking-water": {
+    "file": "barrows-goldeneye-usgs-numerous-barrows-goldeneye-taking-water-3776b456.webp",
+    "bytes": 66516,
+    "sha256": "3776b456ff86be8c379f278459b62955494a9597686cfcfc24ab0936d94f483a",
+    "original": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/DSC_0211_BAGO.JPG"
+  },
   "black-bellied-whistling-duck-inat-142244098": {
     "file": "black-bellied-whistling-duck-inat-142244098-0f61bd1f.webp",
     "bytes": 97084,
@@ -11261,6 +11267,12 @@
     "sha256": "c1c89eaa85218401cafbe440bf1436e7775697c105c006ca209116cc3ec7f72c",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/608310841/large.jpg"
   },
+  "mottled-duck-usgs-mottled-duck": {
+    "file": "mottled-duck-usgs-mottled-duck-b81184f5.webp",
+    "bytes": 67680,
+    "sha256": "b81184f56e0a28058cb5c1b3a80e3501a6842e5328a8770c3ad8fc1a5068338c",
+    "original": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/mottled-duck.jpg"
+  },
   "muscovy-duck-inat-11790965": {
     "file": "muscovy-duck-inat-11790965-40780ead.webp",
     "bytes": 13554,
@@ -13919,6 +13931,18 @@
     "sha256": "c38d1c045c742bb72c35913163a69893ddbcc7ad93fe98a81805a569f86d4cd0",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/89466559/large.jpg"
   },
+  "razorbill-gbif-2822831408-8a5e1e": {
+    "file": "razorbill-gbif-2822831408-8a5e1e-179746bf.webp",
+    "bytes": 42390,
+    "sha256": "179746bfa6bdf6c951e8bdb90d02a56867d36a7c844e5fbf1ac9fa9c007d4c77",
+    "original": "https://api.gbif.org/v1/image/cache/occurrence/2822831408/media/8a5e1ea3e8797900a0873c10184892ed"
+  },
+  "razorbill-gbif-4907882288-145281": {
+    "file": "razorbill-gbif-4907882288-145281-a67f78ac.webp",
+    "bytes": 39724,
+    "sha256": "a67f78ac5cd8f6aa3a17e40d97f633f14de3f669f5181b0a68f370ab99c22169",
+    "original": "https://api.gbif.org/v1/image/cache/occurrence/4907882288/media/145281d67d7b13991f5d7277f8d78a4e"
+  },
   "razorbill-inat-108737488": {
     "file": "razorbill-inat-108737488-aba38bd6.webp",
     "bytes": 15500,
@@ -14518,6 +14542,12 @@
     "bytes": 79016,
     "sha256": "5b9c4f743c062c0e19e3f8f04353f569f2f6829271eb235e5d7f131484c33781",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/776762146/large.jpg"
+  },
+  "red-faced-cormorant-usgs-red-faced-cormorant-western-aleutians": {
+    "file": "red-faced-cormorant-usgs-red-faced-cormorant-western-aleutians-7c351c2e.webp",
+    "bytes": 33166,
+    "sha256": "7c351c2ec1ee8c7d478412da1a07453620c9cad3420f76f146c340b6bac9ad56",
+    "original": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/RFCO_Red-faced_Cormorant_W.Aleutians_2009_USGS.jpg"
   },
   "red-necked-grebe-fws-red-necked-grebe-3": {
     "file": "red-necked-grebe-fws-red-necked-grebe-3-75230970.webp",
@@ -17093,6 +17123,24 @@
     "sha256": "514755091a277f75146f5010515062fe7d9830d2ed745e6ce631f5b99bab3c74",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/674272444/large.jpg"
   },
+  "stellers-eider-gbif-2399921205-47e332": {
+    "file": "stellers-eider-gbif-2399921205-47e332-3ed42fcc.webp",
+    "bytes": 61790,
+    "sha256": "3ed42fcc48d483ba8b0de6d588a1c1c53bca5542220fd496272e56b7379d40e3",
+    "original": "https://api.gbif.org/v1/image/cache/occurrence/2399921205/media/47e3324982261787c83a317d5241a0f7"
+  },
+  "stellers-eider-gbif-4131976236-fdde4b": {
+    "file": "stellers-eider-gbif-4131976236-fdde4b-1302f346.webp",
+    "bytes": 21268,
+    "sha256": "1302f346b657482226edf55e36feecfa21ee68b6e6182ba0b285524aeee04d5f",
+    "original": "https://api.gbif.org/v1/image/cache/occurrence/4131976236/media/fdde4bfda5faaf221c686329e18556b2"
+  },
+  "stellers-eider-gbif-5204259679-5b4898": {
+    "file": "stellers-eider-gbif-5204259679-5b4898-357e6d1a.webp",
+    "bytes": 31614,
+    "sha256": "357e6d1a638db8ff2c25bcefd19ee4862f242e71db7aa427c546413ad95254b0",
+    "original": "https://api.gbif.org/v1/image/cache/occurrence/5204259679/media/5b48989425c541c6e2436d8cb11f110d"
+  },
   "stellers-eider-inat-106490847": {
     "file": "stellers-eider-inat-106490847-7e1a39f2.webp",
     "bytes": 141278,
@@ -19282,6 +19330,18 @@
     "bytes": 31466,
     "sha256": "04a7dbb414016fce7af0b56f17984e7cd0a02b1036fa458747c8d68d5576e135",
     "original": "https://www.fws.gov/sites/default/files/2021-12/yellow-billed_loon_Ryan_Askren_USGS_Bering_Land_Bridge_Alaska.jpg"
+  },
+  "yellow-billed-loon-gbif-2627023106-cb7ba2": {
+    "file": "yellow-billed-loon-gbif-2627023106-cb7ba2-8702ec0a.webp",
+    "bytes": 6988,
+    "sha256": "8702ec0a67ef29a121068d2796c9f1232add21ee8dd42f4175d662d63cebf562",
+    "original": "https://api.gbif.org/v1/image/cache/occurrence/2627023106/media/cb7ba2a663152779af9954982c5c15c3"
+  },
+  "yellow-billed-loon-gbif-5149947602-01a33e": {
+    "file": "yellow-billed-loon-gbif-5149947602-01a33e-1d356b79.webp",
+    "bytes": 4202,
+    "sha256": "1d356b793949dc07cc30addd402b0e29a7b0242923ced663a8977a6399279493",
+    "original": "https://api.gbif.org/v1/image/cache/occurrence/5149947602/media/01a33ea15d4b1b83d0a59bde1eee639e"
   },
   "yellow-billed-loon-inat-102703799": {
     "file": "yellow-billed-loon-inat-102703799-c3e0c32e.webp",

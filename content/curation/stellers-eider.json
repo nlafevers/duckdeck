@@ -938,6 +938,128 @@
         "disagreeing": 0,
         "checked": "2026-12-23"
       }
+    },
+    {
+      "id": "stellers-eider-gbif-5204259679-5b4898",
+      "source": "artsobservasjoner",
+      "sourceUrl": "https://www.gbif.org/occurrence/5204259679",
+      "imageUrl": "https://api.gbif.org/v1/image/cache/occurrence/5204259679/media/5b48989425c541c6e2436d8cb11f110d",
+      "bytes": 82396,
+      "author": "Tore Vang",
+      "license": "CC-BY-4.0",
+      "attribution": "Tore Vang, CC BY 4.0, via Artsobservasjoner",
+      "labelStatus": "agreed",
+      "validator": "Andreas Winnem",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "unknown",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "medium",
+        "visibleFieldMarks": [
+          "dark brown body",
+          "pale ring around the eye",
+          "two thin white wing bars",
+          "squarish head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.4,
+            "y": 0.38,
+            "width": 0.32,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-gbif-4131976236-fdde4b",
+      "source": "artsobservasjoner",
+      "sourceUrl": "https://www.gbif.org/occurrence/4131976236",
+      "imageUrl": "https://api.gbif.org/v1/image/cache/occurrence/4131976236/media/fdde4bfda5faaf221c686329e18556b2",
+      "bytes": 28355,
+      "author": "Pål A. Olsvik",
+      "license": "CC-BY-4.0",
+      "attribution": "Pål A. Olsvik, CC BY 4.0, via Artsobservasjoner",
+      "labelStatus": "agreed",
+      "validator": "Steve Baines",
+      "isNew": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "flat",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark brown body",
+          "blue wing patch with white borders",
+          "squarish head"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.1,
+            "y": 0.25,
+            "width": 0.75,
+            "height": 0.45
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "stellers-eider-gbif-2399921205-47e332",
+      "source": "artsobservasjoner",
+      "sourceUrl": "https://www.gbif.org/occurrence/2399921205",
+      "imageUrl": "https://api.gbif.org/v1/image/cache/occurrence/2399921205/media/47e3324982261787c83a317d5241a0f7",
+      "bytes": 143966,
+      "author": "Runar Mauritzen",
+      "license": "CC-BY-4.0",
+      "attribution": "Runar Mauritzen, CC BY 4.0, via Artsobservasjoner",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "dark brown body",
+          "pale ring around the eye",
+          "blue wing patch with white borders"
+        ]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        },
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.2,
+            "y": 0.33,
+            "width": 0.7,
+            "height": 0.45
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

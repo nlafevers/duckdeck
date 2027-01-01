@@ -305,6 +305,102 @@
       "source": "wikimedia-commons",
       "description": "The titles and captions of every file in the categories “Melanitta deglandi”, “Melanitta deglandi in flight”",
       "date": "2026-12-29"
+    },
+    {
+      "id": "commons-tufted-duck",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the categories “Aythya fuligula”, “Aythya fuligula (female)”, “Aythya fuligula in flight”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-mexican-duck",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Anas diazi”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-muscovy-duck",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Cairina moschata”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-pied-billed-grebe",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Podilymbus podiceps”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-horned-grebe",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the categories “Podiceps auritus”, “Podiceps auritus cornutus”, “Podiceps auritus auritus”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-eared-grebe",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the categories “Podiceps nigricollis”, “Podiceps nigricollis californicus”, “Podiceps nigricollis nigricollis”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-red-necked-grebe",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the categories “Podiceps grisegena”, “Podiceps grisegena holbollii”, “Podiceps grisegena grisegena”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-least-grebe",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Tachybaptus dominicus”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-wilsons-snipe",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Gallinago delicata”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-sora",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Porzana carolina”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-black-rail",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Laterallus jamaicensis”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "commons-yellow-rail",
+      "source": "wikimedia-commons",
+      "description": "The titles of every file in the category “Coturnicops noveboracensis”, and the captions of those that could show a missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "fws-two-ducks",
+      "source": "usfws",
+      "description": "Photo pages of www.fws.gov, found with a web search for the names of Mexican Duck and Tufted Duck together with “flying”, “female”, and “ducklings”",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "norway-every",
+      "source": "artsobservasjoner",
+      "description": "Every photo of the species with a CC BY 4.0 license that GBIF passes on from Artsobservasjoner. Many North American species have none there",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "norway-validated",
+      "source": "artsobservasjoner",
+      "description": "Every photo of the species with a CC BY 4.0 license that a validator of Artsobservasjoner approved, and those of other people that show a flying bird or are from the months with the missing kind",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "usgs-pages",
+      "source": "us-government",
+      "description": "Photo pages of www.usgs.gov, found with a web search for the name of each species, also together with “flying”, “female”, “eclipse”, and “young”",
+      "date": "2027-01-01"
     }
   ],
   "gaps": [
@@ -316,26 +412,48 @@
         "inat-every-photo",
         "fws-pages",
         "commons-fulvous-whistling-duck",
-        "inat-second-flight"
+        "inat-second-flight",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Fulvous Whistling-Ducks can nest in winter, so the date does not show the age. One photo waits for players to confirm the species."
     },
     {
       "taxon": "fulvous-whistling-duck",
       "kind": "young",
-      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-fulvous-whistling-duck"],
+      "searches": [
+        "inat-young",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-fulvous-whistling-duck",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such."
     },
     {
       "taxon": "muscovy-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "fws-pages", "inat-second-all"],
-      "note": "Most photos of flying birds do not show the face well enough to tell a hen from a drake."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "fws-pages",
+        "inat-second-all",
+        "commons-muscovy-duck",
+        "usgs-pages"
+      ],
+      "note": "Most photos of flying birds do not show the face well enough to tell a hen from a drake. Artsobservasjoner was left out, because Muscovy Ducks in Norway are domestic."
     },
     {
       "taxon": "american-black-duck",
       "kind": "hen-water",
-      "searches": ["inat-adults", "fws-pages", "commons-american-black-duck"]
+      "searches": [
+        "inat-adults",
+        "fws-pages",
+        "commons-american-black-duck",
+        "norway-every",
+        "usgs-pages"
+      ]
     },
     {
       "taxon": "american-black-duck",
@@ -345,7 +463,9 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-american-black-duck"
+        "commons-american-black-duck",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
     },
@@ -357,9 +477,11 @@
         "inat-every-photo",
         "fws-pages",
         "commons-mottled-duck",
-        "inat-second-all"
+        "inat-second-all",
+        "norway-every",
+        "usgs-pages"
       ],
-      "note": "Mottled Ducks can nest in winter, so the date does not show the age, and people seldom note it."
+      "note": "Mottled Ducks can nest in winter, so the date does not show the age, and people seldom note it. The drake in a photo on the site of the U.S. Geological Survey could be a young bird."
     },
     {
       "taxon": "mottled-duck",
@@ -370,7 +492,9 @@
         "inat-every-photo",
         "fws-pages",
         "commons-mottled-duck",
-        "inat-second-flight"
+        "inat-second-flight",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
     },
@@ -382,7 +506,9 @@
         "inat-every-photo",
         "fws-pages",
         "commons-mottled-duck",
-        "inat-second-all"
+        "inat-second-all",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Only hens with ducklings are surely adults. One photo waits for players to confirm the species."
     },
@@ -395,7 +521,9 @@
         "inat-every-photo",
         "fws-pages",
         "commons-mottled-duck",
-        "inat-second-flight"
+        "inat-second-flight",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Mottled Ducks can nest in winter, so the date does not show the age, and nobody notes it."
     },
@@ -407,38 +535,80 @@
         "inat-every-photo",
         "fws-pages",
         "commons-mottled-duck",
-        "inat-second-all"
+        "inat-second-all",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Seven photos wait for players to confirm the species."
     },
     {
       "taxon": "mexican-duck",
       "kind": "drake-flight",
-      "searches": ["inat-adults", "inat-flight", "inat-every-photo", "inat-second-flight"],
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "inat-every-photo",
+        "inat-second-flight",
+        "fws-two-ducks",
+        "commons-mexican-duck",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Most photos show flocks that are too far away. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "mexican-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "inat-every-photo", "inat-second-flight"],
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "inat-every-photo",
+        "inat-second-flight",
+        "fws-two-ducks",
+        "commons-mexican-duck",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
     },
     {
       "taxon": "mexican-duck",
       "kind": "young",
-      "searches": ["inat-young", "inat-every-photo", "inat-second-all"],
+      "searches": [
+        "inat-young",
+        "inat-every-photo",
+        "inat-second-all",
+        "fws-two-ducks",
+        "commons-mexican-duck",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "blue-winged-teal",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-blue-winged-teal"],
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-blue-winged-teal",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
       "taxon": "blue-winged-teal",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-blue-winged-teal"],
+      "searches": [
+        "inat-young",
+        "fws-pages",
+        "inat-second-young",
+        "commons-blue-winged-teal",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Five photos wait for players to confirm the species."
     },
     {
@@ -449,33 +619,61 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-cinnamon-teal"
+        "commons-cinnamon-teal",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "cinnamon-teal",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-cinnamon-teal"],
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-cinnamon-teal",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
       "taxon": "cinnamon-teal",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-cinnamon-teal"],
+      "searches": [
+        "inat-young",
+        "fws-pages",
+        "inat-second-young",
+        "commons-cinnamon-teal",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Five photos wait for players to confirm the species."
     },
     {
       "taxon": "green-winged-teal",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-green-winged-teal"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-green-winged-teal",
+        "usgs-pages"
+      ],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Artsobservasjoner was left out, because its teal belong to the Eurasian form."
     },
     {
       "taxon": "green-winged-teal",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-green-winged-teal"],
-      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Four photos wait for players to confirm the species."
+      "searches": [
+        "inat-young",
+        "fws-pages",
+        "inat-second-young",
+        "commons-green-winged-teal",
+        "usgs-pages"
+      ],
+      "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Four photos wait for players to confirm the species. Artsobservasjoner was left out, because its teal belong to the Eurasian form."
     },
     {
       "taxon": "canvasback",
@@ -485,7 +683,9 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-canvasback"
+        "commons-canvasback",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
     },
@@ -497,7 +697,9 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-redhead"
+        "commons-redhead",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Four photos wait for players to confirm the species."
     },
@@ -509,15 +711,25 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-ring-necked-duck"
+        "commons-ring-necked-duck",
+        "norway-validated",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "tufted-duck",
       "kind": "hen-flight",
-      "searches": ["inat-adults", "inat-flight", "inat-second-flight"],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Four photos wait for players to confirm the species."
+      "searches": [
+        "inat-adults",
+        "inat-flight",
+        "inat-second-flight",
+        "fws-two-ducks",
+        "commons-tufted-duck",
+        "norway-validated",
+        "usgs-pages"
+      ],
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Four photos wait for players to confirm the species. The Norwegian hens in flight carry the name of the photographer. Nearly all flight photos on Wikimedia Commons have a license that DuckDeck does not accept (CC BY-SA)."
     },
     {
       "taxon": "greater-scaup",
@@ -527,15 +739,24 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-greater-scaup"
+        "commons-greater-scaup",
+        "norway-validated",
+        "usgs-pages"
       ],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species. The Norwegian hens in flight are from fall and March, when they could be young birds."
     },
     {
       "taxon": "greater-scaup",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-greater-scaup"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. One photo waits for players to confirm the species."
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-greater-scaup",
+        "norway-validated",
+        "usgs-pages"
+      ],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. One photo waits for players to confirm the species. The Norwegian drakes are between plumages."
     },
     {
       "taxon": "lesser-scaup",
@@ -545,38 +766,62 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-lesser-scaup"
+        "commons-lesser-scaup",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "lesser-scaup",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-lesser-scaup"],
+      "searches": [
+        "inat-young",
+        "fws-pages",
+        "inat-second-young",
+        "commons-lesser-scaup",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Four photos wait for players to confirm the species."
     },
     {
       "taxon": "spectacled-eider",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "inat-every-photo", "fws-pages", "commons-spectacled-eider"],
+      "searches": [
+        "inat-eclipse",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-spectacled-eider",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Drakes spend the summer molt far out at sea, where nobody photographs them."
     },
     {
       "taxon": "stellers-eider",
-      "kind": "hen-water",
-      "searches": ["inat-adults", "inat-every-photo", "fws-pages", "commons-stellers-eider"],
-      "note": "The clearest photos show birds of a zoo or an aquarium, or hens whose age is not visible."
-    },
-    {
-      "taxon": "stellers-eider",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "inat-every-photo", "fws-pages", "commons-stellers-eider"],
+      "searches": [
+        "inat-eclipse",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-stellers-eider",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
       "taxon": "stellers-eider",
       "kind": "young",
-      "searches": ["inat-young", "inat-every-photo", "fws-pages", "commons-stellers-eider"],
+      "searches": [
+        "inat-young",
+        "inat-every-photo",
+        "fws-pages",
+        "commons-stellers-eider",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "No photo of ducklings with an accepted license."
     },
     {
@@ -587,14 +832,23 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-surf-scoter"
+        "commons-surf-scoter",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. One photo waits for players to confirm the species."
     },
     {
       "taxon": "surf-scoter",
       "kind": "young",
-      "searches": ["inat-young", "fws-pages", "inat-second-young", "commons-surf-scoter"],
+      "searches": [
+        "inat-young",
+        "fws-pages",
+        "inat-second-young",
+        "commons-surf-scoter",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few photos of ducklings, and full-grown young birds are rarely marked as such. Two photos wait for players to confirm the species."
     },
     {
@@ -605,7 +859,9 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-white-winged-scoter"
+        "commons-white-winged-scoter",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
     },
@@ -617,15 +873,24 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-black-scoter"
+        "commons-black-scoter",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "common-goldeneye",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-common-goldeneye"],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Two photos wait for players to confirm the species."
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-common-goldeneye",
+        "norway-validated",
+        "usgs-pages"
+      ],
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Two photos wait for players to confirm the species. The Norwegian photos from summer could show hens or young birds too."
     },
     {
       "taxon": "barrows-goldeneye",
@@ -635,14 +900,23 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-barrows-goldeneye"
+        "commons-barrows-goldeneye",
+        "norway-every",
+        "usgs-pages"
       ],
-      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it."
+      "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. One photo by the U.S. Geological Survey waits for players to confirm the species, and it does not show the age, which experts got wrong for 15% of hens in a study."
     },
     {
       "taxon": "barrows-goldeneye",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-barrows-goldeneye"],
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-barrows-goldeneye",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds."
     },
     {
@@ -653,14 +927,23 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-hooded-merganser"
+        "commons-hooded-merganser",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Many photos do not show whether the bird is a hen or a young bird, and only the date from April on settles it. Four photos wait for players to confirm the species."
     },
     {
       "taxon": "hooded-merganser",
       "kind": "eclipse",
-      "searches": ["inat-eclipse", "fws-pages", "inat-second-eclipse", "commons-hooded-merganser"],
+      "searches": [
+        "inat-eclipse",
+        "fws-pages",
+        "inat-second-eclipse",
+        "commons-hooded-merganser",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Two photos wait for players to confirm the species."
     },
     {
@@ -670,9 +953,11 @@
         "inat-eclipse",
         "fws-pages",
         "inat-second-eclipse",
-        "commons-red-breasted-merganser"
+        "commons-red-breasted-merganser",
+        "norway-validated",
+        "usgs-pages"
       ],
-      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Three photos wait for players to confirm the species."
+      "note": "Few people note that a drake is in eclipse, and without a note the photos could as well show hens or young birds. Three photos wait for players to confirm the species. The Norwegian drakes still have most of their breeding plumage."
     },
     {
       "taxon": "ruddy-duck",
@@ -682,7 +967,9 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-ruddy-duck"
+        "commons-ruddy-duck",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Ruddy Ducks rarely fly by day. Two photos show the same drake taking off."
     },
@@ -694,14 +981,22 @@
         "inat-flight",
         "fws-pages",
         "inat-second-flight",
-        "commons-ruddy-duck"
+        "commons-ruddy-duck",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Ruddy Ducks rarely fly by day, and photos of the takeoff are blurred."
     },
     {
       "taxon": "american-coot",
       "kind": "adult-flight",
-      "searches": ["inat-flight", "fws-pages", "commons-american-coot"],
+      "searches": [
+        "inat-flight",
+        "fws-pages",
+        "commons-american-coot",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Coots mostly run over the water. The few photos of flying ones do not show the age."
     },
     {
@@ -711,43 +1006,63 @@
         "inat-others-adults",
         "inat-others-every",
         "fws-others",
-        "commons-emperor-goose"
+        "commons-emperor-goose",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "iNaturalist has only nine photos that can be used, none of them on the water. Two photos from the Fish and Wildlife Service show swimming adults. Most others stand on rocks or beaches."
     },
     {
-      "taxon": "yellow-billed-loon",
+      "taxon": "pied-billed-grebe",
       "kind": "adult-flight",
       "searches": [
         "inat-others-flight",
-        "inat-others-every",
         "fws-others",
-        "commons-yellow-billed-loon"
+        "inat-second-flight",
+        "commons-pied-billed-grebe",
+        "norway-every",
+        "usgs-pages"
       ],
-      "note": "One photo waits for players to confirm the species."
-    },
-    {
-      "taxon": "pied-billed-grebe",
-      "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others", "inat-second-flight"],
       "note": "Pied-billed Grebes seldom fly by day. No photo shows one in the air."
     },
     {
       "taxon": "horned-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others", "inat-second-flight"],
-      "note": "They migrate by night. The few flying birds in photos are too far away to show breeding plumage."
+      "searches": [
+        "inat-others-flight",
+        "fws-others",
+        "inat-second-flight",
+        "commons-horned-grebe",
+        "norway-validated",
+        "usgs-pages"
+      ],
+      "note": "They migrate by night. The few flying birds in photos are too far away to show breeding plumage. The two Norwegian photos of a flying bird are in winter plumage, which does not show the age."
     },
     {
       "taxon": "eared-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others", "inat-second-flight"],
+      "searches": [
+        "inat-others-flight",
+        "fws-others",
+        "inat-second-flight",
+        "commons-eared-grebe",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "They migrate by night. No photo shows a flying bird in breeding plumage."
     },
     {
       "taxon": "red-necked-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-months", "fws-others", "inat-second-flight"],
+      "searches": [
+        "inat-others-flight",
+        "inat-others-months",
+        "fws-others",
+        "inat-second-flight",
+        "commons-red-necked-grebe",
+        "norway-validated",
+        "usgs-pages"
+      ],
       "note": "The other photos of flying birds are from fall, when the plumage does not show the age."
     },
     {
@@ -757,7 +1072,9 @@
         "inat-others-flight",
         "fws-others",
         "commons-western-grebe",
-        "inat-second-flight"
+        "inat-second-flight",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "They migrate by night. No photo shows one in the air."
     },
@@ -768,32 +1085,37 @@
         "inat-others-flight",
         "fws-others",
         "commons-clarks-grebe",
-        "inat-second-flight"
+        "inat-second-flight",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "They migrate by night. No photo shows one in the air."
     },
     {
       "taxon": "clarks-grebe",
       "kind": "young",
-      "searches": ["inat-others-young", "fws-others", "commons-clarks-grebe"],
+      "searches": [
+        "inat-others-young",
+        "fws-others",
+        "commons-clarks-grebe",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Most photos show adults only. Three photos wait for players to confirm the species."
     },
     {
       "taxon": "least-grebe",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-every", "fws-others", "inat-second-flight"],
-      "note": "Least Grebes hardly ever fly by day. No photo shows one in the air."
-    },
-    {
-      "taxon": "red-faced-cormorant",
-      "kind": "adult-flight",
       "searches": [
         "inat-others-flight",
         "inat-others-every",
         "fws-others",
-        "commons-red-faced-cormorant"
+        "inat-second-flight",
+        "commons-least-grebe",
+        "norway-every",
+        "usgs-pages"
       ],
-      "note": "Two photos wait for players to confirm the species."
+      "note": "Least Grebes hardly ever fly by day. No photo shows one in the air."
     },
     {
       "taxon": "red-faced-cormorant",
@@ -802,7 +1124,9 @@
         "inat-others-young",
         "inat-others-every",
         "fws-others",
-        "commons-red-faced-cormorant"
+        "commons-red-faced-cormorant",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Most photos show adults or no age. One photo waits for players to confirm the species."
     },
@@ -814,9 +1138,11 @@
         "inat-others-every",
         "fws-others",
         "inat-second-young",
-        "commons-razorbill"
+        "commons-razorbill",
+        "norway-validated",
+        "usgs-pages"
       ],
-      "note": "Three photos wait for players to confirm the species."
+      "note": "Four photos wait for players to confirm the species. In another one from Norway, the young bird is too small."
     },
     {
       "taxon": "pigeon-guillemot",
@@ -826,38 +1152,74 @@
         "inat-others-months",
         "fws-others",
         "inat-second-young",
-        "commons-pigeon-guillemot"
+        "commons-pigeon-guillemot",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Most photos show adults, or birds in winter plumage without a known age. Six photos wait for players to confirm the species."
     },
     {
       "taxon": "sora",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-months", "fws-others", "inat-second-flight"],
+      "searches": [
+        "inat-others-flight",
+        "inat-others-months",
+        "fws-others",
+        "inat-second-flight",
+        "commons-sora",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Rails fly at night and seldom by day. One photo shows an adult in the air."
     },
     {
       "taxon": "king-rail",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-every", "fws-others", "commons-king-rail"],
+      "searches": [
+        "inat-others-flight",
+        "inat-others-every",
+        "fws-others",
+        "commons-king-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Rails fly at night and seldom by day. No photo shows one in the air."
     },
     {
       "taxon": "king-rail",
       "kind": "young",
-      "searches": ["inat-others-young", "inat-others-every", "fws-others", "commons-king-rail"],
+      "searches": [
+        "inat-others-young",
+        "inat-others-every",
+        "fws-others",
+        "commons-king-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Most photos show adults only. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "clapper-rail",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others", "commons-clapper-rail"],
+      "searches": [
+        "inat-others-flight",
+        "fws-others",
+        "commons-clapper-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Rails fly at night and seldom by day. No photo shows an adult in the air."
     },
     {
       "taxon": "clapper-rail",
       "kind": "young",
-      "searches": ["inat-others-young", "fws-others", "commons-clapper-rail"],
+      "searches": [
+        "inat-others-young",
+        "fws-others",
+        "commons-clapper-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "A close photo of a chick on Commons (51865606) has a copyright mark in the picture, although its page says public domain."
     },
     {
@@ -867,38 +1229,75 @@
         "inat-others-flight",
         "inat-others-every",
         "fws-others",
-        "commons-ridgways-rail"
+        "commons-ridgways-rail",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Rails fly at night and seldom by day. No photo shows one in the air."
     },
     {
       "taxon": "yellow-rail",
       "kind": "adult-ground",
-      "searches": ["inat-others-adults", "inat-others-every", "fws-others"],
+      "searches": [
+        "inat-others-adults",
+        "inat-others-every",
+        "fws-others",
+        "commons-yellow-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Most photos are from fall, when the plumage does not show the age, or show a bird in somebody’s hand."
     },
     {
       "taxon": "yellow-rail",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
+      "searches": [
+        "inat-others-flight",
+        "inat-others-every",
+        "fws-others",
+        "commons-yellow-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Rails fly at night and seldom by day. No photo shows one in the air."
     },
     {
       "taxon": "yellow-rail",
       "kind": "young",
-      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
+      "searches": [
+        "inat-others-young",
+        "inat-others-every",
+        "fws-others",
+        "commons-yellow-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "No photo shows a chick."
     },
     {
       "taxon": "black-rail",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "inat-others-every", "fws-others"],
+      "searches": [
+        "inat-others-flight",
+        "inat-others-every",
+        "fws-others",
+        "commons-black-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Rails fly at night and seldom by day. No photo shows one in the air."
     },
     {
       "taxon": "black-rail",
       "kind": "young",
-      "searches": ["inat-others-young", "inat-others-every", "fws-others"],
+      "searches": [
+        "inat-others-young",
+        "inat-others-every",
+        "fws-others",
+        "commons-black-rail",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "Chicks are hardly ever seen. The one photo comes from a study in Texas."
     },
     {
@@ -909,20 +1308,35 @@
         "inat-others-months",
         "fws-others",
         "commons-common-gallinule",
-        "inat-second-flight"
+        "inat-second-flight",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Gallinules seldom fly by day. The two photos show the same pair taking off. Two photos wait for players to confirm the species."
     },
     {
       "taxon": "wilsons-snipe",
       "kind": "young",
-      "searches": ["inat-others-young", "fws-others", "inat-second-young"],
+      "searches": [
+        "inat-others-young",
+        "fws-others",
+        "inat-second-young",
+        "commons-wilsons-snipe",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "No photo shows a chick in down."
     },
     {
       "taxon": "american-woodcock",
       "kind": "adult-flight",
-      "searches": ["inat-others-flight", "fws-others", "commons-american-woodcock"],
+      "searches": [
+        "inat-others-flight",
+        "fws-others",
+        "commons-american-woodcock",
+        "norway-every",
+        "usgs-pages"
+      ],
       "note": "They fly at dusk. One photo from the source shows an adult; the others are too dark to tell the bird."
     },
     {
@@ -933,7 +1347,9 @@
         "inat-others-months",
         "fws-others",
         "inat-second-young",
-        "commons-long-billed-dowitcher"
+        "commons-long-billed-dowitcher",
+        "norway-every",
+        "usgs-pages"
       ],
       "note": "Few people note that a bird is young. Two photos wait for players to confirm the species."
     }

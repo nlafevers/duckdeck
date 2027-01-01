@@ -162,6 +162,30 @@ npm run content:candidates -- cinnamon-teal --commons Spatula cyanoptera in flig
 - All others are `unverified` and `heldBack`, without `isNew`. Players see them under “Help name photos”, and confirm them or not.
 - Commons lets programs load only a few files a minute, and then makes them wait for up to ten minutes. The commands wait as long as it says. They load images that are at most 1,280 pixels wide, because the wait after a few original files is ten minutes.
 
+### Photos From Artsobservasjoner
+
+Artsobservasjoner is Norway's public portal for observations of nature (D-117). Many sea ducks, loons, grebes, and auks live on both sides of the Atlantic. This reads the records through GBIF, and keeps only photos that are CC BY 4.0 themselves:
+
+```bash
+npm run content:candidates -- razorbill yellow-billed-loon --norway
+```
+
+- `source` is `artsobservasjoner`. Copy the credit fields from the candidate file. The photo ID uses the number of the record at GBIF and the start of the photo's own code there. Validation refuses any other license, and a photo that does not belong to the record.
+- If the candidate has a `validator`, copy the name. This person approved the species from the photo and is not one of the observers, so the label is `agreed`.
+- All others are `unverified` and `heldBack`, without `isNew`, so players name them first.
+- The validator checks only the species. Tag sex, age, and plumage by the rules under **Tags**. `date`, `sex`, `age`, `activity`, and `note` in the candidate file help with that, but do not go into the curation file.
+- Read the note. Leave the photo out if the note or the picture names another photographer.
+- The command leaves out Green-winged Teal, which belong to the Eurasian form there, and Muscovy Ducks, which are domestic.
+
+### Photos From U.S. Federal Agencies
+
+The staff of federal agencies put their photos in the public domain (D-118). Validation accepts the site of the U.S. Geological Survey so far. Add its photos by hand, because the site refuses programs:
+
+- Find the page with a search engine, and use the photo only if its page says **Public Domain** and credits the agency or one of its employees. Leave it out if the picture names anybody else.
+- `source` is `us-government`, `sourceUrl` is the photo's page, `imageUrl` is the original file, and `license` is `public-domain`. Credit the photographer and the agency, for example `Dirk Derksen, U.S. Geological Survey`. The photo ID uses the last part of the page's address, for example `mottled-duck-usgs-mottled-duck`.
+- The agency named the bird, so the label is `agreed`. If the title, the caption, the file name, and the field marks do not all agree, the photo is `unverified` and `heldBack`.
+- The date on some pages is not the date of the photo, so do not use it for the age of a bird.
+
 ### Record of Searches
 
 `photo-sources.md` lists the sources that were tested, with a verdict for each. Look there before you try a new one, and add what you find out. `photo-searches.json` keeps anybody from searching the same places twice. `searches` lists what was searched and when. `gaps` lists the kinds of photos that a species still lacks, with the searches that did not find enough of them, and why the photos that came up did not fit. Add an entry only for a search whose photos somebody looked at. `npm run content:report` shows the gaps that nobody has searched for.
@@ -170,11 +194,11 @@ npm run content:candidates -- cinnamon-teal --commons Spatula cyanoptera in flig
 
 The label status says who stands behind the species in a photo (D-067):
 
-| Value        | Meaning                                                                                                                                                                                            |
-| :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `verified`   | A person who knows waterfowl has confirmed the photo                                                                                                                                               |
-| `agreed`     | At least two people besides the photographer name the species on iNaturalist, and nobody names another. Photos that are hard to name need three. Photos that a wildlife agency published count too |
-| `unverified` | Neither. The photo has to be held back                                                                                                                                                             |
+| Value        | Meaning                                                                                                                                                                                                                                                |
+| :----------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `verified`   | A person who knows waterfowl has confirmed the photo                                                                                                                                                                                                   |
+| `agreed`     | At least two people besides the photographer name the species on iNaturalist, and nobody names another. Photos that are hard to name need three. Photos that a wildlife agency published, or that a validator of Artsobservasjoner approved, count too |
+| `unverified` | Neither. The photo has to be held back                                                                                                                                                                                                                 |
 
 Players can confirm a label too (D-106). The monthly run then sets `agreed` and adds a `review` entry with how many players agreed. Never write that entry by hand.
 

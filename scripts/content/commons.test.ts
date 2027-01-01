@@ -17,6 +17,8 @@ const page = {
         ImageDescription: { value: 'A pair of <i>eiders</i>' },
         License: { value: 'cc-by-2.0' },
         LicenseShortName: { value: 'CC BY 2.0' },
+        // Commons sends many more than the ones that are read.
+        UsageTerms: { value: 'Creative Commons Attribution 2.0' },
       },
     },
   ],

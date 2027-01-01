@@ -68,39 +68,6 @@
       }
     },
     {
-      "id": "yellow-rail-inat-748882737",
-      "source": "inaturalist",
-      "sourceUrl": "https://www.inaturalist.org/observations/407508461",
-      "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/748882737/large.jpg",
-      "bytes": 818070,
-      "author": "Patrick Comins",
-      "license": "CC-BY-4.0",
-      "attribution": "(c) Patrick Comins, some rights reserved (CC BY)",
-      "labelStatus": "agreed",
-      "tags": {
-        "sex": "unknown",
-        "age": "unknown",
-        "plumage": "breeding",
-        "pose": "standing",
-        "view": "side",
-        "light": "good",
-        "distance": "close",
-        "visibleFieldMarks": ["yellow stripes on a dark back", "fine white bars on the back"]
-      },
-      "crops": [
-        {
-          "id": "full",
-          "crop": null,
-          "birds": 1
-        }
-      ],
-      "identifications": {
-        "agreeing": 4,
-        "disagreeing": 0,
-        "checked": "2026-12-25"
-      }
-    },
-    {
       "id": "yellow-rail-inat-447484715",
       "source": "inaturalist",
       "sourceUrl": "https://www.inaturalist.org/observations/250189787",

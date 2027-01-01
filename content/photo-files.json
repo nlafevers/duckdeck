@@ -19636,11 +19636,5 @@
     "bytes": 175252,
     "sha256": "0f2f2493cdcdc4bad397dc4b08735273f84c4daeb5bb451edb58c3c4282b1787",
     "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/586314364/large.jpg"
-  },
-  "yellow-rail-inat-748882737": {
-    "file": "yellow-rail-inat-748882737-84d64431.webp",
-    "bytes": 76356,
-    "sha256": "84d644318bb9f700dd77784afc4eb70661989a508d2cf7cb7e2fcdef4b319e16",
-    "original": "https://inaturalist-open-data.s3.amazonaws.com/photos/748882737/large.jpg"
   }
 }

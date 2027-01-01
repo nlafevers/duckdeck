@@ -1400,7 +1400,7 @@ Found in the repository on 2026-12-29:
     - [x] **DD-6.3.2** How many photos the promising ones have for the open gaps, and samples checked at full size (Commit: 2e0521f)
     - [x] **DD-6.3.3** The result in the repository, and a proposed decision record for each source worth adding (Commit: 39bd0a0)
 
-- [-] **DD-6.4** Photos from the new sources
+- [x] **DD-6.4** Photos from the new sources (Branch: milestone/dd-6.4-new-source-photos, PR: #57)
   - **Detail:** ready
   - **Goal:** More species can be mastered, with photos from the sources that the maintainer approved.
   - **Repos:** duckdeck
@@ -1423,11 +1423,18 @@ Found in the repository on 2026-12-29:
     - Every open gap has new photos or a record of the search in each approved source
     - Validation refuses a photo from a new source with any other license (automated test)
     - More than 44 of the 91 species can be mastered, or the pull request says why not
+  - **Notes:**
+    - 10 photos are new: 6 join the game, and 4 wait for players to name them. They close 3 gaps (Yellow-billed Loons in flight, Red-faced Cormorants in flight, and Steller's Eider hens on the water) and fill part of a fourth (young Razorbills). 45 of 91 species can be mastered, one more than before.
+    - 71 gaps in 46 species stay open. The approved sources have been searched for all of them, and `content/photo-searches.json` says how.
+    - Most photos from Norway for the other gaps show birds whose age a photo does not tell, such as hens in fall. They would not count toward mastery (D-067, D-071, D-088), so they were left out.
+    - Commons gave no photo for the 12 species. No file name mentions a flying grebe or rail, and nearly all flying Tufted Ducks have a license that DuckDeck does not accept (CC BY-SA). Four photos are left to look at, because the image server refused them that day. `content/photo-sources.md` lists them. They would wait for players, so they close no gap by themselves.
+    - The package update of DD-6.1 had broken the candidate search on Commons. It works again, and a test covers it.
+    - More gaps close only when players confirm the photos that wait, when they share photos of their own, or when Denmark or Texas allow the use of theirs (see `content/photo-sources.md`).
   - **Plan:**
-    - [ ] **DD-6.4.1** Source and label rules for Artsobservasjoner and the Geological Survey, with tests, and the text in the app
-    - [ ] **DD-6.4.2** The candidate search reads Artsobservasjoner through GBIF
-    - [ ] **DD-6.4.3** New photos from both sources and from Commons, tagged, cropped, and marked as new
-    - [ ] **DD-6.4.4** A record of the searches for every gap that stays open, and the documents
+    - [x] **DD-6.4.1** Source and label rules for Artsobservasjoner and the Geological Survey, with tests, and the text in the app (Commit: dee097e)
+    - [x] **DD-6.4.2** The candidate search reads Artsobservasjoner through GBIF (Commit: dee097e)
+    - [x] **DD-6.4.3** New photos from both sources and from Commons, tagged, cropped, and marked as new (Commit: 6350ff7)
+    - [x] **DD-6.4.4** A record of the searches for every gap that stays open, and the documents (Commit: 74716bf)
 
 - [ ] **DD-6.5** Clear directory structure
   - **Detail:** ready

@@ -2,8 +2,8 @@ import 'fake-indexeddb/auto';
 import { openDB } from 'idb';
 import { describe, expect, it } from 'vitest';
 import { makeAttempt } from '../content/fixtures';
-import { defaultHunt } from '../game/hunt';
-import { totalScore, type SavedHunt } from '../game/hunt-log';
+import { defaultHunt } from '../hunt/hunt';
+import { totalScore, type SavedHunt } from '../hunt/hunt-log';
 import { listAttempts } from './attempt-log';
 import { listHunts, recordHunt } from './hunt-log';
 

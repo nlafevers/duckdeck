@@ -8,11 +8,11 @@ import { listDifficulties } from '../../src/content/manifest-report';
 import { findStatus } from '../../src/content/regulations';
 import { otherForm } from '../../src/content/schema';
 import { createPlayer } from '../../src/engine/player';
-import { createChallenge, defaultChallenge, listBirdSets } from '../../src/game/challenge';
+import { createChallenge, defaultChallenge, listBirdSets } from '../../src/challenge/challenge';
 import { buildDeck } from '../../src/game/deck';
 import { listFilterOptions, selectAll } from '../../src/game/filters';
 import { seededRandom } from '../../src/game/random';
-import { createRound } from '../../src/game/round';
+import { createRound } from '../../src/learning/round';
 import { contentDir, loadContent } from './load';
 import { validateContent } from './validate';
 

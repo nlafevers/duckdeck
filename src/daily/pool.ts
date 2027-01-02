@@ -1,7 +1,7 @@
 import type { PackManifest } from '../content/schema';
 import { luckyGuess } from '../engine/chance';
 import { worthOf } from '../engine/points';
-import { describeWay, drawSimilar } from '../game/challenge';
+import { describeWay, drawSimilar } from '../challenge/challenge';
 import { buildDeck, listDeckCards, onlyTested } from '../game/deck';
 import { listFilterOptions, selectAll } from '../game/filters';
 import { toTenths } from '../game/question';

@@ -1,5 +1,5 @@
 import { useCallback, useRef, useState } from 'react';
-import { loadAccount, saveAccount, type SavedAccount } from '../storage/saved-account';
+import { loadAccount, saveAccount, type SavedAccount } from './saved-account';
 import { clearRecords, forgetSynced } from '../storage/synced-records';
 import type { Profile, Session } from './protocol';
 import * as service from './service';

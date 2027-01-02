@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { findMissing, findUnneeded, type Download } from '../game/downloads';
-import { loadChosenDownloads, saveChosenDownloads } from '../storage/saved-downloads';
+import { findMissing, findUnneeded, type Download } from './downloads';
+import { loadChosenDownloads, saveChosenDownloads } from './saved-downloads';
 import { listStoredPhotos, removePhotos, requestPersistence, storePhotos } from './photo-store';
 
 export interface Downloads {

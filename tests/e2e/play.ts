@@ -1,5 +1,5 @@
 import { expect, type Page } from '@playwright/test';
-import { describeTrait } from '../../src/components/trait-texts';
+import { describeTrait } from '../../src/game/trait-texts';
 import { packManifestSchema, type Taxon } from '../../src/content/schema';
 import { readTraits, sexesLookAlike, traits, type Traits } from '../../src/content/traits';
 

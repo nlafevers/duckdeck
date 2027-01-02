@@ -5,8 +5,8 @@ import { traits } from '../content/traits';
 import type { Answer } from '../engine/answer';
 import type { Asked, Limits, SpeciesWay } from '../engine/difficulty';
 import { engineVersion } from '../engine/version';
-import type { HuntedCard } from './hunt';
-import { isMissed, toLimits as toSurveyLimits, wayOf, type FiledSurvey } from './survey';
+import type { HuntedCard } from '../hunt/hunt';
+import { isMissed, toLimits as toSurveyLimits, wayOf, type FiledSurvey } from '../survey/survey';
 import { limitsOf, type AnsweredQuestion, type Question } from './question';
 
 /*

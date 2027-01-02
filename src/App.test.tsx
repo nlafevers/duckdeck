@@ -16,20 +16,20 @@ import {
   fillTable,
   setBagLimit,
   type BagLimits,
-} from './game/bag-limits';
+} from './bag-limits/bag-limits';
 import { collection } from './packs/collection';
 import { stateRegulations } from './packs/regulations';
 import { FakeCache } from './offline/fake-cache';
-import { findViolation, type HuntedBird } from './game/hunt-judge';
-import { savedHuntSchema } from './game/hunt-log';
-import type { Awards } from './game/journal';
-import { savedSurveySchema } from './game/survey-log';
+import { findViolation, type HuntedBird } from './hunt/hunt-judge';
+import { savedHuntSchema } from './hunt/hunt-log';
+import type { Awards } from './progress/journal';
+import { savedSurveySchema } from './survey/survey-log';
 import { listAttempts, recordAttempt } from './storage/attempt-log';
 import { listHunts, recordHunt } from './storage/hunt-log';
-import { saveAccount } from './storage/saved-account';
-import { saveDaily } from './storage/saved-daily';
-import { loadSharedPhotos, saveSharedPhotos } from './storage/saved-shared-photos';
-import { saveBagLimits } from './storage/saved-bag-limits';
+import { saveAccount } from './account/saved-account';
+import { saveDaily } from './daily/saved-daily';
+import { loadSharedPhotos, saveSharedPhotos } from './sharing/saved-shared-photos';
+import { saveBagLimits } from './bag-limits/saved-bag-limits';
 import { listSurveys, recordSurvey } from './storage/survey-log';
 
 vi.mock('./storage/attempt-log', () => ({ listAttempts: vi.fn(), recordAttempt: vi.fn() }));

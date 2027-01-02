@@ -1,6 +1,6 @@
 import type { CuratedPhoto, Curation, Taxon } from '../content/schema';
 import { readTraits, sexesLookAlike } from '../content/traits';
-import { drawSimilar } from '../game/challenge';
+import { drawSimilar } from '../challenge/challenge';
 import { randomFor } from '../game/random';
 import { reviewTraits, type ReviewTrait, type UncertainPhoto } from './protocol';
 

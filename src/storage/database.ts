@@ -1,7 +1,7 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { Attempt } from '../game/attempt';
-import type { SavedHunt } from '../game/hunt-log';
-import type { SavedSurvey } from '../game/survey-log';
+import type { SavedHunt } from '../hunt/hunt-log';
+import type { SavedSurvey } from '../survey/survey-log';
 
 /** A record that the player's account already has (D-097). */
 export interface SyncedRecord {

@@ -7,7 +7,7 @@ import {
   troubleOf,
   type AccountTrouble,
 } from '../account/service';
-import type { SavedDaily } from '../storage/saved-daily';
+import type { SavedDaily } from './saved-daily';
 import type { Board, DailyAnswers } from './protocol';
 
 interface BoardOptions {

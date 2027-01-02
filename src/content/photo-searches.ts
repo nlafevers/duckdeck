@@ -1,4 +1,4 @@
-import { categoriesOf } from '../game/journal';
+import { categoriesOf } from '../progress/journal';
 import { findDuplicates } from './duplicates';
 import type { PhotoSearches, Taxon } from './schema';
 

@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
 import { createPlayer } from '../../src/engine/player';
-import { fillTable } from '../../src/game/bag-limits';
+import { fillTable } from '../../src/bag-limits/bag-limits';
 import {
   buildHuntDeck,
   defaultHunt,
@@ -13,9 +13,9 @@ import {
   planHunt,
   scoreOf,
   type HuntedCard,
-} from '../../src/game/hunt';
-import { fewestBirds, measureHunts } from '../../src/game/hunt-awards';
-import { createSavedHunt } from '../../src/game/hunt-log';
+} from '../../src/hunt/hunt';
+import { fewestBirds, measureHunts } from '../../src/hunt/hunt-awards';
+import { createSavedHunt } from '../../src/hunt/hunt-log';
 import { seededRandom } from '../../src/game/random';
 import { loadContent } from './load';
 

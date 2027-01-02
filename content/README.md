@@ -318,7 +318,7 @@ Each crop becomes one card, so one photo can give an easy card and a hard one. `
 
 Nobody rates cards by hand (D-006). The app works out a first guess from the photo's tags, the crop, and the taxon's confusion baseline: one each for telling the species, sex, age, and eclipse plumage. It is measured in steps: one step harder halves the odds of knowing the answer, and the average card is zero. The guesses are in `src/engine/first-guesses.ts` (D-045, D-050). A test fails when new photos move the average more than a quarter of a step from zero. Then change `averageCard` there and raise the engine's version (D-072).
 
-The tags for sex, age, and plumage are also the right answers when a question asks about them (`src/content/traits.ts`), so tag only what can be seen, and use `unknown` when in doubt. A photo gets no question about something that is unknown. The tags also decide which category it counts toward when a player masters the species (`src/game/journal.ts`, D-035).
+The tags for sex, age, and plumage are also the right answers when a question asks about them (`src/content/traits.ts`), so tag only what can be seen, and use `unknown` when in doubt. A photo gets no question about something that is unknown. The tags also decide which category it counts toward when a player masters the species (`src/progress/journal.ts`, D-035).
 
 To judge whether a tag is right, run `npm run content:build -- <pack ID>` and look at the easiest and hardest cards in the report. If a card seems to be in the wrong place, check its tags first. Do not change the guesses to fix a single card.
 

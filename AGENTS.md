@@ -100,6 +100,35 @@ Browser tests need a Chromium build matching `@playwright/test` (pinned to an ex
 - When a package has to wait, add it with the reason to `scripts/packages/held-back.ts`. Take it out once it can be updated.
 - Update `@playwright/test` together with the browser (see **Commands**).
 
+## Where Code Goes
+
+Everything about one feature is in one directory, named after the feature: its screens, rules, texts, saved settings, and unit tests. To find the code of Hunt Challenge Mode, open `src/hunt/`. New code goes to the feature that it is about. A feature may import from another one, but what most modes need belongs in a shared directory.
+
+| Directory                                         | Holds                                                                                           |
+| :------------------------------------------------ | :---------------------------------------------------------------------------------------------- |
+| `src/learning/`, `challenge/`, `hunt/`, `survey/` | One mode each                                                                                   |
+| `src/daily/`                                      | The daily challenge and its leaderboard                                                         |
+| `src/progress/`                                   | What a player has reached: journal, mastery, badges, streaks, and points                        |
+| `src/bag-limits/`, `settings/`, `offline/`        | Bag limits, settings, and playing and installing without a connection                           |
+| `src/account/`, `review/`, `sharing/`             | Accounts, "Help name photos", and photos from players                                           |
+| `src/home/`, `about/`                             | The home screen, and the screens about the app, credits, and privacy                            |
+| `src/rounds/`                                     | Shared: the screens of a round, in Learning Mode, ID Challenge Mode, and the daily challenge    |
+| `src/game/`                                       | Shared: cards, questions, answers, names, and the deck that every mode draws from               |
+| `src/ui/`                                         | Shared: plain controls that know nothing about birds                                            |
+| `src/storage/`                                    | Shared: the database on the device, and how a single value is saved                             |
+| `src/engine/`                                     | The game engine (`DESIGN.md` §4) and the simulated players that test it                         |
+| `src/content/`, `packs/`                          | What content files must look like, and the packs and data that the app loads                    |
+| `src/service-worker/`                             | What runs in the background, so that the app works offline                                      |
+| `scripts/`                                        | The commands of `package.json`, one directory per job. Files that end in `-cli.ts` are commands |
+| `service/`                                        | The results service: its code, database changes, and tests (`service/README.md`)                |
+| `src/test/`                                       | The setup of the unit tests                                                                     |
+| `tests/e2e/`                                      | Browser tests, one file per feature. `play.ts` and `device.ts` help them                        |
+
+- `src/App.tsx` connects the features: it holds what they share and decides which screen shows.
+- The app never imports from `scripts/`, `service/`, or `tests/`. These may import from `src/`, so a rule that two of them need is in `src/`.
+- Two files in a directory must not differ only in case or ending, such as `Comparison.tsx` and `comparison.ts`, because Windows and macOS mix them up.
+- Export only what another file needs, and remove code once nothing uses it.
+
 ## Player Data
 
 - Accounts hold no name, email address, age, or text that a player typed, and the app never asks for them (D-095). Do not add a field, log, or outside service that changes this without the maintainer's approval.

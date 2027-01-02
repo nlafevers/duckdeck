@@ -36,7 +36,7 @@ function countDifficulties(difficulties: readonly number[]): Row[] {
     .map(([band, cards]) => [`${String(band)} to ${String(band + 1)}`, cards]);
 }
 
-export interface Coverage {
+interface Coverage {
   taxon: Taxon;
   photos: Photo[];
   cards: number;

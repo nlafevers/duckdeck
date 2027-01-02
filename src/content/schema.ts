@@ -54,7 +54,7 @@ export type Confusion = z.infer<typeof confusionSchema>;
  * A subspecies or population that the game asks about once the species is named, such as the Dusky
  * Canada Goose (D-076). Its ID is unique among the taxa too.
  */
-export const formSchema = z.strictObject({
+const formSchema = z.strictObject({
   id: idSchema,
   commonName: textSchema,
   /** What the choices say next to the name of the species, such as "Dusky". */
@@ -67,12 +67,11 @@ export const formSchema = z.strictObject({
   fieldMarks: z.array(textSchema).min(1),
   sources: z.array(idSchema).min(1),
 });
-export type Form = z.infer<typeof formSchema>;
 
 /** The answer for a bird that is known to be none of the listed forms. */
 export const otherForm = 'other';
 
-export const formsSchema = z
+const formsSchema = z
   .strictObject({
     listed: z.array(formSchema).min(1),
     /** Whether the species has forms that are not listed, which makes "other" a choice. */
@@ -141,7 +140,7 @@ export type Pack = z.infer<typeof packSchema>;
 export const regionKindSchema = z.enum(['flyway', 'state', 'province', 'territory', 'zone']);
 export type RegionKind = z.infer<typeof regionKindSchema>;
 
-export const regionParentSchema = z.strictObject({
+const regionParentSchema = z.strictObject({
   region: idSchema,
   /** For a region split between parents: which part of it lies in this one. */
   part: textSchema.optional(),
@@ -169,8 +168,7 @@ export type RegionSet = z.infer<typeof regionSetSchema>;
 export const abundanceSchema = z.enum(['common', 'uncommon', 'rare']);
 export type Abundance = z.infer<typeof abundanceSchema>;
 
-export const seasonSchema = z.enum(['spring', 'summer', 'fall', 'winter']);
-export type Season = z.infer<typeof seasonSchema>;
+const seasonSchema = z.enum(['spring', 'summer', 'fall', 'winter']);
 
 /** How often a taxon occurs in a region. No record means it does not regularly occur there. */
 export const taxonRegionSchema = z.strictObject({
@@ -290,7 +288,7 @@ export const photoSourceSchema = z.enum([
 ]);
 export type PhotoSource = z.infer<typeof photoSourceSchema>;
 
-/** Descriptive tags that later produce a card's starting difficulty (DESIGN.md §4.1). */
+/** Descriptive tags. A card's first difficulty is worked out from them (DESIGN.md §4.2). */
 export const photoTagsSchema = z.strictObject({
   sex: z.enum(['male', 'female', 'mixed', 'unknown']),
   age: z.enum(['adult', 'juvenile', 'mixed', 'unknown']),
@@ -385,7 +383,7 @@ export const cardSchema = z.strictObject({ ...cropFields, photo: idSchema });
 export type Card = z.infer<typeof cardSchema>;
 
 /** What people besides the photographer say on iNaturalist. A command keeps it up to date. */
-export const identificationsSchema = z.strictObject({
+const identificationsSchema = z.strictObject({
   agreeing: z.int().nonnegative(),
   disagreeing: z.int().nonnegative(),
   checked: dateSchema,

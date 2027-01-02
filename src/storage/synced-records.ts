@@ -6,8 +6,8 @@ import {
   type RecordKind,
 } from '../account/records';
 import type { Attempt } from '../game/attempt';
-import type { SavedHunt } from '../game/hunt-log';
-import type { SavedSurvey } from '../game/survey-log';
+import type { SavedHunt } from '../hunt/hunt-log';
+import type { SavedSurvey } from '../survey/survey-log';
 import { openDatabase, type SyncedRecord } from './database';
 
 /*

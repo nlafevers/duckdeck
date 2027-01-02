@@ -1,4 +1,4 @@
-import type { SavedSurvey } from '../game/survey-log';
+import type { SavedSurvey } from '../survey/survey-log';
 import { openDatabase } from './database';
 
 export async function recordSurvey(survey: SavedSurvey): Promise<void> {

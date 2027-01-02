@@ -1,4 +1,4 @@
-import type { SavedAccount } from '../storage/saved-account';
+import type { SavedAccount } from './saved-account';
 import { addFromAccount, listUnsynced, markSynced } from '../storage/synced-records';
 import type { Profile } from './protocol';
 import { countRecords, toDevice, toShared } from './records';

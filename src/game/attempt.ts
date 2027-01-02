@@ -5,13 +5,13 @@ import { traits } from '../content/traits';
 import type { Answer } from '../engine/answer';
 import type { Asked, Limits, SpeciesWay } from '../engine/difficulty';
 import { engineVersion } from '../engine/version';
-import type { HuntedCard } from './hunt';
-import { isMissed, toLimits as toSurveyLimits, wayOf, type FiledSurvey } from './survey';
+import type { HuntedCard } from '../hunt/hunt';
+import { isMissed, toLimits as toSurveyLimits, wayOf, type FiledSurvey } from '../survey/survey';
 import { limitsOf, type AnsweredQuestion, type Question } from './question';
 
 /*
- * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026, D-037). The Phase 3 server will
- * accept the same records, so any change to these fields needs a new format version.
+ * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026, D-037). The results
+ * service takes the same records, so any change to these fields needs a new format version.
  */
 
 const sharedFields = {
@@ -235,7 +235,7 @@ function describeCard(
   } as const;
 }
 
-export interface AttemptContext extends SharedContext {
+interface AttemptContext extends SharedContext {
   mode: RoundMode;
   /** The birds that a challenge drew from. */
   birdSet: string | null;

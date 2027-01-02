@@ -2,7 +2,7 @@ import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { makeAttempt } from '../content/fixtures';
 import type { Attempt } from '../game/attempt';
-import type { SavedHunt } from '../game/hunt-log';
+import type { SavedHunt } from '../hunt/hunt-log';
 import { listAttempts, recordAttempt } from '../storage/attempt-log';
 import { listHunts, recordHunt } from '../storage/hunt-log';
 import { clearRecords, forgetSynced } from '../storage/synced-records';

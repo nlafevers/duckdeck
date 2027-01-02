@@ -1,5 +1,5 @@
 import { expect, type Page } from '@playwright/test';
-import { describeTrait } from '../../src/components/trait-texts';
+import { describeTrait } from '../../src/game/trait-texts';
 import { packManifestSchema, type Taxon } from '../../src/content/schema';
 import { readTraits, sexesLookAlike, traits, type Traits } from '../../src/content/traits';
 
@@ -41,7 +41,7 @@ export async function rightAnswer(page: Page, answers: Map<string, Answer>): Pro
 }
 
 /** Answers whatever the card asks about the bird besides its species. */
-export async function answerTraits(page: Page, { taxon, traits: right }: Answer): Promise<void> {
+async function answerTraits(page: Page, { taxon, traits: right }: Answer): Promise<void> {
   for (const trait of traits) {
     const { question, options } = describeTrait(trait, taxon);
     const row = page.getByRole('group', { name: question });

@@ -81,7 +81,7 @@ export function countFormIdentifications(
 }
 
 /** A photo that may be curated: its license is accepted, but no one has looked at it yet. */
-export interface Candidate {
+interface Candidate {
   taxon: string;
   photoId: number;
   sourceUrl: string;
@@ -97,7 +97,7 @@ export interface Candidate {
   lifeStage: string | null;
 }
 
-export interface CandidateResult {
+interface CandidateResult {
   /** Observations on iNaturalist that match the search, of which only some were read. */
   totalObservations: number;
   candidates: Candidate[];
@@ -105,7 +105,7 @@ export interface CandidateResult {
   rejected: Record<string, number>;
 }
 
-export interface CandidateQuery {
+interface CandidateQuery {
   /** DuckDeck's taxon ID. */
   taxon: string;
   inaturalistTaxonId: number;

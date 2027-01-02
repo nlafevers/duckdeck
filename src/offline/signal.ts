@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 
 /** A value that changes outside React, such as after an event from the browser. */
-export interface Signal<T> {
+interface Signal<T> {
   get: () => T;
   set: (value: T) => void;
   subscribe: (onChange: () => void) => () => void;

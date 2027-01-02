@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { makeDeck } from '../content/fixtures';
 import { attemptSchema, createAttempt } from '../game/attempt';
 import { gradeResponse } from '../game/question';
-import { createRound } from '../game/round';
+import { createRound } from '../learning/round';
 import { listAttempts, recordAttempt } from './attempt-log';
 
 describe('attempt log', () => {

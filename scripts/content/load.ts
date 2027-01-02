@@ -20,7 +20,7 @@ import {
 /** The repository's authored content. */
 export const contentDir = path.resolve(import.meta.dirname, '../../content');
 
-export interface LoadedContent {
+interface LoadedContent {
   library: ContentLibrary;
   /** Unreadable files and records that do not match their schema; those records are left out. */
   problems: string[];

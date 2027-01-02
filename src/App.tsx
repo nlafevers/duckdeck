@@ -2,32 +2,32 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Profile } from './account/protocol';
 import { useAccount } from './account/use-account';
 import type { SyncResult } from './account/sync';
-import { AboutScreen } from './components/AboutScreen';
-import { AccountScreen } from './components/AccountScreen';
-import { BagLimitsScreen } from './components/BagLimitsScreen';
-import { ChallengeScreen } from './components/ChallengeScreen';
-import { CreditsScreen } from './components/CreditsScreen';
-import { DailyScreen } from './components/DailyScreen';
-import { HomeScreen } from './components/HomeScreen';
-import { HuntResultScreen } from './components/HuntResultScreen';
-import { HuntScreen } from './components/HuntScreen';
-import { HuntSetupScreen } from './components/HuntSetupScreen';
-import { JournalScreen } from './components/JournalScreen';
-import type { ResultAwards } from './components/NewAwards';
-import { OutgrownScreen } from './components/OutgrownScreen';
-import { HomeNotices } from './components/HomeNotices';
-import { OfflineScreen } from './components/OfflineScreen';
-import { PrivacyScreen } from './components/PrivacyScreen';
-import { ReviewScreen } from './components/ReviewScreen';
-import { RoundScreen } from './components/RoundScreen';
-import { SettingsScreen } from './components/SettingsScreen';
-import { SharePhotoScreen } from './components/SharePhotoScreen';
-import { StartingScreen } from './components/StartingScreen';
-import { SurveyReportScreen } from './components/SurveyReportScreen';
-import { SurveyResultScreen } from './components/SurveyResultScreen';
-import { SurveyScreen, type SeenPhoto } from './components/SurveyScreen';
-import { SurveySetupScreen } from './components/SurveySetupScreen';
-import { SummaryScreen, type RoundRewards } from './components/SummaryScreen';
+import { AboutScreen } from './about/AboutScreen';
+import { AccountScreen } from './account/AccountScreen';
+import { BagLimitsScreen } from './bag-limits/BagLimitsScreen';
+import { ChallengeScreen } from './challenge/ChallengeScreen';
+import { CreditsScreen } from './about/CreditsScreen';
+import { DailyScreen } from './daily/DailyScreen';
+import { HomeScreen } from './home/HomeScreen';
+import { HuntResultScreen } from './hunt/HuntResultScreen';
+import { HuntScreen } from './hunt/HuntScreen';
+import { HuntSetupScreen } from './hunt/HuntSetupScreen';
+import { JournalScreen } from './progress/JournalScreen';
+import type { ResultAwards } from './progress/NewAwards';
+import { OutgrownScreen } from './learning/OutgrownScreen';
+import { HomeNotices } from './home/HomeNotices';
+import { OfflineScreen } from './offline/OfflineScreen';
+import { PrivacyScreen } from './about/PrivacyScreen';
+import { ReviewScreen } from './review/ReviewScreen';
+import { RoundScreen } from './rounds/RoundScreen';
+import { SettingsScreen } from './settings/SettingsScreen';
+import { SharePhotoScreen } from './sharing/SharePhotoScreen';
+import { StartingScreen } from './learning/StartingScreen';
+import { SurveyReportScreen } from './survey/SurveyReportScreen';
+import { SurveyResultScreen } from './survey/SurveyResultScreen';
+import { SurveyScreen, type SeenPhoto } from './survey/SurveyScreen';
+import { SurveySetupScreen } from './survey/SurveySetupScreen';
+import { SummaryScreen, type RoundRewards } from './rounds/SummaryScreen';
 import type { PackManifest, Taxon } from './content/schema';
 import { toLocalDate } from './daily/dates';
 import { isDaily, measureDaily, toQuestions } from './daily/play';
@@ -49,10 +49,10 @@ import {
   isUnchanged,
   isPastSeason,
   type BagLimits,
-} from './game/bag-limits';
-import { createChallenge, listBirdSets } from './game/challenge';
-import { listSpecialStreaks, type SpecialStreak } from './game/challenge-awards';
-import { findComparison } from './game/comparison';
+} from './bag-limits/bag-limits';
+import { createChallenge, listBirdSets } from './challenge/challenge';
+import { listSpecialStreaks, type SpecialStreak } from './challenge/challenge-awards';
+import { findComparison } from './rounds/find-comparison';
 import { buildDeck, onlyTested } from './game/deck';
 import {
   listFilterOptions,
@@ -61,7 +61,7 @@ import {
   type FilterOptions,
   type Filters,
 } from './game/filters';
-import { listDownloads, onlyStored } from './game/downloads';
+import { listDownloads, onlyStored } from './offline/downloads';
 import {
   buildHuntDeck,
   findFlyways,
@@ -72,16 +72,16 @@ import {
   type Hunt,
   type HuntedCard,
   type HuntEnd,
-} from './game/hunt';
-import { measureHunts } from './game/hunt-awards';
-import type { HuntRules } from './game/hunt-judge';
-import { createSavedHunt, totalScore, type SavedHunt } from './game/hunt-log';
-import { listBadges, listJournal, noAwards, streakStart, type Awards } from './game/journal';
-import type { ModeAwards } from './game/mode-awards';
+} from './hunt/hunt';
+import { measureHunts } from './hunt/hunt-awards';
+import type { HuntRules } from './hunt/hunt-judge';
+import { createSavedHunt, totalScore, type SavedHunt } from './hunt/hunt-log';
+import { listBadges, listJournal, noAwards, streakStart, type Awards } from './progress/journal';
+import type { ModeAwards } from './progress/mode-awards';
 import type { AnsweredQuestion, Question } from './game/question';
-import { practiceStreak } from './game/rewards';
-import { createRound, isPlayable } from './game/round';
-import { buildReferenceDeck, listBirdStates, measure, type Stats } from './game/stats';
+import { practiceStreak } from './progress/rewards';
+import { createRound, isPlayable } from './learning/round';
+import { buildReferenceDeck, listBirdStates, measure, type Stats } from './progress/stats';
 import {
   drawList,
   fileReport,
@@ -92,9 +92,9 @@ import {
   type FiledSurvey,
   type Survey,
   type SurveyReport,
-} from './game/survey';
-import { measureSurveys } from './game/survey-awards';
-import { createSavedSurvey, type SavedSurvey } from './game/survey-log';
+} from './survey/survey';
+import { measureSurveys } from './survey/survey-awards';
+import { createSavedSurvey, type SavedSurvey } from './survey/survey-log';
 import { collection, lookAlikeGroups } from './packs/collection';
 import { canStorePhotos } from './offline/photo-store';
 import { useDownloads } from './offline/use-downloads';
@@ -103,15 +103,15 @@ import { federalRegulations, regions, stateRegulations, states } from './packs/r
 import { usePacks } from './packs/use-packs';
 import { listHunts, recordHunt } from './storage/hunt-log';
 import { loadPlayerId } from './storage/player-id';
-import { loadAwards, saveAwards } from './storage/saved-awards';
-import { loadBagLimits, saveBagLimits, type SavedBagLimits } from './storage/saved-bag-limits';
-import { loadChallenge, saveChallenge } from './storage/saved-challenge';
-import { loadDaily, saveDaily, type SavedDaily } from './storage/saved-daily';
-import { loadFilters, saveFilters } from './storage/saved-filters';
-import { loadHuntSettings, saveHuntSettings } from './storage/saved-hunt-settings';
-import { loadPreferences, savePreferences, type Preferences } from './storage/saved-preferences';
-import { loadSharedPhotos, saveSharedPhotos } from './storage/saved-shared-photos';
-import { loadSurveySettings, saveSurveySettings } from './storage/saved-survey-settings';
+import { loadAwards, saveAwards } from './progress/saved-awards';
+import { loadBagLimits, saveBagLimits, type SavedBagLimits } from './bag-limits/saved-bag-limits';
+import { loadChallenge, saveChallenge } from './challenge/saved-challenge';
+import { loadDaily, saveDaily, type SavedDaily } from './daily/saved-daily';
+import { loadFilters, saveFilters } from './settings/saved-filters';
+import { loadHuntSettings, saveHuntSettings } from './hunt/saved-hunt-settings';
+import { loadPreferences, savePreferences, type Preferences } from './settings/saved-preferences';
+import { loadSharedPhotos, saveSharedPhotos } from './sharing/saved-shared-photos';
+import { loadSurveySettings, saveSurveySettings } from './survey/saved-survey-settings';
 import { listSurveys, recordSurvey } from './storage/survey-log';
 import { useAttempts } from './storage/use-attempts';
 import { useRecords } from './storage/use-records';

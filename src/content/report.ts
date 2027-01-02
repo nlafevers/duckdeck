@@ -1,4 +1,4 @@
-import { categoryNames, listPhotoGaps, photosPerCategory } from '../game/journal';
+import { categoryNames, listPhotoGaps, photosPerCategory } from '../progress/journal';
 import { listReleased } from './curation';
 import { getFlyways, type ContentLibrary } from './integrity';
 import { findLastSearch } from './photo-searches';

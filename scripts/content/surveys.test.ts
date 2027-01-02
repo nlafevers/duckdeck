@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import { buildPackManifest } from '../../src/content/manifest';
 import { buildDeck } from '../../src/game/deck';
-import { isSurveyable, listSurveyPhotos } from '../../src/game/survey';
+import { isSurveyable, listSurveyPhotos } from '../../src/survey/survey';
 import { loadContent } from './load';
 
 const { library } = await loadContent();

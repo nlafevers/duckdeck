@@ -1,7 +1,7 @@
 import type { PhotoFile, PhotoFiles } from '../../src/content/photo-files';
 
 /** What the storage lists: the name and size of each file. */
-export type StoredFiles = ReadonlyMap<string, number>;
+type StoredFiles = ReadonlyMap<string, number>;
 
 /** The largest difference in size between two copies of the same photo, as a share. */
 const tolerance = 0.01;

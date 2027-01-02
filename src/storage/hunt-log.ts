@@ -1,4 +1,4 @@
-import type { SavedHunt } from '../game/hunt-log';
+import type { SavedHunt } from '../hunt/hunt-log';
 import { openDatabase } from './database';
 
 /** Saves a hunt, or replaces what was saved while it went on. */

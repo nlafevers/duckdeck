@@ -9,7 +9,7 @@ import type { Asked, Limits } from './difficulty';
  */
 
 /** What the bird looks like, as far as it matters for difficulty. */
-export type Look = 'breeding' | 'hen' | 'eclipse' | 'young' | 'dull' | 'unclear';
+type Look = 'breeding' | 'hen' | 'eclipse' | 'young' | 'dull' | 'unclear';
 
 export function lookOf({ sex, plumage }: PhotoTags): Look {
   if (plumage === 'eclipse') return 'eclipse';

@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { attemptSchema, sharedAttemptSchema, type Attempt } from '../game/attempt';
-import { savedHuntSchema, type SavedHunt } from '../game/hunt-log';
-import { savedSurveySchema, type SavedSurvey } from '../game/survey-log';
+import { savedHuntSchema, type SavedHunt } from '../hunt/hunt-log';
+import { savedSurveySchema, type SavedSurvey } from '../survey/survey-log';
 
 /*
  * What a player's account keeps of their play (DESIGN.md §5.3, D-097). The service checks every

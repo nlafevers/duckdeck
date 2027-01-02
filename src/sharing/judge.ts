@@ -13,7 +13,7 @@ export const observationFields =
   'identifications:(current:!t,disagreement:!t,user:(login:!t),taxon:(id:!t,ancestor_ids:!t)),' +
   'photos:(id:!t,license_code:!t))';
 
-export const observationsSchema = z.object({
+const observationsSchema = z.object({
   results: z.array(
     z.object({
       quality_grade: z.string(),

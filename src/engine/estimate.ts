@@ -18,7 +18,7 @@ export function sum(estimates: readonly Estimate[]): Estimate {
 /** Keeps one answer from counting as proof that something was impossible or certain. */
 const smallestChance = 1e-4;
 
-export interface Evidence {
+interface Evidence {
   /** How far the right side of the answer pushes the gap up (positive) or down (negative). */
   push: number;
   /** How much the answer tells about the gap. The larger, the more certain it makes. */

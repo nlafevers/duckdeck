@@ -7,7 +7,7 @@ import type { Query } from './accounts';
  * the database does the counting, so nothing about a single account leaves it.
  */
 
-export interface Usage {
+interface Usage {
   /** Accounts used since the first day of this month. */
   thisMonth: number;
   /** Accounts used since the first day of last month. */

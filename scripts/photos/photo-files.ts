@@ -6,7 +6,7 @@ import { photoFilesSchema, type PhotoFile, type PhotoFiles } from '../../src/con
 import type { Photo } from '../../src/content/schema';
 import { contentDir } from '../content/load';
 
-export const photoFilesPath = path.join(contentDir, 'photo-files.json');
+const photoFilesPath = path.join(contentDir, 'photo-files.json');
 /** Where the copies are kept on this computer. */
 export const photoFolder = path.join(contentDir, '.cache/photos');
 

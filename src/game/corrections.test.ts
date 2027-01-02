@@ -2,12 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { makeAttempt, makeDeck, makePlayableManifest, noDifficulty } from '../content/fixtures';
 import type { PackManifest } from '../content/schema';
 import { rateDifficulty } from '../engine/difficulty';
-import { createChallenge, defaultChallenge, listBirdSets } from './challenge';
+import { createChallenge, defaultChallenge, listBirdSets } from '../challenge/challenge';
 import { listDeckCards } from './deck';
 import { gradeResponse, type Question } from './question';
-import { createRound } from './round';
+import { createRound } from '../learning/round';
 import { seededRandom } from './random';
-import { buildReferenceDeck, measure, type MeasureOptions } from './stats';
+import { buildReferenceDeck, measure, type MeasureOptions } from '../progress/stats';
 
 /** A pack that says that naming the birds in all of its photos is two steps harder. */
 const plain = makePlayableManifest();

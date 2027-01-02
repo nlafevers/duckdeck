@@ -1436,7 +1436,7 @@ Found in the repository on 2026-12-29:
     - [x] **DD-6.4.3** New photos from both sources and from Commons, tagged, cropped, and marked as new (Commit: 6350ff7)
     - [x] **DD-6.4.4** A record of the searches for every gap that stays open, and the documents (Commit: 74716bf)
 
-- [ ] **DD-6.5** Clear directory structure
+- [-] **DD-6.5** Clear directory structure
   - **Detail:** ready
   - **Goal:** Somebody who opens the repository for the first time finds the code of a feature in one obvious place.
   - **Repos:** duckdeck
@@ -1458,6 +1458,11 @@ Found in the repository on 2026-12-29:
     - Progress saved with the version before still loads (checked in a browser)
     - A search for unused files and exports finds none without a recorded reason
   - **Notes:** Links to files in `ROADMAP.md` and `DECISIONS.md` describe the past. DD-6.6 deals with those that would mislead.
+  - **Plan:**
+    - [ ] **DD-6.5.1** One directory for each feature in `src/`, with its screens, rules, texts, and saved settings, and the shared parts apart from them
+    - [ ] **DD-6.5.2** Files, exports, and styles that nothing uses removed
+    - [ ] **DD-6.5.3** Comments that no longer fit the code corrected
+    - [ ] **DD-6.5.4** The rule in `AGENTS.md`, and packs and saved progress compared before and after
 
 - [ ] **DD-6.6** Ready for the public
   - **Detail:** ready

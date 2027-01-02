@@ -192,7 +192,7 @@ export function learnFrom(
   }
 }
 
-export interface ReplayOptions {
+interface ReplayOptions {
   level?: StartingLevel | undefined;
   corrections?: Corrections | undefined;
 }

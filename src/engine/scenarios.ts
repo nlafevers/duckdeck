@@ -33,7 +33,7 @@ import { countVotes, labelTrust } from './votes';
  * so the results only change when the engine or the simulation does.
  */
 
-export type Kind = StartingLevel | 'guesser';
+type Kind = StartingLevel | 'guesser';
 
 /** In steps above the easiest view of a bird. */
 const realSkill: Record<Kind, number> = { beginner: 0.7, average: 3.7, expert: 6.7, guesser: 3.7 };
@@ -42,7 +42,7 @@ const realSkill: Record<Kind, number> = { beginner: 0.7, average: 3.7, expert: 6
 const longBreak = 300;
 const dailyRounds = 60;
 
-export interface Practice {
+interface Practice {
   /** The share of right answers in rounds 1 to 3, 4 to 10, 11 to 30, and 31 to 60. */
   right: [number, number, number, number];
   /** The share of right answers in all rounds after the first 10. */

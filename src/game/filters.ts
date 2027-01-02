@@ -29,7 +29,7 @@ export function selectAll({ flyways, packs }: FilterOptions): Filters {
 }
 
 /** The pack that new players start with. They turn on the others themselves (D-078). */
-export const corePack = 'ducks-and-coots';
+const corePack = 'ducks-and-coots';
 
 /**
  * Turns the saved choices into ones that work with the current options. Choices that no longer

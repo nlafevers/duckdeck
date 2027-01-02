@@ -58,7 +58,7 @@ export interface LearningRound {
   outgrown: boolean;
 }
 
-export interface LearningRoundOptions {
+interface LearningRoundOptions {
   count: number;
   /** The current time, in milliseconds since 1970. */
   now: number;

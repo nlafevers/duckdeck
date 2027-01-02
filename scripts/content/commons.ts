@@ -48,7 +48,7 @@ const responseSchema = z.object({
 });
 
 /** A photo that may be curated: its license is accepted, but no one has looked at it yet. */
-export interface CommonsCandidate {
+interface CommonsCandidate {
   id: string;
   sourceUrl: string;
   imageUrl: string;

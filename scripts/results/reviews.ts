@@ -53,7 +53,7 @@ export async function loadReviews(query: Query, pageSize = 1000): Promise<Player
 }
 
 /** A photo whose bird is now clear to players. */
-export interface Verdict extends Result {
+interface Verdict extends Result {
   photo: string;
   label: string;
   /** What players agree on besides the species. */
@@ -117,7 +117,7 @@ export function countReviews(
   });
 }
 
-export interface ReviewedContent {
+interface ReviewedContent {
   curations: readonly Curation[];
   taxa: readonly Taxon[];
   cards: ReadonlyMap<string, EngineCard>;

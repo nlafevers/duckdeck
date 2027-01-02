@@ -17,7 +17,7 @@ import { RadioGroup } from '../ui/RadioGroup';
 import { SelectField } from '../ui/SelectField';
 
 /** The place whose limits the player confirmed. */
-export interface HuntPlace {
+interface HuntPlace {
   name: string;
   /** The bags that there are enough photos for. */
   choices: readonly HuntChoice[];

@@ -41,7 +41,7 @@ export async function rightAnswer(page: Page, answers: Map<string, Answer>): Pro
 }
 
 /** Answers whatever the card asks about the bird besides its species. */
-export async function answerTraits(page: Page, { taxon, traits: right }: Answer): Promise<void> {
+async function answerTraits(page: Page, { taxon, traits: right }: Answer): Promise<void> {
   for (const trait of traits) {
     const { question, options } = describeTrait(trait, taxon);
     const row = page.getByRole('group', { name: question });

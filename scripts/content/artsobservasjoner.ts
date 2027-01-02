@@ -46,7 +46,7 @@ const responseSchema = z.object({
 });
 
 /** A photo that may be curated: its license is accepted, but no one has looked at it yet. */
-export interface NorwegianCandidate {
+interface NorwegianCandidate {
   id: string;
   sourceUrl: string;
   imageUrl: string;
@@ -69,7 +69,7 @@ const plain = (text: string) => text.replace(/\s+/g, ' ').trim();
  * Who approved the species from the photo, or null when that says too little: when nobody is named,
  * when they went by something else than the photo, or when they saw the bird themselves.
  */
-export function readValidator(observation: Observation, author: string): string | null {
+function readValidator(observation: Observation, author: string): string | null {
   const { identificationRemarks, identificationVerificationStatus, recordedBy } = observation;
   const [, name = ''] = /^Validator: (.+)$/.exec(plain(identificationRemarks)) ?? [];
   const observers = [author, ...recordedBy.split('|').map(plain)];

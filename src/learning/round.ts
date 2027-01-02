@@ -18,7 +18,7 @@ export function isPlayable({ taxa, photos }: Deck, length: number): boolean {
   return photos.length >= length && taxa.length >= minimumSpecies;
 }
 
-export interface RoundOptions {
+interface RoundOptions {
   length?: RoundLength;
   /** What is known about the player. Left out for a new player. */
   player?: Player;
@@ -31,7 +31,7 @@ export interface RoundOptions {
   random?: Random;
 }
 
-export interface Round {
+interface Round {
   questions: Question[];
   /**
    * Whether learning mode has too little left to teach with these birds. The round then holds only

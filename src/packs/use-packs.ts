@@ -3,7 +3,7 @@ import type { PackManifest } from '../content/schema';
 import { loadPack } from './load-pack';
 import { sitePackIds } from './site-packs';
 
-export type PacksState =
+type PacksState =
   { status: 'loading' } | { status: 'ready'; manifests: PackManifest[] } | { status: 'failed' };
 
 /** Loads the site's packs when the component appears. `retry` starts over after a failure. */

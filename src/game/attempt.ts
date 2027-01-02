@@ -235,7 +235,7 @@ function describeCard(
   } as const;
 }
 
-export interface AttemptContext extends SharedContext {
+interface AttemptContext extends SharedContext {
   mode: RoundMode;
   /** The birds that a challenge drew from. */
   birdSet: string | null;

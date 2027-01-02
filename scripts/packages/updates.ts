@@ -24,9 +24,9 @@ const registrySchema = z.object({
 });
 
 /** The versions in a lockfile, by the place of each package in `node_modules`. */
-export type Versions = ReadonlyMap<string, string>;
+type Versions = ReadonlyMap<string, string>;
 
-export interface Change {
+interface Change {
   name: string;
   /** Missing for a package that is new. */
   from?: string;
@@ -36,7 +36,7 @@ export interface Change {
   direct: boolean;
 }
 
-export interface Published {
+interface Published {
   latest: string;
   publishedAt: Date;
   releaseNotes: string;
@@ -50,7 +50,7 @@ export interface LeftOut {
   releaseNotes: string;
 }
 
-export interface Report {
+interface Report {
   /** Versions published later than this have to wait. */
   until: Date;
   changes: readonly Change[];

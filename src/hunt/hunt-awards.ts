@@ -55,7 +55,7 @@ function kindOf({ id, group }: Pick<Taxon, 'id' | 'group'>): BirdKind | null {
   }
 }
 
-export interface HuntPlaces {
+interface HuntPlaces {
   states: readonly StateRegulations[];
   /** Birds without a season in any state. */
   closed: readonly NoBag[];

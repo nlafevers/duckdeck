@@ -37,7 +37,7 @@ export function isOfficial(url: string): boolean {
 }
 
 /** What the rules say about a bird in a state, with the sources they come from. */
-export interface TaxonStatus {
+interface TaxonStatus {
   status: RegulationStatus;
   sources: Source[];
 }

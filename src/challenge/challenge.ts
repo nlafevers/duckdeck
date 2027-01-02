@@ -151,7 +151,7 @@ const wantedTraits: Record<Naming, readonly Trait[]> = {
   everything: traits,
 };
 
-export interface ChallengeOptions {
+interface ChallengeOptions {
   /** How many cards. Small sets may have fewer photos, which makes the round shorter. */
   length: number;
   player: Player;

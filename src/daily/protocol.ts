@@ -18,13 +18,12 @@ export const dailyBirdSet = 'daily';
 export const dateSchema = z.iso.date();
 
 /** What the app needs to ask about a bird. The right answer is in the app's own packs. */
-export const dailyQuestionSchema = z.object({
+const dailyQuestionSchema = z.object({
   card: idSchema,
   way: z.enum(['unlike', 'same-group', 'look-alikes']),
   /** Species to choose from, in the order shown to everyone. */
   choices: z.array(idSchema).min(2),
 });
-export type DailyQuestion = z.infer<typeof dailyQuestionSchema>;
 
 /** A question that the daily challenge can ask. The site build prepares them. */
 export const poolQuestionSchema = dailyQuestionSchema.extend({

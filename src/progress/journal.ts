@@ -80,7 +80,7 @@ export function categorize(tags: PhotoTags, taxon: TraitTaxon): Category | null 
   return sex === undefined ? null : place && `${sex}-${place}`;
 }
 
-export interface PhotoGap {
+interface PhotoGap {
   category: Category;
   /** How many more photos it takes to finish the category. */
   missing: number;

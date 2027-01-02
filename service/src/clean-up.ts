@@ -3,12 +3,12 @@ import { toMonth } from './accounts';
 import type { Env } from './env';
 
 /** How long an account stays that nobody uses, and how long a device stays signed in unused. */
-export const accountMonths = 36;
-export const sessionMonths = 12;
+const accountMonths = 36;
+const sessionMonths = 12;
 /** How many days the rounds and scores of the daily challenge stay. */
-export const dailyDays = 62;
+const dailyDays = 62;
 /** Shared photos are on the list in the repository long before that. */
-export const sharedPhotoMonths = 12;
+const sharedPhotoMonths = 12;
 
 function monthsBefore(now: Date, months: number): string {
   return toMonth(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - months, 1)));

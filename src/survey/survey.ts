@@ -114,16 +114,16 @@ export interface Survey {
   suggestNames: boolean;
 }
 
-export interface SurveyOptions {
+interface SurveyOptions {
   player: Player;
   suggestNames?: boolean;
   random?: Random;
 }
 
 /** How often a species that already came by comes back, so that there is something to add up. */
-export const returnShare = 0.5;
+const returnShare = 0.5;
 /** How often a photo with several birds is shown, for species that have some. */
-export const flockShare = 0.4;
+const flockShare = 0.4;
 
 /** Draws the photos of a survey. When there are too few, it is shorter than the player chose. */
 export function planSurvey(

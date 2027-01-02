@@ -165,7 +165,7 @@ export interface Hunt extends HuntStakes {
   suggestNames: boolean;
 }
 
-export interface HuntOptions {
+interface HuntOptions {
   region: string;
   player: Player;
   suggestNames?: boolean;
@@ -303,7 +303,7 @@ export function scoreOf(
 }
 
 /** How many of the birds that come by are not legal. */
-export const illegalShare = 0.3;
+const illegalShare = 0.3;
 
 /** Below this chance that the typical player can name the bird in the photo, it is unclear. */
 const unclearChance = 0.5;

@@ -1,17 +1,17 @@
 import type { PackManifest, Photo, Source, Taxon } from '../content/schema';
 
-export interface CreditedPhoto {
+interface CreditedPhoto {
   photo: Photo;
   /** Whether any card shows only a part of it. The licenses ask to say so. */
   cropped: boolean;
 }
 
-export interface SpeciesCredits {
+interface SpeciesCredits {
   taxon: Taxon;
   photos: CreditedPhoto[];
 }
 
-export interface Credits {
+interface Credits {
   /** Every species with photos, by name. */
   species: SpeciesCredits[];
   /** What the flyway ranges are based on, by title. */

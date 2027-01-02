@@ -60,7 +60,7 @@ function listMisses(answers: readonly CountedPart[], birds: readonly Bird[]): Mi
   });
 }
 
-export interface PairWeight {
+interface PairWeight {
   value: number;
   /** The standard deviation. */
   error: number;

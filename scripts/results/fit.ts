@@ -29,7 +29,7 @@ import {
  * so the same answers give the same result.
  */
 
-export interface Fit {
+interface Fit {
   /** Players who have answered anything, and those among them whose answers count. */
   received: number;
   counting: number;

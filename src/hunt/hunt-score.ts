@@ -29,7 +29,7 @@ export interface HuntStakes {
 }
 
 /** The share of the points for a perfect hunt that the birds in the bag earn, from 0 to 1. */
-export function shareEarned(
+function shareEarned(
   { legal, taken, misnamed }: HuntTally,
   { limit }: Pick<HuntStakes, 'limit'>,
 ): number {

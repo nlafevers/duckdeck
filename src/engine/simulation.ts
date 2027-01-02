@@ -37,7 +37,7 @@ export interface World {
   mislabeled: Map<string, Taxon>;
 }
 
-export interface WorldOptions {
+interface WorldOptions {
   species?: number;
   photosPerSpecies?: number;
   /** How much some views hurt some birds more than others, in steps. */
@@ -267,7 +267,7 @@ export interface AnsweredQuestion {
   pointsForUnknown: number;
 }
 
-export interface AskOptions {
+interface AskOptions {
   random: Random;
   now: number;
   mode?: Answer['mode'];

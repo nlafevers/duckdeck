@@ -9,7 +9,7 @@ interface InstallPromptEvent extends Event {
  * How the player can install DuckDeck: with the browser's own prompt, by hand on an iPhone or iPad,
  * or not (because it is installed, or the browser cannot).
  */
-export type InstallWay = 'prompt' | 'by-hand' | 'none';
+type InstallWay = 'prompt' | 'by-hand' | 'none';
 
 const promptEvent = createSignal<InstallPromptEvent | null>(null);
 /** Whether the player installed DuckDeck while this page was open. */

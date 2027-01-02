@@ -1436,7 +1436,7 @@ Found in the repository on 2026-12-29:
     - [x] **DD-6.4.3** New photos from both sources and from Commons, tagged, cropped, and marked as new (Commit: 6350ff7)
     - [x] **DD-6.4.4** A record of the searches for every gap that stays open, and the documents (Commit: 74716bf)
 
-- [-] **DD-6.5** Clear directory structure
+- [x] **DD-6.5** Clear directory structure (Branch: milestone/dd-6.5-clear-directories, PR: #58)
   - **Detail:** ready
   - **Goal:** Somebody who opens the repository for the first time finds the code of a feature in one obvious place.
   - **Repos:** duckdeck
@@ -1457,12 +1457,19 @@ Found in the repository on 2026-12-29:
     - The built packs are identical before and after
     - Progress saved with the version before still loads (checked in a browser)
     - A search for unused files and exports finds none without a recorded reason
-  - **Notes:** Links to files in `ROADMAP.md` and `DECISIONS.md` describe the past. DD-6.6 deals with those that would mislead.
+  - **Notes:**
+    - Links to files in `ROADMAP.md` and `DECISIONS.md` describe the past. DD-6.6 deals with those that would mislead.
+    - `src/components/` is gone, and `src/game/` holds only what most modes share. `scripts/`, `service/`, and `tests/` already followed the rule, so nothing moved there.
+    - After the files were moved, the production build was identical to the one before, byte for byte. Removing unused code changed only two constants that the build had put in place of their names.
+    - The packs, the daily questions, and the list of uncertain photos are identical before and after. Progress from the version before (27 answers, a hunt, a survey, bag limits, settings) looked the same in the new one and went on.
+    - The search for unused code was made with `npx knip`, which is not a dependency. It finds nothing. Three exports are there only for tests: `predict` in `src/engine/player.ts`, `findStatus` in `src/content/regulations.ts`, and `nameCount` in `src/daily/names.ts`. The tests need them to check the engine, the sources of the bag limits, and that there are enough made-up names.
+  - **Follow-ups:**
+    - `src/App.tsx` has about 1,100 lines, because it connects all features. Dividing it would change code that works, so it was left as it is.
   - **Plan:**
-    - [ ] **DD-6.5.1** One directory for each feature in `src/`, with its screens, rules, texts, and saved settings, and the shared parts apart from them
-    - [ ] **DD-6.5.2** Files, exports, and styles that nothing uses removed
-    - [ ] **DD-6.5.3** Comments that no longer fit the code corrected
-    - [ ] **DD-6.5.4** The rule in `AGENTS.md`, and packs and saved progress compared before and after
+    - [x] **DD-6.5.1** One directory for each feature in `src/`, with its screens, rules, texts, and saved settings, and the shared parts apart from them (Commit: 63e7936)
+    - [x] **DD-6.5.2** Files, exports, and styles that nothing uses removed (Commit: fbfe0d2)
+    - [x] **DD-6.5.3** Comments that no longer fit the code corrected (Commit: d07d2b5)
+    - [x] **DD-6.5.4** The rule in `AGENTS.md`, and packs and saved progress compared before and after (Commit: 2ae2639)
 
 - [ ] **DD-6.6** Ready for the public
   - **Detail:** ready

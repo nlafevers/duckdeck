@@ -10,8 +10,8 @@ import { isMissed, toLimits as toSurveyLimits, wayOf, type FiledSurvey } from '.
 import { limitsOf, type AnsweredQuestion, type Question } from './question';
 
 /*
- * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026, D-037). The Phase 3 server will
- * accept the same records, so any change to these fields needs a new format version.
+ * One answer, as kept in the attempt log (DESIGN.md §5.1, D-026, D-037). The results
+ * service takes the same records, so any change to these fields needs a new format version.
  */
 
 const sharedFields = {

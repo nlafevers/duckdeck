@@ -10,7 +10,7 @@ import type {
 import { readTraits, sexesLookAlike, type TraitTaxon } from '../content/traits';
 import { namedSpecies, type Attempt } from '../game/attempt';
 
-/* The field journal: what the player has mastered (DESIGN.md §2.4, D-035, D-110). */
+/* The field journal: what the player has mastered (DESIGN.md §2.5, D-035, D-110). */
 
 /** A species streak starts to show after this many right answers in a row. */
 export const streakStart = 5;

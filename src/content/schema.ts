@@ -288,7 +288,7 @@ export const photoSourceSchema = z.enum([
 ]);
 export type PhotoSource = z.infer<typeof photoSourceSchema>;
 
-/** Descriptive tags that later produce a card's starting difficulty (DESIGN.md §4.1). */
+/** Descriptive tags. A card's first difficulty is worked out from them (DESIGN.md §4.2). */
 export const photoTagsSchema = z.strictObject({
   sex: z.enum(['male', 'female', 'mixed', 'unknown']),
   age: z.enum(['adult', 'juvenile', 'mixed', 'unknown']),

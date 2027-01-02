@@ -29,8 +29,9 @@ import { countVotes, labelTrust } from './votes';
 
 /*
  * The situations that the engine must handle (DESIGN.md §4.8), played by simulated players.
- * situations.test.ts checks the results, and `npm run engine:report` prints them. Seeds are fixed,
- * so the results only change when the engine or the simulation does.
+ * situations-learning.test.ts and situations-photos.test.ts check the results, and
+ * `npm run engine:report` prints them. Seeds are fixed, so the results only change when the engine or
+ * the simulation does.
  */
 
 type Kind = StartingLevel | 'guesser';

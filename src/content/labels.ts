@@ -4,7 +4,8 @@ import type { CuratedPhoto, Curation, Taxon } from './schema';
 
 /*
  * When a photo's label can be trusted (D-067): when a person who knows waterfowl confirmed it, when
- * a wildlife agency published it, or when enough people agree on the species and nobody disagrees.
+ * a wildlife agency published it, when a named validator of Artsobservasjoner approved it (D-117), or
+ * when enough people agree on the species and nobody disagrees.
  * Players count too, when they named the bird without being told what is right (D-106).
  */
 
@@ -26,9 +27,14 @@ function isFromAgency({ source, agency }: Pick<CuratedPhoto, 'source' | 'agency'
   return source === 'usfws' || source === 'us-government' || agency !== undefined;
 }
 
-/** How many people have to agree on a photo, or null when an agency named the bird. */
+/** Whether a validator of Artsobservasjoner approved the species from the photo (D-117). */
+function isValidated({ source, validator }: Pick<CuratedPhoto, 'source' | 'validator'>): boolean {
+  return source === 'artsobservasjoner' && validator !== undefined;
+}
+
+/** How many people have to agree on a photo, or null when an agency or validator named the bird. */
 export function countPeopleNeeded(photo: CuratedPhoto, taxon: Taxon): number | null {
-  if (isFromAgency(photo)) return null;
+  if (isFromAgency(photo) || isValidated(photo)) return null;
   return isHardToName(photo, taxon) ? peopleNeededForHardPhotos : peopleNeeded;
 }
 
@@ -75,6 +81,12 @@ export function findLabelProblems(
       const label = `Photo ${photo.id}`;
       if (photo.agency !== undefined && photo.source !== 'wikimedia-commons') {
         return [`${label}: only photos from wikimedia-commons name an agency`];
+      }
+      if (photo.validator !== undefined && photo.source !== 'artsobservasjoner') {
+        return [`${label}: only photos from artsobservasjoner name a validator`];
+      }
+      if (photo.validator === photo.author) {
+        return [`${label}: the photographer cannot be the validator`];
       }
       if (photo.tags.form !== undefined && !isFormAgreed(photo)) {
         return [`${label}: too few people agree on the form ${photo.tags.form}`];

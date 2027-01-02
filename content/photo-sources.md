@@ -2,10 +2,10 @@
 
 Where DuckDeck may take photos from, and where not. This is the result of a search on 2026-12-30 (DD-6.3), kept so that nobody checks the same source twice. The rules that a source has to meet are in `AGENTS.md` (**Content Rules**), D-005 (licenses), and D-067 (who has to stand behind the species).
 
-`photo-searches.json` lists 74 gaps in 47 species: kinds of photos of which a species has fewer than three. A source closes a gap when enough of its photos fit, and passed a look at a larger size. The verdicts are:
+At the time of the search, `photo-searches.json` listed 74 gaps in 47 species: kinds of photos of which a species has fewer than three. A source closes a gap when enough of its photos fit, and passed a look at a larger size. The verdicts are:
 
 - **In use:** approved before this search.
-- **Accepted:** meets the rules and closes gaps, with the decision record that is named. Its photos are not in the packs yet (DD-6.4).
+- **Accepted:** meets the rules and closes gaps, with the decision record that is named. Its photos were added on 2027-01-01 (DD-6.4).
 - **No use now:** the license is fine, but nothing there closes a gap, or it could not be tested.
 - **Refused:** the license, the terms, or the photos do not fit.
 
@@ -14,8 +14,8 @@ Where DuckDeck may take photos from, and where not. This is the result of a sear
 | Source                                                       | Verdict                  | License on the photos                          | Who names the species                           | Gaps it closes        |
 | :----------------------------------------------------------- | :----------------------- | :--------------------------------------------- | :---------------------------------------------- | :-------------------- |
 | iNaturalist                                                  | In use                   | Per photo                                      | Several people                                  | Searched for all 74   |
-| U.S. Fish and Wildlife Service, National Digital Library     | In use                   | Per photo, mostly public domain                | The agency                                      | Searched for ducks    |
-| Wikimedia Commons                                            | In use                   | Per photo                                      | The agency, or players                          | 12 species unread     |
+| U.S. Fish and Wildlife Service, National Digital Library     | In use                   | Per photo, mostly public domain                | The agency                                      | Searched for all 74   |
+| Wikimedia Commons                                            | In use                   | Per photo                                      | The agency, or players                          | None yet (see below)  |
 | Artsobservasjoner (Norway), through GBIF                     | **Accepted (D-117)**     | Per photo, about a third CC BY 4.0             | Validators, named on each record                | 4, and 1 in part      |
 | U.S. Geological Survey                                       | **Accepted (D-118)**     | Per photo, mostly public domain                | The agency's biologists                         | 1 or 2, and 1 in part |
 | National Park Service, NPGallery                             | No use now (D-118)       | Per photo, but the statement is not reliable   | Park staff and volunteers                       | None                  |
@@ -62,6 +62,11 @@ Macaulay Library, eBird, and Audubon stay ruled out by `AGENTS.md`.
   | Razorbill, young birds                    | 2      | 4: [Are Nakrem](https://www.gbif.org/occurrence/5841829459) ([second](https://www.gbif.org/occurrence/4416022773)), [Geir Maribu](https://www.gbif.org/occurrence/4416103151) ([second](https://www.gbif.org/occurrence/4416136674)), with small names in the pictures |
   | Red-breasted Merganser, drakes in eclipse | 3      | 2, still changing: [Line Eid](https://www.gbif.org/occurrence/4147982449), [Roar Ottesen](https://www.gbif.org/occurrence/3309995311)                                                                                                                                  |
 
+- **What came of it (DD-6.4):** at full size, the photos in the table close two of these gaps:
+  - The Steller's Eider by Kjell Aga Ulvestad has a small name in the picture, so the other two are used.
+  - The Greater Scaup in flight are from October. Young birds look the same then, so the photos do not show whether these are hens.
+  - The Razorbills of the table are full-grown birds in fall, whose age a photo does not show (D-088). A photo by [John Haugen](https://www.gbif.org/occurrence/4907882288) shows a young bird next to its parent, so one more is needed. In [another one](https://www.gbif.org/occurrence/3008228360), the young bird is too small.
+  - The mergansers are still between plumages, like two photos that the packs have.
 - **What it lacks:** no fitting photo was found of Horned, Eared, and Red-necked Grebes in flight, Steller's Eiders in eclipse or young, hens of scoters in flight, or young Long-billed Dowitchers. Common Goldeneyes in eclipse are there, but nobody has checked them.
 - **Watch out for:** Green-winged Teal from Europe belong to the Eurasian form, whose drakes look different, and Muscovy Ducks there are domestic, so neither are used. Some photos were taken by somebody other than the person who uploaded them, which only a note says. The license is then not theirs to give, so these are left out. Others show the back of a camera, a drawing, or a chart of a sound.
 
@@ -71,10 +76,17 @@ Macaulay Library, eBird, and Audubon stay ruled out by `AGENTS.md`.
 - **Who names the species:** the title and caption, often by the biologist who took the photo.
 - **Programs:** www.usgs.gov refuses programs, so somebody has to find the photos with a search engine or a browser. The files themselves are on a public storage site and load without limits.
 - **What it has:** a few hundred photos of waterbirds, mostly from Alaska.
-  - Red-faced Cormorants in flight (1 needed): [one by the agency](https://www.usgs.gov/media/images/red-faced-cormorant-western-aleutians) and [one by Sarah K. Schoen](https://www.usgs.gov/media/images/red-faced-cormorant-aleutian-islands). They close the gap.
-  - Mottled Duck, drake on the water (1 needed): [a pair](https://www.usgs.gov/media/images/mottled-duck), credited to the Fish and Wildlife Service. It closes the gap if the picture is good enough, because its lower edge cuts off part of the bird.
-  - Barrow's Goldeneye, hens in flight (2 needed): [a flock taking off](https://www.usgs.gov/media/images/numerous-barrows-goldeneye-taking-water).
+  - Red-faced Cormorants in flight (1 needed): [one by the agency](https://www.usgs.gov/media/images/red-faced-cormorant-western-aleutians) and [one by Sarah K. Schoen](https://www.usgs.gov/media/images/red-faced-cormorant-aleutian-islands). The first one closes the gap. The second shows only the outline of the bird.
+  - Mottled Duck, drake on the water (1 needed): [a pair](https://www.usgs.gov/media/images/mottled-duck), credited to the Fish and Wildlife Service. The drake is in the pack, but the gap stays open, because nothing shows whether it is an adult.
+  - Barrow's Goldeneye, hens in flight (2 needed): [a flock taking off](https://www.usgs.gov/media/images/numerous-barrows-goldeneye-taking-water). Two hens in it wait for players to name them. They do not close the gap, because [a study](https://pubs.usgs.gov/publication/70214033) found that experts got the age of 15% of the hens wrong in winter.
 - **Watch out for:** some pages are wrong or say too little. An American Black Duck in flight has [a page without a license](https://www.usgs.gov/media/images/american-black-duck-anas-rubripes-0) and the copyright mark of a private photographer in the picture. The caption of the flock above says "Common Goldeneye", while its title and file name say Barrow's, as do the bills and heads of the birds. So every page needs a statement of its own, and the title, caption, file name, and field marks have to agree.
+
+### Wikimedia Commons (D-111)
+
+The file names for the last 12 species with gaps were read on 2027-01-01. Four photos could show a missing kind, but the image server refused to load them that day, so nobody has looked at them yet. All are CC BY 2.0 and not from an agency, so they would wait for players to name them.
+
+- Tufted Duck, perhaps hens in flight in spring: [one by Jac. Janssen](https://commons.wikimedia.org/?curid=75076950) and [one by Bengt Nyman](https://commons.wikimedia.org/?curid=105577048)
+- Mexican Duck with ducklings: [two](https://commons.wikimedia.org/?curid=82957706) [photos](https://commons.wikimedia.org/?curid=82957697) by Bettina Arrigoni
 
 ## Sources Without a Use Now
 

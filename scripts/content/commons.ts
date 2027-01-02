@@ -27,18 +27,17 @@ const responseSchema = z.object({
                 mime: z.string(),
                 width: z.int(),
                 height: z.int(),
-                extmetadata: z.partialRecord(
-                  z.enum([
-                    'Artist',
-                    'Categories',
-                    'Credit',
-                    'DateTimeOriginal',
-                    'ImageDescription',
-                    'License',
-                    'LicenseShortName',
-                  ]),
-                  textValue,
-                ),
+                extmetadata: z
+                  .object({
+                    Artist: textValue,
+                    Categories: textValue,
+                    Credit: textValue,
+                    DateTimeOriginal: textValue,
+                    ImageDescription: textValue,
+                    License: textValue,
+                    LicenseShortName: textValue,
+                  })
+                  .partial(),
               }),
             )
             .default([]),

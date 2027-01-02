@@ -67,6 +67,37 @@ describe('photos from Wikimedia Commons', () => {
   });
 });
 
+describe('photos from Artsobservasjoner', () => {
+  const norwegian = { source: 'artsobservasjoner', identifications: undefined } as const;
+  const problemsOf = (photo: CuratedPhoto) =>
+    findLabelProblems([{ taxon: 'mallard', photos: [photo] }], [mallard]);
+
+  it('are trusted when a validator approved them, also when they are hard to name', () => {
+    const photo = photoWith(0, 0, { ...norwegian, validator: 'Per Hansen', tags: hardTags });
+    expect(judgeLabel(photo, mallard)).toBe('agreed');
+    expect(problemsOf({ ...photo, labelStatus: 'agreed' })).toEqual([]);
+  });
+
+  it('are held back for players to name without a validator', () => {
+    const photo = photoWith(0, 0, { ...norwegian, labelStatus: 'unverified' });
+    expect(judgeLabel(photo, mallard)).toBe('unverified');
+    expect(problemsOf(photo)).toEqual([expect.stringContaining('has to be held back')]);
+    expect(problemsOf({ ...photo, labelStatus: 'agreed' })).toEqual([
+      expect.stringContaining('too few people agree'),
+    ]);
+  });
+
+  it('need a validator who did not take the photo', () => {
+    const photo = photoWith(0, 0, { ...norwegian, author: 'Kari', validator: 'Kari' });
+    expect(problemsOf(photo)).toEqual([expect.stringContaining('cannot be the validator')]);
+  });
+
+  it('are the only ones whose record names a validator', () => {
+    const photo = photoWith(2, 0, { validator: 'Per Hansen' });
+    expect(problemsOf(photo)).toEqual([expect.stringContaining('name a validator')]);
+  });
+});
+
 describe('canReturn', () => {
   const doubt = { pickedInstead: 'gadwall', picked: 6, asked: 7, agreeing: 3, found: '2027-02-01' };
 

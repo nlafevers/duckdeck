@@ -3,12 +3,14 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { z } from 'zod';
 import { sharedPhotosSchema } from '../../src/sharing/protocol';
+import { fetchNorwegianCandidates } from './artsobservasjoner';
 import { fetchCommonsCategory } from './commons';
 import { fetchCandidates, fetchObservations, selectCandidates } from './inaturalist';
 import { contentDir, loadContent } from './load';
 
 const usage = `Usage: npm run content:candidates -- <taxon ID>... [options]
        npm run content:candidates -- <taxon ID> --commons [<category>]
+       npm run content:candidates -- <taxon ID>... --norway
        npm run content:candidates -- --shared
 
   --limit <1-200>       observations to read on each page (default 30)
@@ -23,7 +25,8 @@ const usage = `Usage: npm run content:candidates -- <taxon ID>... [options]
   --shared              the photos that players shared, instead of a search
 
 With --commons, the photos come from a category on Wikimedia Commons, by default the one with the
-bird's scientific name. The other options do not apply.
+bird's scientific name. With --norway, they are all the photos on Artsobservasjoner that DuckDeck
+may use. The other options do not apply to either.
 
 Photos that are already in the content are left out.
 
@@ -63,6 +66,7 @@ const { values, positionals } = parseArgs({
     sex: { type: 'string' },
     place: { type: 'string' },
     commons: { type: 'boolean', default: false },
+    norway: { type: 'boolean', default: false },
     shared: { type: 'boolean', default: false },
   },
 });
@@ -116,6 +120,26 @@ async function listShared(): Promise<void> {
   );
 }
 
+function printRejected(rejected: Record<string, number>): void {
+  for (const [reason, count] of Object.entries(rejected)) {
+    console.log(`  rejected ${String(count)} (${reason})`);
+  }
+}
+
+async function listNorwegian(id: string): Promise<void> {
+  const name = library.taxa.find((taxon) => taxon.id === id)?.scientificName ?? id;
+  const images = new Set(library.curations.flatMap(({ photos }) => photos).map((p) => p.imageUrl));
+  const { candidates, rejected } = await fetchNorwegianCandidates(name, id);
+  const found = candidates.filter(({ imageUrl }) => !images.has(imageUrl));
+  const approved = found.filter(({ validator }) => validator !== undefined).length;
+  const file = path.join(outputDir, `${id}-norway.json`);
+  await writeFile(file, `${JSON.stringify(found, null, 2)}\n`);
+  console.log(
+    `${id}: ${String(found.length)} candidates, ${String(approved)} of them approved by a validator, saved to ${path.relative(process.cwd(), file)}`,
+  );
+  printRejected(rejected);
+}
+
 async function listCommons(id: string, category: string | undefined): Promise<void> {
   const taxon = library.taxa.find((item) => item.id === id);
   const name = category ?? taxon?.scientificName ?? id;
@@ -127,9 +151,7 @@ async function listCommons(id: string, category: string | undefined): Promise<vo
   console.log(
     `${id}: ${String(found.length)} candidates in “${name}”, saved to ${path.relative(process.cwd(), file)}`,
   );
-  for (const [reason, count] of Object.entries(rejected)) {
-    console.log(`  rejected ${String(count)} (${reason})`);
-  }
+  printRejected(rejected);
 }
 
 if (values.shared) await listShared();
@@ -137,7 +159,11 @@ if (values.commons) {
   for (const id of taxonIds) await listCommons(id, positionals.slice(1).join(' ') || undefined);
 }
 
-for (const id of values.commons ? [] : positionals) {
+if (values.norway) {
+  for (const id of taxonIds) await listNorwegian(id);
+}
+
+for (const id of values.commons || values.norway ? [] : positionals) {
   const inaturalistTaxonId = library.taxa.find((taxon) => taxon.id === id)?.inaturalistTaxonId;
   if (!inaturalistTaxonId) {
     console.error(`${id}: has no iNaturalist taxon ID`);
@@ -153,9 +179,7 @@ for (const id of values.commons ? [] : positionals) {
   console.log(
     `${id}: ${String(result.candidates.length)} candidates from ${String(result.totalObservations)} matching observations, saved to ${path.relative(process.cwd(), file)}`,
   );
-  for (const [reason, count] of Object.entries(result.rejected)) {
-    console.log(`  rejected ${String(count)} (${reason})`);
-  }
+  printRejected(result.rejected);
   for (const candidate of result.candidates.slice(0, 3)) {
     console.log(`  ${candidate.license}  ${candidate.sourceUrl}  ${candidate.attribution}`);
   }

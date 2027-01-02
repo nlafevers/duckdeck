@@ -1582,6 +1582,75 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "razorbill-gbif-4907882288-145281",
+      "source": "artsobservasjoner",
+      "sourceUrl": "https://www.gbif.org/occurrence/4907882288",
+      "imageUrl": "https://api.gbif.org/v1/image/cache/occurrence/4907882288/media/145281d67d7b13991f5d7277f8d78a4e",
+      "bytes": 108363,
+      "author": "John Haugen",
+      "license": "CC-BY-4.0",
+      "attribution": "John Haugen, CC BY 4.0, via Artsobservasjoner",
+      "labelStatus": "agreed",
+      "validator": "Steve Baines",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "back",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": ["half the size of its parent", "stubby bill", "dark head"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.78,
+            "y": 0.53,
+            "width": 0.2,
+            "height": 0.15
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "razorbill-gbif-2822831408-8a5e1e",
+      "source": "artsobservasjoner",
+      "sourceUrl": "https://www.gbif.org/occurrence/2822831408",
+      "imageUrl": "https://api.gbif.org/v1/image/cache/occurrence/2822831408/media/8a5e1ea3e8797900a0873c10184892ed",
+      "bytes": 104919,
+      "author": "Jon Arne Wilhelmsen",
+      "license": "CC-BY-4.0",
+      "attribution": "Jon Arne Wilhelmsen, CC BY 4.0, via Artsobservasjoner",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "juvenile",
+        "plumage": "juvenile",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["small, plain bill", "dark head", "smaller than its parent"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.22,
+            "y": 0.52,
+            "width": 0.25,
+            "height": 0.25
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

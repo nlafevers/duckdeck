@@ -1296,6 +1296,50 @@
         "disagreeing": 0,
         "checked": "2026-12-28"
       }
+    },
+    {
+      "id": "barrows-goldeneye-usgs-numerous-barrows-goldeneye-taking-water",
+      "source": "us-government",
+      "sourceUrl": "https://www.usgs.gov/media/images/numerous-barrows-goldeneye-taking-water",
+      "imageUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/DSC_0211_BAGO.JPG",
+      "bytes": 4439769,
+      "author": "Dirk Derksen",
+      "license": "public-domain",
+      "attribution": "Dirk Derksen, U.S. Geological Survey",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "female",
+        "age": "unknown",
+        "plumage": "unknown",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "far",
+        "visibleFieldMarks": ["all-orange bill", "dark brown head", "gray body"]
+      },
+      "crops": [
+        {
+          "id": "left",
+          "crop": {
+            "x": 0.06,
+            "y": 0.22,
+            "width": 0.14,
+            "height": 0.16
+          },
+          "birds": 1
+        },
+        {
+          "id": "right",
+          "crop": {
+            "x": 0.62,
+            "y": 0.28,
+            "width": 0.16,
+            "height": 0.11
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

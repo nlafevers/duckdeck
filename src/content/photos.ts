@@ -1,3 +1,4 @@
+import { isGbifImageOf } from './artsobservasjoner';
 import { isCommonsFileOf } from './commons';
 import { findDuplicates } from './duplicates';
 import { listTraitValues } from './traits';
@@ -19,9 +20,8 @@ interface SourceRule {
 /**
  * What a photo record from each source must look like. iNaturalist keeps openly licensed images in
  * its open-data bucket, so an image URL from anywhere else means the photo is not openly licensed.
- * The remaining source gets its rule when it is first used; until then it is refused.
  */
-const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
+const sourceRules: Record<PhotoSource, SourceRule> = {
   inaturalist: {
     sourceUrl: /^https:\/\/www\.inaturalist\.org\/observations\/\d+$/,
     imageUrl:
@@ -41,6 +41,21 @@ const sourceRules: Partial<Record<PhotoSource, SourceRule>> = {
       /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/[^\s?#]+\.(jpg|jpeg|png)$/i,
     // Commons has share-alike photos too. The schema has no name for their licenses.
     licenses: photoLicenseSchema.options,
+  },
+  // Only the Geological Survey so far. Another agency gets its addresses here when it is first used
+  // (D-118). One that does not study or manage wildlife also needs its photos held back.
+  'us-government': {
+    sourceUrl: /^https:\/\/www\.usgs\.gov\/media\/images\/[a-z0-9-]+$/,
+    imageUrl:
+      /^https:\/\/d9-wret\.s3\.us-west-2\.amazonaws\.com\/assets\/palladium\/production\/s3fs-public\/[^\s?#]+\.(jpg|jpeg|png)$/i,
+    licenses: ['public-domain'],
+  },
+  // The photos come through the Global Biodiversity Information Facility. Its pages state the
+  // license of each photo, and it has share-alike and non-commercial ones too (D-117).
+  artsobservasjoner: {
+    sourceUrl: /^https:\/\/www\.gbif\.org\/occurrence\/\d+$/,
+    imageUrl: /^https:\/\/api\.gbif\.org\/v1\/image\/cache\/occurrence\/\d+\/media\/[0-9a-f]{32}$/,
+    licenses: ['CC-BY-4.0'],
   },
 };
 
@@ -64,16 +79,14 @@ export function findPhotoProblems(photos: readonly Photo[], taxa: readonly Taxon
       problems.push(`${label}: form ${form} is not one of ${photo.taxon}`);
 
     const rule = sourceRules[photo.source];
-    if (!rule) {
-      problems.push(`${label}: source ${photo.source} is not supported yet`);
-      continue;
-    }
     if (!rule.sourceUrl.test(photo.sourceUrl))
       problems.push(`${label}: source URL is not a page on ${photo.source}`);
     if (!rule.imageUrl.test(photo.imageUrl))
       problems.push(`${label}: image URL is not an openly licensed image on ${photo.source}`);
     if (photo.source === 'wikimedia-commons' && !isCommonsFileOf(photo.imageUrl, photo.sourceUrl))
       problems.push(`${label}: the image is not the one that its page shows`);
+    if (photo.source === 'artsobservasjoner' && !isGbifImageOf(photo.imageUrl, photo.sourceUrl))
+      problems.push(`${label}: the image is not from the observation on its page`);
     if (!rule.licenses.includes(photo.license))
       problems.push(`${label}: ${photo.source} does not offer the license ${photo.license}`);
   }

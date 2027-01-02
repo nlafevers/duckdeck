@@ -204,6 +204,45 @@ describe('findManifestProblems', () => {
     ]);
   });
 
+  it('accepts only public domain photos from the U.S. Geological Survey', () => {
+    const photo = {
+      source: 'us-government',
+      sourceUrl: 'https://www.usgs.gov/media/images/barrows-goldeneye-water',
+      imageUrl:
+        'https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/BAGO%201.jpg',
+      license: 'public-domain',
+    } as const;
+    expect(findManifestProblems(withPhoto(build(), photo))).toEqual([]);
+    expect(findManifestProblems(withPhoto(build(), { ...photo, license: 'CC-BY-2.0' }))).toEqual([
+      'Photo inat-1: us-government does not offer the license CC-BY-2.0',
+    ]);
+    const sourceUrl = 'https://www.example.gov/media/images/barrows-goldeneye-water';
+    expect(findManifestProblems(withPhoto(build(), { ...photo, sourceUrl }))).toEqual([
+      'Photo inat-1: source URL is not a page on us-government',
+    ]);
+  });
+
+  it('accepts photos from Artsobservasjoner only under CC BY 4.0 and with their own page', () => {
+    const imageUrl =
+      'https://api.gbif.org/v1/image/cache/occurrence/12/media/5b48989425c541c6e2436d8cb11f110d';
+    const photo = {
+      source: 'artsobservasjoner',
+      sourceUrl: 'https://www.gbif.org/occurrence/12',
+      imageUrl,
+      license: 'CC-BY-4.0',
+    } as const;
+    expect(findManifestProblems(withPhoto(build(), photo))).toEqual([]);
+    for (const license of ['CC0-1.0', 'CC-BY-3.0', 'public-domain'] as const) {
+      expect(findManifestProblems(withPhoto(build(), { ...photo, license }))).toEqual([
+        `Photo inat-1: artsobservasjoner does not offer the license ${license}`,
+      ]);
+    }
+    const sourceUrl = 'https://www.gbif.org/occurrence/123';
+    expect(findManifestProblems(withPhoto(build(), { ...photo, sourceUrl }))).toEqual([
+      'Photo inat-1: the image is not from the observation on its page',
+    ]);
+  });
+
   it('reports a card whose photo is missing', () => {
     const manifest = build();
     manifest.cards.push({

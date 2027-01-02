@@ -1261,6 +1261,44 @@
         "disagreeing": 0,
         "checked": "2026-12-29"
       }
+    },
+    {
+      "id": "mottled-duck-usgs-mottled-duck",
+      "source": "us-government",
+      "sourceUrl": "https://www.usgs.gov/media/images/mottled-duck",
+      "imageUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/mottled-duck.jpg",
+      "bytes": 271175,
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "public-domain",
+      "attribution": "U.S. Fish and Wildlife Service, via U.S. Geological Survey",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "male",
+        "age": "unknown",
+        "plumage": "breeding",
+        "pose": "swimming",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": [
+          "plain yellow bill",
+          "black spot at the corner of the mouth",
+          "plain buff throat and face",
+          "dark mottled body"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0,
+            "y": 0.22,
+            "width": 0.86,
+            "height": 0.78
+          }
+        }
+      ]
     }
   ]
 }

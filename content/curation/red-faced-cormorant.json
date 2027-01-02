@@ -902,6 +902,35 @@
           }
         }
       ]
+    },
+    {
+      "id": "red-faced-cormorant-usgs-red-faced-cormorant-western-aleutians",
+      "source": "us-government",
+      "sourceUrl": "https://www.usgs.gov/media/images/red-faced-cormorant-western-aleutians",
+      "imageUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/RFCO_Red-faced_Cormorant_W.Aleutians_2009_USGS.jpg",
+      "bytes": 165094,
+      "author": "U.S. Geological Survey",
+      "license": "public-domain",
+      "attribution": "U.S. Geological Survey",
+      "labelStatus": "agreed",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "close",
+        "visibleFieldMarks": ["bright red face", "pale bill", "white flank patch"]
+      },
+      "crops": [
+        {
+          "id": "full",
+          "crop": null,
+          "birds": 1
+        }
+      ]
     }
   ]
 }

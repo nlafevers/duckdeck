@@ -1403,6 +1403,79 @@
           "birds": 1
         }
       ]
+    },
+    {
+      "id": "yellow-billed-loon-gbif-5149947602-01a33e",
+      "source": "artsobservasjoner",
+      "sourceUrl": "https://www.gbif.org/occurrence/5149947602",
+      "imageUrl": "https://api.gbif.org/v1/image/cache/occurrence/5149947602/media/01a33ea15d4b1b83d0a59bde1eee639e",
+      "bytes": 56834,
+      "author": "Terje Hansen",
+      "license": "CC-BY-4.0",
+      "attribution": "Terje Hansen, CC BY 4.0, via Artsobservasjoner",
+      "labelStatus": "agreed",
+      "validator": "Jørn Opsal",
+      "isNew": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "flat",
+        "distance": "far",
+        "visibleFieldMarks": [
+          "pale, upturned bill",
+          "white band on a black neck",
+          "feet trailing behind the tail"
+        ]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.37,
+            "y": 0.41,
+            "width": 0.16,
+            "height": 0.19
+          },
+          "birds": 1
+        }
+      ]
+    },
+    {
+      "id": "yellow-billed-loon-gbif-2627023106-cb7ba2",
+      "source": "artsobservasjoner",
+      "sourceUrl": "https://www.gbif.org/occurrence/2627023106",
+      "imageUrl": "https://api.gbif.org/v1/image/cache/occurrence/2627023106/media/cb7ba2a663152779af9954982c5c15c3",
+      "bytes": 45310,
+      "author": "Per Morten Selle",
+      "license": "CC-BY-4.0",
+      "attribution": "Per Morten Selle, CC BY 4.0, via Artsobservasjoner",
+      "labelStatus": "unverified",
+      "heldBack": true,
+      "tags": {
+        "sex": "unknown",
+        "age": "adult",
+        "plumage": "breeding",
+        "pose": "flying",
+        "view": "side",
+        "light": "good",
+        "distance": "medium",
+        "visibleFieldMarks": ["pale yellowish bill", "white band on a black neck", "checkered back"]
+      },
+      "crops": [
+        {
+          "id": "bird",
+          "crop": {
+            "x": 0.18,
+            "y": 0.3,
+            "width": 0.38,
+            "height": 0.32
+          },
+          "birds": 1
+        }
+      ]
     }
   ]
 }

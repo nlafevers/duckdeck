@@ -286,6 +286,7 @@ export const photoSourceSchema = z.enum([
   'usfws',
   'wikimedia-commons',
   'us-government',
+  'artsobservasjoner',
 ]);
 export type PhotoSource = z.infer<typeof photoSourceSchema>;
 
@@ -322,7 +323,10 @@ export type PhotoKind = z.infer<typeof photoKindSchema>;
 export const labelStatusSchema = z.enum([
   /** A person who knows waterfowl checked it. */
   'verified',
-  /** Several people agree, and nobody disagrees, or a wildlife agency published it. */
+  /**
+   * Several people agree, and nobody disagrees, a wildlife agency published it, or a validator of
+   * Artsobservasjoner approved it.
+   */
   'agreed',
   /** Nobody stands behind it yet. */
   'unverified',
@@ -415,6 +419,11 @@ export const curatedPhotoSchema = photoSchema.omit({ taxon: true }).extend({
     .optional(),
   /** The wildlife agency that published a photo on Commons with this label (D-111). */
   agency: textSchema.optional(),
+  /**
+   * Who approved the species from the photo on Artsobservasjoner. It has to be somebody other than
+   * the photographer and the people who saw the bird with them (D-117).
+   */
+  validator: textSchema.optional(),
   /** About the species. */
   identifications: identificationsSchema.optional(),
   /** About the form, when it is tagged. */
